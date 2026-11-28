@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:07:43.396Z",
+  "updatedAt": "2026-11-28T20:07:02.420Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:03.470Z"
+      "checkedAt": "2026-11-28T20:06:32.254Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Basses fréquences",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/basses-frequences"
-      },
-      "next": {
         "title": "Contenu explicite",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "https://cism893.ca/emissions/contenu-explicite"
       },
+      "next": {
+        "title": "Le radar",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "16:30",
+        "url": "https://cism893.ca/emissions/le-radar-2"
+      },
       "track": "",
-      "showTitle": "Basses fréquences",
+      "showTitle": "Contenu explicite",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:16.847Z"
+      "checkedAt": "2026-11-28T20:06:45.544Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:20.008Z"
+      "checkedAt": "2026-11-28T20:06:48.967Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Caribbean Callaloo",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "14:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/caribbean-callaloo"
       },
       "next": {
         "title": "Mi Dun Talk",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/mi-dun-talk"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Caribbean Callaloo",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:32.212Z"
+      "checkedAt": "2026-11-28T20:06:51.068Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,28 +129,37 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:33.153Z"
+      "checkedAt": "2026-11-28T20:06:52.471Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHOQ.ca",
         "source": "api-live",
         "start": "15:00",
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "- Bloc Pub 21 juillet.mp3",
-      "showTitle": "",
+      "next": {
+        "title": "D'amour et de sexe",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "00:00",
+        "slug": "damour-et-de-sexe"
+      },
+      "track": "- ID Lysandre.mp3",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live"
       ],
-      "clientPoll": null,
-      "checkedAt": "2026-11-28T19:07:43.045Z"
+      "clientPoll": {
+        "type": "triton-np",
+        "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
+      },
+      "checkedAt": "2026-11-28T20:07:02.070Z"
     }
   }
 }
