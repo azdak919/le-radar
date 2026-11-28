@@ -1,30 +1,42 @@
 {
-  "updated": "2026-11-28T22:39:19.648Z",
+  "updated": "2026-11-28T23:47:54.221Z",
   "total": 1211,
-  "withPhoto": 1007,
-  "withStock": 126,
-  "withCampusBank": 108,
-  "fullyCovered": 1103,
-  "leadReadyPhotos": 1027,
-  "pageScraped": 8,
-  "photosRecovered": 8,
-  "imagesCleared": 0,
-  "stockSearches": 3,
-  "stockFound": 18,
-  "campusBankFound": 15,
+  "withPhoto": 1000,
+  "withStock": 127,
+  "withCampusBank": 109,
+  "fullyCovered": 1097,
+  "leadReadyPhotos": 1020,
+  "pageScraped": 1,
+  "photosRecovered": 1,
+  "imagesCleared": 4,
+  "stockSearches": 6,
+  "stockFound": 17,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?",
+      "link": "https://quartierlibre.ca/medecins-perspectives-releve-post-legault/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Blackface at McGill",
-      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
-      "reason": "stock-too-small",
+      "title": "Prendre une photo, est-ce vraiment se souvenir ?",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/prendre-une-photo-est-ce-vraiment-se-souvenir",
+      "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Pénurie d’arbitres : le football durement touché au Saguenay–Lac-Saint-Jean",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/penurie-darbitres-le-football-durement-touche-au-saguenay-lac-saint-jean",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Les dessous de la grève du 10 novembre",
+      "link": "https://lecollectif.ca/campus/les-dessous-de-la-greve-du-10-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_MobilisationRemunerationDesStages10Novembre_CreditNicolasHamel.jpg"
     },
     {
       "title": "Battling Adversity",
