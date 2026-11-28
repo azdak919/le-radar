@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // « La une du matin » (≈ 7 h 45) et « La une du soir » (≈ 19 h 30), heure de Montréal, sur six réseaux.
 //  - Sélection : la une réelle du jour (scripts/social/une-lib.mjs), sans doublon entre créneaux ; le soir saute s'il n'y a rien de nouveau.
-//  - Images : affiches/social-une.html rendu sans tête, portrait 4:5 1080×1350 sur tous les réseaux (story 9:16 pour Instagram,
-//    préparé mais désactivé ; paysage 16:9 en aperçu seulement), matin clair, soir sombre, sans code QR.
+//  - Images : affiches/social-une.html rendu sans tête, modèle B (celui d'Instagram) sur tous les réseaux, ajusté à chaque
+//    format : grille 3:4 Instagram, portrait 4:5 pour les autres réseaux, story 9:16 (Instagram, Facebook), paysage 16:9 en
+//    aperçu seulement. Sans code QR.
 //  - État idempotent : data/social/une-state.json (clé AAAA-MM-JJ:matin|soir, puis réseau). Une seule publication par réseau et par créneau ;
 //    chaque réseau a sa propre file (un échec n'arrête pas les autres ; 3 essais au plus).
 //  - DRY_RUN (défaut) : aperçus seulement, rien n'est hébergé ni publié, l'état n'est pas modifié.

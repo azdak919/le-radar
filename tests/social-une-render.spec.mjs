@@ -1,8 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-// Une sociale (affiches/social-une.html) : cas limites rendus dans les 3 formats et les 2 thèmes.
-// Rien ne déborde, aucun nom coupé, sport en deux colonnes (ou une seule pleine largeur),
-// couleurs d'établissement lisibles (AA) avec repli sur l'accent, « Par » plus pâle que l'auteur.
+// Une sociale (affiches/social-une.html) : cas limites rendus dans chaque format (modèle B partout) et les 2 thèmes.
 const SIZES = { portrait: [1080, 1350], story: [1080, 1920], paysage: [1200, 675] };
 const IMG = '/assets/kit/affiche-11x17.jpg';
 const item = (n, o = {}) => ({ title: `Article numéro ${n} pour la une`, byline: `Autrice ${n} · Le Journal`, source: 'Le Journal', place: 'Concordia', placeColor: '#912338', hook: 'Une accroche en français.', credit: 'Photo : Équipe', images: [IMG], ...o });
@@ -23,93 +21,51 @@ const CASES = {
   'un seul article': (m) => { m.items = m.items.slice(0, 1); return m; },
 };
 
+// 28 nov. 2026 (Charles) : le modèle B d'Instagram partout. Portrait 4:5, story 9:16 et paysage 16:9 reprennent la
+// couverture, la pastille, la date avec l'année et « Aussi à la une » ; plus aucune trace de l'ancien gabarit « Verre ».
+const ALSO = { portrait: 2, story: 3, paysage: 0 };
 for (const kind of ['matin', 'soir']) {
   for (const [format, [width, height]] of Object.entries(SIZES)) {
     for (const [name, patch] of Object.entries(CASES)) {
-      test(`une sociale ${kind} ${format} : ${name} @ci-critical`, async ({ page }) => {
+      test(`une sociale ${kind} ${format} : ${name} (modèle B) @ci-critical`, async ({ page }) => {
         await page.route((u) => !u.href.startsWith('http://127.0.0.1'), (r) => r.abort());
         await page.setViewportSize({ width, height });
         await page.goto('/affiches/social-une.html', { waitUntil: 'load' });
-        const model = { slot: { label: `La une du ${kind}`, kind, dayLabel: 'Jeudi 12 novembre' }, ...patch(base()) };
+        const b0 = base(); b0.items.push(item(4), item(5)); const m = patch(b0);
+        const model = { slot: { label: `La une du ${kind}`, kind, dayLabel: 'Jeudi 12 novembre', dayLabelYear: 'Jeudi 12 novembre 2026' }, ...m };
         const info = await page.evaluate((a) => window.renderUne(a), { model, format });
-        expect(info.overflow, 'aucun débordement').toBe(false);
+        expect(info.overflow, 'aucun débordement ni chevauchement').toBe(false);
         const out = await page.evaluate(() => {
-          const L = (c) => { const v = c.match(/\d+(\.\d+)?/g).slice(0, 3).map((x) => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
-          const R = (a, b) => { const [x, y] = [L(a), L(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
-          const card = document.getElementById('card');
-          const glassBg = getComputedStyle(card).getPropertyValue('--glass').trim();
-          const bg = glassBg.startsWith('rgba') ? glassBg.replace(/,\s*[\d.]+\)$/, ')').replace('rgba', 'rgb') : glassBg;
-          const toRgb = (c) => { const d = document.createElement('i'); d.style.color = c; document.body.append(d); const v = getComputedStyle(d).color; d.remove(); return v; };
-          const B = toRgb(bg);
-          const by = document.querySelector('.lead .by');
+          const card = document.getElementById('card'); const c = card.getBoundingClientRect();
+          const box = (sel) => { const e = document.querySelector(sel); if (!e) return null; const r = e.getBoundingClientRect(); return { top: r.top - c.top, bottom: r.bottom - c.top, text: e.textContent.trim() }; };
           return {
-            cut: [...document.querySelectorAll('.ml, .mh, .show .st')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent),
-            ellipsis: [...document.querySelectorAll('.ml')].some((e) => /…/.test(e.textContent)),
-            cols: document.querySelector('.sports .grid')?.dataset.cols || '0',
-            colTitles: [...document.querySelectorAll('.sports .scol h3')].map((e) => e.textContent),
-            empty: [...document.querySelectorAll('.sports .scol')].filter((c) => !c.querySelector('.mt')).length,
-            place: [...document.querySelectorAll('.kick .media, .kick .place, .ml .in')].map((e) => R(getComputedStyle(e).color, B)),
-            by: by && by.querySelector('.lbl') ? [getComputedStyle(by.querySelector('.lbl')).color, getComputedStyle(by.querySelector('.who')).color, R(getComputedStyle(by.querySelector('.lbl')).color, B)] : null,
-            kickers: [...document.querySelectorAll('.lead .kick, .item .kick')].map((k) => {
-              const media = k.querySelector('.media'), place = k.querySelector('.place'), labs = k.querySelector('.labs');
-              return {
-                where: k.closest('.lead') ? 'lead' : 'item',
-                kick: getComputedStyle(k).color,
-                media: media && getComputedStyle(media).color,
-                place: place && getComputedStyle(place).color,
-                text: labs ? labs.textContent.replace(/\s+/g, ' ').trim() : '',
-              };
-            }),
+            w: c.width, h: c.height, className: card.className,
+            old: document.querySelectorAll('.sports, .radio, .foot, .nextEd, .hook, .kick').length,
+            brand: box('.ig-brand'), pill: box('.ig-pill'), date: box('.ig-date'), title: box('.ig-title'), bottom: box('.ig-bottom'),
+            also: document.querySelectorAll('.ig-also:not(.quiet) .ig-also-item').length,
           };
         });
-        expect(out.cut, 'aucun nom coupé').toEqual([]);
-        expect(out.ellipsis).toBe(false);
-        expect(out.empty, 'pas de colonne vide').toBe(0);
-        if (info.sports) {
-          const two = out.colTitles.length === 2;
-          // Deux colonnes très inégales : empilées (« stack ») sur toute la largeur.
-          expect(two ? ['2', 'stack'] : ['1']).toContain(out.cols);
-          if (name === 'sans résultats') expect(out.colTitles).toEqual(['Prochains matchs']);
-          if (name === 'sans prochains matchs') expect(out.colTitles).toEqual(['Résultats']);
+        expect([out.w, out.h]).toEqual([width, height]);
+        expect(out.className).toMatch(new RegExp(`une-b.*fmt-${format}`));
+        expect(out.old, 'plus rien de l’ancien gabarit').toBe(0);
+        expect(out.pill.text).toBe(`La une du ${kind}`);
+        expect(out.date.text).toBe('Jeudi 12 novembre 2026');
+        expect(out.title.bottom).toBeLessThanOrEqual(height);
+        expect(out.bottom.top, 'texte sous la marque').toBeGreaterThanOrEqual(out.brand.bottom - 2);
+        if (name === 'un seul article') expect(out.also).toBe(0);
+        else if (name === 'complet') expect(out.also).toBe(ALSO[format]);
+        else expect(out.also).toBeLessThanOrEqual(ALSO[format]);
+        expect(info.shown).toBe(1 + out.also);
+        // Story : rien dans les 250 px du haut (barre de progression, compte) ni les 330 px du bas (champ de réponse).
+        if (format === 'story') {
+          expect(out.brand.top, 'zone sûre du haut').toBeGreaterThanOrEqual(240);
+          const low = await page.evaluate(() => { const c = document.getElementById('card').getBoundingClientRect(); return [...document.querySelectorAll('.ig-bottom *')].filter((e) => e.getBoundingClientRect().height && e.getBoundingClientRect().bottom > c.bottom - 330 + 1).length; });
+          expect(low, 'rien dans les 330 px du bas').toBe(0);
         }
-        if (name === 'sans sport') expect(info.sports).toBe(0);
-        if (name === 'sans radio') expect(info.radio).toBe(0);
-        if (name === 'complet' && format !== 'paysage') expect(info.sports).toBeGreaterThanOrEqual(4);
-        // Remplissage automatique : au moins 4 émissions, davantage si la place le permet (jamais de débordement, testé plus haut).
-        if (name === 'complet' && format === 'portrait') expect(info.radio).toBeGreaterThanOrEqual(4);
-        if (name === 'complet' && format === 'story') expect(info.radio).toBeGreaterThanOrEqual(3);
-        if (name === 'complet') expect(await page.locator('.lead .hook').count(), 'résumé de la une présent').toBe(1);
-        if (name === 'complet') {
-          const branded = out.kickers.filter((k) => k.text.includes('Concordia'));
-          const fallback = out.kickers.filter((k) => k.text.includes('Cégep inconnu'));
-          expect(branded.length, 'kicker de la une et des cartes Aussi à la une').toBeGreaterThanOrEqual(1);
-          for (const k of branded) {
-            expect(k.place, `${k.where}: sigle en couleur normale du kicker`).toBe(k.kick);
-            expect(k.media, `${k.where}: média dans la couleur d’établissement, pas celle du sigle`).not.toBe(k.place);
-          }
-          for (const k of fallback) {
-            expect(k.place, `${k.where}: sigle en couleur normale`).toBe(k.kick);
-            expect(k.media, `${k.where}: sans couleur d’établissement, le média reprend l’accent`).toBe(k.kick);
-          }
-        }
-        if (name === 'complet' && format === 'portrait') {
-          const kicks = await page.locator('.kick .labs').allTextContents();
-          expect(kicks.map((t) => t.replace(/\s+/g, ' ').trim()), 'média · sigle, pas le nom complet').toEqual([
-            'Le Journal · Concordia',
-            'Le Journal · Cégep inconnu',
-            'Le Journal · Concordia',
-          ]);
-          expect(await page.locator('.lead .by .src').textContent()).toMatch(/Le Journal/);
-        }
-        if (format === 'story') { const nb = await page.evaluate(() => { const c = document.getElementById('card').getBoundingClientRect(); return [...document.querySelectorAll('.slot, .title, .foot .full, .foot .ind')].filter((e) => { const r = e.getBoundingClientRect(); return r.top < c.top + 140 || r.bottom > c.bottom - 250; }).length; }); expect(nb, 'zones sûres Instagram/Facebook').toBe(0); }
-        if (name === 'complet' && format === 'paysage') expect(info.sports).toBeGreaterThanOrEqual(3);
-        for (const r of out.place) expect(r, 'couleur d’établissement AA').toBeGreaterThanOrEqual(4.5);
-        if (out.by) { expect(out.by[0]).not.toBe(out.by[1]); expect(out.by[2]).toBeGreaterThanOrEqual(4.5); }
       });
     }
   }
 }
-
 
 for (const kind of ['matin', 'soir']) {
   test(`instagram 3:4 ${kind} : couverture modèle B, pastille, date avec année @ci-critical`, async ({ page }) => {

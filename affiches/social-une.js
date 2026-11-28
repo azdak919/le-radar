@@ -1,9 +1,8 @@
 /* Image « La une du matin / du soir » du Radar (réseaux sociaux), en français seulement.
  * window.renderUne({ model, format }) dessine la carte puis attend polices et images.
  * model = { slot: { label, dayLabel, kind }, items: [{ title, byline, source, place, sport, credit, hook, images[], focalY, focalX }], sports: [...] }
- * (scripts/social/une-lib.mjs). Matin : thème clair du site ; soir : thème sombre. Gabarit « Verre » + photo de la une
- * dégagée (panel du 12 nov. 2026, retour de Charles : mélange A/B, résultats sportifs étudiants pour combler le bas).
- * Instagram une régulière 3:4 (format grille, modèle B) : couverture plein cadre, pastille de créneau, date avec année, Aussi à la une (jusqu’à 2). Le poster sport conserve l’ancienne grille à barres. Post d’un seul article (format article / article-portrait, modèle v6) : QR vers la fiche le-radar.ca/article/<id>/. Aucun logo d'université. */
+ * (scripts/social/une-lib.mjs). La une matin/soir : modèle B (couverture plein cadre, pastille de créneau, date avec année,
+ * Aussi à la une) sur tous les formats depuis le 28 nov. 2026 : grille 3:4, portrait 4:5, story 9:16, paysage 16:9. Le poster sport conserve l’ancienne grille à barres. Post d’un seul article (format article / article-portrait, modèle v6) : QR vers la fiche le-radar.ca/article/<id>/. Aucun logo d'université. */
 (function () {
   'use strict';
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -305,12 +304,17 @@
     return String(credit || '').replace(/^\s*(?:photo|photos|illustration|crédit|credit)s?\s*:\s*/i, '').replace(/^📸\s*/, '').trim();
   }
   // Une Instagram régulière 3:4 (modèle B) : couverture, pastille, date avec année, jusqu’à 2 autres titres.
-  async function renderGrilleUne(card, model) {
+  // Même modèle pour chaque réseau, ajusté au format : grille 3:4 (Instagram), portrait 4:5 (X, Bluesky, Mastodon, Tumblr,
+  // Facebook, LinkedIn), story 9:16 (Instagram et Facebook : marque et texte hors des zones couvertes par l'interface),
+  // paysage 16:9 (aperçu). Nombre de titres « Aussi à la une » selon la place.
+  const UNE_B_ALSO = { grille: 2, portrait: 2, story: 3, paysage: 0 };
+  const UNE_B_QUIET = { grille: 4, portrait: 4, story: 6, paysage: 2 };
+  async function renderGrilleUne(card, model, format = 'grille') {
     const items = model.items || [];
     const lead = items[0] || { title: '', images: [] };
     const illustration = isIllustrationCredit(lead.credit);
     // lead-photo / lead-illustration : pas la classe .photo (marges négatives du portrait).
-    card.className = 'card grille une-b ' + (illustration ? 'lead-illustration' : 'lead-photo');
+    card.className = 'card grille une-b fmt-' + format + ' ' + (illustration ? 'lead-illustration' : 'lead-photo');
     const root = el('div', 'ig');
     const full = el('div', 'ig-photo-full'); const imgFull = el('img'); imgFull.alt = ''; full.append(imgFull);
     const well = el('div', 'ig-photo-well'); const imgWell = el('img'); imgWell.alt = ''; well.append(imgWell);
@@ -329,7 +333,7 @@
     if (lead.source) bottom.append(el('p', 'ig-media', lead.source));
     const credit = plainCredit(lead.credit);
     if (credit) bottom.append(el('p', 'ig-credit', '📸 ' + credit));
-    const extra = items.slice(1, 3);
+    const extra = items.slice(1, 1 + (UNE_B_ALSO[format] ?? 2));
     const thumbs = [];
     // Une sans article : sous la photo, le contenu réel du créneau (matchs, sinon émissions de radio), 4 lignes au plus.
     if (lead.quiet) {
@@ -338,8 +342,8 @@
       const hourOf = (t) => { const m = String(t || '').match(/^(\d{1,2}):(\d{2})/); return m ? `${Number(m[1])}${NB}h${m[2] !== '00' ? NB + m[2] : ''}` : ''; };
       const tn = (t) => t ? t.name + (t.inst ? NB + '(' + t.inst + ')' : '') : '';
       const rows = sp.length
-        ? sp.slice(0, 4).map((r) => ({ emo: r.kind === 'resultat' ? 'Final' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${String(r.when || '').split(' · ')[0].replace(/^Final · /, '')}` }))
-        : (model.radio || []).slice(0, 4).map((x) => ({ emo: (String(x.when || '').split(' · ').pop()) || '📻', h: x.title, sub: x.station }));
+        ? sp.slice(0, UNE_B_QUIET[format] || 4).map((r) => ({ emo: r.kind === 'resultat' ? 'Final' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${String(r.when || '').split(' · ')[0].replace(/^Final · /, '')}` }))
+        : (model.radio || []).slice(0, UNE_B_QUIET[format] || 4).map((x) => ({ emo: (String(x.when || '').split(' · ').pop()) || '📻', h: x.title, sub: x.station }));
       if (rows.length) {
         const also = el('div', 'ig-also quiet');
         also.append(el('h2', '', sp.length ? ((S.results || []).length ? 'Sport étudiant' : 'Prochains matchs') : 'À l’écoute · radio étudiante'));
@@ -374,13 +378,23 @@
       : Promise.resolve(false));
     if (!ok && !lead.art) { imgFull.remove(); imgWell.remove(); full.classList.add('empty'); well.classList.add('empty'); }
     await Promise.all([document.fonts.ready, brand.ready, ...thumbs]);
-    fitTitle(title, 44);
+    fitTitle(title, format === 'paysage' ? 30 : 44);
+    // Trop serré (titre très long, petit format) : on retire des titres « Aussi à la une » plutôt que de déborder.
+    const alsoB = bottom.querySelector('.ig-also:not(.quiet)');
+    while (alsoB && (card.scrollHeight > card.clientHeight + 2 || bottom.scrollHeight > bottom.clientHeight + 2 || bottom.getBoundingClientRect().top < top.getBoundingClientRect().bottom)) {
+      const rows = alsoB.querySelectorAll('.ig-also-item');
+      if (rows.length <= 1) { alsoB.remove(); break; }
+      rows[rows.length - 1].remove();
+    }
     const overflow = card.scrollHeight > card.clientHeight + 2 || bottom.scrollHeight > bottom.clientHeight + 2;
     // Une sans article : on retire des lignes plutôt que de déborder.
     const qa = bottom.querySelector('.ig-also.quiet');
     while (qa && qa.querySelectorAll('.ig-also-item').length > 2 && (card.scrollHeight > card.clientHeight + 2 || bottom.scrollHeight > bottom.clientHeight + 2)) qa.lastChild.remove();
     const overflowQ = card.scrollHeight > card.clientHeight + 2 || bottom.scrollHeight > bottom.clientHeight + 2;
-    return { shown: 1 + extra.length, photo: ok, sports: 0, radio: 0, overflow: qa ? overflowQ : overflow };
+    const clash = bottom.getBoundingClientRect().top < top.getBoundingClientRect().bottom - 2;
+    const shownAlso = bottom.querySelectorAll('.ig-also:not(.quiet) .ig-also-item').length;
+    const quietRows = qa ? qa.querySelectorAll('.ig-also-item').length : 0;
+    return { shown: 1 + shownAlso, photo: ok, sports: qa && (model.sports?.results?.length || model.sports?.next?.length) ? quietRows : 0, sportsDetail: qa ? `${quietRows} ligne(s) sous la photo` : 'aucun', radio: 0, overflow: (qa ? overflowQ : overflow) || clash };
   }
   // Poster sport Instagram 3:4 : ancienne grille à barres (inchangée).
   async function renderGrille(card, model) {
@@ -565,168 +579,11 @@
     if (format === 'match-tiktok') return renderMatchStory(card, model, true);
     if (format === 'grille') return renderGrille(card, model);
     if (format === 'article' || format === 'article-portrait') return renderArticle(card, model, format);
+    if (format !== 'portrait' && format !== 'story' && format !== 'paysage') throw new Error('format inconnu : ' + format);
 
-    THEME = model.slot.kind === 'soir' ? 'sombre' : 'clair';
-    const [lead, ...rest] = model.items; const others = rest.slice(0, format === 'story' ? 5 : format === 'paysage' ? 3 : 4);
-    const S = Array.isArray(model.sports) ? { results: model.sports, next: [] } : (model.sports || { results: [], next: [] });
-    // Plafond de rencontres ; le rognage retire ce qui ne tient pas (paysage : 6, l'encadré sport a la hauteur).
-    const T = format === 'paysage' ? 6 : format === 'story' ? 8 : 6, R0 = S.results || [], N0 = S.next || [];
-    const nr = Math.min(R0.length, Math.max(Math.ceil(T / 2), T - N0.length)); const res = R0.slice(0, nr), nxt = N0.slice(0, T - nr); const sports = [...res, ...nxt];
-    const theme = model.slot.kind === 'soir' ? 'sombre' : 'clair';
-    card.className = `card ${format} ${theme} ${model.slot.kind || ''} ${others.length ? '' : 'solo'} ${sports.length ? '' : 'nosport'} ${res.length && nxt.length ? 'two' : 'one'}`;
-    const bg = el('div', 'bg'); const bgi = el('img'); bgi.alt = ''; bg.append(bgi);
-    const mast = el('header', 'mast'); const li = el('img', 'logo'); li.src = '../assets/icon.svg'; li.alt = '';
-    const brand = el('div', 'brand'); brand.append(li, el('span', 'wm', 'LE\u2011RADAR.ca'));
-    const slot = el('div', 'slot'); slot.append(el('b', '', model.slot.label), el('span', '', model.slot.dayLabel));
-    mast.append(brand, slot);
-    const ph = photo(lead, 'photo', 'À la une', format);
-    const leadBox = el('section', 'lead glass'); leadBox.append(ph); const k = kicker(lead); if (k) leadBox.append(k);
-    const lt = el('h1', 'title', lead.title); leadBox.append(lt, byline(lead));
-    const hook = lead.hook ? el('p', 'hook', lead.hook) : null; if (hook) leadBox.append(hook);
-    const list = el('div', 'list'); const thumbs = [];
-    others.forEach((it, i) => {
-      const row = el('article', 'item'); const tx = el('div', 'tx');
-      const kk = kicker(it); if (kk) tx.append(kk);
-      tx.append(el('h3', 't', it.title), byline(it));
-      const th = photo(it, 'thumb'); thumbs.push(th.ready); th.append(el('span', 'num', String(i + 2)));
-      row.append(th, tx); list.append(row);
-    });
-    const side = el('aside', 'side glass'); const sbody = el('div', 'sbody'); sbody.append(list); if (others.length) side.append(el('h2', '', 'Aussi à la une')); side.append(sbody);
-    // Sport : « Résultats » à gauche, « Prochains matchs » à droite ; une colonne vide laisse l'autre prendre toute la largeur.
-    const sp = el('section', 'sports glass'); const grid = el('div', 'grid');
-    const colR = el('div', 'scol res'), colN = el('div', 'scol nxt');
-    // Colonnes très inégales (ex. 1 résultat, 6 matchs) : empilées sur toute la largeur, deux rencontres par rangée,
-    // au lieu d'une colonne presque vide à côté d'une colonne pleine. Paysage : déjà empilé.
-    const sportLayout = () => {
-      const cnt = (c) => (c.isConnected ? c.querySelectorAll('.mt').length : 0); const r = cnt(colR), n = cnt(colN);
-      grid.dataset.cols = format !== 'paysage' && r && n && (2 * r <= n || 2 * n <= r) ? 'stack' : String(grid.children.length);
-    };
-    if (res.length) { colR.append(el('h3', '', 'Résultats')); res.forEach((r) => colR.append(match(r))); grid.append(colR); }
-    if (nxt.length) { colN.append(el('h3', '', 'Prochains matchs')); nxt.forEach((r) => colN.append(match(r))); grid.append(colN); }
-    sportLayout();
-    sp.append(el('h2', '', 'Sport étudiant'), grid);
-    // Radio étudiante (radio-schedules.json) : à droite de « Aussi à la une » (4:5, story), sous la liste en paysage.
-    // Radio seule (aucun autre article) : la grille s'étale sur deux colonnes, jusqu'à 8 émissions (5 en paysage).
-    const radio = (model.radio || []).slice(0, others.length ? (format === 'paysage' ? 3 : 4) : 8); const rb = el('div', 'radio');
-    // Sans autre article : la radio est groupée par station (logo + nom, puis ses émissions dans l'ordre de diffusion),
-    // les stations réparties sur deux colonnes équilibrées. Sinon : liste courte, une émission par station.
-    const grouped = !others.length && radio.length > 0;
-    const logoOf = new Map(((lead.art && lead.art.stations) || lead.stations || []).map((st) => [st.name, st.logo]));
-    const groups = new Map(); const gcols = [el('div', 'gcol'), el('div', 'gcol')];
-    const hourTxt = (t) => { const m = String(t || '').match(/^(\d{1,2}):(\d{2})/); return m ? `${Number(m[1])}${NB}h${m[2] !== '00' ? NB + m[2] : ''}` : ''; };
-    const layoutGroups = () => {
-      const list = [...groups.values()].sort((a, b) => String(a.first).localeCompare(String(b.first)));
-      const load = [0, 0]; gcols.forEach((c) => { c.textContent = ''; });
-      list.forEach((g) => { const i = load[0] <= load[1] ? 0 : 1; gcols[i].append(g.el); load[i] += 1.6 + g.ul.children.length; });
-    };
-    const addShow = (x) => {
-      let g = groups.get(x.station);
-      if (!g) {
-        const box = el('div', 'stg'); const head = el('p', 'stn'); const lg = logoOf.get(x.station);
-        if (lg) { const im = el('img'); im.src = lg; im.alt = ''; head.append(im); }
-        head.append(el('span', '', x.station)); const ul = el('div', 'gl'); box.append(head, ul);
-        g = { el: box, ul, first: '' }; groups.set(x.station, g);
-      }
-      const row = el('p', 'gshow'); row.dataset.start = String(x.date || '') + ' ' + String(x.start || '').padStart(5, '0');
-      row.append(el('b', '', hourTxt(x.start)), el('span', '', x.title));
-      const after = [...g.ul.children].find((r) => r.dataset.start > row.dataset.start); g.ul.insertBefore(row, after || null);
-      g.first = g.ul.firstChild.dataset.start; layoutGroups(); return row;
-    };
-    const dropShow = (row) => { const g = [...groups.values()].find((v) => v.ul.contains(row)); row.remove(); if (g && !g.ul.children.length) groups.delete(([...groups.entries()].find(([, v]) => v === g) || [])[0]); else if (g) g.first = g.ul.firstChild.dataset.start; layoutGroups(); };
-    const showCount = () => rb.querySelectorAll('.show, .gshow').length;
-    if (radio.length) {
-      rb.append(el('h3', '', 'À l’écoute · radio étudiante'));
-      if (grouped) { rb.classList.add('grouped'); const gc = el('div', 'gcols'); gc.append(...gcols); rb.append(gc); radio.forEach(addShow); }
-      else radio.forEach((x) => rb.append(radioRow(x)));
-    }
-    // Radio groupée : retirer la dernière émission de la station la plus fournie (jamais la seule d'une station).
-    const trimGrouped = () => { if (!grouped || !rb.isConnected || rb.scrollHeight <= rb.clientHeight + 2) return false; const big = [...groups.values()].sort((a, b) => b.ul.children.length - a.ul.children.length)[0]; if (!big || big.ul.children.length < 2) return false; dropShow(big.ul.lastChild); return true; };
-    // Pied conforme aux affiches : icône + marque « LE‑RADAR.ca » (serif), nom complet (serif) centré, puis la ligne d'indépendance centrée.
-    const foot = el('footer', 'foot'); const fm = el('p', 'fmark'); const fi = el('img', 'ficon'); fi.src = '../assets/icon.svg'; fi.alt = '';
-    fm.append(fi, el('span', 'wm', 'LE\u2011RADAR.ca'));
-    const full = el('span', 'full', 'Le Réseau Académique de Découverte et d’Agrégation de Ressources');
-    foot.append(fm, full);
-    // Même mention que le pied du site (contenus agrégés crédités) + licence des gabarits (affiches/LICENSE).
-    foot.append(layoutCredit('Articles et photos crédités à leurs auteurs et à leurs médias d’origine. '));
-    // Story : la bande du bas (sous l'interface d'Instagram et de Facebook) annonce la prochaine édition ; rien d'essentiel n'y est.
-    if (format === 'story') { const nx = el('p', 'nextEd'); nx.append(el('span', 'lbl', model.slot.next ? 'Prochaine édition' : 'Toute l’actualité étudiante'), el('b', '', model.slot.next || 'Deux unes par jour, matin et soir'), el('span', 'url', 'le\u2011radar.ca')); foot.append(nx); }
-    const main = el('div', 'main'); const colA = el('div', 'col a'); const colB = el('div', 'col b');
-    colA.append(leadBox);
-    if (radio.length) sbody.append(rb);
-    if (others.length || radio.length) colB.append(side);
-    if (!others.length) { list.remove(); sbody.classList.add('radio-wide'); }
-    if (sports.length) colB.append(sp);
-    main.append(colA); if (colB.childNodes.length) main.append(colB);
-    card.append(bg, mast, main, foot);
-    const src = await ph.ready; if (src) bgi.src = src; else bgi.remove();
-    await Promise.all([document.fonts.ready, ...thumbs, new Promise((r) => { if (li.complete) r(); else { li.onload = r; li.onerror = r; } }), new Promise((r) => { if (!bgi.isConnected || bgi.complete) r(); else { bgi.onload = r; bgi.onerror = r; } })]);
-    const fitAll = () => sp.querySelectorAll('.ml').forEach((l) => fitLine(l, format === 'paysage' ? 10.5 : 13));
-    fitAll();
-    const solo = !others.length;
-    fit(lt, format === 'paysage' ? 28 : 40, solo ? 5 : format === 'story' ? 4 : 3);
-    const boxes = [card, main, colA, colB, leadBox, side, list, sp, grid, rb, colR, colN];
-    const over = () => boxes.some((b) => b.isConnected && b.scrollHeight > b.clientHeight + 2) || ph.clientHeight < (format === 'paysage' ? 180 : format === 'story' ? 420 : 340);
-    if (hook) hook.style.webkitLineClamp = String(solo ? 6 : format === 'paysage' ? 2 : format === 'story' ? 4 : 3);
-    const removed = []; const rm = (parent) => { removed.push([parent, parent.lastChild]); parent.lastChild.remove(); };
-    const cols = () => [colR, colN].filter((c) => c.isConnected && c.querySelector('.mt'));
-    const dropMatch = (min) => { const cs = cols(); if (!cs.length) return false; const big = cs.sort((x, y) => y.querySelectorAll('.mt').length - x.querySelectorAll('.mt').length)[0]; const n = big.querySelectorAll('.mt').length; if (n <= min) return false; rm(big); return true; };
-    // Ordre de rognage : le résumé de la une reste (2 lignes au moins) tant que possible ; « Aussi à la une » et le sport
-    // gardent un socle (3 articles, 3 rencontres) avant de toucher au résumé ; tout ce qui a été retiré revient si la place le permet.
-    const clampHook = (floor) => { if (!hook || !hook.isConnected) return false; const n = Number(hook.style.webkitLineClamp) - 1; if (n < floor) return false; hook.style.webkitLineClamp = String(n); return true; };
-    const steps = [
-      () => clampHook(2),
-      () => trimGrouped(),
-      () => { if (rb.children.length > 4 && rb.scrollHeight > rb.clientHeight + 2) { rm(rb); return true; } return false; },
-      () => { if (list.children.length > 3) { rm(list); return true; } return false; },
-      () => dropMatch(4),
-      () => { if (rb.children.length > 3 && rb.scrollHeight > rb.clientHeight + 2) { rm(rb); return true; } return false; },
-      () => dropMatch(3),
-      () => { if (list.children.length > 2) { rm(list); return true; } return false; },
-      () => dropMatch(2),
-      () => clampHook(1),
-      () => { if (hook && hook.isConnected) { hook.remove(); return true; } return false; },
-      () => { if (list.children.length > 1) { rm(list); return true; } return false; },
-      () => dropMatch(1),
-      () => { if (rb.isConnected && rb.scrollHeight > rb.clientHeight + 2) { rb.remove(); card.classList.add('noradio'); return true; } return false; },
-      () => { if (sp.isConnected) { sp.remove(); card.classList.add('nosport'); return true; } return false; },
-    ];
-    for (const step of steps) { while (over() && step()) { /* rogner dans l'ordre */ } if (!over()) break; }
-    while (rb.isConnected && rb.children.length > 2 && rb.scrollHeight > rb.clientHeight + 2) rm(rb);
-    // Remise en place : ce qui a été retiré trop tôt revient si la place le permet (ex. 3e émission en paysage).
-    const stuck = new Set();
-    for (let i = removed.length - 1; i >= 0; i--) {
-      const [parent, node] = removed[i]; if (!parent.isConnected || stuck.has(parent)) continue;
-      parent.append(node); node.querySelectorAll && node.querySelectorAll('.ml').forEach((l) => fitLine(l, format === 'paysage' ? 10.5 : 13));
-      if (over()) { node.remove(); stuck.add(parent); }
-    }
-    if (rb.isConnected && rb.children.length < 2) rb.remove(); // titre seul : pas de bloc vide
-    // Place restante : le résumé de la une reprend des lignes (jusqu'à 6).
-    const hookMax = solo ? 6 : format === 'paysage' ? 2 : format === 'story' ? 4 : 3;
-    if (hook && hook.isConnected) for (let n = Number(hook.style.webkitLineClamp) + 1; n <= hookMax; n++) { hook.style.webkitLineClamp = String(n); if (over()) { hook.style.webkitLineClamp = String(n - 1); break; } }
-    [colR, colN].forEach((c) => { if (c.isConnected && !c.querySelector('.mt')) c.remove(); });
-    // Remplissage : tant qu'il reste de la place (photo au-dessus de son minimum, rien ne déborde), on ajoute des
-    // rencontres et des émissions au-delà du plafond de départ, une à la fois, en alternant ; la première qui ne tient
-    // pas est retirée et sa file s'arrête. Les données en ont souvent plus que le gabarit n'en montrait.
-    {
-      const fitMl = (n) => n.querySelectorAll('.ml').forEach((l) => fitLine(l, format === 'paysage' ? 10.5 : 13));
-      const pools = [
-        { col: colR, list: R0.slice(res.length), make: match, sport: true },
-        { col: colN, list: N0.slice(nxt.length), make: match, sport: true },
-        { col: rb, list: (model.radio || []).slice(radio.length), make: grouped ? addShow : radioRow, sport: false, grouped },
-      ].filter((p) => p.col.isConnected && p.list.length && (!p.sport || sp.isConnected));
-      sportLayout();
-      let added = 0;
-      while (pools.length && !over() && added < 24) {
-        for (let i = 0; i < pools.length; i++) {
-          const p = pools[i]; const node = p.make(p.list.shift()); if (!p.grouped) p.col.append(node); fitMl(node); if (p.sport) sportLayout();
-          if (over()) { if (p.grouped) dropShow(node); else node.remove(); if (p.sport) sportLayout(); pools.splice(i, 1); i--; } else added++;
-          if (!p.list.length && pools.includes(p)) { pools.splice(pools.indexOf(p), 1); i--; }
-        }
-      }
-      // Grille radio dans l'ordre des heures (la réserve s'ajoute à la fin, puis tout est remis en ordre).
-      if (rb.isConnected && !grouped) [...rb.querySelectorAll('.show')].sort((a, b) => String(a.dataset.start).localeCompare(String(b.dataset.start))).forEach((n) => rb.append(n));
-    }
-    sportLayout();
-    return { shown: 1 + list.children.length, photo: Boolean(src), sports: sp.isConnected ? sp.querySelectorAll('.mt').length : 0, sportsDetail: sp.isConnected ? `${colR.querySelectorAll('.mt').length} résultat(s) + ${colN.querySelectorAll('.mt').length} prochain(s)` : 'aucun', radio: rb.isConnected ? showCount() : 0, overflow: over() };
+    // La une du matin et du soir : modèle B (Instagram) sur tous les réseaux, mis en page pour chaque format
+    // (portrait 4:5, story 9:16, paysage 16:9). L'ancien gabarit « Verre » (sport, radio, Aussi à la une en cartes) est retiré
+    // (demande de Charles, 28 nov. 2026 : « on utilise le format Instagram partout »).
+    return renderGrilleUne(card, model, format);
   };
 }());

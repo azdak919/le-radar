@@ -355,6 +355,51 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .grille.une-b.quiet-art .ig-photo-full .art { border-radius: 0; }
 .grille.une-b.quiet-art .ig { background: #14161b; }
 
+/* ── La une, modèle B sur chaque réseau (28 nov. 2026) : mêmes éléments que la grille Instagram, ajustés au format. ── */
+.card.grille.une-b.fmt-portrait { width: 1080px; height: 1350px; }
+.card.grille.une-b.fmt-story { width: 1080px; height: 1920px; }
+.card.grille.une-b.fmt-paysage { width: 1200px; height: 675px; }
+/* Portrait 4:5 (X, Bluesky, Mastodon, Tumblr, Facebook, LinkedIn) : 90 px de moins que la grille. */
+.grille.une-b.fmt-portrait.lead-illustration .ig-photo-well { bottom: 540px; }
+.grille.une-b.fmt-portrait.lead-photo .ig-veil-bot { height: 740px; }
+/* Story 9:16 (Instagram, Facebook) : rien d'essentiel dans les 250 px du haut (barre de progression, compte) ni les 330 px
+   du bas (champ de réponse) ; la photo garde le haut du cadre, le texte se lit sur le fond sombre. */
+.grille.une-b.fmt-story .ig-top { padding-top: 250px; }
+.grille.une-b.fmt-story .ig-bottom { padding-bottom: 330px; }
+.grille.une-b.fmt-story.lead-photo .ig-photo-full { bottom: 620px; }
+.grille.une-b.fmt-story.lead-photo .ig-veil-top { height: 560px; background: linear-gradient(180deg, rgba(14,15,18,.97) 0%, rgba(14,15,18,.92) 45%, rgba(14,15,18,.55) 75%, rgba(14,15,18,0) 100%); }
+.grille.une-b.fmt-story.lead-photo .ig-veil-bot { height: 1180px; background: linear-gradient(180deg, rgba(14,15,18,0) 0%, rgba(14,15,18,.55) 14%, rgba(14,15,18,.9) 28%, #0E0F12 44%); }
+.grille.une-b.fmt-story.lead-illustration .ig-veil-top { height: 450px; }
+.grille.une-b.fmt-story.lead-illustration .ig-photo-well { top: 450px; bottom: 960px; }
+.grille.une-b.fmt-story.lead-illustration .ig-veil-bot { height: 960px; }
+.grille.une-b.fmt-story.quiet-art .ig-photo-full { top: 430px; bottom: 50%; }
+.grille.une-b.fmt-story .ig-title { font-size: 64px; -webkit-line-clamp: 4; }
+.grille.une-b.fmt-story .ig-also-item h3 { font-size: 32px; }
+/* Paysage 16:9 (aperçu) : marque compacte, titre sur deux lignes, sans liste. */
+.grille.une-b.fmt-paysage .ig-top { padding: 28px 40px 0; }
+.grille.une-b.fmt-paysage .ig-brand img { width: 52px; height: 52px; }
+.grille.une-b.fmt-paysage .ig-brand .wm { font-size: 52px; }
+.grille.une-b.fmt-paysage .ig-motto { display: none; }
+.grille.une-b.fmt-paysage .ig-bottom { padding: 0 40px 28px; }
+.grille.une-b.fmt-paysage .ig-kicker-row { margin-bottom: 10px; gap: 10px 12px; }
+.grille.une-b.fmt-paysage .ig-pill, .grille.une-b.fmt-paysage .ig-date { font-size: 20px; }
+.grille.une-b.fmt-paysage .ig-pill { padding: 7px 13px; }
+.grille.une-b.fmt-paysage .ig-title { font-size: 44px; -webkit-line-clamp: 2; max-width: 1000px; }
+.grille.une-b.fmt-paysage .ig-by, .grille.une-b.fmt-paysage .ig-media { font-size: 20px; margin-top: 6px; }
+.grille.une-b.fmt-paysage .ig-credit { font-size: 18px; margin-top: 4px; }
+.grille.une-b.fmt-paysage.lead-photo .ig-veil-top { height: 180px; }
+.grille.une-b.fmt-paysage.lead-photo .ig-veil-bot { height: 430px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-veil-top { height: 120px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-photo-well { top: 120px; bottom: 260px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-veil-bot { height: 260px; }
+.grille.une-b.fmt-paysage.quiet-art .ig-photo-full { top: 110px; bottom: 45%; }
+.grille.une-b.fmt-paysage .ig-also.quiet { margin-top: 12px; padding-top: 10px; }
+.grille.une-b.fmt-paysage .ig-also.quiet h2 { font-size: 15px; margin-bottom: 6px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .ig-also-item { grid-template-columns: 90px 1fr; margin-top: 6px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .num { width: 90px; height: 36px; font-size: 18px; }
+.grille.une-b.fmt-paysage .ig-also.quiet h3 { font-size: 19px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .oby { font-size: 15px; }
+
 /* Radio groupée par station (aucun autre article) : deux colonnes équilibrées, texte agrandi pour la lecture sur téléphone. */
 .sbody.radio-wide .radio.grouped { display: flex; flex-direction: column; gap: 10px; }
 .radio.grouped .gcols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 34px; align-items: start; }

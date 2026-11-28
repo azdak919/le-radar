@@ -298,3 +298,35 @@ console.log('logos en lot et alias : ok');
   assert.deepEqual(L.allOrNone([{ logo: 'a' }, { logo: 'b' }]).map((x) => x.logo), ['a', 'b']);
 }
 console.log('SVG intégrés et logos tous ou aucun : ok');
+
+// Ordre des stories (28 nov. 2026) : une minute par rang dans la vague, et une vague programmée reste figée.
+{
+  const R = await import('../scripts/social/match-story-run.mjs');
+  assert.equal(R.staggerAt('09:00', 0), '09:00');
+  assert.equal(R.staggerAt('09:00', 4), '09:04');
+  assert.equal(R.staggerAt('15:58', 3), '16:01');
+  assert.equal(R.staggerAt('', 2), '', 'sans heure de vague : tout de suite');
+  const day = '2026-11-28';
+  const m = (id) => ({ kind: 'avenir', date: day, gameId: id });
+  const planned = ['a', 'b', 'c'].map((id, i) => ({ m: m(id), i, total: 3, wave: 'matin' }));
+  assert.deepEqual(R.freezePlan(planned, {}, day, 'matin'), planned, 'vague pas encore programmée : plan du moment');
+  // Passage suivant : « a » a commencé, « d » monterait dans le classement. La vague déjà programmée ne bouge pas.
+  const state = {
+    [`${day}:b`]: { key: `${day}:b`, wave: 'matin', order: 1, total: 3, image: 'u2', at: '2026-11-28T12:36:20Z', nets: {} },
+    [`${day}:a`]: { key: `${day}:a`, wave: 'matin', order: 0, total: 3, image: 'u1', at: '2026-11-28T12:36:16Z', nets: {} },
+    [`${day}:aussi-matin`]: { key: `${day}:aussi-matin`, wave: 'matin', order: 2, total: 3, image: 'u3', at: '2026-11-28T12:36:30Z', nets: {} },
+    [`${day}:z`]: { key: `${day}:z`, wave: 'soir', order: 0, image: 'u9', nets: {} },
+  };
+  const later = [m('b'), m('d'), m('c')].map((x, i) => ({ m: x, i, total: 3, wave: 'matin' }));
+  const f = R.freezePlan(later, state, day, 'matin');
+  assert.deepEqual(f.map((x) => x.key), [`${day}:a`, `${day}:b`, `${day}:aussi-matin`], 'mêmes stories, même ordre, rien d’ajouté');
+  assert.deepEqual(f.map((x) => x.i), [0, 1, 2]);
+  assert.ok(f.every((x) => x.frozen && x.total === 3));
+  assert.equal(f[0].m, null, 'match disparu du calendrier : réessai sur l’image déjà hébergée');
+  assert.equal(f[1].m.gameId, 'b');
+  // État d'avant le correctif (sans `wave`) : programmé à l'heure de la vague du matin → figé aussi.
+  const legacy = { [`${day}:x`]: { key: `${day}:x`, at: '2026-11-28T12:36:16Z', image: 'u', nets: { facebook: { at: 't', dueAt: '2026-11-28T14:00:00.000Z' } } } };
+  assert.deepEqual(R.frozenWave(legacy, day, 'matin'), [`${day}:x`]);
+  assert.deepEqual(R.frozenWave(legacy, day, 'soir'), []);
+}
+console.log('Ordre des stories (minute par rang, vague figée) : ok');
