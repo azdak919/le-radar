@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:29:10.462Z",
+  "updated": "2026-11-28T22:15:36.914Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7247,10 +7247,10 @@
   "stats": {
     "total": 1269,
     "lastRun": {
-      "saved": 6,
-      "skipped": 5,
-      "failed": 9,
-      "stoppedEarly": false
+      "saved": 0,
+      "skipped": 0,
+      "failed": 5,
+      "stoppedEarly": true
     }
   },
   "sources": {
@@ -7332,7 +7332,7 @@
     "The Concordian": {
       "host": "theconcordian.com",
       "pages": 122,
-      "checkedAt": "2026-11-21T21:05:44.273Z"
+      "checkedAt": "2026-11-28T22:14:41.839Z"
     },
     "La Griffe": {
       "host": "journallagriffe.ca",
