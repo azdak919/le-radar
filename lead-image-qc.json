@@ -1,72 +1,36 @@
 {
-  "updated": "2026-11-28T17:42:16.042Z",
+  "updated": "2026-11-28T19:00:28.461Z",
   "total": 1211,
-  "withPhoto": 973,
-  "withStock": 132,
-  "withCampusBank": 111,
-  "fullyCovered": 1075,
-  "leadReadyPhotos": 996,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 10,
-  "stockSearches": 12,
-  "stockFound": 21,
-  "campusBankFound": 18,
+  "withPhoto": 988,
+  "withStock": 127,
+  "withCampusBank": 108,
+  "fullyCovered": 1085,
+  "leadReadyPhotos": 1008,
+  "pageScraped": 16,
+  "photosRecovered": 16,
+  "imagesCleared": 0,
+  "stockSearches": 3,
+  "stockFound": 18,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "La peur de vieillir de plus en plus répandue",
-      "link": "https://quartierlibre.ca/peur-de-vieillir/",
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Élections : qu’en pense la communauté universitaire ?",
-      "link": "https://quartierlibre.ca/elections-quen-pense-la-communaute-universitaire/",
-      "reason": "no-stock-match",
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
       "image": null
-    },
-    {
-      "title": "La musique à l’ère des réseaux sociaux",
-      "link": "https://lecollectif.ca/culture/la-musique-a-lere-des-reseaux-sociaux",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Trois facultés de l’UdeS en grève",
-      "link": "https://lecollectif.ca/a-la-une/trois-facultes-de-ludes-en-greve",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Le Punch Club cognera une nouvelle fois à La Baie",
-      "link": "https://lapige.atmjonquiere.com/2026/11/05/le-punch-club-cognera-une-nouvelle-fois-a-la-baie",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Les dessous de la grève du 10 novembre",
-      "link": "https://lecollectif.ca/campus/les-dessous-de-la-greve-du-10-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_MobilisationRemunerationDesStages10Novembre_CreditNicolasHamel.jpg"
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Les jeunes cyniques ? Plutôt idéalistes !",
-      "link": "https://quartierlibre.ca/les-jeunes-cyniques/",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg"
-    },
-    {
-      "title": "« Redevenir Européens » : quand les Québécois transforment la géopolitique en mème",
-      "link": "https://quartierlibre.ca/redevenir-europeens-quebecois/",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/4905/31162633417_536cd99aca_b.jpg"
     }
   ]
 }
