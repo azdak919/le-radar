@@ -1,90 +1,48 @@
 {
-  "updated": "2026-11-28T15:39:19.411Z",
+  "updated": "2026-11-28T17:10:47.211Z",
   "total": 1211,
-  "withPhoto": 934,
-  "withStock": 147,
-  "withCampusBank": 122,
-  "fullyCovered": 1050,
-  "leadReadyPhotos": 965,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 11,
-  "stockSearches": 16,
-  "stockFound": 30,
-  "campusBankFound": 26,
+  "withPhoto": 971,
+  "withStock": 132,
+  "withCampusBank": 111,
+  "fullyCovered": 1073,
+  "leadReadyPhotos": 996,
+  "pageScraped": 38,
+  "photosRecovered": 38,
+  "imagesCleared": 0,
+  "stockSearches": 5,
+  "stockFound": 20,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "« Soutenons le journalisme » : Sherbrooke accueille le Congrès annuel de la FPJQ",
-      "link": "https://lecollectif.ca/societe/soutenons-le-journalisme-sherbrooke-accueille-le-congres-annuel-de-la-fpjq/",
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Vos bonnes nouvelles environnementales #43",
-      "link": "https://lecollectif.ca/edition-papier/vos-bonnes-nouvelles-environnementales-43",
-      "reason": "no-stock-match",
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
       "image": null
     },
     {
-      "title": "Apprendre à vivre en colocation",
-      "link": "https://lecollectif.ca/campus/apprendre-a-vivre-en-colocation",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Saguenay vers des infrastructures durables",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
+      "reason": "stock-too-small",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif"
     },
     {
-      "title": "La peur de vieillir de plus en plus répandue",
-      "link": "https://quartierlibre.ca/peur-de-vieillir/",
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
       "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Élections : qu’en pense la communauté universitaire ?",
-      "link": "https://quartierlibre.ca/elections-quen-pense-la-communaute-universitaire/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Cinq nouvelles marquantes de l’été",
-      "link": "https://quartierlibre.ca/cinq-nouvelles-marquantes-de-lete",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "La musique à l’ère des réseaux sociaux",
-      "link": "https://lecollectif.ca/culture/la-musique-a-lere-des-reseaux-sociaux",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Vos bonnes nouvelles environnementales #38",
-      "link": "https://lecollectif.ca/environnement/vos-bonnes-nouvelles-environnementales-38",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Les femmes en sciences : où en est-on?",
-      "link": "https://lecollectif.ca/edition-papier/les-femmes-en-sciences-ou-en-est-on",
-      "reason": "no-stock-match",
-      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_femme-en-science-udes_Source-UdeS.jpg"
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Abonnements en ligne : être mieux protégé",
-      "link": "https://lecollectif.ca/campus/abonnements-en-ligne-etre-mieux-protege",
-      "reason": "no-stock-match",
-      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_SimonJolinBarrette_ProtectionDuConsommateur_SourceCoalitionAvenirQuebec.jpg"
-    },
-    {
-      "title": "Québec solidaire veut être reconnu comme groupe parlementaire",
-      "link": "https://lecollectif.ca/a-la-une/quebec-solidaire-veut-etre-reconnu-comme-groupe-parlementaire/",
-      "reason": "no-stock-match",
-      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_QuebecSolidaireStephanieVachon_SourcePageFacebookDeStephanieVachon-1024x683.jpg"
     }
   ]
 }
