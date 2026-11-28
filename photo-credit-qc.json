@@ -1,100 +1,30 @@
 {
-  "updated": "2026-11-28T17:12:34.270Z",
+  "updated": "2026-11-28T17:22:17.997Z",
   "total": 1211,
-  "withImage": 970,
-  "withCredit": 970,
-  "cited": 676,
-  "pending": 183,
+  "withImage": 982,
+  "withCredit": 982,
+  "cited": 687,
+  "pending": 186,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 16,
-  "citedNew": 12,
-  "fallbackNew": 48,
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "12 jours d’action contre la violence faite aux femmes",
-      "source": "La Pige",
-      "credit": "Photo : Laury-Ann Savard",
+      "title": "Les dessous de la grève du 10 novembre",
+      "source": "Le Collectif",
+      "credit": "Photo : NicolasHamel",
       "cited": true,
-      "method": "body-line"
+      "method": "filename-credit"
     },
     {
-      "title": "Le mont Apica dans la mire de l’éolien régional",
-      "source": "La Pige",
-      "credit": "Photo : Charline Lachance",
-      "cited": true,
-      "method": "body-line"
-    },
-    {
-      "title": "Cinq nouvelles de la semaine",
-      "source": "Quartier Libre",
-      "credit": "Illustration : Mathilde Ségar",
-      "cited": true,
-      "method": "figcaption-trailing-fr"
-    },
-    {
-      "title": "En France, la colère lycéenne gagne tout le pays",
-      "source": "Quartier Libre",
-      "credit": "Photo : Clément Souchet",
-      "cited": true,
-      "method": "figcaption-trailing-fr"
-    },
-    {
-      "title": "Parkour – L’art de repousser ses limites",
-      "source": "Quartier Libre",
-      "credit": "Photo : Joséphine Dao-Devenyns",
-      "cited": true,
-      "method": "figcaption-trailing-fr"
-    },
-    {
-      "title": "McGill Wellness Hub reinstates GAC for trans American students under the age of 19",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
+      "title": "Trois facultés de l’UdeS en grève",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
       "cited": false,
       "method": null
-    },
-    {
-      "title": "Reading the static and exploring long COVID’s impact on the brain’s electrical rhythm",
-      "source": "The Tribune",
-      "credit": "Photo : Lilly Guilbeault",
-      "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "Tricky transitions: How Mc Gillians are adjusting to a new semester",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "AMNAS challenges McGill at the Tribunal administratif du travail",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "McGill security required to wear recognizable badges per new policy",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
-      "source": "The Tribune",
-      "credit": "Photo : Holden Callif",
-      "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "Meta’s $18 billion USD settlement is just loose change",
-      "source": "The Tribune",
-      "credit": "Photo : Gwen Heffernan",
-      "cited": true,
-      "method": "figcaption-attribution"
     }
   ]
 }

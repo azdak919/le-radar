@@ -1,19 +1,25 @@
 {
-  "updated": "2026-11-28T17:10:47.211Z",
+  "updated": "2026-11-28T17:20:22.986Z",
   "total": 1211,
-  "withPhoto": 971,
-  "withStock": 132,
-  "withCampusBank": 111,
-  "fullyCovered": 1073,
-  "leadReadyPhotos": 996,
-  "pageScraped": 38,
-  "photosRecovered": 38,
+  "withPhoto": 986,
+  "withStock": 127,
+  "withCampusBank": 108,
+  "fullyCovered": 1083,
+  "leadReadyPhotos": 1007,
+  "pageScraped": 17,
+  "photosRecovered": 17,
   "imagesCleared": 0,
   "stockSearches": 5,
   "stockFound": 20,
   "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -25,18 +31,6 @@
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
       "image": null
-    },
-    {
-      "title": "Saguenay vers des infrastructures durables",
-      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
-      "reason": "stock-too-small",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif"
-    },
-    {
-      "title": "What we liked this summer break",
-      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
