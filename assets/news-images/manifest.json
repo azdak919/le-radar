@@ -3174,10 +3174,20 @@
       "updatedAt": "2026-11-28T20:46:51.182Z",
       "via": "disk",
       "nameKey": "018e9411-468d-410c-9baa-a12faa27d293_1_201_a.jpeg"
+    },
+    "6dacc4b050f7ad54": {
+      "local": "assets/news-images/6dacc4b050f7ad54.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/88270D3E-2B87-40EB-A414-863E9BE35178.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 35332,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-28T22:18:36.431Z",
+      "via": "origin",
+      "nameKey": "88270d3e-2b87-40eb-a414-863e9be35178.jpeg"
     }
   },
-  "updatedAt": "2026-11-28T22:09:08.537Z",
-  "count": 328,
+  "updatedAt": "2026-11-28T22:18:37.262Z",
+  "count": 329,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5875,6 +5885,10 @@
     "50f82f1020330c8b": {
       "reason": "budget",
       "at": "2026-11-28T22:09:08.536Z"
+    },
+    "734b502fa8d3538a": {
+      "reason": "failed",
+      "at": "2026-11-28T22:18:37.258Z"
     }
   }
 }
