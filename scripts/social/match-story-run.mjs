@@ -125,8 +125,49 @@ export async function storyCapacity(nets, env, { make = { facebook: null, instag
   }
   return Math.max(0, cap);
 }
+// ── Ordre des stories (28 nov. 2026, Charles : « l'ordre est complètement désordonné ») ─────────────────────────────
+// 1) Toutes les stories d'une vague programmées à la même heure sortaient dans le désordre (Buffer publie le lot dans
+//    n'importe quel ordre : « 5 de 5 » est passée 3e). Chaque story reçoit sa minute : heure de la vague + son rang.
+// 2) Le plan d'une vague était recalculé à chaque passage : un match déjà commencé sortait du classement et un autre
+//    montait, publié APRÈS « 5 de 5 ». Une vague déjà programmée est figée : on ne fait que réessayer ses stories.
+/** « 09:00 » + 3 → « 09:03 » (rang d'une story dans sa vague). */
+export const staggerAt = (hhmm, i = 0) => { if (!hhmm) return ''; const t = hmMin(hhmm) + Math.max(0, i); return `${String(Math.floor(t / 60) % 24).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
+/** Clés des stories déjà programmées pour une vague du jour, dans leur ordre (vide = vague pas encore programmée). */
+export function frozenWave(state, day, waveId) {
+  return Object.values(state || {})
+    .filter((e) => e && String(e.key || '').startsWith(`${day}:`) && (e.wave === waveId || e.key === `${day}:aussi-${waveId}`
+      // État d'avant le 28 nov. 2026 (sans `wave`) : vague déduite de l'heure de programmation.
+      || (!e.wave && waveId === 'matin' && Object.values(e.nets || {}).some((n) => n?.dueAt))))
+    .sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || String(a.at).localeCompare(String(b.at)))
+    .map((e) => e.key);
+}
+/** Plan d'une vague : figé si elle est déjà programmée (mêmes stories, même ordre), sinon le plan du moment. */
+export function freezePlan(planned, state, day, waveId) {
+  const keys = frozenWave(state, day, waveId);
+  if (!keys.length) return planned;
+  const total = Math.max(keys.length, ...keys.map((k) => state[k]?.total || 0));
+  return keys.map((k, i) => ({ m: planned.find((x) => matchKey(x.m) === k)?.m || null, key: k, i: state[k]?.order ?? i, total, wave: waveId, frozen: true }));
+}
+
 /** Nombre d'affiches d'une vague selon la place : au moins une (la liste « Aussi aujourd'hui » si une seule place). */
 export const waveSize = (max, capacity) => Math.max(0, Math.min(max, capacity));
+
+/** Publie (ou programme) la story d'une entrée sur chaque réseau qui reste à faire ; l'état est écrit après chaque réseau. */
+async function retryNets(state, entry, nets, env, when, key) {
+  if (!entry?.image) return;
+  for (const n of pendingNets(entry, nets)) {
+    const d = entry.nets[n];
+    try {
+      const r = await publishStory(n, entry.image, entry.alt, env, when);
+      if (!r) { console.log(`${n} : canal non configuré, story sautée.`); continue; }
+      entry.nets[n] = { at: new Date().toISOString(), ...r, ...(when.dueAt ? { dueAt: when.dueAt } : {}) }; console.log(`→ ${n}-story ${key} : ${r.id}${when.dueAt ? ` (programmée pour ${new Date(when.dueAt).toLocaleString('fr-CA', { timeZone: 'America/Toronto' })})` : ''}`);
+    } catch (e) {
+      entry.nets[n] = { failed: true, attempts: (d?.attempts || 0) + 1, error: String(e.message).slice(0, 200), lastTry: new Date().toISOString() };
+      console.log(`::warning::${n}-story ${key} : échec (${String(e.message).slice(0, 200)}), réessai au prochain passage (3 au plus).`);
+    }
+    fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
+  }
+}
 
 async function main() {
   // --gate : porte légère du workflow (sans navigateur) — reste-t-il une story ou le TikTok du jour à faire ?
@@ -160,6 +201,8 @@ async function main() {
     const size = waveSize(CFG.maxPerWave || 4, capacity);
     if (!size) { console.log(`::warning::Vague ${w.id} : file Buffer pleine, nouvel essai au prochain passage.`); return []; }
     const p = fitWave(all.filter((m) => waveOf(m, CFG.waves || WAVES) === w.id), size);
+    // Vague déjà programmée (passage précédent) : figée, rien n'est ajouté ni réordonné.
+    if (!dry) return freezePlan(p.map((m, i) => ({ m, i, total: p.length, wave: w.id })), state, day, w.id);
     return p.map((m, i) => ({ m, i, total: p.length, wave: w.id }));
   });
   // Jour sans match : derniers résultats et prochains matchs, en affiches de liste, dès la première vague (stories et TikTok).
@@ -168,11 +211,13 @@ async function main() {
     plan = waveDue((CFG.waves || WAVES)[0], day, now) || dry || force ? lists.slice(0, waveSize(lists.length, capacity)).map((m, i) => ({ m, i, total: lists.length, wave: 'matin' })) : [];
     if (lists.length) console.log(`Aucun match aujourd’hui : ${lists.map((m) => `${m.title} (${m.items.length})`).join(', ')}.`);
   }
-  const matches = plan.map((x) => x.m);
-  console.log(`Story match du jour ${day} : ${all.length} rencontre(s), ${plan.length} story(s) planifiée(s) — ${plan.map((x) => `[${x.wave}] ${x.m.kind === 'more' ? `Aussi aujourd’hui (${x.m.items.length})` : label(x.m)}`).join(', ')}.`);
+  const matches = plan.map((x) => x.m || state[x.key]);
+  console.log(`Story match du jour ${day} : ${all.length} rencontre(s), ${plan.length} story(s) planifiée(s) — ${plan.map((x) => `[${x.wave}${x.frozen ? ', figée' : ''}] ${!x.m ? state[x.key]?.what || x.key : x.m.kind === 'more' ? `Aussi aujourd’hui (${x.m.items.length})` : label(x.m)}`).join(', ')}.`);
   const tiktokEnv = { ...process.env };
   if (!matches.length) { if (gateOnly) gateOut(false, 'aucun match ni liste aujourd’hui'); return; }
-  const todo = plan.map((x) => ({ ...x, key: matchKey(x.m) })).filter((x) => dry || pendingNets(state[x.key], nets).length);
+  const todo = plan.map((x) => ({ ...x, key: x.key || matchKey(x.m) })).filter((x) => dry || pendingNets(state[x.key], nets).length)
+    // Vague figée : une story jamais hébergée dont le match a disparu du calendrier ne peut plus être refaite.
+    .filter((x) => x.m || state[x.key]?.image);
   if (gateOnly) {
     const tk = state[`${day}:tiktok`];
     const tiktokDue = TIKTOK.enabled && CFG.publish && !(tk?.at && !tk.failed) && (tk?.attempts || 0) < 3 && tm >= hmMin(TIKTOK.at) - LEAD_MIN && tm <= hmMin(TIKTOK.until);
@@ -184,12 +229,20 @@ async function main() {
   const env = { ...process.env, pages: rd('data/social/buffer-pages.json') };
   const summary = [`## Story match du jour — ${day} (${dry ? 'essai DRY_RUN, rien n’est publié' : 'passage réel'})`, ''];
   for (const { m, i, total, wave, key } of todo) {
+    const wv = (CFG.waves || WAVES).find((w) => w.id === wave) || {};
+    // Une minute par rang : Buffer publie les stories de la vague dans l'ordre (1 de N, 2 de N…).
+    const when = bufferWhen(day, staggerAt(wv.post || '', i), Date.now());
+    if (!m) {
+      // Vague figée, image déjà hébergée : réessai des réseaux en échec seulement.
+      await retryNets(state, state[key], nets, env, when, key);
+      continue;
+    }
     const short = `${wave}-${i + 1}-` + (String(m.gameId || key.slice(11)).slice(0, 18) || 'm');
     if (m.kind === 'avenir' && !m.venue) m.venue = await rseqVenue(m.gameId);
     const model = matchStoryModel(m, { index: i, total });
     const imgs = await renderImages(model, { outDir: out, prefix: `match-${short}`, formats: ['match-story'] });
     const img = imgs['match-story'], alt = matchStoryAlt(m);
-    summary.push(`- [${wave} ${i + 1}/${total}] ${m.kind === 'more' ? `Aussi aujourd’hui : ${m.items.length} rencontre(s)` : `${m.sport} · ${label(m)} · ${m.when}`} → ${path.basename(img.file)} (${Math.round(img.bytes / 1024)} Ko${img.logos ? `, ${img.logos} logo(s)` : ''}${img.overflow ? ', DÉBORDEMENT' : ''})`);
+    summary.push(`- [${wave} ${i + 1}/${total} · ${staggerAt(wv.post || '', i) || 'tout de suite'}] ${m.kind === 'more' ? `Aussi aujourd’hui : ${m.items.length} rencontre(s)` : `${m.sport} · ${label(m)} · ${m.when}`} → ${path.basename(img.file)} (${Math.round(img.bytes / 1024)} Ko${img.logos ? `, ${img.logos} logo(s)` : ''}${img.overflow ? ', DÉBORDEMENT' : ''})`);
     console.log(`Image ${key} : ${path.basename(img.file)} ; alt : ${alt}`);
     if (dry) continue;
     if (!CFG.publish) { console.log('Publication désactivée (formats.matchStory.publish = false).'); continue; }
@@ -199,23 +252,10 @@ async function main() {
       let urls;
       try { urls = await hostImages({ 'match-story': img }, `${day}:match-${short}`); }
       catch (e) { console.log(`::warning::${key} : hébergement impossible (${String(e.message).slice(0, 200)}), réessai au prochain passage.`); continue; }
-      entry = state[key] = { key, at: new Date().toISOString(), what: label(m), ...(m.list ? { list: m.list } : {}), image: urls['match-story'], alt, nets: {} };
+      entry = state[key] = { key, at: new Date().toISOString(), what: label(m), wave, order: i, total, ...(m.list ? { list: m.list } : {}), image: urls['match-story'], alt, nets: {} };
       fs.writeFileSync(STATE, JSON.stringify(pruneMatchState(state, now), null, 1) + '\n');
     }
-    const wv = (CFG.waves || WAVES).find((w) => w.id === wave) || {};
-    const when = bufferWhen(day, wv.post || '', Date.now());
-    for (const n of pendingNets(entry, nets)) {
-      const d = entry.nets[n];
-      try {
-        const r = await publishStory(n, entry.image, entry.alt, env, when);
-        if (!r) { console.log(`${n} : canal non configuré, story sautée.`); continue; }
-        entry.nets[n] = { at: new Date().toISOString(), ...r, ...(when.dueAt ? { dueAt: when.dueAt } : {}) }; console.log(`→ ${n}-story ${key} : ${r.id}${when.dueAt ? ` (programmée pour ${new Date(when.dueAt).toLocaleString('fr-CA', { timeZone: 'America/Toronto' })})` : ''}`);
-      } catch (e) {
-        entry.nets[n] = { failed: true, attempts: (d?.attempts || 0) + 1, error: String(e.message).slice(0, 200), lastTry: new Date().toISOString() };
-        console.log(`::warning::${n}-story ${key} : échec (${String(e.message).slice(0, 200)}), réessai au prochain passage (3 au plus).`);
-      }
-      fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
-    }
+    await retryNets(state, entry, nets, env, when, key);
   }
   if (!dry) await tiktokPass({ now, day, state, total: all.length, env: tiktokEnv });
   else { const e = tiktokEntries(state, day); summary.push('', `TikTok « Matchs du jour » (${TIKTOK.enabled ? `${TIKTOK.at}` : 'éteint'}) :`, '```text', tiktokCaption(day, e.length ? e : plan.map((x) => ({ what: x.m.kind === 'more' ? 'Aussi aujourd’hui' : label(x.m) })), all.length), '```'); }
