@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:31:12.830Z",
+  "updatedAt": "2026-11-28T23:06:41.737Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T21:30:45.224Z"
+      "checkedAt": "2026-11-28T23:06:28.132Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Disconomique",
-        "source": "schedule",
-        "start": "16:30",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/disconomique"
-      },
-      "next": {
         "title": "Solénoïde",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/solenoide"
       },
+      "next": {
+        "title": "InfiniBIT!",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:30",
+        "url": "https://cism893.ca/emissions/infinibit"
+      },
       "track": "",
-      "showTitle": "Disconomique",
+      "showTitle": "Solénoïde",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T21:30:58.563Z"
+      "checkedAt": "2026-11-28T23:06:29.255Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T21:31:01.368Z"
+      "checkedAt": "2026-11-28T23:06:31.512Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Mi Dun Talk",
+        "title": "The Limelight",
         "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/mi-dun-talk"
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-limelight"
       },
       "next": {
-        "title": "CJLO's Alternative Mega Mix",
+        "title": "Screamers",
         "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/screamers"
       },
       "track": "",
-      "showTitle": "Mi Dun Talk",
+      "showTitle": "The Limelight",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T21:31:03.128Z"
+      "checkedAt": "2026-11-28T23:06:32.919Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T21:31:04.205Z"
+      "checkedAt": "2026-11-28T23:06:33.748Z"
     },
     "choq": {
       "id": "choq",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-28T21:31:12.479Z"
+      "checkedAt": "2026-11-28T23:06:41.387Z"
     }
   }
 }
