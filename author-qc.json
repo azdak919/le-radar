@@ -1,10 +1,18 @@
 {
-  "updated": "2026-11-29T19:39:11.002Z",
-  "total": 1200,
-  "withAuthor": 1200,
-  "mismatches": 59,
+  "updated": "2026-11-29T21:07:55.362Z",
+  "total": 1213,
+  "withAuthor": 1213,
+  "mismatches": 61,
   "ok": true,
   "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
+      "source": "Quartier Libre",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
     {
       "title": "Embracing Uncertainty",
       "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
@@ -134,6 +142,14 @@
       "reason": "no-author-source"
     },
     {
+      "title": "70 years of ‘Giovanni’s Room’",
+      "link": "https://thetribune.ca/a-e/70-years-of-giovannis-room-03112026",
+      "source": "The Tribune",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
+    },
+    {
       "title": "Vote YES for The Concordian’s fee levy increase",
       "link": "https://theconcordian.com/2026/11/vote-yes-the-concordian-fee-levy",
       "source": "The Concordian",
@@ -148,23 +164,7 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
-    },
-    {
-      "title": "On avance quand même",
-      "link": "https://quartierlibre.ca/on-avance-quand-meme-la-peur",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Why is it important to vote?",
-      "link": "https://theplantnews.com/2026/11/03/quebec-2026-election-guide",
-      "source": "The Plant",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 59
+  "fixed": 61
 }
