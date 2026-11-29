@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:02:40.963Z",
+  "updatedAt": "2026-11-29T02:47:31.161Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T02:02:25.755Z"
+      "checkedAt": "2026-11-29T02:47:13.691Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T02:02:26.882Z"
+      "checkedAt": "2026-11-29T02:47:15.115Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,17 +74,17 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T02:02:29.820Z"
+      "checkedAt": "2026-11-29T02:47:18.584Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Spacious Astrology Playlist",
+        "title": "The Go Go Radio Magic Show",
         "source": "schedule-live",
-        "start": "21:00",
+        "start": "21:30",
         "end": "22:00",
-        "url": "http://www.cjlo.com/shows/the-spacious-astrology-playlist"
+        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
       "next": {
         "title": "Brave New Jams",
@@ -94,15 +94,14 @@
         "url": "http://www.cjlo.com/shows/brave-new-jams"
       },
       "track": "",
-      "showTitle": "The Spacious Astrology Playlist",
+      "showTitle": "The Go Go Radio Magic Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T02:02:31.744Z"
+      "checkedAt": "2026-11-29T02:47:20.608Z"
     },
     "cfak": {
       "id": "cfak",
@@ -123,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T02:02:32.596Z"
+      "checkedAt": "2026-11-29T02:47:21.991Z"
     },
     "choq": {
       "id": "choq",
@@ -147,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-29T02:02:40.612Z"
+      "checkedAt": "2026-11-29T02:47:30.812Z"
     }
   }
 }
