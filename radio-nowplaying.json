@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:06:43.200Z",
+  "updatedAt": "2026-11-29T10:06:42.808Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:23.145Z"
+      "checkedAt": "2026-11-29T10:06:26.646Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:24.508Z"
+      "checkedAt": "2026-11-29T10:06:27.939Z"
     },
     "ckut": {
       "id": "ckut",
@@ -73,7 +73,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:28.256Z"
+      "checkedAt": "2026-11-29T10:06:31.408Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -100,28 +100,28 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:30.380Z"
+      "checkedAt": "2026-11-29T10:06:33.262Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
+      "current": null,
+      "next": {
         "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
+        "source": "schedule",
+        "start": "00:01",
+        "end": "06:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
-      "next": null,
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:31.315Z"
+      "checkedAt": "2026-11-29T10:06:34.152Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T09:06:42.849Z"
+      "checkedAt": "2026-11-29T10:06:42.458Z"
     }
   }
 }
