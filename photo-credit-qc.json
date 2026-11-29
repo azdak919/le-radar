@@ -1,15 +1,30 @@
 {
-  "updated": "2026-11-29T15:50:50.260Z",
+  "updated": "2026-11-29T17:10:08.340Z",
   "total": 1200,
-  "withImage": 924,
-  "withCredit": 924,
-  "cited": 654,
-  "pending": 165,
+  "withImage": 934,
+  "withCredit": 934,
+  "cited": 661,
+  "pending": 167,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Les dessous de la grève du 10 novembre",
+      "source": "Le Collectif",
+      "credit": "Photo : NicolasHamel",
+      "cited": true,
+      "method": "filename-credit"
+    },
+    {
+      "title": "Trois facultés de l’UdeS en grève",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
