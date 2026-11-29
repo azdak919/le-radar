@@ -95,7 +95,8 @@ assert.equal(wide.items.filter(x => x.source === 'The Concordian').length, 3);
 assert.equal(wide.items.at(-1).source, 'The Link', 'un média hors des 9 plus récents a quand même un siège');
 
 // ── Textes : limites, liens, auteurs, aucun @, jamais « week-end » ──
-const real = JSON.parse(fs.readFileSync(new URL('../news.json', import.meta.url)));
+// Fil réel figé (tests/fixtures/social-une-news.json, 29 nov. 2026) : le résultat ne dépend plus du news.json du moment.
+const real = JSON.parse(fs.readFileSync(new URL('./fixtures/social-une-news.json', import.meta.url)));
 const items = m.items.map((x, i) => ({ ...x, title: i === 0 ? 'Un titre très long '.repeat(12).trim() : x.title }));
 for (const model of [{ slot: sSlot, items: m.items }, { slot: sSlot, items }, { slot: U.slotFor('matin', T0), items: m.items.slice(0, 1) }]) {
   const CAPS = { ...POLICY.hashtags.maxByNetwork, ...moduleHashtags() };

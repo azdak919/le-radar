@@ -1,7 +1,7 @@
 name: Social — La revue (carrousel)
 
 # « La revue » sur les réseaux, publication DISTINCTE de La une (scripts/social/revue-post.mjs, data/social/policy.json formats.revue) :
-# carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en photos ailleurs. Une heure par réseau (Montréal),
+# carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en photos ailleurs (3:4 1080 × 1440 sur Instagram). Une heure par réseau (Montréal),
 # dans data/social/policy.json formats.revue.slots : matin Facebook 12 h, X 12 h, Mastodon 12 h, LinkedIn 12 h 30 (semaine) ;
 # soir Facebook 20 h, TikTok 20 h 30 (éteint), Bluesky 21 h, Instagram 21 h 15 (montée du compte), Threads 21 h 30.
 # Les crons GitHub partent souvent en retard : le script passe TÔT (dès qu'une revue sort, puis toutes les 30 min dans la

@@ -22,7 +22,7 @@ import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, carouselAlts, W: LI_W, H: LI_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, carouselAlts, W: LI_W, H: LI_H, IG_W, IG_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -86,19 +86,12 @@ async function printEdition(browser, id) {
   await page.close();
 }
 
-/**
- * Carrousel LinkedIn (revues/<id>/linkedin.pdf, pages 1080 × 1350) et sa vignette (linkedin-cover.jpg,
- * exigée par Buffer pour un document). Données : data/revue/reviews/<id>.json.
- */
-async function printLinkedIn(browser, id) {
-  const file = join(root, 'data/revue/reviews', `${id}.json`);
-  if (!existsSync(file)) { console.log(`   (carrousel LinkedIn sauté : ${file} absent)`); return; }
-  // Réseaux seulement : les meilleurs articles (note sociale). La page et les PDF d'impression restent complets.
-  const model = await withVenues(socialModel(JSON.parse(readFileSync(file, 'utf8')), { root }));
-  const html = renderLinkedInCarousel(model);
-  const page = await browser.newPage({ viewport: { width: LI_W, height: LI_H } });
+/** Ouvre le carrousel rendu à `w` × `h` dans une page du navigateur, polices et photos prêtes, page finale ajustée. */
+async function openCarousel(browser, id, model, { w, h, name }) {
+  const html = renderLinkedInCarousel(model, { w, h });
+  const page = await browser.newPage({ viewport: { width: w, height: h } });
   // Servi depuis la même origine que le site local : sinon (about:blank) les polices du site sont refusées.
-  const at = `http://127.0.0.1:${PORT}/revues/${id}/__linkedin.html`;
+  const at = `http://127.0.0.1:${PORT}/revues/${id}/__${name}.html`;
   await page.route(at, (route) => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: html }));
   // Photos réduites à la taille d'affichage (JPEG q80) : sans ça, Chrome intègre les originaux (44 Mo).
   await page.route(/\.(jpe?g|png|webp|avif)(\?.*)?$/i, async (route) => {
@@ -106,7 +99,7 @@ async function printLinkedIn(browser, id) {
       const res = await route.fetch();
       const buf = await res.body();
       let out = buf;
-      try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', `${LI_W}x${LI_H}>`, '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+      try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', `${w}x${h}>`, '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
       await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
     } catch { await route.continue(); }
   });
@@ -129,24 +122,49 @@ async function printLinkedIn(browser, id) {
       }
     }
   });
-  const outDir = join(root, 'revues', id);
+  return page;
+}
+
+/** Captures des pages (`prefix`-<n>.jpg) dans `outDir` ; retourne [{ file, alt }]. Les anciennes captures sont retirées. */
+async function shootPages(page, outDir, prefix, alts) {
+  const re = new RegExp(`^${prefix}-\\d+\\.jpg$`);
+  for (const f of readdirSync(outDir)) if (re.test(f)) rmSync(join(outDir, f));
+  const shots = page.locator('.li-page'), n = await shots.count(), files = [];
+  for (let i = 0; i < n; i++) {
+    const f = `${prefix}-${i + 1}.jpg`;
+    await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
+    files.push({ file: f, alt: alts[i] || '' });
+  }
+  return files;
+}
+
+/**
+ * Carrousel LinkedIn (revues/<id>/linkedin.pdf, pages 1080 × 1350) et sa vignette (linkedin-cover.jpg,
+ * exigée par Buffer pour un document). Données : data/revue/reviews/<id>.json.
+ * Mêmes pages en images : 4:5 carrousel-<n>.jpg (Facebook, X, Bluesky, Mastodon, Threads) et 3:4 1080 × 1440
+ * instagram-<n>.jpg (Instagram, 29 nov. 2026) ; carrousel.json les liste avec leurs textes alternatifs.
+ */
+async function printLinkedIn(browser, id) {
+  const file = join(root, 'data/revue/reviews', `${id}.json`);
+  if (!existsSync(file)) { console.log(`   (carrousel LinkedIn sauté : ${file} absent)`); return; }
+  // Réseaux seulement : les meilleurs articles (note sociale). La page et les PDF d'impression restent complets.
+  const model = await withVenues(socialModel(JSON.parse(readFileSync(file, 'utf8')), { root }));
+  const outDir = join(root, 'revues', id), alts = carouselAlts(model);
+  const page = await openCarousel(browser, id, model, { w: LI_W, h: LI_H, name: 'linkedin' });
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });
   const dest = join(outDir, 'linkedin.pdf');
   await page.pdf({ path: dest, width: `${LI_W}px`, height: `${LI_H}px`, printBackground: true, preferCSSPageSize: true });
   copyFileSync(dest, join(outDir, `le-radar-revue-${id}-linkedin.pdf`));
   console.log('   linkedin.pdf', `le-radar-revue-${id}-linkedin.pdf`, 'linkedin-cover.jpg');
-  // Mêmes pages en images 4:5 (carrousel Facebook et Instagram, qui n'acceptent pas de PDF) + carrousel.json
-  // (fichiers et textes alternatifs), lu par scripts/social/une-run.mjs → revueCarousel.
-  for (const f of readdirSync(outDir)) if (/^carrousel-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
-  const alts = carouselAlts(model), shots = page.locator('.li-page'), n = await shots.count(), files = [];
-  for (let i = 0; i < n; i++) {
-    const f = `carrousel-${i + 1}.jpg`;
-    await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
-    files.push({ file: f, alt: alts[i] || '' });
-  }
-  writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files }, null, 1) + '\n');
-  console.log(`   carrousel-1..${n}.jpg carrousel.json`);
+  // Images 4:5 (Facebook et les autres réseaux, qui n'acceptent pas de PDF), lues par scripts/social/revue-carousel.mjs.
+  const files = await shootPages(page, outDir, 'carrousel', alts);
   await page.close();
+  // Instagram : 3:4 1080 × 1440, le format natif du fil.
+  const ig = await openCarousel(browser, id, model, { w: IG_W, h: IG_H, name: 'instagram' });
+  const igFiles = await shootPages(ig, outDir, 'instagram', alts);
+  await ig.close();
+  writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files, instagram: { width: IG_W, height: IG_H, pages: igFiles } }, null, 1) + '\n');
+  console.log(`   carrousel-1..${files.length}.jpg instagram-1..${igFiles.length}.jpg carrousel.json`);
 }
 
 function requestedIds(argv = process.argv, base = root) {
