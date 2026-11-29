@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:06:39.275Z",
+  "updatedAt": "2026-11-29T05:06:33.787Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T04:06:20.555Z"
+      "checkedAt": "2026-11-29T05:06:15.588Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T04:06:21.877Z"
+      "checkedAt": "2026-11-29T05:06:17.039Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "SKEwInGTheWaBeS$$",
-        "source": "api-live",
-        "start": "23:00",
-        "end": "00:00"
-      },
-      "next": {
         "title": "stereOphobic",
         "source": "api-live",
         "start": "00:00",
         "end": "02:00"
       },
+      "next": {
+        "title": "Utopia's Paradise",
+        "source": "api-live",
+        "start": "02:00",
+        "end": "06:00"
+      },
       "track": "",
-      "showTitle": "SKEwInGTheWaBeS$$",
+      "showTitle": "stereOphobic",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,86 +74,79 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T04:06:27.813Z"
+      "checkedAt": "2026-11-29T05:06:19.901Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Brave New Jams",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/brave-new-jams"
-      },
-      "next": {
         "title": "Floydian Slip",
         "source": "schedule-live",
         "start": "00:00",
         "end": "01:00",
         "url": "http://www.cjlo.com/shows/floydian-slip"
       },
+      "next": {
+        "title": "CJLO Late Night",
+        "source": "schedule-live",
+        "start": "01:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+      },
       "track": "",
-      "showTitle": "Brave New Jams",
+      "showTitle": "Floydian Slip",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T04:06:29.860Z"
+      "checkedAt": "2026-11-29T05:06:22.831Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les nuits CFAK",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "00:00",
         "end": "04:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
+      "next": null,
       "track": "",
-      "showTitle": "",
+      "showTitle": "Les nuits CFAK",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T04:06:30.854Z"
+      "checkedAt": "2026-11-29T05:06:23.823Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "D'amour et de sexe",
-        "source": "api-live",
-        "start": "22:00",
-        "end": "00:00",
-        "slug": "damour-et-de-sexe"
-      },
+      "current": null,
       "next": {
         "title": "OPUS",
-        "source": "schedule",
+        "source": "api-live",
         "start": "12:00",
         "end": "13:00",
-        "url": "https://www.choq.ca/balados/opus"
+        "slug": "opus"
       },
       "track": "- ID Lysandre.mp3",
-      "showTitle": "D'amour et de sexe",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-29T04:06:38.925Z"
+      "checkedAt": "2026-11-29T05:06:33.436Z"
     }
   }
 }
