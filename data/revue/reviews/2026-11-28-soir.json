@@ -14,7 +14,7 @@
   "end": 1795912897676
  },
  "datePublished": "2026-11-29T00:41:37.676Z",
- "dateModified": "2026-11-29T00:41:37.676Z",
+ "dateModified": "2026-11-29T04:23:50.651Z",
  "items": [],
  "sports": {
   "results": [
@@ -403,6 +403,64 @@
     "division": "D3",
     "uni": false,
     "kind": "resultat",
+    "gameId": "1bae4518-ecac-481e-9767-d095ae44ed26",
+    "date": "2026-11-28",
+    "when": "Final · sam. 28 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 71
+     },
+     {
+      "name": "Gauloises",
+      "inst": "Rosemont",
+      "color": "",
+      "score": 27
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-28|Basketball (F)|Astrelles (l’Abitibi-Témiscamingue):71|Gauloises (Rosemont):27",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 71-27 Gauloises (Rosemont)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "c0675199-436b-4cba-9147-c7f81859d9a7",
+    "date": "2026-11-28",
+    "when": "Final · sam. 28 nov.",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "score": 65
+     },
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 35
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-28|Basketball (F)|Faucons (Lévis):35|Élans (Garneau):65",
+    "text": "Élans (Garneau) 65-35 Faucons (Lévis)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
     "gameId": "b1b036e4-e28f-48d8-b54d-9fc5148ef399",
     "date": "2026-11-28",
     "when": "Final · sam. 28 nov.",
@@ -423,6 +481,64 @@
     "tie": false,
     "key": "2026-11-28|Basketball (F)|Cyclones (Lanaudière à L’Assomption):25|Islanders (John-Abbott):74",
     "text": "Islanders (John-Abbott) 74-25 Cyclones (Lanaudière à L’Assomption)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "41483921-016d-46a6-859f-661e4d51e5c6",
+    "date": "2026-11-28",
+    "when": "Final · sam. 28 nov.",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "score": 96
+     },
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 58
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-28|Basketball (H)|Faucons (Lévis):58|Élans (Garneau):96",
+    "text": "Élans (Garneau) 96-58 Faucons (Lévis)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "4c21653c-89af-47f7-ad5b-0284affd500e",
+    "date": "2026-11-28",
+    "when": "Final · sam. 28 nov.",
+    "teams": [
+     {
+      "name": "Gaillards",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 86
+     },
+     {
+      "name": "Vikings",
+      "inst": "Maisonneuve",
+      "color": "#002768",
+      "score": 65
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-28|Basketball (H)|Gaillards (l’Abitibi-Témiscamingue):86|Vikings (Maisonneuve):65",
+    "text": "Gaillards (l’Abitibi-Témiscamingue) 86-65 Vikings (Maisonneuve)"
    },
    {
     "emoji": "🏀",
@@ -2254,66 +2370,6 @@
   ],
   "next": [
    {
-    "emoji": "🏀",
-    "sport": "Basketball (H)",
-    "sportKey": "basketball",
-    "league": "Basketball collégial masculin D3",
-    "division": "D3",
-    "uni": false,
-    "kind": "avenir",
-    "gameId": "41483921-016d-46a6-859f-661e4d51e5c6",
-    "date": "2026-11-28",
-    "when": "sam. 28 nov. · 20 h",
-    "teams": [
-     {
-      "name": "Faucons",
-      "inst": "Lévis",
-      "color": "",
-      "reg": "levis"
-     },
-     {
-      "name": "Élans",
-      "inst": "Garneau",
-      "color": "#006944",
-      "reg": "garneau"
-     }
-    ],
-    "verb": "visite",
-    "time": "20:00",
-    "key": "2026-11-28|20:00|Basketball (H)||Faucons (Lévis)|Élans (Garneau)",
-    "text": "Faucons (Lévis) visite Élans (Garneau)"
-   },
-   {
-    "emoji": "🏒",
-    "sport": "Hockey (F)",
-    "sportKey": "hockey",
-    "league": "Hockey universitaire féminin D1",
-    "division": "D1",
-    "uni": true,
-    "kind": "avenir",
-    "gameId": "",
-    "date": "2026-11-29",
-    "when": "dim. 29 nov.",
-    "teams": [
-     {
-      "name": "Stingers",
-      "inst": "Concordia",
-      "color": "#912338",
-      "reg": "concordia"
-     },
-     {
-      "name": "Carabins",
-      "inst": "UdeM",
-      "color": "#0057AC",
-      "reg": "udem"
-     }
-    ],
-    "verb": "reçoit",
-    "time": "",
-    "key": "2026-11-29||Hockey (F)||Carabins (UdeM)|Stingers (Concordia)",
-    "text": "Stingers (Concordia) reçoit Carabins (UdeM)"
-   },
-   {
     "emoji": "🏐",
     "sport": "Volleyball (F)",
     "sportKey": "volleyball",
@@ -3491,36 +3547,6 @@
     "division": "D3",
     "uni": false,
     "kind": "avenir",
-    "gameId": "f9193e72-2a56-4393-9cfc-b4c0dc445493",
-    "date": "2026-11-29",
-    "when": "dim. 29 nov. · 13 h",
-    "teams": [
-     {
-      "name": "Panthères",
-      "inst": "Mérici collégial privé",
-      "color": "",
-      "reg": "merici"
-     },
-     {
-      "name": "Dynamiques",
-      "inst": "Sainte-Foy",
-      "color": "#002C77",
-      "reg": "sainte-foy"
-     }
-    ],
-    "verb": "reçoit",
-    "time": "13:00",
-    "key": "2026-11-29|13:00|Basketball (F)||Dynamiques (Sainte-Foy)|Panthères (Mérici collégial privé)",
-    "text": "Panthères (Mérici collégial privé) reçoit Dynamiques (Sainte-Foy)"
-   },
-   {
-    "emoji": "🏀",
-    "sport": "Basketball (F)",
-    "sportKey": "basketball",
-    "league": "Basketball collégial féminin D3",
-    "division": "D3",
-    "uni": false,
-    "kind": "avenir",
     "gameId": "e49d8dcc-8e20-4f80-abe4-97e9765eaeab",
     "date": "2026-11-29",
     "when": "dim. 29 nov. · 13 h",
@@ -3542,6 +3568,36 @@
     "time": "13:00",
     "key": "2026-11-29|13:00|Basketball (F)||Astrelles (l’Abitibi-Témiscamingue)|Atlas (Marie-Victorin)",
     "text": "Astrelles (l’Abitibi-Témiscamingue) visite Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "f9193e72-2a56-4393-9cfc-b4c0dc445493",
+    "date": "2026-11-29",
+    "when": "dim. 29 nov. · 13 h",
+    "teams": [
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "reg": "merici"
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "reg": "sainte-foy"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "13:00",
+    "key": "2026-11-29|13:00|Basketball (F)||Dynamiques (Sainte-Foy)|Panthères (Mérici collégial privé)",
+    "text": "Panthères (Mérici collégial privé) reçoit Dynamiques (Sainte-Foy)"
    },
    {
     "emoji": "🏀",
@@ -3766,22 +3822,22 @@
     "when": "dim. 29 nov. · 13 h 30",
     "teams": [
      {
-      "name": "Martlets",
-      "inst": "McGill",
-      "color": "#ED1B2F",
-      "reg": "mcgill"
-     },
-     {
       "name": "Rouge et Or",
       "inst": "ULaval",
       "color": "#E30513",
       "reg": "ulaval"
+     },
+     {
+      "name": "Martlets",
+      "inst": "McGill",
+      "color": "#ED1B2F",
+      "reg": "mcgill"
      }
     ],
-    "verb": "visite",
+    "verb": "reçoit",
     "time": "13:30",
     "key": "2026-11-29|13:30|Hockey (F)||Martlets (McGill)|Rouge et Or (ULaval)",
-    "text": "Martlets (McGill) visite Rouge et Or (ULaval)"
+    "text": "Rouge et Or (ULaval) reçoit Martlets (McGill)"
    },
    {
     "emoji": "⚽",
@@ -4654,6 +4710,36 @@
     "text": "Portageuses (Rivière-du-Loup) visite Titans (Limoilou, équipe Rouge)"
    },
    {
+    "emoji": "🏒",
+    "sport": "Hockey (H)",
+    "sportKey": "hockey",
+    "league": "Hockey universitaire masculin D2",
+    "division": "D2",
+    "uni": true,
+    "kind": "avenir",
+    "gameId": "",
+    "date": "2026-11-29",
+    "when": "dim. 29 nov. · 20 h",
+    "teams": [
+     {
+      "name": "Torrents",
+      "inst": "UQO",
+      "color": "#005982",
+      "reg": "uqo"
+     },
+     {
+      "name": "Piranhas",
+      "inst": "ÉTS",
+      "color": "#E40032",
+      "reg": "ets"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "20:00",
+    "key": "2026-11-29|20:00|Hockey (H)||Piranhas (ÉTS)|Torrents (UQO)",
+    "text": "Torrents (UQO) reçoit Piranhas (ÉTS)"
+   },
+   {
     "emoji": "⚽",
     "sport": "Soccer intérieur (F)",
     "sportKey": "soccer-interieur",
@@ -4989,7 +5075,11 @@
   "2026-11-28|Badminton (mixte)|L’Indigo (Granby):30|Volontaires (Sherbrooke):87",
   "2026-11-28|Badminton (mixte)|L’Indigo (Granby):39|Vulkins (Victoriaville):84",
   "2026-11-28|Badminton (mixte)|Volontaires (Sherbrooke):88|Vulkins (Victoriaville):38",
+  "2026-11-28|Basketball (F)|Astrelles (l’Abitibi-Témiscamingue):71|Gauloises (Rosemont):27",
+  "2026-11-28|Basketball (F)|Faucons (Lévis):35|Élans (Garneau):65",
   "2026-11-28|Basketball (F)|Cyclones (Lanaudière à L’Assomption):25|Islanders (John-Abbott):74",
+  "2026-11-28|Basketball (H)|Faucons (Lévis):58|Élans (Garneau):96",
+  "2026-11-28|Basketball (H)|Gaillards (l’Abitibi-Témiscamingue):86|Vikings (Maisonneuve):65",
   "2026-11-28|Basketball (H)|Atlas (Marie-Victorin):78|Gaulois (Rosemont):60",
   "2026-11-28|Basketball (H)|Demons (Marianopolis):61|Noir et Or (Valleyfield):60",
   "2026-11-28|Volleyball (F)|Griffons (l’Outaouais):0|Volontaires (Sherbrooke):3",
@@ -5618,5 +5708,6 @@
     ]
    }
   ]
- }
+ },
+ "refreshedAt": "2026-11-29T04:23:50.651Z"
 }
