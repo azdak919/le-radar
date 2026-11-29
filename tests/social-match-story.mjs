@@ -331,3 +331,46 @@ console.log('SVG intégrés et logos tous ou aucun : ok');
   assert.deepEqual(R.frozenWave(legacy, day, 'soir'), []);
 }
 console.log('Ordre des stories (minute par rang, vague figée) : ok');
+
+// Page « 2 de 5 » (matchs du jour) absente : pas de trou « 1, 3, 4, 5 de 5 ».
+// S'il y a des matchs, la page reste et la numérotation est continue.
+{
+  const R = await import('../scripts/social/match-story-run.mjs');
+  const day = '2026-11-29';
+  const game = (id) => ({ kind: 'avenir', date: day, gameId: id, teams: [{ name: 'A' }, { name: 'B' }], verb: 'reçoit', time: '12:00' });
+  const hole = [
+    { m: game('a'), i: 0, total: 5, key: `${day}:a` },
+    { m: null, i: 1, total: 5, key: `${day}:matchs` },
+    { m: game('c'), i: 2, total: 5, key: `${day}:c` },
+    { m: game('d'), i: 3, total: 5, key: `${day}:d` },
+    { m: { kind: 'more', date: day, wave: 'matin', items: [{ time: '10:00' }] }, i: 4, total: 5, key: `${day}:aussi-matin` },
+  ];
+  const out = R.finalizeStoryPlan(hole);
+  assert.deepEqual(out.map((x) => `${x.i + 1} de ${x.total}`), ['1 de 4', '2 de 4', '3 de 4', '4 de 4'], 'page 2 retirée : plus de trou 1, 3, 4, 5 de 5');
+  assert.ok(!out.some((x) => x.key.endsWith(':matchs')));
+  const withMatches = R.finalizeStoryPlan([
+    { m: game('a'), i: 0, total: 5 },
+    { m: { kind: 'more', date: day, title: 'Matchs du jour', items: [game('b'), game('c')] }, i: 1, total: 5 },
+    { m: game('d'), i: 3, total: 5 },
+  ]);
+  assert.equal(withMatches.length, 3);
+  assert.equal(withMatches[1].m.kind, 'more', 'des matchs : la page reste');
+  assert.deepEqual(withMatches.map((x) => `${x.i + 1} de ${x.total}`), ['1 de 3', '2 de 3', '3 de 3']);
+  const mh = JSON.parse(fs.readFileSync(new URL('../sports-masthead.json', import.meta.url), 'utf8'));
+  const today = L.todaysStories(mh, day, { max: 200, notBefore: -1 }).filter((m) => L.waveOf(m) === 'matin');
+  assert.ok(today.length > 0, '29 nov. 2026 : des matchs du matin');
+  const wave = L.fitWave(today, 5);
+  const numbered = R.finalizeStoryPlan(wave.map((m, i) => ({ m, i, total: 99, key: L.matchKey(m) })));
+  assert.deepEqual(numbered.map((x) => x.i), numbered.map((_, i) => i));
+  assert.ok(numbered.every((x) => x.total === numbered.length));
+  const covered = numbered.flatMap((x) => (x.m.kind === 'more' ? x.m.items : [x.m]));
+  assert.equal(covered.length, today.length, 'chaque match du jour est sur une page (affiche ou liste)');
+  assert.ok(numbered.some((x) => x.m.kind === 'more' && x.m.items.length), 'la page des autres matchs du jour est là');
+  const split = R.finalizeWaves([
+    { m: game('a'), wave: 'matin', i: 0, total: 5 },
+    { m: null, wave: 'matin', i: 1, total: 5 },
+    { m: game('c'), wave: 'soir', i: 4, total: 9 },
+  ]);
+  assert.deepEqual(split.map((x) => `${x.wave} ${x.i + 1} de ${x.total}`), ['matin 1 de 1', 'soir 1 de 1']);
+}
+console.log('Numérotation des stories sans trou : ok');
