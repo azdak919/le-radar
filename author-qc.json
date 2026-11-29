@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T06:09:06.682Z",
+  "updated": "2026-11-29T07:43:25.452Z",
   "total": 1212,
   "withAuthor": 1212,
-  "mismatches": 60,
+  "mismatches": 58,
   "ok": true,
   "samples": [
     {
@@ -126,14 +126,6 @@
       "reason": "no-author-source"
     },
     {
-      "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
-      "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
-    },
-    {
       "title": "70 years of ‘Giovanni’s Room’",
       "link": "https://thetribune.ca/a-e/70-years-of-giovannis-room-03112026",
       "source": "The Tribune",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Why is it important to vote?",
+      "link": "https://theplantnews.com/2026/11/03/quebec-2026-election-guide",
+      "source": "The Plant",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 60
+  "fixed": 58
 }
