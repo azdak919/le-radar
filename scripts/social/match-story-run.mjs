@@ -154,6 +154,36 @@ export function freezePlan(planned, state, day, waveId) {
   return keys.map((k, i) => ({ m: planned.find((x) => matchKey(x.m) === k)?.m || null, key: k, i: state[k]?.order ?? i, total, wave: waveId, frozen: true }));
 }
 
+/**
+ * Pages qui seront vraiment rendues. Une page sans rencontre (match disparu, liste vide)
+ * est retirée. Les autres sont renumérotées sans trou : jamais « 1, 3, 4, 5 de 5 ».
+ * Une page de matchs qui a des rencontres reste. Une image déjà hébergée (réessai) reste aussi.
+ */
+export function finalizeStoryPlan(plan) {
+  const kept = [];
+  for (const x of plan || []) {
+    if (!x) continue;
+    const m = x.m;
+    if (!m) { if (x.image) kept.push(x); continue; }
+    if (m.kind === 'more' && !(m.items || []).length) continue;
+    kept.push(x);
+  }
+  const total = kept.length;
+  return kept.map((x, i) => ({ ...x, i, total }));
+}
+
+/** Même chose, une vague à la fois : le « 2 de 5 » du matin ne devient pas « 8 de 12 » avec le soir. */
+export function finalizeWaves(plan) {
+  const order = [];
+  const groups = new Map();
+  for (const x of plan || []) {
+    const id = x?.wave || '';
+    if (!groups.has(id)) { groups.set(id, []); order.push(id); }
+    groups.get(id).push(x);
+  }
+  return order.flatMap((id) => finalizeStoryPlan(groups.get(id)));
+}
+
 /** Nombre d'affiches d'une vague selon la place : au moins une (la liste « Aussi aujourd'hui » si une seule place). */
 export const waveSize = (max, capacity) => Math.max(0, Math.min(max, capacity));
 
@@ -213,7 +243,8 @@ async function main() {
   // Jour sans match : derniers résultats et prochains matchs, en affiches de liste, dès la première vague (stories et TikTok).
   if (!all.length) {
     const lists = quietDayLists(rd(arg('sports', 'sports-masthead.json')), day, CFG.quiet || {});
-    plan = waveDue((CFG.waves || WAVES)[0], day, now) || dry || force ? lists.slice(0, waveSize(lists.length, capacity)).map((m, i) => ({ m, i, total: lists.length, wave: 'matin' })) : [];
+    const shown = lists.slice(0, waveSize(lists.length, capacity));
+    plan = waveDue((CFG.waves || WAVES)[0], day, now) || dry || force ? finalizeStoryPlan(shown.map((m) => ({ m, wave: 'matin' }))) : [];
     if (lists.length) console.log(`Aucun match aujourd’hui : ${lists.map((m) => `${m.title} (${m.items.length})`).join(', ')}.`);
   }
   const matches = plan.map((x) => x.m || state[x.key]);
@@ -233,21 +264,38 @@ async function main() {
   const { hostImages } = await import('./une-run.mjs');
   const env = { ...process.env, pages: rd('data/social/buffer-pages.json') };
   const summary = [`## Story match du jour — ${day} (${dry ? 'essai DRY_RUN, rien n’est publié' : 'passage réel'})`, ''];
-  for (const { m, i, total, wave, key } of todo) {
+  // Déjà hébergées : on garde le numéro gravé dans l'image et on ne refait que les réseaux en échec.
+  if (!dry) for (const { i, wave, key } of todo.filter((x) => state[x.key]?.image)) {
     const wv = (CFG.waves || WAVES).find((w) => w.id === wave) || {};
-    // STAGGER_MIN minutes par rang : Buffer publie les stories de la vague dans l'ordre (1 de N, 2 de N…).
-    const when = bufferWhen(day, staggerAt(wv.post || '', i), Date.now());
-    if (!m) {
-      // Vague figée, image déjà hébergée : réessai des réseaux en échec seulement.
-      await retryNets(state, state[key], nets, env, when, key);
-      continue;
+    await retryNets(state, state[key], nets, env, bufferWhen(day, staggerAt(wv.post || '', i), Date.now()), key);
+  }
+  // Pages nouvelles : numéros posés APRÈS le retrait des pages impossibles (pas de trou).
+  // Une vague déjà figée garde les rangs enregistrés (le créneau Buffer ne bouge pas).
+  let fresh = todo.filter((x) => x.m && (dry || !state[x.key]?.image));
+  if (!fresh.some((x) => x.frozen)) fresh = finalizeWaves(fresh);
+  const draw = async (list) => {
+    const drawn = [];
+    for (const item of list) {
+      const { m, i, total, wave, key } = item;
+      const short = `${wave}-${i + 1}-` + (String(m.gameId || key.slice(11)).slice(0, 18) || 'm');
+      if (m.kind === 'avenir' && !m.venue) m.venue = await rseqVenue(m.gameId);
+      const model = matchStoryModel(m, { index: i, total });
+      const imgs = await renderImages(model, { outDir: out, prefix: `match-${short}`, formats: ['match-story', 'match-tiktok'] });
+      drawn.push({ ...item, short, imgs, alt: matchStoryAlt(m) });
     }
-    const short = `${wave}-${i + 1}-` + (String(m.gameId || key.slice(11)).slice(0, 18) || 'm');
-    if (m.kind === 'avenir' && !m.venue) m.venue = await rseqVenue(m.gameId);
-    const model = matchStoryModel(m, { index: i, total });
-    // Variante TikTok rendue à côté (seul le carrousel TikTok l'utilise ; les stories gardent match-story).
-    const imgs = await renderImages(model, { outDir: out, prefix: `match-${short}`, formats: ['match-story', 'match-tiktok'] });
-    const img = imgs['match-story'], tk = imgs['match-tiktok'], alt = matchStoryAlt(m);
+    return drawn;
+  };
+  let drawn = await draw(fresh);
+  if (drawn.some((d) => d.imgs['match-story']?.overflow)) {
+    const kept = finalizeWaves(drawn.filter((d) => !d.imgs['match-story']?.overflow).map(({ m, wave, key }) => ({ m, wave, key })));
+    console.log(`::warning::${drawn.length - kept.length} affiche(s) en débordement retirée(s) ; numérotation reprise sans trou.`);
+    fresh = kept;
+    drawn = await draw(fresh);
+  }
+  for (const { m, i, total, wave, key, short, imgs, alt } of drawn) {
+    const wv = (CFG.waves || WAVES).find((w) => w.id === wave) || {};
+    const when = bufferWhen(day, staggerAt(wv.post || '', i), Date.now());
+    const img = imgs['match-story'], tk = imgs['match-tiktok'];
     if (tk?.overflow) console.log(`::warning::${key} : débordement de la variante TikTok, le carrousel prendra l’affiche de la story.`);
     const tkOk = tk && !tk.overflow;
     summary.push(`- [${wave} ${i + 1}/${total} · ${staggerAt(wv.post || '', i) || 'tout de suite'}] ${m.kind === 'more' ? `Aussi aujourd’hui : ${m.items.length} rencontre(s)` : `${m.sport} · ${label(m)} · ${m.when}`} → ${path.basename(img.file)} (${Math.round(img.bytes / 1024)} Ko${img.logos ? `, ${img.logos} logo(s)` : ''}${img.overflow ? ', DÉBORDEMENT' : ''})`);
@@ -259,7 +307,13 @@ async function main() {
     if (!entry?.image) {
       let urls;
       try { urls = await hostImages({ 'match-story': img, ...(tkOk ? { 'match-tiktok': tk } : {}) }, `${day}:match-${short}`); }
-      catch (e) { console.log(`::warning::${key} : hébergement impossible (${String(e.message).slice(0, 200)}), réessai au prochain passage.`); continue; }
+      catch (e) {
+        // Le rang reste réservé : la page sera refaite au prochain passage, au même numéro.
+        state[key] = { key, at: new Date().toISOString(), what: label(m), wave, order: i, total, ...(m.list ? { list: m.list } : {}), alt, nets: {}, pending: true };
+        fs.writeFileSync(STATE, JSON.stringify(pruneMatchState(state, now), null, 1) + '\n');
+        console.log(`::warning::${key} : hébergement impossible (${String(e.message).slice(0, 200)}), réessai au prochain passage.`);
+        continue;
+      }
       entry = state[key] = { key, at: new Date().toISOString(), what: label(m), wave, order: i, total, ...(m.list ? { list: m.list } : {}), image: urls['match-story'], ...(urls['match-tiktok'] ? { tiktokImage: urls['match-tiktok'] } : {}), alt, nets: {} };
       fs.writeFileSync(STATE, JSON.stringify(pruneMatchState(state, now), null, 1) + '\n');
     }
