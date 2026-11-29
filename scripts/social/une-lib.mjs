@@ -82,6 +82,22 @@ export function bufferWhen(day, hhmm, now = Date.now()) {
   const due = montrealInstant(day, hhmm);
   return due - now > 2 * 60e3 ? { dueAt: new Date(due).toISOString() } : { now: true };
 }
+/**
+ * Règle commune « rien de passé à l'heure réelle de publication » (29 nov. 2026, Charles) : aucun match ni émission de radio
+ * n'est annoncé s'il commence moins de MIN_LEAD_MIN minutes après l'heure RÉELLE de publication sur le réseau (ou s'il est
+ * déjà commencé ou terminé). L'heure réelle, c'est l'heure programmée dans Buffer pour ce réseau, ou maintenant si elle est
+ * passée (cron GitHub en retard) — jamais l'heure idéale du créneau.
+ */
+export const MIN_LEAD_MIN = 60;
+/** Minutes depuis minuit (Montréal) de la publication réelle le jour `day` : max(heure programmée `hhmm`, maintenant). Le lendemain ou plus tard : 24 h et plus. */
+export function pubMinutes(day, hhmm = '', now = Date.now()) {
+  const due = hhmm ? montrealInstant(day, hhmm) : now;
+  const t = Math.max(due, now), d = torontoDay(t);
+  if (d === day) return torontoMinutes(t);
+  return d > day ? 24 * 60 + torontoMinutes(t) : -1;
+}
+/** « HH:MM » annonçable à la publication `pubMin` : commence au moins `lead` minutes plus tard. Heure inconnue : non. */
+export const announceable = (start, pubMin, lead = MIN_LEAD_MIN) => { const m = String(start || '').match(/^(\d{1,2}):(\d{2})/); return !!m && +m[1] * 60 + +m[2] >= pubMin + lead; };
 const isWeekend = (day) => [0, 6].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
 /**
  * Réseaux de La une pour un créneau. `netTimes[créneau][réseau]` : heure de Montréal propre au réseau (programmée dans
@@ -264,7 +280,11 @@ function eventLabel(g) {
  * Classement de régate (scoreKind « place », voile) : ligne avec épreuve et place, seulement si les deux sont connus.
  * Rien d'inventé : sans donnée récente, liste vide.
  */
-export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, afterToday = false } = {}) {
+/**
+ * `notBeforeMin` (minutes depuis minuit, Montréal, ou -1) : un match du jour `day` à l'heure connue qui commence avant
+ * cette minute n'est pas annoncé (règle « rien de passé » : heure réelle de publication + MIN_LEAD_MIN).
+ */
+export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, afterToday = false, notBeforeMin = -1 } = {}) {
   const teams = Object.values(masthead?.teams || {}), seen = new Set(), res = [], next = [];
   const from = addDays(day, -days), until = addDays(day, nextDays);
   for (const t of teams) {
@@ -293,6 +313,7 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
     for (const g of t.nextGames || []) {
       const id = g.gameId || `${t.id}:${g.date}:${g.time}`;
       if (seen.has('n' + id) || !g.date || g.date < day || g.date > until || (afterToday && g.date === day)) continue;
+      if (notBeforeMin >= 0 && g.date === day && g.time && !announceable(g.time, notBeforeMin, 0)) continue;
       seen.add('n' + id);
       const when = [frShort(g.date), frHour(g.time)].filter(Boolean).join(' · ');
       // Régate ou épreuve (voile, classement par place) : pas un match aller-retour, donc pas de « visite ».
@@ -365,8 +386,8 @@ export const RADIO_WINDOWS = { matin: [5 * 60, 17 * 60], soir: [17 * 60, 24 * 60
 const NOT_A_SHOW = g => /\breprise\b|\brediffusion\b|^(les nuits|late night|.*\blate night\b|musique|programmation musicale)/i.test(g.title) || /^(CJLO|CKUT|CISM|CHYZ|CFAK|CHOQ)\b.*(late|nuit)/i.test(g.title);
 /**
  * Émissions de radio étudiante selon l'édition, tirées au hasard (graine = date et édition), une par station :
- * matin → émissions du matin et de la journée du jour même (5 h – 17 h) à partir de l'heure de publication (ou en ondes) ;
- * soir → émissions de la soirée du jour même (17 h – minuit) encore à venir ou en ondes à l'heure de publication.
+ * matin → émissions du matin et de la journée du jour même (5 h – 17 h) qui commencent au moins une heure après la publication réelle ;
+ * soir → émissions de la soirée du jour même (17 h – minuit), même règle (jamais une émission déjà en ondes ou terminée).
  * Repli documenté (`fallback: true`) si l'édition compte moins de `max` stations : pour les stations restantes, l'émission
  * à venir la plus proche de la fenêtre (même jour, puis lendemain avant midi). Sans reprise ni bouche-trou ; rien sans grille.
  */
@@ -376,16 +397,17 @@ export const fmLabel = name => { const n = String(name || '').trim(); return /\d
  * Réserve pour remplir l'image : les autres émissions de la journée (toutes les stations, à venir ou en ondes, dans la
  * fenêtre du créneau), par ordre d'heure, sans reprendre celles de `taken` ni deux fois le même titre d'une station.
  */
-export function moreRadio(schedules, slot, taken = [], { max = 16 } = {}) {
+export function moreRadio(schedules, slot, taken = [], { max = 16, at } = {}) {
   const day = slot.day, ed = slot.id === 'soir' ? 'soir' : 'matin', [w0, w1] = RADIO_WINDOWS[ed];
-  const now = hm(slot.target || (ed === 'soir' ? '19:30' : '07:45'));
+  // `at` : minute RÉELLE de publication (Montréal) ; à défaut, l'heure idéale du créneau. Rien qui commence moins d'une heure après.
+  const now = Number.isFinite(at) ? at : hm(slot.target || (ed === 'soir' ? '19:30' : '07:45'));
   const [y, m, d] = day.split('-').map(Number), dow = new Date(Date.UTC(y, m - 1, d, 12)).getUTCDay();
   const seen = new Set(taken.map(x => `${x.station}|${String(x.title).trim().toLowerCase()}`)), out = [];
   for (const st of Object.values(schedules?.stations || {})) {
     if (!st.name) continue;
     for (const g of st.grid || []) {
       if (!g.title || NOT_A_SHOW(g) || g.day !== dow || hm(g.start) < w0 || hm(g.start) >= w1) continue;
-      if (!(hm(g.start) >= now || (g.end && hm(g.end) > now))) continue;
+      if (hm(g.start) < now + MIN_LEAD_MIN) continue; // déjà commencée, terminée ou trop proche
       const station = fmLabel(st.name), k = `${station}|${g.title.trim().toLowerCase()}`;
       if (seen.has(k)) continue; seen.add(k);
       out.push({ emoji: '📻', title: g.title.trim(), station, date: day, start: g.start, when: `${frShort(day)} · ${frHour(g.start)}`, extra: true });
@@ -393,12 +415,13 @@ export function moreRadio(schedules, slot, taken = [], { max = 16 } = {}) {
   }
   return out.sort((a, b) => hm(a.start) - hm(b.start) || a.station.localeCompare(b.station)).slice(0, max);
 }
-export function pickRadio(schedules, slot, { max = 3 } = {}) {
+export function pickRadio(schedules, slot, { max = 3, at } = {}) {
   const day = slot.day, ed = slot.id === 'soir' ? 'soir' : 'matin', [w0, w1] = RADIO_WINDOWS[ed];
-  const now = hm(slot.target || (ed === 'soir' ? '19:30' : '07:45'));
+  const now = Number.isFinite(at) ? at : hm(slot.target || (ed === 'soir' ? '19:30' : '07:45'));
   const dowOf = dd => { const [y, m, d] = dd.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d, 12)).getUTCDay(); };
   const dow = dowOf(day), next = addDays(day, 1), dowN = dowOf(next);
-  const live = g => hm(g.start) >= now || (g.end && hm(g.end) > now && hm(g.start) < now);
+  // Règle « rien de passé » : seulement ce qui commence au moins MIN_LEAD_MIN après la publication réelle (jamais « en ondes »).
+  const live = g => hm(g.start) >= now + MIN_LEAD_MIN;
   const rnd = seeded(`radio:${day}:${ed}`), main = [], spare = [];
   for (const st of Object.values(schedules?.stations || {})) {
     if (!st.name) continue;
@@ -406,7 +429,7 @@ export function pickRadio(schedules, slot, { max = 3 } = {}) {
     const inWin = ok.filter(g => g.day === dow && hm(g.start) >= w0 && hm(g.start) < w1 && live(g));
     if (inWin.length) { const pick = inWin[Math.floor(rnd() * inWin.length)]; main.push({ pick, d: day, r: rnd() }); continue; }
     // Repli : la plus proche de la fenêtre, à venir (même jour hors fenêtre, puis lendemain 7 h – midi).
-    const later = [...ok.filter(g => g.day === dow && hm(g.start) >= now).map(g => ({ g, d: day, dist: Math.abs(hm(g.start) - (hm(g.start) < w0 ? w0 : w1)) })),
+    const later = [...ok.filter(g => g.day === dow && hm(g.start) >= now + MIN_LEAD_MIN).map(g => ({ g, d: day, dist: Math.abs(hm(g.start) - (hm(g.start) < w0 ? w0 : w1)) })),
       ...ok.filter(g => g.day === dowN && hm(g.start) >= 7 * 60 && hm(g.start) < 12 * 60).map(g => ({ g, d: next, dist: 24 * 60 - w1 + hm(g.start) }))].sort((a, b) => a.dist - b.dist);
     if (later.length) spare.push({ pick: later[0].g, d: later[0].d, dist: later[0].dist, fallback: true });
   }

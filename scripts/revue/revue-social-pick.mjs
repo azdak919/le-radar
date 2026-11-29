@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { frontRanks, scoreItem } from '../social/selection.mjs';
 import { rseqVenue, popularity } from '../social/match-story-lib.mjs';
+import { announceable } from '../social/une-lib.mjs';
 
 /** Couverture + 8 articles + page finale = 10 pages, le maximum d'un carrousel Instagram ou Facebook. */
 export const SOCIAL_MAX = 8;
@@ -34,7 +35,35 @@ export function pickSocialItems(items = [], { ranks = new Map(), now = Date.now(
 }
 
 /** Modèle de la revue pour le carrousel : mêmes données, articles choisis (rangs de l'accueil lus dans news.json). */
-export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX } = {}) {
+/**
+ * Minute (Montréal) de la PREMIÈRE publication réelle de la revue sur un réseau : la plus tôt des heures de
+ * formats.revue.slots.<édition>.networks (data/social/policy.json), jamais avant la sortie de la revue.
+ * NaN : inconnue (aucun filtre).
+ */
+export function firstPostMinute(model, { root = process.cwd() } = {}) {
+  const pub = mtlMinutes(model?.datePublished);
+  let times = [];
+  try {
+    const slots = JSON.parse(fs.readFileSync(path.join(root, 'data/social/policy.json'), 'utf8')).formats?.revue?.slots || {};
+    times = Object.values(slots[model?.edition?.id]?.networks || {}).map(hm).filter(Number.isFinite);
+  } catch { /* sans politique : heure de sortie de la revue */ }
+  const first = times.length ? Math.min(...times) : NaN;
+  return Number.isFinite(first) ? Math.max(first, Number.isFinite(pub) ? pub : -1) : pub;
+}
+/**
+ * Règle « rien de passé » (29 nov. 2026, Charles) pour la page finale du carrousel et les textes : aucune émission ni aucun
+ * match du jour qui commence moins d'une heure après `at` (minute réelle de publication, Montréal).
+ */
+export function upcomingOnly(model, at) {
+  if (!Number.isFinite(at)) return model;
+  const day = model?.edition?.day;
+  const radio = (model.radio || []).map((r) => ({ ...r, shows: (r.shows || []).filter((s) => announceable(s.start, at)) })).filter((r) => r.shows.length);
+  const sp = model.sports || {};
+  const next = (sp.next || []).filter((g) => !g?.time || (day && g.date && g.date !== day) || isSail(g) || announceable(g.time, at));
+  return { ...model, radio, sports: { ...sp, next } };
+}
+
+export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, at } = {}) {
   const now = Date.parse(model.datePublished || '') || Date.now();
   let ranks = new Map();
   try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
@@ -42,7 +71,8 @@ export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX } = 
   // Couverture : la photo de l'article en tête du carrousel (pas celle de la revue complète), sinon celle de la revue.
   const lead = items.find((it) => it.image && !it.imageStock);
   const image = items[0] && lead === items[0] ? { url: lead.image, credit: lead.credit, source: lead.source, title: lead.title } : model.image;
-  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports(model), radio: pickRadio(model) };
+  const live = upcomingOnly(model, Number.isFinite(at) ? at : firstPostMinute(model, { root }));
+  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports(live), radio: pickRadio(live) };
 }
 
 /** Salle de chaque match du carrousel (API publique du RSEQ, comme la story Jour de match) ; inconnue : rien. */

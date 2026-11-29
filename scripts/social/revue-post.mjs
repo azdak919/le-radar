@@ -20,10 +20,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { POLICY, torontoDay } from './policy.mjs';
-import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant } from './une-lib.mjs';
+import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant, pubMinutes, announceable } from './une-lib.mjs';
 import { institutionTag } from './hashtags.mjs';
 import { linkedinCarousel, revueCarousel } from './revue-carousel.mjs';
-import { socialModel } from '../revue/revue-social-pick.mjs';
+import { socialModel, upcomingOnly } from '../revue/revue-social-pick.mjs';
 import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
 
@@ -117,8 +117,10 @@ function sportText(g) {
 export const STYLE = { tiktok: 'accroche', instagram: 'moyenne', threads: 'moyenne', mastodon: 'moyenne', facebook: 'longue', linkedin: 'longue', x: 'courte', bluesky: 'courte' };
 const frShort = (day) => new Intl.DateTimeFormat('fr-CA', { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${day}T12:00:00Z`));
 
-export function revueText(net, model, { limit = 2000, hashtags = 1 } = {}) {
-  const sm = model.items && model.totalItems != null ? model : socialModel(model);
+export function revueText(net, model, { limit = 2000, hashtags = 1, at } = {}) {
+  // `at` : minute RÉELLE de publication sur ce réseau (Montréal) ; le match et l'émission annoncés commencent au moins une heure après.
+  const sm0 = model.items && model.totalItems != null ? model : socialModel(model);
+  const sm = Number.isFinite(at) ? upcomingOnly(sm0, at) : sm0;
   const ed = model.edition || {};
   const style = STYLE[net] || 'longue';
   const items = sm.items || [], total = sm.totalItems ?? items.length;
@@ -165,8 +167,10 @@ export function revueText(net, model, { limit = 2000, hashtags = 1 } = {}) {
 }
 
 /** Textes des réseaux du créneau, avec les limites et mots-clics de leurs modules. */
-export function revueTexts(nets, model) {
+export function revueTexts(nets, model, { slot = null, now = Date.now() } = {}) {
   const sm = socialModel(model);
+  // Heure réelle de publication par réseau : l'heure programmée (formats.revue.slots) ou maintenant si elle est passée.
+  const atFor = (n) => (slot?.networks?.[n] && slot?.day ? pubMinutes(slot.day, slot.networks[n], now) : undefined);
   const max = POLICY.hashtags?.maxByNetwork || {};
   const conf = {
     instagram: { limit: 2200, hashtags: max.instagram || 5 },
@@ -175,7 +179,7 @@ export function revueTexts(nets, model) {
     mastodon: { limit: 500, hashtags: Math.min(2, max.mastodon ?? 2) },
   };
   for (const n of ['linkedin', 'facebook', 'x', 'threads']) conf[n] = { limit: NETWORKS[n]?.limit || 1500, hashtags: Math.min(1, NETWORKS[n]?.hashtags ?? 1) };
-  return Object.fromEntries(nets.map((n) => [n, revueText(n, { ...model, ...sm, items: sm.items, totalItems: sm.totalItems }, conf[n])]));
+  return Object.fromEntries(nets.map((n) => [n, revueText(n, { ...model, ...sm, items: sm.items, totalItems: sm.totalItems }, { ...conf[n], at: atFor(n) })]));
 }
 
 // ── Exécution ──────────────────────────────────────────────────────────────────
@@ -287,7 +291,7 @@ async function main() {
   const rv = revueFor(slot);
   if (!rv.ok) { console.log(rv.why); if (!dry) delete state[slot.revueId]; return; }
   const [doc, images] = await Promise.all([linkedinCarousel(`${slot.day}:${slot.id}`), revueCarousel(`${slot.day}:${slot.id}`)]);
-  const texts = revueTexts(nets, rv.model);
+  const texts = revueTexts(nets, rv.model, { slot, now: Date.now() });
   for (const [n, v] of Object.entries(texts)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text}`);
   console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'}.`);
   if (dry) { console.log('Essai (DRY_RUN) : aucun envoi.'); return; }

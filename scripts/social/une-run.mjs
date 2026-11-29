@@ -13,7 +13,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import os from 'node:os';
 import { POLICY } from './policy.mjs';
-import { uneNets, uneNetTime, bufferWhen } from './une-lib.mjs';
+import { uneNets, uneNetTime, bufferWhen, pubMinutes, MIN_LEAD_MIN } from './une-lib.mjs';
 import { NETS, SLOTS, IMAGE_FOR, IMAGE_SIZES, formatsFor, storyEnabled, pickSports, pickRadio, moreRadio, quietLead, storyNets, slotAt, slotFor, slotDone, selectUne, seatBySource, buildUneAll, altText, frenchOnly } from './une-lib.mjs';
 import { facets } from './bluesky.mjs';
 import { createBluesky } from './channels/bluesky.mjs';
@@ -43,6 +43,31 @@ export function pruneState(state, now = Date.now(), days = 21) {
   const cut = new Date(now - days * 864e5).toISOString().slice(0, 10);
   for (const k of Object.keys(state)) if (/^\d{4}-\d{2}-\d{2}:/.test(k) && k.slice(0, 10) < cut) delete state[k];
   return state;
+}
+/**
+ * Variantes « heure réelle » de La une (29 nov. 2026, Charles) : pour chaque heure de publication Buffer plus tardive que
+ * maintenant (formats.une.netTimes), sport et radio recalculés par `pick(at)` ; une variante seulement si la liste change.
+ * Threads (texte sans sport ni radio) ne crée pas de variante inutile : comparaison sur le texte du réseau.
+ */
+export function laterVariants(slot, nets, now, pick, base) {
+  const baseAt = pubMinutes(slot.day, '', now), groups = new Map();
+  for (const n of nets) {
+    if (!['x', 'facebook', 'linkedin', 'threads'].includes(n)) continue;
+    const hhmm = uneNetTime(slot, n, CFG);
+    if (!hhmm) continue;
+    const at = pubMinutes(slot.day, hhmm, now);
+    if (at <= baseAt) continue;
+    if (!groups.has(at)) groups.set(at, { at, hhmm, nets: [] });
+    groups.get(at).nets.push(n);
+  }
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const out = [];
+  for (const g of [...groups.values()].sort((a, b) => a.at - b.at)) {
+    const v = pick(g.at);
+    if (same(v.sports, base.sports) && same(v.radio, base.radio)) continue;
+    out.push({ ...g, ...v });
+  }
+  return out;
 }
 /** Le créneau doit-il tourner ? (porte légère du workflow : pas de navigateur si rien n'est dû). */
 export function gate({ now = Date.now(), state = {}, forced = '', cfg = CFG, dry = false } = {}) {
@@ -87,7 +112,7 @@ export async function hostImages(images, key, repo = process.env.GITHUB_REPOSITO
 // ── Publication ──────────────────────────────────────────────────────────────
 // `when` : { dueAt } = programmée dans Buffer à l'heure propre du réseau (formats.une.netTimes) ; sinon { now: true }.
 async function publishOne(net, entry, env, when = { now: true }) {
-  const text = entry.texts[net], img = entry.images[IMAGE_FOR[net]], size = IMAGE_SIZES[IMAGE_FOR[net]], head = text.split('\n')[0];
+  const text = entry.texts[net], img = entry.images[entry.netImages?.[net]] || entry.images[IMAGE_FOR[net]], size = IMAGE_SIZES[IMAGE_FOR[net]], head = text.split('\n')[0];
   if (net === 'bluesky') {
     const bs = createBluesky({ handle: env.BLUESKY_HANDLE || 'le-radar.ca', password: env.BLUESKY_APP_PASSWORD });
     await bs.login();
@@ -216,7 +241,7 @@ async function main() {
   if (!tumblrEnabled() && (CFG.networks || []).includes('tumblr')) console.log(PAUSED_MSG);
   let entry = state[slot.key];
   if (!dry && slotDone(entry, nets)) { console.log(`${slot.key} : déjà traité.`); return; }
-  let sel, texts, images, reason;
+  let sel, texts, images, reason, netImages = {};
   if (entry?.texts && !dry) {
     reason = 'reprise du créneau figé (réessai des réseaux en échec).'; sel = { doubts: [] };
   } else {
@@ -238,12 +263,17 @@ async function main() {
     if (!sel.items.length && !sel.skip) { sel.skip = true; sel.why = 'aucun article publiable en français : publication sautée'; }
     console.log(`Sélection ${slot.key} : ${sel.items.length} article(s)${sel.doubts.length ? ' ; doutes : ' + sel.doubts.join(' ; ') : ''}`);
     // Sport étudiant : résultats récents du site (sports-masthead.json) pour l'image et les textes longs ; rien si aucune donnée récente.
+    // Règle « rien de passé » (29 nov. 2026) : matchs et émissions choisis pour l'heure RÉELLE de publication (maintenant pour
+    // les réseaux qui publient tout de suite ; les réseaux programmés plus tard ont leur propre variante, plus bas).
+    const baseAt = pubMinutes(slot.day, '', now);
+    const sportsAt = (at) => pickSports(rd(arg('sports', 'sports-masthead.json')), slot.day, { max: 16, days: 2, afterToday: slot.id === 'soir', notBeforeMin: at + MIN_LEAD_MIN });
+    const radioAt = (at) => { const sch = rd(arg('radio', 'radio-schedules.json')); const r = pickRadio(sch, slot, { max: 8, at }); return [...r, ...moreRadio(sch, slot, r, { at })]; };
     let sports = { results: [], next: [] };
-    try { sports = pickSports(rd(arg('sports', 'sports-masthead.json')), slot.day, { max: 16, days: 2, afterToday: slot.id === 'soir' }); } catch (e) { console.log(`::warning::résultats sportifs illisibles (${String(e.message).slice(0, 120)}) : image sans bloc sport.`); }
+    try { sports = sportsAt(baseAt); } catch (e) { console.log(`::warning::résultats sportifs illisibles (${String(e.message).slice(0, 120)}) : image sans bloc sport.`); }
     console.log(`Sport étudiant : ${sports.results.length} résultat(s), ${sports.next.length} prochain(s) match(s)`);
     // Radio étudiante : une émission par station d'abord (diversité), puis la suite de la grille du jour : le gabarit en ajoute tant qu'il y a de la place.
     let radio = [];
-    try { const sch = rd(arg('radio', 'radio-schedules.json')); radio = pickRadio(sch, slot, { max: 8 }); radio = [...radio, ...moreRadio(sch, slot, radio)]; } catch (e) { console.log(`::warning::grilles radio illisibles (${String(e.message).slice(0, 120)}) : image sans bloc radio.`); }
+    try { radio = radioAt(baseAt); } catch (e) { console.log(`::warning::grilles radio illisibles (${String(e.message).slice(0, 120)}) : image sans bloc radio.`); }
     console.log(`Radio étudiante (${slot.id}) : ${radio.length} émission(s)${radio.some(x => x.fallback) ? `, dont ${radio.filter(x => x.fallback).length} en repli (fenêtre trop peu fournie)` : ""}`);
     // Aucun article, mais du sport ou de la radio : une de remplacement (affiche de match ou logos des radios), sauf si
     // formats.une.quiet vaut false. Jamais sur un doute de données.
@@ -272,6 +302,27 @@ async function main() {
     if ((dry || igCfg.enabled === true) && !formats.includes('grille')) formats.push('grille');
     images = await renderImages(model, { outDir: out, prefix: `une-${slot.id}`, formats, optionalFormats: ['grille'] });
     if (!dry && !storyEnabled(CFG)) delete images.story; // jamais hébergée ni envoyée tant que formats.une.story.publish n’est pas true
+    // Réseaux programmés plus tard dans Buffer (LinkedIn 8 h 30, Facebook 9 h, Threads 11 h 30) : sport et radio recalculés pour
+    // LEUR heure de publication ; texte et image propres au réseau seulement si la liste change (règle « rien de passé »).
+    if (!jdm && !quiet) {
+      const variants = laterVariants(slot, nets, now, (at) => {
+        let sp = sports, ra = radio;
+        try { sp = sportsAt(at); } catch {} try { ra = radioAt(at); } catch {}
+        return { sports: sp, radio: ra };
+      }, { sports, radio });
+      for (const v of variants) {
+        const mv = { ...model, sports: v.sports, radio: v.radio };
+        const tv = buildUneAll(mv, { ...(POLICY.hashtags?.maxByNetwork || {}), ...moduleHashtags() });
+        const fmts = [...new Set(v.nets.map((n) => IMAGE_FOR[n]).filter(Boolean))];
+        const iv = !fmts.length ? {} : await renderImages(mv, { outDir: out, prefix: `une-${slot.id}-${v.hhmm.replace(':', 'h')}`, formats: fmts });
+        for (const n of v.nets) {
+          texts[n] = tv[n];
+          const f = IMAGE_FOR[n];
+          if (iv[f]) { images[`${f}-${n}`] = iv[f]; netImages[n] = `${f}-${n}`; }
+        }
+        console.log(`Variante ${v.hhmm} (${v.nets.join(', ')}) : ${v.sports.next.length} match(s) à venir, ${v.radio.length} émission(s).`);
+      }
+    }
     const bad = Object.entries(texts).filter(([n, v]) => nets.includes(n) && v.problems.length);
     if (dry) reason = 'essai (DRY_RUN) : aucun envoi.';
     else if (!CFG.publish) reason = 'publication désactivée dans data/social/policy.json (formats.une.publish = false).';
@@ -303,7 +354,7 @@ async function main() {
       poster = altText(model);
     }
     entry = state[slot.key] = { key: slot.key, at: new Date().toISOString(), ids: sel.ids, texts: Object.fromEntries(Object.entries(texts).map(([n, v]) => [n, v.text])),
-      tumblrTags: texts.tumblr.tags, alt: poster, images: urls, nets: {} };
+      tumblrTags: texts.tumblr.tags, alt: poster, images: urls, ...(Object.keys(netImages).length ? { netImages } : {}), nets: {} };
     fs.writeFileSync(STATE, JSON.stringify(pruneState(state, now), null, 1) + '\n');
   }
   if (!entry?.texts) return;
