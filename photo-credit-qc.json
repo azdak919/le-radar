@@ -1,15 +1,30 @@
 {
-  "updated": "2026-11-29T01:19:52.853Z",
+  "updated": "2026-11-29T02:42:07.926Z",
   "total": 1211,
-  "withImage": 1003,
-  "withCredit": 1003,
-  "cited": 706,
-  "pending": 189,
+  "withImage": 1001,
+  "withCredit": 1001,
+  "cited": 704,
+  "pending": 184,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 8,
+  "fallbackNew": 52,
+  "samples": [
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
+    },
+    {
+      "title": "Real Madrid : Vinicius voit sa place fragilisée",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte X",
+      "cited": true,
+      "method": "tiree-attribution"
+    }
+  ]
 }

@@ -1,6 +1,9 @@
 {
-  "at": "2026-11-29T01:18:45.705Z",
-  "targets": 1002,
-  "failed": 0,
-  "failReasons": {}
+  "at": "2026-11-29T02:40:31.310Z",
+  "targets": 1000,
+  "failed": 3,
+  "failReasons": {
+    "HTTP 415": 1,
+    "too large": 2
+  }
 }
