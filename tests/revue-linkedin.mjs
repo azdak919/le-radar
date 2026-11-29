@@ -101,6 +101,31 @@ assert.match(noimg, /li-article--noimg/);
   assert.equal(await revueCarousel('2026-11-25:soir', { fetchImpl: net('carrousel-2.jpg') }), null, 'une image manquante');
   assert.equal(await revueCarousel('2026-11-25:jourdematch', { fetchImpl: net() }), null, 'Jour de match : pas de revue');
 }
+// Instagram 3:4 1080 × 1440 (29 nov. 2026) : mêmes pages, la hauteur en plus va à la photo ; Instagram prend ses pages 3:4.
+{
+  const { IG_W, IG_H } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  assert.deepEqual([IG_W, IG_H], [1080, 1440]); assert.equal(IG_W / IG_H, 0.75);
+  const ig = renderLinkedInCarousel(model, { w: IG_W, h: IG_H });
+  assert.match(ig, /size: 1080px 1440px/); assert.match(ig, /\.li-page \{ width: 1080px; height: 1440px;/);
+  assert.match(ig, /\.li-photo \{[^}]*height: 730px;/, 'photo : 640 + 90 px');
+  assert.match(ig, /\.li-body \{ position: absolute; top: 866px;/);
+  assert.equal((ig.match(/<section class="li-page/g) || []).length, pages.length, 'mêmes pages');
+  assert.match(html, /\.li-photo \{[^}]*height: 640px;/, '4:5 inchangé');
+  const { revueCarousel, carouselFor } = await import('../scripts/social/revue-carousel.mjs');
+  const manifest = { pages: [{ file: 'carrousel-1.jpg', alt: 'C' }, { file: 'carrousel-2.jpg', alt: 'A1' }],
+    instagram: { width: 1080, height: 1440, pages: [{ file: 'instagram-1.jpg', alt: 'C' }, { file: 'instagram-2.jpg', alt: 'A1' }, { file: '../x.jpg', alt: 'piège' }] } };
+  const net = (m, missing = '') => async (u) => (u.endsWith('carrousel.json') ? { ok: true, json: async () => m } : { ok: !(missing && u.endsWith(missing)) });
+  const c = await revueCarousel('2026-11-25:soir', { fetchImpl: net(manifest) });
+  assert.deepEqual(c.map((x) => x.url.split('/').pop()), ['carrousel-1.jpg', 'carrousel-2.jpg'], 'Facebook et les autres : 4:5');
+  assert.deepEqual(carouselFor('instagram', c).map((x) => x.url.split('/').pop()), ['instagram-1.jpg', 'instagram-2.jpg'], 'Instagram : 3:4');
+  assert.equal(carouselFor('facebook', c), c);
+  const old = await revueCarousel('2026-11-25:soir', { fetchImpl: net({ pages: manifest.pages }) });
+  assert.equal(old.instagram, undefined); assert.equal(carouselFor('instagram', old), old, 'édition d’avant : repli sur les pages 4:5');
+  const miss = await revueCarousel('2026-11-25:soir', { fetchImpl: net(manifest, 'instagram-2.jpg') });
+  assert.equal(miss.instagram, undefined, 'une page 3:4 absente : repli 4:5, jamais un carrousel incomplet');
+  const bad = await revueCarousel('2026-11-25:soir', { fetchImpl: net({ ...manifest, instagram: { ...manifest.instagram, height: 1350 } }) });
+  assert.equal(bad.instagram, undefined, 'pas 1080 × 1440 : ignoré');
+}
 // Buffer : plusieurs images → une asset image par page, avec texte alternatif.
 {
   const { createXBuffer } = await import('../scripts/social/channels/x-buffer.mjs');

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // « La revue » sur les réseaux : publication distincte de La une (décision de Charles, 26 nov. 2026).
-//  - Contenu : le carrousel de la revue du créneau (scripts/revue/revue-pdfs.mjs) — PDF « document » sur LinkedIn, pages 4:5
+//  - Contenu : le carrousel de la revue du créneau (scripts/revue/revue-pdfs.mjs) — PDF « document » sur LinkedIn, pages 4:5 (3:4 sur Instagram)
 //    en plusieurs photos sur Facebook, carrousel à glisser sur Instagram. Les 8 meilleurs articles (note sociale), sport et
 //    radio par popularité, voile toujours montrée (scripts/revue/revue-social-pick.mjs).
 //  - Heures (Montréal), une par réseau (formats.revue.slots.<créneau>.networks) : matin Facebook 11 h, Instagram 12 h,
@@ -238,7 +238,9 @@ async function sendOne(net, { text, doc, images, model, env, igState, slot, when
   if (igState.halted) return { skip: 'Instagram arrêté après un avertissement ou une erreur Buffer. Aucun réessai.' };
   const allowed = instagramRevueAllowed({ slot, igState });
   if (!allowed.ok) return { skip: `Instagram : ${allowed.why}` };
-  const r = await deliverInstagram({ env, text, imageUrl: images[0].url, images, alt: images[0].alt, state: igState, now: new Date().toISOString(), dueAt: when.dueAt,
+  const { carouselFor } = await import('./revue-carousel.mjs');
+  const ig = carouselFor('instagram', images); // 3:4 1080 × 1440 (29 nov. 2026)
+  const r = await deliverInstagram({ env, text, imageUrl: ig[0].url, images: ig, alt: ig[0].alt, state: igState, now: new Date().toISOString(), dueAt: when.dueAt,
     slotId: slot.id, format: 'revue', dedupKey: `revue:${slot.revueId}`, fileIssue: openInstagramIssue });
   Object.assign(igState, r.state || {});
   if (r.action !== 'sent') throw Object.assign(new Error(r.reason || 'Instagram non publié'), { final: true });

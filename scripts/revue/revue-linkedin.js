@@ -1,5 +1,5 @@
 /**
- * Carrousel LinkedIn d'une revue (document PDF, pages 4:5 de 1080 × 1350 px).
+ * Carrousel LinkedIn d'une revue (document PDF, pages 4:5 de 1080 × 1350 px) ; mêmes pages en 3:4 1080 × 1440 pour Instagram.
  * LinkedIn affiche un PDF joint comme un carrousel qu'on fait glisser ; c'est le format le plus
  * engageant pour une Page (recherche du 25 nov. 2026). Construit à partir de
  * data/revue/reviews/<id>.json, imprimé par scripts/revue/revue-pdfs.mjs → revue/<id>/linkedin.pdf.
@@ -12,6 +12,8 @@
 // Choix et ordre des articles : scripts/revue/revue-social-pick.mjs (note sociale), avant ce rendu.
 const MAX_ARTICLES = 8;
 const W = 1080, H = 1350;
+// Instagram (29 nov. 2026, Charles) : mêmes pages en 3:4 1080 × 1440, le format natif du fil (comme la grille de La une).
+const IG_W = 1080, IG_H = 1440;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const frDate = (day) => {
@@ -49,7 +51,9 @@ function articlePage(it, i, total, model) {
 </section>`;
 }
 
-function renderLinkedInCarousel(model = {}) {
+/** Pages du carrousel. `size` : 4:5 (défaut, LinkedIn et Facebook) ou { w: IG_W, h: IG_H } (Instagram 3:4) ; la hauteur en plus va à la photo. */
+function renderLinkedInCarousel(model = {}, { w = W, h = H } = {}) {
+  const dh = h - H;
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const lead = items[0] || {};
   const cover = model.image?.url || lead.image || '';
@@ -103,11 +107,11 @@ function renderLinkedInCarousel(model = {}) {
 @font-face { font-family: 'Inter'; src: url(/mobile/app/fonts/inter-400.woff2) format('woff2'); font-weight: 400; }
 @font-face { font-family: 'Inter'; src: url(/mobile/app/fonts/inter-600.woff2) format('woff2'); font-weight: 600; }
 @font-face { font-family: 'Inter'; src: url(/mobile/app/fonts/inter-700.woff2) format('woff2'); font-weight: 700; }
-@page { size: ${W}px ${H}px; margin: 0; }
+@page { size: ${w}px ${h}px; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: #111; }
 :root { --serif: 'Source Serif 4', Georgia, serif; --sans: 'Inter', system-ui, sans-serif; --accent: #b3478f; --ink: #111; --paper: #faf8f4; }
-.li-page { width: ${W}px; height: ${H}px; position: relative; overflow: hidden; break-after: page; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+.li-page { width: ${w}px; height: ${h}px; position: relative; overflow: hidden; break-after: page; background: var(--paper); color: var(--ink); font-family: var(--sans); }
 .li-page:last-child { break-after: auto; }
 .li-top { position: absolute; top: 44px; left: 64px; right: 64px; display: flex; align-items: center; justify-content: space-between; font: 700 26px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #555; z-index: 2; }
 .li-brand-sm { display: flex; align-items: center; gap: 12px; font: 700 34px/1 var(--serif); letter-spacing: -0.02em; text-transform: none; color: var(--ink); }
@@ -132,9 +136,9 @@ html, body { background: #111; }
 .li-swipe { margin-top: 30px; font: 600 30px/1.3 var(--sans); color: #eee; }
 .li-credit--cover { bottom: 24px; right: 24px; }
 /* Articles */
-.li-photo { position: absolute; top: 100px; left: 64px; right: 64px; height: 640px; border-radius: 18px; overflow: hidden; background: #ddd; }
+.li-photo { position: absolute; top: 100px; left: 64px; right: 64px; height: ${640 + dh}px; border-radius: 18px; overflow: hidden; background: #ddd; }
 .li-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.li-body { position: absolute; top: 776px; left: 64px; right: 64px; bottom: 150px; display: flex; flex-direction: column; }
+.li-body { position: absolute; top: ${776 + dh}px; left: 64px; right: 64px; bottom: 150px; display: flex; flex-direction: column; }
 .li-article--noimg .li-body { top: 150px; }
 .li-kicker { font: 700 26px/1.2 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .li-title { margin-top: 14px; font: 700 50px/1.1 var(--serif); }
@@ -175,4 +179,4 @@ function carouselAlts(model = {}) {
   ].map((s) => s.replace(/\s+/g, ' ').trim());
 }
 
-module.exports = { renderLinkedInCarousel, carouselAlts, MAX_ARTICLES, W, H, REVUES_URL };
+module.exports = { renderLinkedInCarousel, carouselAlts, MAX_ARTICLES, W, H, IG_W, IG_H, REVUES_URL };
