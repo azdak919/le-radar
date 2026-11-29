@@ -308,6 +308,22 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
       next.push({ ...base, kind: 'avenir', gameId: g.gameId || '', date: g.date, when, teams: [{ ...me, reg: t.registryId || t.institutionId || '' }, op], verb: g.home ? 'reçoit' : 'visite', time: g.time || '' });
     }
   }
+  // Sans gameId (fil U SPORTS « campus »), une même rencontre arrive par les deux équipes, parfois en double (avec et sans
+  // heure) : « Stingers reçoit Carabins » et « Carabins visite Stingers » le même jour (audit du 28 nov. 2026). Une seule
+  // ligne par rencontre : même sport, même jour, mêmes deux équipes ; la version avec l'heure (ou à domicile) l'emporte.
+  const pairKey = (r) => [sportKeyOf({ sportKey: r.sportKey }), r.sport, r.date, r.kind === 'resultat' ? `${r.teams[0].score}-${r.teams[1].score}` : '', ...r.teams.map((t) => `${t.name}|${t.inst}`).sort()].join('§');
+  const oneGame = (list, better) => {
+    const pos = new Map(), out = [];
+    for (const r of list) {
+      if (r.gameId || (r.teams || []).length !== 2) { out.push(r); continue; }
+      const k = pairKey(r);
+      if (!pos.has(k)) { pos.set(k, out.length); out.push(r); continue; }
+      const i = pos.get(k); if (better(r, out[i])) out[i] = r;
+    }
+    return out;
+  };
+  res.splice(0, res.length, ...oneGame(res, () => false));
+  next.splice(0, next.length, ...oneGame(next, (a, b) => (!!a.time && !b.time) || (!!a.time === !!b.time && a.verb === 'reçoit' && b.verb !== 'reçoit')));
   const vary = list => { const seenS = new Set(), first = [], more = []; for (const r of list) (seenS.has(r.sportKey) ? more : first).push(r), seenS.add(r.sportKey); return [...first, ...more]; };
   const results = vary(res.sort((x, y) => (y.uni - x.uni) || String(y.date).localeCompare(String(x.date)))).slice(0, max);
   // À-venir : tri date / universitaire / heure, puis diversité par sport. Pas de re-tri
@@ -318,7 +334,8 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
 const team = t => `${t.name}${t.inst ? ` (${t.inst})` : ''}`;
 /** Sur Instagram : « Final » sans la date ; pour un match à venir, on garde l’heure et on n’écrit la date que si elle diffère du jour de la une. */
 function compactSportsWhen(r, day) {
-  if (r.kind === 'resultat') return 'Final';
+  // Résultat d'un autre jour que la une (ex. vendredi dans la une du samedi soir) : la date reste, sinon il passe pour celui du jour.
+  if (r.kind === 'resultat') return r.date && day && r.date !== day ? r.when : 'Final';
   const time = r.time ? frHour(r.time) : '';
   if (r.date && day && r.date === day) return time || frShort(r.date);
   return [r.date ? frShort(r.date) : '', time].filter(Boolean).join(' · ') || r.when;
@@ -624,7 +641,9 @@ export function buildUneText(model, net, spec = net === 'instagram' ? IG_SPEC : 
 /** Texte alternatif de l'image (≤ 1000 caractères). */
 export function altText(model) {
   const [lead, ...rest] = model.items;
-  let s = `Affiche « ${model.slot.label} » du Radar, ${frDay(model.slot.day)}. À la une : ${lead.title}, par ${lead.byline.replace(' · ', ', ')}.`;
+  // Une sans article : pas d'auteur, donc pas de « par . » (audit du 28 nov. 2026).
+  const by = String(lead.byline || '').trim();
+  let s = `Affiche « ${model.slot.label} » du Radar, ${frDay(model.slot.day)}. À la une : ${lead.title}${by ? `, par ${by.replace(' · ', ', ')}` : ''}.`;
   if (rest.length) s += ` Aussi : ${rest.map(x => `${x.title} (${x.byline.replace(' · ', ', ')})`).join(' ; ')}.`;
   return clip(s + ' Lire sur le-radar.ca.', 1000);
 }

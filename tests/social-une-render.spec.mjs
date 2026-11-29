@@ -440,3 +440,32 @@ for (const [kind, credit, leadClass] of [
     expectFullBleedEdges(await edgePixels(page));
   });
 }
+
+// Audit du 28 nov. 2026 (« STINGER / S » sur La une du soir) : les noms d'équipes de l'affiche de match ne sont jamais
+// coupés au milieu d'un mot, dans chaque format, y compris les plus longs noms du calendrier.
+const LONG_TEAMS = [['Stingers', 'Gaiters'], ['Gladiateurs', 'Portageuses'], ['Le Notre-Dame', 'L’Universel'], ['Volontaires', 'Rouge et Or']];
+for (const [format, [width, height]] of Object.entries({ grille: [1080, 1440], ...SIZES })) {
+  for (const [a, b] of LONG_TEAMS) {
+    test(`affiche de match ${format} : « ${a} » et « ${b} » entiers @ci-critical`, async ({ page }) => {
+      await page.route((u) => !u.href.startsWith('http://127.0.0.1'), (r) => r.abort());
+      await page.setViewportSize({ width, height });
+      await page.goto('/affiches/social-une.html', { waitUntil: 'load' });
+      const art = { kind: 'match', emoji: '🏀', sport: 'Basketball (H)', label: 'Résultat', when: 'Final · sam. 28 nov.', a: { name: a, inst: 'Concordia', color: '#912338' }, b: { name: b, inst: 'Bishop’s', color: '#4b2e83' }, score: [75, 66], verb: '' };
+      const lead = { title: 'Les résultats du sport étudiant', byline: '', source: '', quiet: true, art, images: [] };
+      const model = { slot: { label: 'La une du soir', kind: 'soir', day: '2026-11-28', dayLabel: 'Samedi 28 novembre', dayLabelYear: 'Samedi 28 novembre 2026' }, items: [lead], sports: { results: [], next: [] }, radio: [] };
+      const info = await page.evaluate((x) => window.renderUne(x), { model, format });
+      expect(info.overflow, 'aucun débordement').toBe(false);
+      const words = await page.evaluate(() => [...document.querySelectorAll('.art-team b')].map((b) => {
+        // Chaque mot (séparé par une espace) doit tenir sur une seule ligne : un seul rectangle de ligne par mot.
+        const t = b.firstChild; const out = []; let i = 0;
+        for (const w of t.textContent.split(' ')) {
+          const r = document.createRange(); r.setStart(t, i); r.setEnd(t, i + w.length); i += w.length + 1;
+          const tops = new Set([...r.getClientRects()].map((q) => Math.round(q.top)));
+          out.push({ w, lines: w.includes('-') ? 1 : tops.size, fits: b.scrollWidth <= b.clientWidth + 1 });
+        }
+        return out;
+      }).flat());
+      for (const x of words) { expect(x.lines, `« ${x.w} » sur une seule ligne`).toBe(1); expect(x.fits, `« ${x.w} » dans sa colonne`).toBe(true); }
+    });
+  }
+}

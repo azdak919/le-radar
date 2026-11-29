@@ -299,12 +299,13 @@ console.log('logos en lot et alias : ok');
 }
 console.log('SVG intégrés et logos tous ou aucun : ok');
 
-// Ordre des stories (28 nov. 2026) : une minute par rang dans la vague, et une vague programmée reste figée.
+// Ordre des stories (28 nov. 2026) : trois minutes par rang dans la vague, et une vague programmée reste figée.
 {
   const R = await import('../scripts/social/match-story-run.mjs');
   assert.equal(R.staggerAt('09:00', 0), '09:00');
-  assert.equal(R.staggerAt('09:00', 4), '09:04');
-  assert.equal(R.staggerAt('15:58', 3), '16:01');
+  assert.equal(R.staggerAt('09:00', 4), '09:12', 'trois minutes par rang');
+  assert.equal(R.staggerAt('09:00', 4, 1), '09:04');
+  assert.equal(R.staggerAt('15:58', 3), '16:07');
   assert.equal(R.staggerAt('', 2), '', 'sans heure de vague : tout de suite');
   const day = '2026-11-28';
   const m = (id) => ({ kind: 'avenir', date: day, gameId: id });

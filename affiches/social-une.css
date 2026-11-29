@@ -328,7 +328,7 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .art-emo { letter-spacing: 0; }
 .art-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4cqw; width: 100%; }
 .art-team { display: flex; flex-direction: column; gap: .3em; min-width: 0; }
-.art-team b { font-family: 'Source Serif 4', Georgia, serif; font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: clamp(22px, min(7.4cqw, 17cqh), 92px); text-shadow: 0 3px 18px rgba(0,0,0,.45); overflow-wrap: anywhere; }
+.art-team b { font-family: 'Source Serif 4', Georgia, serif; font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: clamp(22px, min(7.4cqw, 17cqh), 92px); text-shadow: 0 3px 18px rgba(0,0,0,.45); overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .art-team span { font-weight: 700; font-size: clamp(11px, min(2.6cqw, 5.4cqh), 28px); opacity: .9; letter-spacing: .06em; text-transform: uppercase; }
 .art-mid b { display: grid; place-items: center; font-weight: 900; line-height: 1; }
 .art-vs { width: clamp(40px, min(11cqw, 22cqh), 130px); aspect-ratio: 1; border-radius: 50%; background: #fff; color: #14161b; font-size: clamp(16px, min(4.2cqw, 8.5cqh), 50px); box-shadow: 0 6px 24px rgba(0,0,0,.35); }
@@ -435,7 +435,7 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .ms-team.home { top: 960px; height: 450px; justify-content: center; }
 .ms-logo { top: 795px; left: 150px; right: auto; width: 200px; height: 200px; display: grid; place-items: center; background: rgba(255,255,255,.94); border-radius: 50%; box-shadow: 0 10px 34px rgba(0,0,0,.35); padding: 30px; }
 .ms-logo img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
-.ms-name { display: block; width: 100%; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: 156px; text-shadow: 0 4px 24px rgba(0,0,0,.45); overflow-wrap: anywhere; }
+.ms-name { display: block; width: 100%; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: 156px; text-shadow: 0 4px 24px rgba(0,0,0,.45); overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .ms-inst { font-weight: 700; font-size: 40px; letter-spacing: .1em; text-transform: uppercase; opacity: .92; text-shadow: 0 2px 10px rgba(0,0,0,.4); }
 .ms-vs { top: 820px; left: 50%; right: auto; width: 150px; height: 150px; margin-left: -75px; border-radius: 50%; background: #fff; color: #14161b; display: grid; place-items: center; font-size: 60px; font-weight: 900; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
 .ms-when { display: flex; flex-direction: column; align-items: center; gap: 4px; top: 1395px; text-align: center; padding: 0 56px; }

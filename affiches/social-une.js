@@ -165,6 +165,23 @@
     node.style.webkitLineClamp = String(lines); let size = parseFloat(getComputedStyle(node).fontSize);
     while (node.scrollHeight > node.clientHeight + 2 && size > min) { size -= 2; node.style.fontSize = size + 'px'; }
   }
+  // Noms d'équipes de l'affiche de match (audit du 28 nov. 2026 : « STINGER / S ») : jamais coupés au milieu d'un mot.
+  // La police des deux camps rétrécit ensemble jusqu'à ce que le mot le plus long tienne dans sa colonne ; la coupure
+  // reste permise entre les mots (« ROUGE ET OR ») et au trait d'union (« NOTRE-DAME »).
+  function fitArtTeams(root, min = 18) {
+    const names = [...root.querySelectorAll('.art-team b')];
+    if (!names.length) return;
+    const over = () => names.some((b) => b.scrollWidth > b.clientWidth + 1);
+    let s = Math.min(...names.map((b) => parseFloat(getComputedStyle(b).fontSize)));
+    while (over() && s > min) { s -= 1; names.forEach((b) => { b.style.fontSize = s + 'px'; }); }
+  }
+  // Lignes « Sport étudiant » sous l'affiche : une ligne chacune ; la police rétrécit avant toute ellipse.
+  function fitQuietRows(root, min = 20) {
+    root.querySelectorAll('.ig-also.quiet h3').forEach((h) => {
+      let s = parseFloat(getComputedStyle(h).fontSize);
+      while ((h.scrollHeight > h.clientHeight + 1 || h.scrollWidth > h.clientWidth + 1) && s > min) { s -= 1; h.style.fontSize = s + 'px'; }
+    });
+  }
   let THEME = 'clair';
   function brandBarGrille() {
     const bar = el('div', 'ig-brand'); const logo = el('img'); logo.src = '../assets/icon.svg'; logo.alt = '';
@@ -342,7 +359,7 @@
       const hourOf = (t) => { const m = String(t || '').match(/^(\d{1,2}):(\d{2})/); return m ? `${Number(m[1])}${NB}h${m[2] !== '00' ? NB + m[2] : ''}` : ''; };
       const tn = (t) => t ? t.name + (t.inst ? NB + '(' + t.inst + ')' : '') : '';
       const rows = sp.length
-        ? sp.slice(0, UNE_B_QUIET[format] || 4).map((r) => ({ emo: r.kind === 'resultat' ? 'Final' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${String(r.when || '').split(' · ')[0].replace(/^Final · /, '')}` }))
+        ? sp.slice(0, UNE_B_QUIET[format] || 4).map((r) => ({ emo: r.kind === 'resultat' ? 'Final' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${r.kind === 'resultat' && r.date && r.date !== model.slot.day ? String(r.when || '') : String(r.when || '').split(' · ')[0].replace(/^Final · /, '')}` }))
         : (model.radio || []).slice(0, UNE_B_QUIET[format] || 4).map((x) => ({ emo: (String(x.when || '').split(' · ').pop()) || '📻', h: x.title, sub: x.station }));
       if (rows.length) {
         const also = el('div', 'ig-also quiet');
@@ -378,6 +395,8 @@
       : Promise.resolve(false));
     if (!ok && !lead.art) { imgFull.remove(); imgWell.remove(); full.classList.add('empty'); well.classList.add('empty'); }
     await Promise.all([document.fonts.ready, brand.ready, ...thumbs]);
+    fitArtTeams(card);
+    fitQuietRows(card);
     fitTitle(title, format === 'paysage' ? 30 : 44);
     // Trop serré (titre très long, petit format) : on retire des titres « Aussi à la une » plutôt que de déborder.
     const alsoB = bottom.querySelector('.ig-also:not(.quiet)');
