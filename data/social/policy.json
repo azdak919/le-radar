@@ -64,6 +64,11 @@
    ],
    "hourFrom": 8,
    "hourTo": 21,
+   "prepare": {
+    "_doc": "Résultats préparés le dimanche soir (dès fromHour, heure de Montréal) et programmés dans Buffer (X, Facebook, LinkedIn) pour lundi mondayAt, comme La une (29 nov. 2026). Bluesky, Mastodon et Tumblr publient au premier passage du lundi dès hourFrom. On attend si un match universitaire du dimanche n’est pas fini ; jamais deux fois la même fin de semaine (formats-state.json).",
+    "fromHour": 20,
+    "mondayAt": "08:00"
+   },
    "link": "https://le-radar.ca/sports/",
    "hashtags": {
     "_doc": "Hashtags propres à ce format (ligues, sports U, équipes, #SportÉtudiant #Québec), au plus 8. Tumblr : étiquettes natives, pas de # dans le texte. Aucune mention @.",

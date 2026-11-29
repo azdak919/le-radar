@@ -164,7 +164,9 @@ export function selectUne(news, slot, { now = Date.now(), state = {}, max = 4, m
   if (!Number.isFinite(updated) || (now - updated) / 3600e3 > maxNewsAgeH) doubts.push(`news.json trop ancien ou sans date (${Number.isFinite(updated) ? Math.round((now - updated) / 3600e3) + ' h' : 'inconnu'})`);
   // Infinity : toute la fenêtre admissible (fraîcheur, ménage, sport pro), pas les 9 plus récents de l'affiche.
   const picked = front.selectFrontPage(raw, new Date(now), null, Infinity, 'jour').items;
-  const seen = new Set(previousKeys(slot).flatMap(k => state[k]?.ids || []));
+  // Anti-doublon 48 h (29 nov. 2026) : jamais un article déjà paru dans une une des 48 dernières heures (créneaux précédents compris).
+  const recent = Object.entries(state || {}).filter(([k, e]) => !k.startsWith('_') && k !== slot.key && Array.isArray(e?.ids) && now - Date.parse(e.at || '') <= 48 * 3600e3);
+  const seen = new Set([...previousKeys(slot).flatMap(k => state[k]?.ids || []), ...recent.flatMap(([, e]) => e.ids)]);
   let cand = picked.filter(it => { const id = front.articleId(it.link); return id && !seen.has(id) && Date.parse(it.date || 0) <= now; });
   if (slot.id === 'soir') cand = cand.filter(it => ymdOf(it.date) === slot.day);
   const available = cand.length;

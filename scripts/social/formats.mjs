@@ -19,9 +19,11 @@ export function frenchRange(a, b) {
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 
 /** Dernière fin de semaine terminée (vendredi → dimanche, jours civils Toronto) : le dimanche le plus récent strictement avant aujourd'hui. */
-export function weekendWindow(now = Date.now()) {
+export function weekendWindow(now = Date.now(), { sundayFromHour = null } = {}) {
   const today = torontoDay(now), dow = torontoWeekday(now);
-  const sunday = addDays(today, -(dow === 0 ? 7 : dow));
+  // Dimanche soir (dès `sundayFromHour`, préparation des résultats pour lundi 8 h) : la fin de semaine qui se termine.
+  const current = dow === 0 && Number.isFinite(sundayFromHour) && torontoHour(now) >= sundayFromHour;
+  const sunday = current ? today : addDays(today, -(dow === 0 ? 7 : dow));
   return { start: addDays(sunday, -2), end: sunday, key: sunday, label: frenchRange(addDays(sunday, -2), sunday) };
 }
 
@@ -88,7 +90,7 @@ export function selectResults(games, { uni = 4, coll = 2 } = {}) {
 }
 
 export function weekendModel(sportsData, now = Date.now(), cfg = {}) {
-  const win = weekendWindow(now), { games, rejected } = collectGames(sportsData.teams, win);
+  const win = weekendWindow(now, { sundayFromHour: cfg.prepare?.fromHour ?? null }), { games, rejected } = collectGames(sportsData.teams, win);
   const sel = selectResults(games, cfg.maxGames || {});
   const fetchedAt = Date.parse(sportsData.fetchedAt || sportsData.updated || ''), ageH = Number.isFinite(fetchedAt) ? (now - fetchedAt) / 3600e3 : Infinity;
   const doubts = [];
@@ -97,6 +99,28 @@ export function weekendModel(sportsData, now = Date.now(), cfg = {}) {
   const shown = [...sel.uni, ...sel.coll], bad = rejected.filter(r => r.why !== 'score absent');
   if (bad.length) doubts.push(`${bad.length} match(s) écarté(s) (fiches incohérentes ou en double : non publiés)`);
   return { window: win, ...sel, rejected, ageH, doubts, hardDoubt: doubts.filter(d => !/écarté/.test(d)), shown };
+}
+/**
+ * Matchs du dimanche de la fenêtre pas encore terminés (encore au calendrier, sans score) : on attend avant de préparer
+ * les résultats du lundi. Un match commencé depuis plus de `staleH` heures et resté au calendrier (fiche figée) ne bloque pas.
+ */
+export function pendingSunday(teams, win, now = Date.now(), { sectors = ['universitaire'], staleH = 5 } = {}) {
+  const out = new Map();
+  for (const t of Object.values(teams || {})) {
+    if (sectors.length && !sectors.includes(t.sector)) continue;
+    for (const g of t.nextGames || []) {
+      if (!g || g.date !== win.end) continue;
+      const [h, m] = String(g.time || '').split(':').map(Number);
+      if (Number.isFinite(h)) {
+        const startMin = h * 60 + (m || 0), nowMin = (torontoDay(now) === win.end ? 0 : 24 * 60) + torontoHour(now) * 60 + new Date(now).getUTCMinutes();
+        if (nowMin - startMin > staleH * 60) continue;
+      }
+      // Même match vu des deux équipes (identifiants parfois différents d'une source à l'autre) : heure + paire d'équipes.
+      const k = [g.time || '', ...[t.nickname || t.name || t.id, g.opponentNickname || g.opponent || ''].map(lc).sort()].join('|');
+      if (!out.has(k)) out.set(k, { team: t.nickname || t.name || t.id, time: g.time || '' });
+    }
+  }
+  return [...out.values()];
 }
 /** Modèle restreint aux sections publiées (`sections` de policy.json : « uni », « coll ») ; le reste reste en aperçu. */
 export function publishedModel(model, sections = ['uni', 'coll']) {

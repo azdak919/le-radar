@@ -8,13 +8,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { POLICY, torontoDay, torontoHour, torontoWeekday, mentionLedger } from './policy.mjs';
-import { weekendModel, publishedModel, buildResultsText, resultsTags, resultsTumblrTags, listenModel, buildListenText, listenTags, checkText, NET_SPEC } from './formats.mjs';
+import { weekendModel, pendingSunday, weekendWindow, publishedModel, buildResultsText, resultsTags, resultsTumblrTags, listenModel, buildListenText, listenTags, checkText, NET_SPEC } from './formats.mjs';
 import { postRecord, facets, graphemes } from './bluesky.mjs';
 import { createBluesky } from './channels/bluesky.mjs';
 import { createMastodon, idemKey, mastodonInstance } from './channels/mastodon.mjs';
 import { tumblrFromEnv, npfFromText, tumblrEnabled } from './tumblr.mjs';
 import { createXBuffer, AuthError } from './channels/x-buffer.mjs';
 import { postMetadata } from './buffer-pages.mjs';
+import { montrealInstant } from './une-lib.mjs';
 
 const require = createRequire(import.meta.url);
 const { unpackSportsPayload } = require('../sports-payload-lib.js');
@@ -68,7 +69,7 @@ export function previewMarkdown(built, { dry, willPublish, reason }) {
 
 // ── Publication ──────────────────────────────────────────────────────────────
 const LANG = 'fr';
-async function publishOne(net, text, built, cfg, env) {
+async function publishOne(net, text, built, cfg, env, { dueAt } = {}) {
   const link = cfg.link, title = built.format === 'weekend_results' ? 'Résultats de la fin de semaine : U SPORTS et RSEQ' : 'À écouter ce soir sur les radios campus';
   const desc = built.format === 'weekend_results' ? 'Résultats des matchs universitaires du Québec, mis à jour par LE-RADAR.ca.' : 'Les émissions de la soirée sur les radios campus du Québec.';
   const header = text.split('\n')[0];
@@ -98,12 +99,52 @@ async function publishOne(net, text, built, cfg, env) {
   // X, Facebook, LinkedIn : Buffer (publication immédiate, une seule fois)
   const pages = env.pages || {}, key = env.BUFFER_API_KEY;
   const ch = net === 'x' ? createXBuffer({ key, fallbackId: env.BUFFER_CHANNEL_ID || undefined }) : createXBuffer({ key, service: pages[net].service, channelName: pages[net].name, fallbackId: (net === 'facebook' ? env.BUFFER_FACEBOOK_CHANNEL_ID : env.BUFFER_LINKEDIN_CHANNEL_ID) || null });
-  const post = await ch.add({ text, image: cfg.image, now: true, metadata: net === 'facebook' ? postMetadata('facebook') : undefined });
-  return { id: post.id, status: post.status || '' };
+  // Garde : la même publication déjà en file (état non commité après un passage précédent) n'est jamais ajoutée deux fois.
+  if (dueAt && (await ch.queued()).some(p => String(p.text || '').startsWith(header))) return { dedup: true, dueAt };
+  const post = await ch.add({ text, image: cfg.image, ...(dueAt ? { dueAt } : { now: true }), metadata: net === 'facebook' ? postMetadata('facebook') : undefined });
+  return { id: post.id, status: post.status || '', ...(dueAt ? { dueAt: post.dueAt || dueAt } : {}) };
 }
 
 /** Fenêtre d'envoi (jours et heures Toronto) : évite de publier un lundi soir tard ou en milieu de semaine à cause d'un cron en retard. */
 export const inWindow = (cfg, now) => (cfg.eligibleWeekdays || []).includes(torontoWeekday(now)) && torontoHour(now) >= (cfg.hourFrom ?? 8) && torontoHour(now) < (cfg.hourTo ?? 21);
+/** Réseaux programmables dans Buffer (heure fixe) ; les autres publient au premier passage du lundi dès 8 h. */
+export const BUFFER_NETS = ['x', 'facebook', 'linkedin'];
+/**
+ * Mode des résultats (29 nov. 2026) : « prepare » du dimanche `prepare.fromHour` au lundi `prepare.mondayAt` (Buffer programmé
+ * pour lundi 8 h, comme La une) ; « now » dans la fenêtre lundi-mardi (publication immédiate, filet) ; '' sinon.
+ * `dueAt` : instant (ISO) du lundi `mondayAt` de cette fin de semaine.
+ */
+export function resultsMode(cfg, now) {
+  const p = cfg.prepare, dow = torontoWeekday(now), h = torontoHour(now);
+  if (p) {
+    const at = p.mondayAt || '08:00', [ah, am] = at.split(':').map(Number), sunday = weekendWindow(now, { sundayFromHour: p.fromHour }).key;
+    const monday = new Date(Date.parse(`${sunday}T12:00:00Z`) + 864e5).toISOString().slice(0, 10);
+    const dueAt = new Date(montrealInstant(monday, at)).toISOString();
+    if ((dow === 0 && h >= (p.fromHour ?? 20)) || (dow === 1 && h * 60 + new Date(now).getUTCMinutes() < ah * 60 + (am || 0) - 2)) return { mode: 'prepare', dueAt };
+  }
+  return inWindow(cfg, now) ? { mode: 'now' } : { mode: '' };
+}
+
+/** Décision d'envoi (pure) : « publication réelle autorisée. » ou la raison de ne rien envoyer. */
+export function decide({ format, cfg, nets, now, dry, built, done = {}, key, waiting = [], rm = { mode: 'now' }, bad = [] }) {
+  if (dry) return 'essai (DRY_RUN) : aucun envoi.';
+  if (!cfg.publish) return 'publication désactivée dans data/social/policy.json (publish = false) : aperçu seulement.';
+  if (!nets.length) return 'aucun réseau activé pour ce format.';
+  if (format === 'weekend_results' && !rm.mode) return `hors de la fenêtre d'envoi (dimanche soir pour lundi ${cfg.prepare?.mondayAt || '8 h'}, puis lundi-mardi ${cfg.hourFrom} h à ${cfg.hourTo} h heure de Montréal) : ${tz(now)}.`;
+  // Garde : jamais deux fois la même fin de semaine (publiée lundi ou programmée dimanche soir).
+  if (format === 'weekend_results' && nets.every(n => done[n]?.at && !done[n].failed)) return `déjà publié ou programmé pour la fin de semaine du ${key} sur tous les réseaux : rien à faire.`;
+  if (waiting.length) return `${waiting.length} match(s) du dimanche pas encore terminé(s) (${waiting.map(w => `${w.team}${w.time ? ' ' + w.time : ''}`).join(', ')}) : on attend le prochain passage.`;
+  if (built.hardDoubt.length) return `DOUTE sur les données, rien n'est publié : ${built.hardDoubt.join(' ; ')}.`;
+  if (bad.length) return `contrôle de texte échoué (${bad.map(([n, v]) => n + ' : ' + v.problems.join(', ')).join(' | ')}), rien n'est publié.`;
+  return 'publication réelle autorisée.';
+}
+/** Action par réseau pour ce passage : 'skip-done' | 'skip-failed' | 'wait-monday' | 'schedule' (Buffer, lundi 8 h) | 'now'. */
+export function netAction(n, { done = {}, rm = { mode: 'now' } } = {}) {
+  if (done[n]?.at && !done[n].failed) return 'skip-done';
+  if ((done[n]?.attempts || 0) >= 3) return 'skip-failed';
+  if (rm.mode === 'prepare') return BUFFER_NETS.includes(n) ? 'schedule' : 'wait-monday';
+  return 'now';
+}
 
 async function main() {
   const now = arg('now') ? Date.parse(arg('now')) : Date.now(), fmt = arg('format', process.env.FORMAT || 'all');
@@ -118,30 +159,29 @@ async function main() {
     const built = buildAll(format, { sports, radio, teamAcc, now, buffer });
     const nets = (cfg.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()));
     const key = format === 'weekend_results' ? built.window.key : torontoDay(now);
+    const rm = format === 'weekend_results' ? resultsMode(cfg, now) : { mode: 'now' };
+    const waiting = rm.mode === 'prepare' ? pendingSunday(sports.teams, built.window, now) : [];
     const done = (state[format] ||= {})[key] ||= {};
     const bad = Object.entries(built.networks).filter(([n, v]) => nets.includes(n) && v.problems.length);
-    let reason;
-    if (dry) reason = 'essai (DRY_RUN) : aucun envoi.';
-    else if (!cfg.publish) reason = 'publication désactivée dans data/social/policy.json (publish = false) : aperçu seulement.';
-    else if (!nets.length) reason = 'aucun réseau activé pour ce format.';
-    else if (format === 'weekend_results' && !inWindow(cfg, now)) reason = `hors de la fenêtre d'envoi (lundi-mardi, ${cfg.hourFrom} h à ${cfg.hourTo} h heure de Montréal) : ${tz(now)}.`;
-    else if (built.hardDoubt.length) reason = `DOUTE sur les données, rien n'est publié : ${built.hardDoubt.join(' ; ')}.`;
-    else if (bad.length) reason = `contrôle de texte échoué (${bad.map(([n, v]) => n + ' : ' + v.problems.join(', ')).join(' | ')}), rien n'est publié.`;
-    else reason = 'publication réelle autorisée.';
+    const reason = decide({ format, cfg, nets, now, dry, built, done, key, waiting, rm, bad });
     const will = reason === 'publication réelle autorisée.';
     summary.push(previewMarkdown(built, { dry, willPublish: will, reason }));
     fs.writeFileSync(path.join(out, `${format}.json`), JSON.stringify({ at: new Date(now).toISOString(), reason, ...built }, null, 1));
     console.log(`\n=== ${format} : ${reason}`);
+    if (format === 'weekend_results') console.log(`Mode : ${rm.mode === 'prepare' ? `préparation, Buffer (X, Facebook, LinkedIn) programmé pour ${tz(Date.parse(rm.dueAt))}` : rm.mode === 'now' ? 'publication immédiate (fenêtre lundi-mardi)' : 'hors fenêtre'}${waiting.length ? ` · en attente : ${waiting.map(w => `${w.team} ${w.time}`).join(', ')}` : ''}`);
     for (const [n, v] of Object.entries(built.networks)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text || '(aucun texte)'}`);
     if (!will) continue;
     const env = { ...process.env, teamAcc, pages: rd('data/social/buffer-pages.json') };
     for (const n of nets) {
-      if (done[n]?.at && !done[n].failed) { console.log(`${n} : déjà publié pour ${key} (${done[n].url || done[n].id || 'ok'}).`); continue; }
-      if ((done[n]?.attempts || 0) >= 3) { console.log(`::warning::${n} : 3 échecs pour ${key}, abandon (voir l'état).`); continue; }
+      const act = netAction(n, { done, rm });
+      if (act === 'skip-done') { console.log(`${n} : déjà ${done[n].dueAt ? 'programmé' : 'publié'} pour ${key} (${done[n].url || done[n].id || 'ok'}).`); continue; }
+      if (act === 'skip-failed') { console.log(`::warning::${n} : 3 échecs pour ${key}, abandon (voir l'état).`); continue; }
+      // Dimanche soir : seulement les réseaux Buffer, programmés pour lundi 8 h ; les autres attendent le lundi.
+      if (act === 'wait-monday') { console.log(`${n} : publié lundi dès ${cfg.hourFrom ?? 8} h (pas de programmation sur ce réseau).`); continue; }
       try {
-        const r = await publishOne(n, built.networks[n].text, built, cfg, env);
+        const r = await publishOne(n, built.networks[n].text, built, cfg, env, act === 'schedule' ? { dueAt: rm.dueAt } : {});
         done[n] = { at: new Date().toISOString(), ...r }; published++;
-        console.log(`→ ${n} : ${r.dedup ? 'déjà présent (vérifié dans le compte), noté' : r.url || r.id}`);
+        console.log(`→ ${n} : ${r.dedup ? 'déjà présent (vérifié dans le compte), noté' : r.url || r.id}${r.dueAt ? ` (programmé pour ${tz(Date.parse(r.dueAt))})` : ''}`);
       } catch (e) {
         if (e instanceof AuthError) console.log(`::warning::${n} : authentification refusée.`);
         done[n] = { failed: true, attempts: (done[n]?.attempts || 0) + 1, error: String(e.message).slice(0, 200), lastTry: new Date().toISOString() };
