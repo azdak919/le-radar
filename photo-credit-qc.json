@@ -1,15 +1,65 @@
 {
-  "updated": "2026-11-29T14:10:12.008Z",
+  "updated": "2026-11-29T15:40:30.821Z",
   "total": 1200,
-  "withImage": 911,
-  "withCredit": 911,
-  "cited": 646,
-  "pending": 159,
+  "withImage": 932,
+  "withCredit": 932,
+  "cited": 660,
+  "pending": 167,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 7,
+  "citedNew": 4,
+  "fallbackNew": 56,
+  "samples": [
+    {
+      "title": "Le Projet Sapin des Fêtes de retour à l’UdeS",
+      "source": "Le Collectif",
+      "credit": "Photo : Émy Robert",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Vendre sa personnalité pour payer un stage ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "La coupe ou rien : les coulisses d’une conquête inoubliable",
+      "source": "La Pige",
+      "credit": "Photo : Olivier Dubois",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Médias : après la crise du papier, la crise d’Internet ?",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "La vie lors d’une régate d’aviron",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "S’unir pour contrer l’insécurité alimentaire",
+      "source": "Le Collectif",
+      "credit": "Photo : Émy Robert",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "La génération Z et le retour des médias physiques",
+      "source": "Quartier Libre",
+      "credit": "Photo : Alex Salcedo et Linus Bossardt",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
