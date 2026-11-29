@@ -15,7 +15,7 @@ const bytes = s => enc.encode(s).length;
 
 /** Texte Bluesky : format commun (lib.mjs), 300 graphèmes, lien vers la fiche le-radar.ca. */
 export function buildBskyText(it, accounts = [], { credit = '', photo = true, tags = true, ai = true } = {}) {
-  return buildTagged(it, accounts, BSKY_LIMIT, { credit, photo, len: graphemes, link: true, ai }, tags ? bskyTags(it).join(' ') : '');
+  return buildTagged(it, accounts, BSKY_LIMIT, { credit, photo, len: graphemes, link: true, ai, enMark: true }, tags ? bskyTags(it).join(' ') : '');
 }
 
 /** Facettes : liens (http…) et @ confirmés Bluesky (dids : Map handle→did). Offsets en octets UTF-8. */
