@@ -275,14 +275,32 @@ const rs = { stations: {
 } };
 const soirSlot = { id: 'soir', day: '2026-11-12', target: '19:30' }, matinSlot = { id: 'matin', day: '2026-11-12', target: '07:45' };
 const rr = U.pickRadio(rs, soirSlot, { max: 3 });
-assert.deepEqual(rr.map(U.radioLine), ['📻 Soirée en ondes · CKUT 90,3 FM · jeu. 12 nov. · 18 h', '📻 Jeudi soir · CHYZ 94,3 FM · jeu. 12 nov. · 20 h', '📻 Le Séismix · CISM 89,3 FM · jeu. 12 nov. · 21 h'], 'soir : soirée du jour même (17 h – minuit), en ondes ou à venir, sans reprise ni nuit');
+// Règle « rien de passé » (29 nov. 2026) : à 19 h 30, ni « Soirée en ondes » (18 h, en ondes) ni « Jeudi soir » (20 h, moins d'une heure après).
+assert.deepEqual(rr.map((x) => [U.radioLine(x), !!x.fallback]), [['📻 Le Séismix · CISM 89,3 FM · jeu. 12 nov. · 21 h', false], ['📻 Vendredi matin · CFAK 88,3 FM · ven. 13 nov. · 9 h', true], ['📻 Punk-o-rama · CHYZ 94,3 FM · ven. 13 nov. · 11 h', true]], 'soir : soirée du jour même qui commence au moins une heure après, sans reprise ni nuit ; sinon le repli du lendemain matin');
 assert.deepEqual(U.pickRadio(rs, soirSlot, { max: 3 }), rr, 'reproductible');
 assert.equal(new Set(rr.map(x => x.station)).size, rr.length, 'une station par émission');
 const rm = U.pickRadio(rs, matinSlot, { max: 3 });
-assert.deepEqual(rm.map(x => x.title), ['Morning Detour', 'Café campus', 'Le Midi'], 'matin : matin et journée du jour même, dès 7 h 45 (en ondes compris), jamais le soir');
-assert.ok(rm.every(x => !x.fallback && x.date === '2026-11-12'));
+assert.deepEqual(rm.map(x => [x.title, !!x.fallback]), [['Le Midi', false], ['Soirée en ondes', true], ['Jeudi soir', true]], 'matin (7 h 45) : ni « Morning Detour » (en ondes) ni « Café campus » (8 h, moins d’une heure après) ; repli : la suite du jour');
+assert.ok(rm.every(x => x.date === '2026-11-12'));
 const rf = U.pickRadio(rs, matinSlot, { max: 4 });
-assert.deepEqual(rf.map(x => [x.title, !!x.fallback]), [['Morning Detour', false], ['Café campus', false], ['Le Midi', false], ['Vendredi matin', true]], 'repli : la plus proche hors fenêtre (CFAK : « Déjà fini » est passée)');
+assert.deepEqual(rf.map(x => [x.title, !!x.fallback]), [['Le Midi', false], ['Soirée en ondes', true], ['Jeudi soir', true], ['Vendredi matin', true]], 'repli : la plus proche hors fenêtre (CFAK : « Déjà fini » est passée)');
+// Heure réelle de publication (`at`) : la une Facebook de 9 h n'annonce pas l'émission de 8 h à 9 h, ni celle de 9 h 30.
+{
+  const g = { stations: { a: { name: 'CISM 89,3', grid: [{ day: 0, start: '08:00', end: '09:00', title: 'Le 120e parallèle' }, { day: 0, start: '09:30', title: 'Trop proche' }, { day: 0, start: '12:00', title: 'OPUS' }] } } };
+  const sun = { id: 'matin', day: '2026-11-29', target: '07:45' };
+  assert.deepEqual(U.pickRadio(g, sun, { max: 3 }).map(x => x.title), ['OPUS'], '7 h 45 : « Le 120e parallèle » (8 h) commence moins d’une heure après');
+  assert.deepEqual(U.pickRadio(g, sun, { max: 3, at: 9 * 60 }).map(x => x.title), ['OPUS'], 'Facebook 9 h : émission terminée ou trop proche, jamais annoncée');
+  assert.deepEqual(U.moreRadio(g, sun, [], { at: 9 * 60 }).map(x => x.title), ['OPUS']);
+  assert.equal(U.pubMinutes('2026-11-29', '09:00', Date.parse('2026-11-29T12:40:00Z')), 9 * 60, 'programmée à 9 h : 9 h');
+  assert.equal(U.pubMinutes('2026-11-29', '09:00', Date.parse('2026-11-29T15:10:00Z')), 10 * 60 + 10, 'passage en retard (10 h 10) : maintenant');
+  assert.equal(U.pubMinutes('2026-11-29', '', Date.parse('2026-11-29T12:40:00Z')), 7 * 60 + 40);
+  assert.equal(U.announceable('10:00', 9 * 60), true); assert.equal(U.announceable('09:59', 9 * 60), false); assert.equal(U.announceable('', 9 * 60), false);
+  // Match du jour : pas annoncé s'il commence moins d'une heure après la publication.
+  const t = (o) => ({ sport: 'basketball', sportLabel: 'Basketball', sex: 'H', sector: 'universitaire', results: [], nextGames: [], ...o });
+  const mh2 = { teams: { a: t({ id: 'a', nickname: 'Citadins', institutionLabel: 'UQAM', nextGames: [{ gameId: 'n12', date: '2026-11-29', time: '12:00', home: true, opponentNickname: 'Rouge et Or', opponentFullName: 'Université Laval' }, { gameId: 'n9', date: '2026-11-29', time: '09:30', home: true, opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal' }] }) } };
+  assert.deepEqual(U.pickSports(mh2, '2026-11-29', { notBeforeMin: 9 * 60 + 60 }).next.map(r => r.gameId), ['n12'], 'Facebook 9 h : le match de 9 h 30 n’est pas annoncé, celui de 12 h oui');
+  assert.deepEqual(U.pickSports(mh2, '2026-11-29').next.map(r => r.gameId), ['n9', 'n12'], 'sans heure de publication : comportement inchangé');
+}
 const rs2 = { stations: { a: { name: 'CHYZ 94,3', grid: [{ day: 4, start: '10:00', title: 'Matinale' }] } } };
 assert.deepEqual(U.pickRadio(rs2, soirSlot, { max: 2 }), [], 'soir : une émission du matin déjà passée ne revient jamais');
 assert.deepEqual(U.pickRadio(null, soirSlot), [], 'sans grille : rien');

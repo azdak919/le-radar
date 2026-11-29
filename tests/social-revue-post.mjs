@@ -137,15 +137,16 @@ assert.equal(R.gate({ now: at('2026-11-26T19:00:00Z'), state: {} }).due, false, 
   const st = {
     '2026-11-26:a': { key: '2026-11-26:a', image: 'https://i/a.jpg', what: 'Martlets reçoit Stingers', alt: 'A' },
     '2026-11-26:b': { key: '2026-11-26:b', image: 'https://i/b.jpg', what: 'Citadins visite Gaiters', alt: 'B' },
-    '2026-11-26:aussi-soir': { key: '2026-11-26:aussi-soir', image: 'https://i/c.jpg', what: 'Aussi aujourd’hui : x, y', alt: 'C' },
+    '2026-11-26:aussi-soir': { key: '2026-11-26:aussi-soir', image: 'https://i/c.jpg', what: 'Aussi aujourd’hui : x, y', alt: 'C', count: 2 },
     '2026-11-26:sans-image': { key: '2026-11-26:sans-image', what: 'x' },
     '2026-11-25:a': { key: '2026-11-25:a', image: 'https://i/z.jpg', what: 'hier' },
     '2026-11-26:tiktok': { key: '2026-11-26:tiktok', at: 'x', id: 'p' },
   };
   assert.deepEqual(M.tiktokEntries(st, '2026-11-26').map((e) => e.image), ['https://i/a.jpg', 'https://i/b.jpg', 'https://i/c.jpg'], 'du jour, avec image, sans l’état TikTok');
   assert.deepEqual(M.tiktokEntries({}, '2026-11-26'), [], 'aucun match : rien');
-  const cap = M.tiktokCaption('2026-11-26', M.tiktokEntries(st, '2026-11-26'), 8);
-  assert.match(cap, /^🏟️ Les matchs du jour · jeudi 26 novembre : 8 rencontres du sport étudiant à faire défiler ➡️\nÀ ne pas manquer : Martlets reçoit Stingers\.\nTous les matchs : lien en bio\.\n#SportÉtudiant/);
+  // Nombre annoncé = rencontres réellement montrées (2 affiches + une liste de 2), jamais le total du jour (29 nov. 2026).
+  const cap = M.tiktokCaption('2026-11-26', M.tiktokEntries(st, '2026-11-26'));
+  assert.match(cap, /^🏟️ Les matchs du jour · jeudi 26 novembre : 4 rencontres du sport étudiant à faire défiler ➡️\nÀ ne pas manquer : Martlets reçoit Stingers\.\nTous les matchs : lien en bio\.\n#SportÉtudiant/);
   assert.doesNotMatch(cap, /https?:\/\//, 'aucun lien');
   assert.ok(cap.length <= 300);
 }
