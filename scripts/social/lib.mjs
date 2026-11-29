@@ -196,6 +196,8 @@ export function detectLang(it) {
   return en > fr ? 'en' : fr > en ? 'fr' : colonEn(it.title) ? 'en' : 'fr';
 }
 export const isEnglish = title => detectLang({ title }) === 'en';
+/** Langue d'un article : champ lang / language du fil s'il vaut fr ou en, sinon détection sur le titre et l'extrait. */
+export const articleIsEnglish = (it) => { const l = String(it?.lang || it?.language || '').toLowerCase().slice(0, 2); return l === 'en' || l === 'fr' ? l === 'en' : detectLang({ title: it?.bare || it?.title, desc: it?.desc }) === 'en'; };
 export function joinHead(head, ex, en = isEnglish(head)) {
   if (!ex) return head;
   if (/[?!…]$/.test(head.trim())) return `${head.trim()} ${ex}`;
@@ -276,11 +278,13 @@ export function stripCreditParens(s) {
  *   📸 Crédit            (seulement si un crédit réel est connu : jamais de doublon du média)
  * Jamais de séparateur vide ni de doublon. Texte contenant un nom interdit (FORBIDDEN_NAMES) : '' (refusé).
  */
-export function buildText(it, accounts = [], limit = X_LIMIT, { credit = '', photo = true, len = xlen, link = true, url = siteLink(it), ai = false, cutAbbr = false } = {}) {
+export function buildText(it, accounts = [], limit = X_LIMIT, { credit = '', photo = true, len = xlen, link = true, url = siteLink(it), ai = false, cutAbbr = false, enMark = false } = {}) {
   const pl = photo ? photoLine(credit) : '';
   let title = String(it.bare || it.title || '').replace(/\s+/g, ' ').trim();
   const ml = mediaLine(it, accounts);
-  const tail = [ml, link ? url : '', pl].filter(Boolean).join('\n');
+  // Article anglophone (X et Bluesky, comme l'accroche) : « (En anglais) » juste avant le lien, même sans accroche IA (Charles, 28 nov. 2026).
+  const mark = enMark && articleIsEnglish(it) ? EN_MARK : '';
+  const tail = [ml, mark, link ? url : '', pl].filter(Boolean).join('\n');
   const mk = (t, e) => [t, e, tail].filter(Boolean).join('\n\n');
   const ex = cutExcerpt(excerpt(it, { ai }), e => len(mk(title, e)) <= limit, 2, { abbr: !!cutAbbr });
   let text = mk(title, ex);
@@ -341,7 +345,7 @@ export function enAccrocheText(it, accounts = [], limit = X_LIMIT, { credit = ''
 export function buildXText(it, accounts = [], opts = {}) {
   const desc = stripCreditParens(it.desc || '');
   const cleaned = desc !== (it.desc || '') ? { ...it, desc } : it;
-  return buildTagged(cleaned, accounts, LIMITS.x, { ...opts, cutAbbr: true }, tagLine(it, 'x'));
+  return buildTagged(cleaned, accounts, LIMITS.x, { ...opts, cutAbbr: true, enMark: true }, tagLine(it, 'x'));
 }
 
 /**

@@ -25,10 +25,13 @@ assert.ok(!formatOk(withCredit.replace(site, it.link), it, 'Yann Rifflard'), 'li
 assert.ok(!formatOk('@Linknewspaper ' + withCredit, it, 'Yann Rifflard'), '@ en tête → à corriger');
 
 const r = reformatText(it, acc, { credit: 'Yann Rifflard', img: 'https://x/y.jpg' });
-assert.equal(r, withCredit + '\n#RSEQ #Concordia', 'X : 2 hashtags thématiques (RSEQ, établissement) en dernière ligne (module x.mjs)');
+// Article anglophone sur X : « (En anglais) » avant le lien (28 nov. 2026).
+const withMark = buildText(it, acc, 280, { credit: 'Yann Rifflard', photo: true, enMark: true });
+assert.ok(withMark.split('\n').includes('(En anglais)') && formatOk(withMark, it, 'Yann Rifflard'));
+assert.equal(r, withMark + '\n#RSEQ #Concordia', 'X : 2 hashtags thématiques (RSEQ, établissement) en dernière ligne (module x.mjs)');
 assert.ok(formatOk(r, it, 'Yann Rifflard'), 'formatOk tolère la ligne de hashtags');
 assert.ok(r.includes(' · ') && r.includes('(@Linknewspaper)') && !r.includes(' • '));
-assert.equal(reformatText(it, acc, { credit: '', img: '' }), noCredit + '\n#RSEQ #Concordia');
+assert.equal(reformatText(it, acc, { credit: '', img: '' }), buildText(it, acc, 280, { credit: '', photo: false, enMark: true }) + '\n#RSEQ #Concordia');
 // reformater n'ajoute jamais le @ d'un média absent du texte d'origine (budget ≤ 1 mention/jour)
 assert.ok(!reformatText(it, acc, { credit: '', img: '', old: 'ancien texte sans @' }).includes('@Linknewspaper'));
 assert.ok(reformatText(it, acc, { credit: '', img: '', old: 'avec (@Linknewspaper)' }).includes('@Linknewspaper'));
