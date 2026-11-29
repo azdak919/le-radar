@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:06:45.278Z",
+  "updatedAt": "2026-11-29T02:02:40.963Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T01:06:29.252Z"
+      "checkedAt": "2026-11-29T02:02:25.755Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "InfiniBIT!",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "20:30",
-        "url": "https://cism893.ca/emissions/infinibit"
-      },
-      "next": {
         "title": "Mix Anglo",
         "source": "schedule",
         "start": "20:30",
         "end": "23:00",
         "url": "https://cism893.ca/emissions/mix-anglo"
       },
+      "next": {
+        "title": "Rythmologie (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/rythmologie"
+      },
       "track": "",
-      "showTitle": "InfiniBIT!",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T01:06:30.343Z"
+      "checkedAt": "2026-11-29T02:02:26.882Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Masters At Work",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "21:00"
-      },
-      "next": {
         "title": "Howls From Hell/Too Loud For The Crowd",
         "source": "api-live",
         "start": "21:00",
         "end": "23:00"
       },
+      "next": {
+        "title": "SKEwInGTheWaBeS$$",
+        "source": "api-live",
+        "start": "23:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Masters At Work",
+      "showTitle": "Howls From Hell/Too Loud For The Crowd",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +74,35 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T01:06:35.164Z"
+      "checkedAt": "2026-11-29T02:02:29.820Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
-      },
-      "next": {
         "title": "The Spacious Astrology Playlist",
         "source": "schedule-live",
         "start": "21:00",
         "end": "22:00",
         "url": "http://www.cjlo.com/shows/the-spacious-astrology-playlist"
       },
+      "next": {
+        "title": "Brave New Jams",
+        "source": "schedule-live",
+        "start": "22:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/brave-new-jams"
+      },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "The Spacious Astrology Playlist",
       "host": "",
       "source": "schedule-live",
       "sources": [
-        "schedule-live"
+        "schedule-live",
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T01:06:36.520Z"
+      "checkedAt": "2026-11-29T02:02:31.744Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +123,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-29T01:06:37.456Z"
+      "checkedAt": "2026-11-29T02:02:32.596Z"
     },
     "choq": {
       "id": "choq",
@@ -146,7 +147,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-29T01:06:44.928Z"
+      "checkedAt": "2026-11-29T02:02:40.612Z"
     }
   }
 }
