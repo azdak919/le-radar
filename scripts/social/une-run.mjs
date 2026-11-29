@@ -266,6 +266,9 @@ async function main() {
     const { renderImages } = await import('./une-render.mjs');
     const igCfg = CFG.prepared?.instagram || {};
     const formats = formatsFor(nets, dry, { story: storyEnabled(CFG) });
+    // Story 9:16 de La une même quand le fil Facebook est éteint pour ce créneau (le soir, la revue de 20 h remplace la une
+    // dans le fil, « la story reste » : plan du 26 nov. 2026). Avant l'audit du 28 nov., aucune story du soir n'était rendue.
+    if (storyEnabled(CFG) && storyNets(CFG).length && !formats.includes('story')) formats.push('story');
     if ((dry || igCfg.enabled === true) && !formats.includes('grille')) formats.push('grille');
     images = await renderImages(model, { outDir: out, prefix: `une-${slot.id}`, formats, optionalFormats: ['grille'] });
     if (!dry && !storyEnabled(CFG)) delete images.story; // jamais hébergée ni envoyée tant que formats.une.story.publish n’est pas true

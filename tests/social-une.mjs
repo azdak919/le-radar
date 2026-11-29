@@ -310,7 +310,10 @@ const igModel = { slot: sSlot, items: m.items, sports: sp };
 const ig = U.buildUneAll(igModel).instagram;
 assert.deepEqual(ig.problems, []); assert.doesNotMatch(ig.text, /https?:\/\//); assert.match(ig.text, /lien en bio/); assert.match(ig.text, /🏀 Basketball \(F\) · Stingers/);
 assert.match(ig.text, /🏟️ Sport étudiant :\n\n🏀/);
-assert.doesNotMatch(ig.text, /Final · /, 'Instagram : Final sans la date');
+// Audit du 28 nov. 2026 : un résultat d'un autre jour que la une garde sa date (sinon le résultat du mercredi passe pour celui du vendredi).
+assert.match(ig.text, /55-54 Martlets \(McGill\) · Final · mer\. 11 nov\./, 'Instagram : date d’un résultat d’un autre jour');
+{ const same = U.buildUneAll({ ...igModel, sports: { ...sp, results: sp.results.map((r) => ({ ...r, date: igModel.slot.day })) } }).instagram;
+  assert.match(same.text, /55-54 Martlets \(McGill\) · Final\n/, 'Instagram : Final sans la date pour un résultat du jour même'); }
 const igRadio = U.buildUneAll({ ...igModel, radio: [{ title: 'Soirée en ondes', station: 'CKUT 90,3', when: 'jeu. 12 nov. · 18 h', date: igModel.slot.day, start: '18:00' }] }).instagram;
 assert.match(igRadio.text, /📻 À l’écoute \(radio étudiante\) :\n\nSoirée en ondes · CKUT 90,3 · 18 h/);
 assert.match(U.buildUneAll(igModel).facebook.text, /Final · /, 'les autres réseaux gardent la date du résultat');
@@ -497,3 +500,26 @@ console.log('social-une ok');
   assert.equal(q.art.a.name, 'Martlets', 'le match du jour, pas le résultat'); assert.equal(q.art.label, 'Jour de match'); assert.ok(q.line);
   assert.equal(U.quietLead(slot, { sports: { results: [res], next: [{ ...today, date: '2026-11-27' }] }, radio: [], prefer: 'match' }), null);
 }
+
+// Audit du 28 nov. 2026 : une rencontre sans gameId arrive par les deux équipes (et en double, avec et sans heure) ; une seule ligne.
+{
+  const team = (id, nick, inst, results, nextGames) => ({ id, sport: 'hockey', sex: 'F', sector: 'universitaire', nickname: nick, institutionLabel: inst, results, nextGames });
+  const masthead = { teams: {
+    s: team('s', 'Stingers', 'Concordia University', [{ date: '2026-11-27', opponent: 'UdeM', opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal', scoreFor: 2, scoreAgainst: 3, gameId: null }],
+      [{ date: '2026-11-29', time: '14:00', opponent: 'UdeM', opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal', home: true, gameId: null },
+       { date: '2026-11-29', time: '', opponent: 'UdeM', opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal', home: true, gameId: null }]),
+    c: team('c', 'Carabins', 'Université de Montréal', [{ date: '2026-11-27', opponent: 'Concordia', opponentNickname: 'Stingers', opponentFullName: 'Concordia University', scoreFor: 3, scoreAgainst: 2, gameId: null }],
+      [{ date: '2026-11-29', time: '14:00', opponent: 'Concordia', opponentNickname: 'Stingers', opponentFullName: 'Concordia University', home: false, gameId: null },
+       { date: '2026-11-29', time: '', opponent: 'Concordia', opponentNickname: 'Stingers', opponentFullName: 'Concordia University', home: false, gameId: null }]),
+  } };
+  const sp = U.pickSports(masthead, '2026-11-28', { max: 16, days: 2 });
+  assert.equal(sp.results.length, 1, 'un seul résultat pour la rencontre vue par les deux équipes');
+  assert.equal(sp.next.length, 1, 'un seul match à venir (pas « reçoit » et « visite », ni la copie sans heure)');
+  assert.equal(sp.next[0].verb, 'reçoit'); assert.equal(sp.next[0].time, '14:00');
+  const withIds = U.pickSports({ teams: { s: team('s', 'Stingers', 'Concordia University', [], [{ date: '2026-11-29', time: '14:00', opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal', home: true, gameId: 'g1' }, { date: '2026-11-29', time: '19:00', opponentNickname: 'Carabins', opponentFullName: 'Université de Montréal', home: true, gameId: 'g2' }]) } }, '2026-11-28', { max: 16 });
+  assert.equal(withIds.next.length, 2, 'deux rencontres distinctes (gameId) restent deux lignes');
+  const slot = { id: 'soir', day: '2026-11-28', key: '2026-11-28:soir', label: 'La une du soir' };
+  const q = U.quietLead(slot, { sports: sp, radio: [] });
+  assert.doesNotMatch(U.altText({ slot, items: [q] }), /par \./, 'une sans article : pas de « par . » dans le texte alternatif');
+}
+console.log('audit 28 nov. : rencontres sans gameId et texte alternatif ok');

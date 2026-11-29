@@ -132,8 +132,11 @@ export async function storyCapacity(nets, env, { make = { facebook: null, instag
 //    n'importe quel ordre : « 5 de 5 » est passée 3e). Chaque story reçoit sa minute : heure de la vague + son rang.
 // 2) Le plan d'une vague était recalculé à chaque passage : un match déjà commencé sortait du classement et un autre
 //    montait, publié APRÈS « 5 de 5 ». Une vague déjà programmée est figée : on ne fait que réessayer ses stories.
-/** « 09:00 » + 3 → « 09:03 » (rang d'une story dans sa vague). */
-export const staggerAt = (hhmm, i = 0) => { if (!hhmm) return ''; const t = hmMin(hhmm) + Math.max(0, i); return `${String(Math.floor(t / 60) % 24).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
+// 3) Écart d'une minute trop court (audit du 28 nov. 2026) : Buffer a publié la story 2 de 5 du soir 1 min 51 après son heure,
+//    7 s seulement avant la 3 de 5 ; le matin, le lot est sorti jusqu'à 59 s en retard. STAGGER_MIN minutes par rang.
+export const STAGGER_MIN = 3;
+/** « 09:00 » + rang 3 → « 09:09 » (rang d'une story dans sa vague, STAGGER_MIN minutes par rang). */
+export const staggerAt = (hhmm, i = 0, step = STAGGER_MIN) => { if (!hhmm) return ''; const t = hmMin(hhmm) + Math.max(0, i) * step; return `${String(Math.floor(t / 60) % 24).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
 /** Clés des stories déjà programmées pour une vague du jour, dans leur ordre (vide = vague pas encore programmée). */
 export function frozenWave(state, day, waveId) {
   return Object.values(state || {})
@@ -232,7 +235,7 @@ async function main() {
   const summary = [`## Story match du jour — ${day} (${dry ? 'essai DRY_RUN, rien n’est publié' : 'passage réel'})`, ''];
   for (const { m, i, total, wave, key } of todo) {
     const wv = (CFG.waves || WAVES).find((w) => w.id === wave) || {};
-    // Une minute par rang : Buffer publie les stories de la vague dans l'ordre (1 de N, 2 de N…).
+    // STAGGER_MIN minutes par rang : Buffer publie les stories de la vague dans l'ordre (1 de N, 2 de N…).
     const when = bufferWhen(day, staggerAt(wv.post || '', i), Date.now());
     if (!m) {
       // Vague figée, image déjà hébergée : réessai des réseaux en échec seulement.
