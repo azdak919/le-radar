@@ -469,3 +469,43 @@ for (const [format, [width, height]] of Object.entries({ grille: [1080, 1440], .
     });
   }
 }
+
+// 29 nov. 2026 (Charles) : plus de « N de N » sur la story de match (la barre d'Instagram suffit).
+// Le rang interne (index/total) reste dans le modèle pour l'ordre et l'espacement Buffer, mais n'est pas affiché.
+test('story de match : pas de mention « N de N » au pied @ci-critical', async ({ page }) => {
+  await page.route((u) => !u.href.startsWith('http://127.0.0.1'), (r) => r.abort());
+  await page.setViewportSize({ width: 1080, height: 1920 });
+  await page.goto('/affiches/social-une.html', { waitUntil: 'load' });
+  const match = {
+    kind: 'match', emoji: '🏀', sport: 'Basketball masculin', circuit: 'RSEQ collégial', circuitText: 'Collégial',
+    index: 1, total: 4, hour: '15 h', day: 'Dimanche 29 novembre', dayShort: 'dim. 29 nov.',
+    where: 'Chez les Aigles · Ahuntsic', venue: '',
+    away: { name: 'Griffons', inst: 'L’Outaouais', color: '#003366', logo: '' },
+    home: { name: 'Aigles', inst: 'Ahuntsic', color: '#1B1D21', logo: '' },
+    credits: { data: 'Calendrier : RSEQ', logos: [], notes: [] },
+  };
+  const info = await page.evaluate((x) => window.renderUne(x), { model: { match, slot: { kind: 'match' } }, format: 'match-story' });
+  expect(info.overflow, 'aucun débordement').toBe(false);
+  const foot = await page.evaluate(() => {
+    const card = document.getElementById('card').getBoundingClientRect();
+    const box = (sel) => { const e = document.querySelector(sel); if (!e) return null; const r = e.getBoundingClientRect(); return { top: r.top - card.top, bottom: r.bottom - card.top, text: e.textContent.replace(/\s+/g, ' ').trim() }; };
+    return {
+      count: document.querySelectorAll('.ms-count').length,
+      footText: document.querySelector('.ms-foot')?.textContent || '',
+      mark: box('.ms-fmark'),
+      full: box('.ms-foot .full'),
+      when: box('.ms-when'),
+      foot: box('.ms-foot'),
+    };
+  });
+  expect(foot.count, 'aucun élément .ms-count').toBe(0);
+  expect(foot.footText, 'pas de libellé « N de N »').not.toMatch(/\d+\s*de\s*\d+/i);
+  expect(foot.mark?.text).toMatch(/LE.RADAR\.ca/);
+  expect(foot.full?.text).toMatch(/Réseau Académique/);
+  // Pas de trou disgracieux : le pied (260 px) reste collé au bas, la marque succède au lieu
+  // sans laisser un vide de la taille d'un bloc entier (le « N de N » retiré est recentré, pas un blanc).
+  expect(foot.mark.top - foot.when.bottom, 'espace entre le lieu et la marque').toBeGreaterThanOrEqual(8);
+  expect(foot.mark.top - foot.when.bottom, 'espace entre le lieu et la marque').toBeLessThan(140);
+  expect(1920 - foot.foot.top, 'hauteur du pied').toBeLessThanOrEqual(270);
+  expect(foot.mark.top, 'marque au-dessus du nom complet').toBeLessThan(foot.full.top);
+});

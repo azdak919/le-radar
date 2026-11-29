@@ -445,7 +445,6 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .ms-foot { bottom: 0; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0 56px; text-align: center; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
 .ms-foot .full { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25; }
 .ms-foot .ind { font-size: 17px; line-height: 1.3; opacity: .9; }
-.ms-count { margin-bottom: 4px; font-weight: 700; font-size: 22px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
 .ms-logo.home { left: auto; right: 150px; }
 /* Régate (voile, classement par place) : pas de face-à-face ; l'épreuve en titre, les clubs québécois inscrits en dessous. */
 .ms-regatta .ms-event { top: 380px; padding: 0 64px; text-align: center; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 104px; line-height: 1; letter-spacing: -.01em; text-shadow: 0 4px 24px rgba(0,0,0,.45); }
