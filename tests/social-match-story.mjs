@@ -332,8 +332,8 @@ console.log('SVG intégrés et logos tous ou aucun : ok');
 }
 console.log('Ordre des stories (minute par rang, vague figée) : ok');
 
-// Page « 2 de 5 » (matchs du jour) absente : pas de trou « 1, 3, 4, 5 de 5 ».
-// S'il y a des matchs, la page reste et la numérotation est continue.
+// Rang interne d'une vague (ordre Buffer, espacement, plafond) : page absente → pas de trou.
+// Ces rangs ne sont plus gravés sur l'affiche (29 nov. 2026). S'il y a des matchs, la page reste.
 {
   const R = await import('../scripts/social/match-story-run.mjs');
   const day = '2026-11-29';

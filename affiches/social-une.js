@@ -476,7 +476,7 @@
   // Diagonale aux couleurs des deux établissements (visiteur en haut, hôte en bas), logos d'équipes seulement s'ils sont déposés
   // dans assets/logos/teams/. Rien d'essentiel dans les 150 px du haut ni les 250 px du bas (interface d'Instagram et de Facebook).
   // Variante TikTok (format « match-tiktok », carrousel « Matchs du jour », 28 nov. 2026, Charles) : mêmes contenus, placés hors
-  // de l'interface de TikTok (barre de recherche en haut, compte et légende en bas, colonne d'actions à droite), sans « 1 de N ».
+  // de l'interface de TikTok (barre de recherche en haut, compte et légende en bas, colonne d'actions à droite).
   async function renderMatchStory(card, model, tiktok = false) {
     const m = model.match; card.className = 'card match-story' + (tiktok ? ' ms-tiktok' : '');
     const list0 = m.clubs || m.rows || [];
@@ -544,8 +544,9 @@
     const when = el('div', 'ms-when'); if (m.kind === 'more') when.append(el('span', 'ms-day', m.day)); else when.append(el('b', 'ms-hour' + (m.hour ? '' : ' long'), m.kind === 'regatta-results' ? 'Final' : m.hour || (m.kind === 'regatta' ? 'Toute la journée' : m.dayShort)), el('span', 'ms-day', m.range || m.day)); if (m.where) when.append(el('span', 'ms-where', m.where)); if (m.venue) when.append(el('span', 'ms-venue', m.venue));
     card.append(when);
     // Pied : mêmes crédits que les autres visuels sociaux (nom complet + mention), en petit ; source des données sportives.
+    // Plus de « N de N » sur l'affiche (29 nov. 2026, Charles) : ça créait de la confusion avec la barre d'Instagram,
+    // et le total ne restait pas juste si une page était retirée. L'index interne sert encore à l'ordre et à l'espacement Buffer.
     const foot = el('footer', 'ms-foot');
-    if (m.total > 1 && !tiktok) foot.append(el('span', 'ms-count', `${m.index + 1} de ${m.total}`));
     // Petite marque centrée juste au-dessus des crédits (icône + « LE‑RADAR.ca »), comme le pied des autres visuels.
     const fm = el('p', 'ms-fmark'); const fi = el('img'); fi.src = '../assets/icon.svg'; fi.alt = ''; fm.append(fi, el('span', 'wm', 'LE\u2011RADAR.ca')); foot.append(fm);
     foot.append(el('span', 'full', 'Le Réseau Académique de Découverte et d’Agrégation de Ressources'));
