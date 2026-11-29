@@ -1,23 +1,44 @@
 {
-  "updated": "2026-11-29T04:11:52.064Z",
+  "updated": "2026-11-29T06:11:43.875Z",
   "total": 1212,
   "withImage": 1002,
   "withCredit": 1002,
-  "cited": 704,
+  "cited": 707,
   "pending": 188,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 4,
+  "citedNew": 4,
+  "fallbackNew": 56,
   "samples": [
     {
-      "title": "La saison de tennis 2026 des athlètes canadiennes et canadiens",
+      "title": "Mission réussie pour les « Three Lions »",
       "source": "Le Club-École",
-      "credit": "Photo : Le Club-École",
-      "cited": false,
-      "method": null
+      "credit": "Image tirée du compte Instagram de l’équipe d’Angleterre",
+      "cited": true,
+      "method": "tiree-attribution"
+    },
+    {
+      "title": "Matvei Michkov : un talent indéniable, mais une attitude qui dérange",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte X des Flyers de Philadelphie",
+      "cited": true,
+      "method": "tiree-attribution"
+    },
+    {
+      "title": "NFL: Une première moitié de saison remplie de surprises",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte Facebook des Bills de Buffalo",
+      "cited": true,
+      "method": "tiree-attribution"
+    },
+    {
+      "title": "De gros dossiers à surveiller dans la LNH",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte Instagram du Lightning de Tampa Bay",
+      "cited": true,
+      "method": "tiree-attribution"
     }
   ]
 }
