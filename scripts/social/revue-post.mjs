@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { POLICY, torontoDay } from './policy.mjs';
 import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant } from './une-lib.mjs';
 import { institutionTag } from './hashtags.mjs';
-import { linkedinCarousel, revueCarousel, carouselFor } from './revue-carousel.mjs';
+import { linkedinCarousel, revueCarousel } from './revue-carousel.mjs';
 import { socialModel } from '../revue/revue-social-pick.mjs';
 import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
@@ -238,6 +238,7 @@ async function sendOne(net, { text, doc, images, model, env, igState, slot, when
   if (igState.halted) return { skip: 'Instagram arrêté après un avertissement ou une erreur Buffer. Aucun réessai.' };
   const allowed = instagramRevueAllowed({ slot, igState });
   if (!allowed.ok) return { skip: `Instagram : ${allowed.why}` };
+  const { carouselFor } = await import('./revue-carousel.mjs');
   const ig = carouselFor('instagram', images); // 3:4 1080 × 1440 (29 nov. 2026)
   const r = await deliverInstagram({ env, text, imageUrl: ig[0].url, images: ig, alt: ig[0].alt, state: igState, now: new Date().toISOString(), dueAt: when.dueAt,
     slotId: slot.id, format: 'revue', dedupKey: `revue:${slot.revueId}`, fileIssue: openInstagramIssue });
