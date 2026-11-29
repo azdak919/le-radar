@@ -3136,15 +3136,6 @@
       "via": "disk",
       "nameKey": "exculture_monument-aux-braves_image_francois-lafrance-2009.jpg"
     },
-    "59c339c3de7bc16f": {
-      "local": "assets/news-images/59c339c3de7bc16f.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg",
-      "host": "thetribune.ca",
-      "bytes": 226699,
-      "updatedAt": "2026-11-29T19:09:45.763Z",
-      "via": "disk",
-      "nameKey": "news-5-eliot-loose.jpg"
-    },
     "c59f0f121c007a38": {
       "local": "assets/news-images/c59f0f121c007a38.jpg",
       "remote": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png",
@@ -3163,27 +3154,28 @@
       "via": "disk",
       "nameKey": "sl2-emiko-kamiya.jpg"
     },
-    "3707d64d820e4498": {
-      "local": "assets/news-images/3707d64d820e4498.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg",
-      "host": "thetribune.ca",
-      "bytes": 113197,
-      "updatedAt": "2026-11-29T19:09:45.763Z",
+    "31d98a6c5b276be9": {
+      "local": "assets/news-images/31d98a6c5b276be9.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AUCLAIR_CRYPTO_IA_3.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 114688,
+      "updatedAt": "2026-11-29T19:40:49.466Z",
       "via": "disk",
-      "nameKey": "news-2-claire-mccallum.jpg"
+      "nameKey": "auclair_crypto_ia_3.jpg"
     },
-    "581ab3d9884a6f7c": {
-      "local": "assets/news-images/581ab3d9884a6f7c.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png",
-      "host": "thetribune.ca",
-      "bytes": 96266,
-      "updatedAt": "2026-11-29T19:09:45.763Z",
-      "via": "disk",
-      "nameKey": "op-1-gwen-heffernan-e1788833430898.png"
+    "8c1507d7ef3f25d6": {
+      "local": "assets/news-images/8c1507d7ef3f25d6.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_0017.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 292109,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-29T19:40:50.362Z",
+      "via": "resize-proxy",
+      "nameKey": "img_0017.jpg"
     }
   },
-  "updatedAt": "2026-11-29T19:09:45.779Z",
-  "count": 329,
+  "updatedAt": "2026-11-29T19:40:50.382Z",
+  "count": 328,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5617,6 +5609,18 @@
     "d20e9f77b2f85d5b": {
       "reason": "budget",
       "at": "2026-11-29T19:09:45.778Z"
+    },
+    "581ab3d9884a6f7c": {
+      "reason": "budget",
+      "at": "2026-11-29T19:40:50.370Z"
+    },
+    "3707d64d820e4498": {
+      "reason": "budget",
+      "at": "2026-11-29T19:40:50.375Z"
+    },
+    "59c339c3de7bc16f": {
+      "reason": "budget",
+      "at": "2026-11-29T19:40:50.379Z"
     }
   }
 }
