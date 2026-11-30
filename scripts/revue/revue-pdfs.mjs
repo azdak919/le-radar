@@ -22,7 +22,7 @@ import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -111,6 +111,10 @@ async function printLinkedIn(browser, id) {
     } catch { await route.continue(); }
   });
   await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  // Pages sport : police mesurée, aucun chevauchement (revue-linkedin.js → fitSportsLists, 30 nov. 2026) ; avant le
+  // retrait des lignes de radio de la page de fin, qui dépend de la place laissée par le sport.
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (4:5)', JSON.stringify(await page.evaluate(fitSportsLists)));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
@@ -170,6 +174,8 @@ async function printTikTok(browser, id, model) {
     } catch { await route.continue(); }
   });
   await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (TikTok)', JSON.stringify(await page.evaluate(fitSportsLists)));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));

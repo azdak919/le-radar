@@ -50,7 +50,8 @@ export async function withVenues(model, { fetchImpl = fetch } = {}) {
   const add = async (list = []) => Promise.all(list.map(async (g) => (g.venue || !g.gameId ? g : { ...g, venue: await rseqVenue(g.gameId, { fetchImpl }) || '' })));
   const sp = model.sports || {};
   const cut = (list = [], n) => [...list.filter(isSail), ...list.filter((g) => !isSail(g)).slice(0, n)];
-  return { ...model, sports: { ...sp, results: await add(cut(sp.results, 2)), next: await add(cut(sp.next, 5)) } };
+  // Au plus 5 résultats et 5 matchs à venir (une page sport chacun, scripts/revue/revue-linkedin.js → sportsPlan).
+  return { ...model, sports: { ...sp, results: await add(cut(sp.results, 5)), next: await add(cut(sp.next, 5)) } };
 }
 
 // ── Dernière page : sport et radio choisis par popularité (réseaux seulement) ──────────────────────────────────────
