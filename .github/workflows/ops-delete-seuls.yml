@@ -1,0 +1,37 @@
+name: Ops — supprimer articles seuls Bluesky/Mastodon
+
+# Branche de travail seulement. Relit chaque publication avant suppression.
+on:
+  push:
+    branches: [ops/social-delete-seuls-2026-11-30]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        default: true
+      scope:
+        type: choice
+        options: [explicit, others, all]
+        default: explicit
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Supprimer les publications vérifiées
+        env:
+          DRY_RUN: ${{ github.event_name == 'push' github.event_name == 'push' && 'false'github.event_name == 'push' && 'false' 'true' || (inputs.dry_run && 'true' || 'false') }}
+          DELETE_SCOPE: ${{ github.event_name == 'push' && 'all' || inputs.scope }}
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE || 'https://piaille.fr' }}
+        run: node scripts/social/delete-verified-posts.mjs
