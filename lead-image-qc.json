@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-30T15:08:57.397Z",
+  "updated": "2026-11-30T16:39:23.161Z",
   "total": 1202,
-  "withPhoto": 1052,
-  "withStock": 123,
-  "withCampusBank": 105,
-  "fullyCovered": 1147,
-  "leadReadyPhotos": 1110,
-  "pageScraped": 30,
-  "photosRecovered": 30,
+  "withPhoto": 1080,
+  "withStock": 120,
+  "withCampusBank": 103,
+  "fullyCovered": 1173,
+  "leadReadyPhotos": 1137,
+  "pageScraped": 40,
+  "photosRecovered": 40,
   "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "stockSearches": 7,
+  "stockFound": 16,
+  "campusBankFound": 12,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -21,16 +21,16 @@
       "image": null
     },
     {
-      "title": "Bulletin La Pige radio 14h30 et 15h30",
-      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-la-pige-radio-14h30",
+      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
+      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
     },
     {
-      "title": "Il faut le voir pour le croire",
-      "link": "https://www.delitfrancais.com/2026/09/16/il-faut-le-voir-pour-le-croire",
+      "title": "Belonging is not something we have to earn",
+      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
       "reason": "no-stock-match",
-      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/09/BanalisationViolence2-scaled.jpg"
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -43,6 +43,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletin 12h La Pige radio",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-10h30-la-pige-10h30",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }

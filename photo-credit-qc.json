@@ -1,30 +1,37 @@
 {
-  "updated": "2026-11-30T15:11:55.570Z",
+  "updated": "2026-11-30T16:42:09.402Z",
   "total": 1202,
-  "withImage": 1042,
-  "withCredit": 1042,
-  "cited": 746,
-  "pending": 189,
+  "withImage": 1071,
+  "withCredit": 1071,
+  "cited": 773,
+  "pending": 191,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 3,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Une rentrée sous le signe du plaisir de vivre",
+      "title": "Les dessous de la grève du 10 novembre",
       "source": "Le Collectif",
-      "credit": "Photo : Centre Culturel de l’Université de Sherbrooke",
+      "credit": "Photo : NicolasHamel",
       "cited": true,
-      "method": "body-tail"
+      "method": "filename-credit"
     },
     {
-      "title": "Vos bonnes nouvelles environnementales #39",
+      "title": "Trois facultés de l’UdeS en grève",
       "source": "Le Collectif",
       "credit": "Photo : Le Collectif",
       "cited": false,
       "method": null
+    },
+    {
+      "title": "Remembering Oliver Jones",
+      "source": "The Tribune",
+      "credit": "Photo : Eliot Loose",
+      "cited": true,
+      "method": "figcaption-attribution"
     }
   ]
 }
