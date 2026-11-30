@@ -387,17 +387,17 @@ export function radioQrSvg(url, { border = 4 } = {}) {
 
 export function radioPageCss(w, h) {
   const compact = h <= 1350;
-  const headH = compact ? 248 : 268;
+  const headH = compact ? 200 : 220;
   const footH = compact ? 180 : 200;
   const title = compact ? 36 : 40;
   return `
 .radio-page .head { height: ${headH}px; padding: 36px 64px 20px; }
-.radio-page .head h1 { font-size: ${title}px; line-height: 1.15; flex-wrap: nowrap; align-items: flex-start; }
+.radio-page .head h1 { font-size: ${title}px; line-height: 1.15; flex-wrap: nowrap; align-items: flex-start; column-gap: 0.25em; }
 .radio-page .head h1 .sport-emo { padding-inline-end: 0; }
 .radio-page .head h1 .ttl { flex: 1 1 0; min-width: 0; }
 .radio-list { position: absolute; top: ${headH}px; left: 0; right: 0; bottom: ${footH}px;
-  padding: 12px 64px 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; box-sizing: border-box; }
-.radio-show { display: flex; align-items: center; gap: 24px; padding: 20px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; min-width: 0; }
+  padding: 8px 64px 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; box-sizing: border-box; }
+.radio-show { display: flex; align-items: flex-start; gap: 24px; padding: 20px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; min-width: 0; }
 .radio-show:last-child { border-bottom: 0; }
 .radio-show .copy { flex: 1 1 auto; min-width: 0; }
 .radio-show .qr-col { flex: none; display: flex; flex-direction: row; align-items: center; gap: 10px; }
@@ -429,7 +429,7 @@ export function radioPageHtml(radio, w, h, { when = '' } = {}) {
   <header class="head">
     <div class="row">${brand}<p class="when">${esc(when)}</p></div>
     <p class="kicker">${esc(RADIO_PAGE_KICKER)}</p>
-    <h1><span class="sport-emo" aria-hidden="true">📻</span> <span class="ttl">${esc(title)}</span></h1>
+    <h1><span class="sport-emo" aria-hidden="true">📻</span><span class="ttl">${esc(title)}</span></h1>
   </header>
   <div class="radio-list">${items}</div>
   ${socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RADIO_SCHEDULE_SOURCE, glide: GLIDE, tone: 'ink' })}

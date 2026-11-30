@@ -191,7 +191,34 @@ test('page radio : titres, stations et heures restent dans le cadre, rien ne se 
       const firstH2 = document.querySelector('.radio-show h2');
       if (h1 && firstH2) {
         const gap = firstH2.getBoundingClientRect().top - h1.getBoundingClientRect().bottom;
-        if (gap < 16) issues.push({ kind: 'title-show-gap', gap });
+        if (gap < 16 || gap > 64) issues.push({ kind: 'title-show-gap', gap });
+      }
+      const emo = document.querySelector('.head h1 .sport-emo');
+      const ttl = document.querySelector('.head h1 .ttl');
+      const node = ttl && [...ttl.childNodes].find((n) => n.nodeType === 3);
+      if (emo && node) {
+        const raw = node.textContent || '';
+        const i = raw.search(/[A-Za-zÀ-ÿ]/);
+        const rS = document.createRange();
+        rS.setStart(node, i);
+        rS.setEnd(node, i + 1);
+        const s = rS.getBoundingClientRect();
+        const rE = document.createRange();
+        rE.selectNodeContents(emo);
+        const e = rE.getBoundingClientRect();
+        const probe = document.createElement('span');
+        const cs = getComputedStyle(ttl);
+        probe.style.cssText = 'font:' + cs.font + '; letter-spacing:' + cs.letterSpacing + '; position:absolute; left:-9999px; white-space:pre;';
+        probe.textContent = ' ';
+        document.body.appendChild(probe);
+        const spaceW = probe.getBoundingClientRect().width;
+        probe.remove();
+        const gap = s.left - e.right;
+        if (!(gap >= spaceW - 1.5) || gap < 6) {
+          issues.push({ kind: 'emoji-title-gap', gap, spaceW, emoRight: e.right, sLeft: s.left });
+        }
+      } else {
+        issues.push({ kind: 'emoji-title-missing' });
       }
       const showBoxes = [...document.querySelectorAll('.radio-show')].map((el) => el.getBoundingClientRect());
       for (let i = 0; i < showBoxes.length; i++) {

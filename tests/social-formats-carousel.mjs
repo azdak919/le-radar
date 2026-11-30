@@ -9,7 +9,7 @@ import {
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
   paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint, compactSchool,
-  collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, radioPageHtml, carouselPublishAt, officialShowUrls, radioQrSvg, RADIO_SCHEDULE_SOURCE, RESULTS_SOURCE,
+  collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, radioPageHtml, radioPageCss, carouselPublishAt, officialShowUrls, radioQrSvg, RADIO_SCHEDULE_SOURCE, RESULTS_SOURCE,
 } from '../scripts/social/formats-carousel.mjs';
 import {
   radioWeekWindow, stationLine, formatTime, formatRange, formatSlots,
@@ -548,7 +548,7 @@ assert.equal(RADIO_PAGE_KICKER, 'Émissions sportives');
 assert.match(radioHtml, /Sur les ondes des radios étudiantes/);
 assert.match(radioHtml, /Émissions sportives/);
 assert.ok(!/Radios étudiantes/.test(radioHtml), 'surtitre : pas de répétition de « radios étudiantes »');
-assert.match(radioHtml, /📻<\/span> <span class="ttl">/, 'espace normale entre l’emoji et le titre');
+assert.match(radioPageCss(1080, 1440), /column-gap: 0\.25em/);
 assert.ok(!/Les émissions sportives de la semaine dans les radios étudiantes/.test(radioHtml));
 
 assert.match(radioHtml, /Conduite Antisportive/);
