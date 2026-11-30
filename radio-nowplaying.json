@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:00:13.215Z",
+  "updatedAt": "2026-11-30T12:36:35.292Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,74 +21,73 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T10:59:45.433Z"
+      "checkedAt": "2026-11-30T12:36:18.715Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le terrain sportif",
-        "source": "schedule",
-        "start": "05:30",
-        "end": "07:00",
-        "url": "https://cism893.ca/emissions/le-terrain-sportif"
-      },
-      "next": {
         "title": "Yallah! Lâcher prise avec Rhabibiii",
         "source": "schedule",
         "start": "07:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/yallah-lacher-prise-avec-rhabibiii"
       },
+      "next": {
+        "title": "La collation",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
+      },
       "track": "",
-      "showTitle": "Le terrain sportif",
+      "showTitle": "Yallah! Lâcher prise avec Rhabibiii",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T10:59:46.882Z"
+      "checkedAt": "2026-11-30T12:36:20.118Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Adventures In Music",
-        "source": "api-live",
-        "start": "04:00",
-        "end": "07:00"
-      },
-      "next": {
         "title": "Unmuted",
         "source": "api-live",
         "start": "07:00",
         "end": "08:00"
       },
+      "next": {
+        "title": "Le Lendemain de la veille",
+        "source": "api-live",
+        "start": "08:00",
+        "end": "09:00"
+      },
       "track": "",
-      "showTitle": "Adventures In Music",
+      "showTitle": "Unmuted",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T10:59:50.002Z"
+      "checkedAt": "2026-11-30T12:36:23.069Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Experiments",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/experiments"
       },
       "next": {
         "title": "Trawling the Megahertz",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "08:00",
         "end": "09:00",
         "url": "http://www.cjlo.com/shows/trawling-the-megahertz"
@@ -96,39 +95,39 @@
       "track": "",
       "showTitle": "Experiments",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T11:00:02.355Z"
+      "checkedAt": "2026-11-30T12:36:25.743Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:01",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T11:00:03.527Z"
+      "checkedAt": "2026-11-30T12:36:26.791Z"
     },
     "choq": {
       "id": "choq",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-30T11:00:12.864Z"
+      "checkedAt": "2026-11-30T12:36:34.941Z"
     }
   }
 }
