@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:06:41.809Z",
+  "updatedAt": "2026-11-30T10:06:35.806Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T09:06:25.668Z"
+      "checkedAt": "2026-11-30T10:06:09.424Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T09:06:26.742Z"
+      "checkedAt": "2026-11-30T10:06:10.604Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,21 +74,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T09:06:29.048Z"
+      "checkedAt": "2026-11-30T10:06:14.585Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "CJLO Late Night",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "00:00",
         "end": "06:00",
         "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "Experiments",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/experiments"
@@ -96,12 +96,12 @@
       "track": "",
       "showTitle": "CJLO Late Night",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T09:06:30.598Z"
+      "checkedAt": "2026-11-30T10:06:26.409Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T09:06:31.631Z"
+      "checkedAt": "2026-11-30T10:06:27.427Z"
     },
     "choq": {
       "id": "choq",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-30T09:06:41.459Z"
+      "checkedAt": "2026-11-30T10:06:35.457Z"
     }
   }
 }
