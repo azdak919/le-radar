@@ -27,13 +27,10 @@ const CREDITS = `<span class="li-nowrap">Articles et photos crédités à leurs 
 const creditsLine = (cls = '') => `<p class="li-credits${cls ? ' ' + cls : ''}">${CREDITS}</p>`;
 // Marque des pages intérieures : même logo et même nom en serif que la couverture, en plus petit (jamais en texte simple).
 const BRAND_SM = '<span class="li-brand-sm"><img src="/assets/icon-512.png" alt="" /><span>LE\u2011RADAR.ca</span></span>';
-// « Basketball (F) » → « Basketball féminin » ; (H)/(M) → masculin (29 nov. 2026, Charles). Page publique inchangée.
-function sportLabelFr(label, sportKey = '') {
-  const s = String(label || '').trim();
-  const m = s.match(/^(.*?)\s*\((F|H|M|mixte)\)$/i);
-  if (m) return `${m[1]} ${{ f: 'féminin', h: 'masculin', m: 'masculin', mixte: 'mixte' }[m[2].toLowerCase()]}`;
-  return sportKey === 'sailing' && !/mixte/i.test(s) ? `${s} mixte` : s;
-}
+// Listes de matchs : même logique que les stories (PR 609) — genre en toutes lettres, tri chronologique, pagination,
+// sous-titre exact. « Basketball (F) » → « Basketball féminin » (29 nov. 2026, Charles).
+const core = require('../social/match-list-core.cjs');
+const { sportLabelFr } = core;
 // « CHYZ 94,3 » → « CHYZ 94,3 FM » ; « CJLO 1690AM » inchangé. Même règle que La une (scripts/social/une-lib.mjs → fmLabel).
 const fmLabel = (name) => { const n = String(name || '').trim(); return /\d{2,3},\d$/.test(n) ? `${n} FM` : n; };
 const REVUES_URL = 'https://le-radar.ca/revues/';
@@ -96,19 +93,199 @@ function tiktokArticlePage(it, model) {
 </section>`;
 }
 
-function tiktokFinalePage(sports, shows, sportLine, isSail) {
-  const sportHtml = sports.length
-    ? `<p class="li-kicker">Et aussi</p><h2 class="li-h">Sport étudiant</h2><ul class="li-list li-list--2l">${sports.map((g) => `<li${isSail(g) ? ' data-keep="1"' : ''}>${sportLine(g)}</li>`).join('')}</ul>`
-    : `<p class="li-kicker">Et aussi</p>`;
+function tiktokFinalePage(plan, shows) {
+  const sportHtml = plan.inline ? sportsBlock(plan.inline, { inline: true }) : '';
   const radioHtml = shows.length
     ? `<h2 class="li-h">Radios étudiantes</h2><ul class="li-list">${shows.map((s) => `<li><span class="li-l1">${esc(fmLabel(s.station))} · ${esc(s.title)}</span><span class="li-l2">${esc(s.when || '')}</span></li>`).join('')}</ul>`
     : '';
   return `<section class="li-page li-end">
   <header class="li-top">${BRAND_SM}</header>
-  <div class="li-end__body">${sportHtml}${radioHtml}</div>
+  <div class="li-end__body"><p class="li-kicker">Et aussi</p>${sportHtml}${radioHtml}</div>
   <div class="li-cta"><p>Toutes les revues, avec les liens vers chaque média :</p><p class="li-url">${esc(REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</p></div>
   <footer class="li-foot">${creditsLine()}</footer>
 </section>`;
+}
+
+// ── Sport étudiant (30 nov. 2026, Charles : « Faudrait revoir aussi comment est disposé les résultats en fin de revue ») ──
+// Avant : une seule liste mêlant résultats et matchs à venir, « Sport · Équipe (Sigle) 84-51 Équipe (Sigle) » sur une ligne
+// qui se coupait au milieu d'un nom, « Chez les … » deviné pour les résultats, 2 résultats au plus et le reste retiré en
+// silence. Désormais, comme les stories (PR 609) : résultats et à venir séparés, regroupés par jour, en ordre
+// chronologique, une équipe par ligne, pointage en colonne, perdant atténué, police mesurée, pagination plutôt que tasser.
+/** Images d'un carrousel Instagram ou Facebook : 10 au plus (couverture + articles + pages de fin). */
+const CAROUSEL_MAX = 10;
+/** Page de fin partagée avec la radio et le lien (carrousel déjà plein) : 3 matchs au plus. */
+const SPORT_INLINE_MAX = 3;
+const isSail = (g) => g?.sportKey === 'sailing' || /^voile\b/i.test(String(g?.sport || '')) || String(g?.kind || '').startsWith('regatta');
+const NBH = '\u2011';
+const moreText = (n) => (n > 0 ? `Et ${n}\u00a0autre${n > 1 ? 's' : ''} sur le${NBH}radar.ca/sports` : '');
+
+/** Une rencontre → lignes du gabarit (jamais de « Chez les … » deviné : le verbe « reçoit » / « visite » le dit déjà). */
+function sportRow(g, list) {
+  const t = g.teams || [], res = list === 'resultats', two = t.length === 2;
+  const sc = (z) => (z && z.score != null && z.score !== '' ? String(z.score) : '');
+  const sa = sc(t[0]), sb = sc(t[1]), num = /^\d+$/;
+  const win = res && two && !g.tie && num.test(sa) && num.test(sb) && Number(sa) !== Number(sb) ? (Number(sa) > Number(sb) ? 'a' : 'b') : '';
+  const place = g.kind === 'classement' && g.place ? `${String(g.place).replace('/', ' sur ')}${g.event ? `, ${g.event}` : ''}` : '';
+  return {
+    date: g.date || '', time: res ? '' : core.frHour(g.time), keep: isSail(g),
+    sport: `${g.emoji ? g.emoji + ' ' : ''}${sportLabelFr(g.sport, g.sportKey)}`, sportName: sportLabelFr(g.sport, g.sportKey), venue: String(g.venue || '').trim(),
+    a: t.length ? core.teamLabel(t[0]) : String(g.title || g.text || ''), b: two ? core.teamLabel(t[1]) : (place || String(g.event || '')),
+    sa: two ? sa : '', sb: two ? sb : '', verb: !res && two ? String(g.verb || '') : '', win,
+  };
+}
+
+/**
+ * Une ligne par rencontre. La revue garde parfois la même rencontre deux fois (avec et sans l'heure : revue du 26 nov.
+ * soir, « Stingers visite Carabins » en double) : même jour, même sport, mêmes équipes (et même pointage) → la version
+ * avec l'heure. Une « rencontre » d'une équipe contre elle-même (« Bleu Marin (la Gaspésie et des Îles) visite Bleu Marin
+ * (la Gaspésie et des Îles) », données RSEQ du 29 nov.) n'est pas montrée : on ne sait pas laquelle des deux est la bonne.
+ */
+function dedupeGames(list = []) {
+  const who = (z) => `${z?.name || ''}|${z?.inst || ''}`;
+  const base = (g) => [g.date, g.sport, g.kind, (g.teams || []).map((z) => `${who(z)}:${z.score ?? ''}`).sort().join('§'), g.event || ''].join('¦');
+  const keep = list.filter((g) => !((g.teams || []).length === 2 && who(g.teams[0]) === who(g.teams[1])));
+  const timed = new Set(keep.filter((g) => g.time).map(base));
+  const seen = new Set(), out = [];
+  for (const g of keep) {
+    const k = base(g);
+    // Sans heure, alors que la même rencontre est connue avec son heure : doublon. Deux heures différentes : deux matchs.
+    if (!g.time && timed.has(k)) continue;
+    const kk = `${k}¦${g.time || ''}`;
+    if (seen.has(kk)) continue;
+    seen.add(kk); out.push(g);
+  }
+  return out;
+}
+
+/**
+ * Pages sport du carrousel, selon la place laissée par les articles (10 images au plus) et le nombre de rencontres :
+ *  - une liste d'au moins PAGE_MIN rencontres a sa page (« Résultats récents », « Prochains matchs »), 5 au plus ;
+ *  - une liste plus courte va sur la page de fin, avec la radio et le lien (3 rencontres au plus) : jamais une page
+ *    à moitié vide (30 nov. 2026 : « Prochains matchs » à 2 lignes, les deux tiers de la page vides) ;
+ *  - deux listes courtes qui ne tiennent pas sur la page de fin : une page « Sport étudiant » commune (5 au plus) ;
+ *  - une seule place libre et deux listes longues : la page commune (2 résultats, 3 matchs à venir) ;
+ *  - aucune place libre (8 articles) : 3 rencontres au plus sur la page de fin.
+ * Choix : les plus populaires (scripts/revue/revue-social-pick.mjs → pickSports), la voile toujours, hors plafond.
+ * Affichage : chronologique (résultats du plus récent au plus ancien, à venir du plus proche au plus lointain).
+ * Ce qui n'est pas montré est annoncé (« Et 12 autres sur le‑radar.ca/sports »), jamais retiré en silence.
+ */
+const PAGE_MIN = 4;
+function sportsPlan(model = {}, nItems = 0) {
+  const res = dedupeGames(model.sports?.results || []), nxt = dedupeGames(model.sports?.next || []);
+  const plan = { pages: [], inline: null };
+  if (!res.length && !nxt.length) return plan;
+  const free = Math.max(0, CAROUSEL_MAX - 2 - nItems);
+  const P = core.LIST_PER_PAGE, I = SPORT_INLINE_MAX;
+  const take = (list, n) => { const sail = list.filter(isSail); return [...sail, ...list.filter((g) => !isSail(g)).slice(0, Math.max(0, n))]; };
+  const section = (list, all, n) => {
+    const shown = take(all, n);
+    return { list, heading: list === 'resultats' ? 'Résultats' : 'À venir', more: all.length - shown.length,
+      rows: core.chronological(shown, { desc: list === 'resultats' }).map((g) => sportRow(g, list)) };
+  };
+  const block = (title, sections) => {
+    const days = sections.flatMap((x) => x.rows.map((r) => r.date)).filter(Boolean).sort();
+    return { title, sub: core.dayRange(days[0], days.at(-1)), sections, more: sections.reduce((n, x) => n + x.more, 0) };
+  };
+  const titleOf = (list) => (list === 'resultats' ? 'Résultats récents' : 'Prochains matchs');
+  const R = (n) => (res.length ? [section('resultats', res, n)] : []), N = (n) => (nxt.length ? [section('avenir', nxt, n)] : []);
+  // Sans place libre : la page de fin seulement.
+  if (!free) { plan.inline = block('Sport étudiant', res.length && nxt.length ? [...R(1), ...N(I - 1)] : [...R(I), ...N(I)]); return plan; }
+  const longR = res.length >= PAGE_MIN, longN = nxt.length >= PAGE_MIN;
+  if (longR && longN) {
+    if (free >= 2) plan.pages = [block(titleOf('resultats'), R(P)), block(titleOf('avenir'), N(P))];
+    else plan.pages = [block('Sport étudiant', [...R(2), ...N(P - 2)])];
+  } else if (longR || longN) {
+    // La liste longue a sa page ; la courte (s'il y en a une) va sur la page de fin.
+    plan.pages = [block(titleOf(longR ? 'resultats' : 'avenir'), longR ? R(P) : N(P))];
+    const short = longR ? N(I) : R(I);
+    if (short.length) plan.inline = block('Sport étudiant', short);
+  } else if (res.length + nxt.length <= I) {
+    plan.inline = block('Sport étudiant', [...R(I), ...N(I)]);
+  } else {
+    const r = Math.min(res.length, P - Math.min(nxt.length, 2));
+    plan.pages = [block(res.length && nxt.length ? 'Sport étudiant' : titleOf(res.length ? 'resultats' : 'avenir'), [...R(r), ...N(P - r)])];
+  }
+  return plan;
+}
+
+/** Source des données affichées (pied de page) : RSEQ pour les résultats, le calendrier et les salles ; CICSA pour la voile. */
+function sportsSource(blk) {
+  const rows = blk.sections.flatMap((x) => x.rows), lists = blk.sections.map((x) => x.list);
+  const what = [lists.includes('resultats') ? 'Résultats' : '', lists.includes('avenir') ? 'calendrier' : '', rows.some((r) => r.venue) ? 'salles' : ''].filter(Boolean);
+  const txt = what.length > 1 ? `${what.slice(0, -1).join(', ')} et ${what.at(-1)}` : what[0] || 'Calendrier';
+  return `${txt.replace(/^./, (c) => c.toUpperCase())} : ${rows.some((r) => r.keep) ? 'RSEQ et CICSA' : 'RSEQ'}.`;
+}
+
+/** Bloc de rencontres : sections (Résultats / À venir), en-têtes de jour, une équipe par ligne, pointage en colonne. */
+function sportsBlock(blk, { inline = false } = {}) {
+  const two = blk.sections.length > 1;
+  const secs = blk.sections.map((x) => {
+    const res = x.list === 'resultats', groups = new Map();
+    for (const r of x.rows) { if (!groups.has(r.date)) groups.set(r.date, []); groups.get(r.date).push(r); }
+    // Un seul jour sur la page (et une seule liste) : il est déjà le sous-titre, pas d'en-tête en double.
+    const showDay = two || inline || groups.size > 1;
+    // Page de fin (place comptée) : pas de titre de section, l'en-tête du jour le porte (« Résultats · Mardi 24 novembre »).
+    const dayTxt = (day) => (inline ? `${x.heading} · ${core.cap(core.frDay(day))}` : core.cap(core.frDay(day)));
+    const grp = [...groups].map(([day, rows]) => `<div class="li-sp-grp">${showDay && day ? `<h4 class="li-sp-day">${esc(dayTxt(day))}</h4>` : ''}${rows.map((r) => {
+      const tl = (name, score, side, verb) => `<p class="li-sp-tl${r.win && r.win !== side ? ' lose' : r.win === side ? ' win' : ''}">${verb ? `<span class="li-sp-vb">${esc(verb)}</span>` : ''}<span class="li-sp-tn">${esc(name)}</span>${res && score !== '' ? `<b class="li-sp-sc">${esc(score)}</b>` : ''}</p>`;
+      return `<div class="li-sp-row" data-date="${esc(r.date)}"${r.keep ? ' data-keep="1"' : ''}>${res ? '' : `<b class="li-sp-t">${esc(r.time)}</b>`}<div class="li-sp-body">${tl(r.a, r.sa, 'a')}${r.b ? tl(r.b, r.sb, 'b', r.verb) : ''}<small class="li-sp-sp">${esc([r.sport, r.venue].filter(Boolean).join(' · '))}</small></div></div>`;
+    }).join('')}</div>`).join('');
+    return `<div class="li-sp-sec ${res ? 'li-sp-res' : 'li-sp-sched'}">${two && !inline ? `<h3 class="li-sp-h">${esc(x.heading)}</h3>` : ''}${grp}</div>`;
+  }).join('');
+  const head = inline
+    ? `<h2 class="li-h">🏟️ Sport étudiant</h2>`
+    : `<div class="li-sp-head"><h2 class="li-sp-title">🏟️ ${esc(blk.title)}</h2>${blk.sub ? `<p class="li-sp-sub">${esc(blk.sub)}</p>` : ''}</div>`;
+  return `${head}<div class="li-sp-list${inline ? ' li-sp-inline' : ''}" data-more="${blk.more}">${secs}</div><p class="li-sp-more"${blk.more ? '' : ' hidden'}>${esc(moreText(blk.more))}</p>`;
+}
+
+/** Page sport du carrousel (4:5 ou TikTok). */
+function sportsPage(blk, { tiktok = false } = {}) {
+  return `<section class="li-page li-sports">
+  <header class="li-top">${BRAND_SM}${tiktok ? '' : '<span class="li-count">Et aussi</span>'}</header>
+  <div class="li-sp">${tiktok ? '<p class="li-kicker">Et aussi</p>' : ''}${sportsBlock(blk)}</div>
+  <footer class="li-foot">${tiktok ? '' : '<p>Journaux, radios et sports étudiants du Québec, réunis au même endroit</p>'}<p class="li-datasrc">${esc(sportsSource(blk))}</p>${creditsLine()}</footer>
+</section>`;
+}
+
+/**
+ * Ajustement au rendu (page.evaluate, scripts/revue/revue-pdfs.mjs) : une seule taille de police par liste, la plus grande
+ * qui tient, jamais sous 26 px (équipes sur une ligne, colonne d'heure à la largeur de la plus longue). Un nom trop long à la taille minimale
+ * passe à la ligne d'un bloc (jamais coupé au tiret). En dernier recours seulement, les rencontres les plus éloignées sont
+ * retirées et ajoutées au renvoi « Et N autres sur le‑radar.ca/sports » : rien n'est coupé, rien ne se chevauche.
+ */
+function fitSportsLists() {
+  const out = [];
+  for (const ml of document.querySelectorAll('.li-sp-list')) {
+    const page = ml.closest('.li-page'), tt = page && page.offsetHeight > 1500;
+    const max = ml.classList.contains('li-sp-inline') ? 32 : (tt ? 46 : 44), min = 26;
+    const times = () => [...ml.querySelectorAll('.li-sp-t')];
+    const apply = (f) => {
+      ml.style.setProperty('--fs', f + 'px');
+      const ts = times(); if (!ts.length) return;
+      ml.style.setProperty('--tw', 'auto');
+      const w = Math.max(0, ...ts.map((t) => { t.style.width = 'max-content'; const r = t.getBoundingClientRect().width; t.style.width = ''; return r; }));
+      ml.style.setProperty('--tw', Math.ceil(w) + 'px');
+    };
+    // Le nom (.li-sp-tn) rétrécit dans sa ligne flexible : c'est lui qu'il faut mesurer, sinon il déborde sous le pointage
+    // sans que la ligne entière paraisse trop large (« Cyclones (Lanaudière à L'Assomption) » sur le « 0 », TikTok).
+    const wideEls = () => [...ml.querySelectorAll('.li-sp-tn, .li-sp-tl, .li-sp-sp, .li-sp-day')].filter((p) => p.scrollWidth > p.clientWidth + 1);
+    const tall = () => ml.scrollHeight > ml.clientHeight + 1;
+    let f = max; apply(f);
+    while (f > min && (wideEls().length || tall())) { f -= 1; apply(f); }
+    for (const p of wideEls()) (p.classList.contains('li-sp-tn') ? p.parentElement : p).classList.add('wrap');
+    let dropped = 0;
+    while (tall()) {
+      const rows = [...ml.querySelectorAll('.li-sp-row:not([data-keep])')];
+      if (rows.length <= 1) break;
+      const r = rows[rows.length - 1], grp = r.parentElement; r.remove(); dropped++;
+      if (!grp.querySelector('.li-sp-row')) grp.remove();
+    }
+    const more = Number(ml.dataset.more || 0) + dropped, p = ml.nextElementSibling;
+    if (p && p.classList.contains('li-sp-more') && more) { p.hidden = false; p.textContent = `Et ${more}\u00a0autre${more > 1 ? 's' : ''} sur le\u2011radar.ca/sports`; }
+    ml.dataset.fs = String(f); ml.dataset.dropped = String(dropped);
+    out.push({ fs: f, dropped, rows: ml.querySelectorAll('.li-sp-row').length });
+  }
+  return out;
 }
 
 function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
@@ -116,27 +293,15 @@ function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const lead = items[0] || {};
   const cover = model.image?.url || lead.image || '';
-  // Ordre déjà décidé par scripts/revue/revue-social-pick.mjs (popularité). Voile : toujours montrée, hors plafond.
-  const isSail = (g) => g?.sportKey === 'sailing' || /^voile\b/i.test(String(g?.sport || '')) || String(g?.kind || '').startsWith('regatta');
-  const allSports = [...(model.sports?.results || []).slice(0, 2), ...(model.sports?.next || [])];
-  const sports = [...allSports.filter(isSail), ...allSports.filter((g) => !isSail(g)).slice(0, 5)];
+  // Ordre déjà décidé par scripts/revue/revue-social-pick.mjs (popularité) ; disposition : sportsPlan (pages sport).
+  const plan = sportsPlan(model, items.length);
   const shows = (model.radio || []).flatMap((r) => (r.shows || []).slice(0, 1).map((s) => ({ station: r.station, ...s }))).slice(0, 4);
-  // Deux lignes : sport et équipes, puis date, heure et lieu (salle RSEQ, sinon « Chez les … » comme la story Jour de match).
-  const sportLine = (g) => {
-    const t = g.teams || [];
-    const who = (x) => `${x.name}${x.inst ? ` (${x.inst})` : ''}`;
-    const scored = t.length === 2 && t[0].score != null && t[1].score != null;
-    const vs = t.length === 2 ? (scored ? `${who(t[0])} ${t[0].score}-${t[1].score} ${who(t[1])}` : `${who(t[0])} vs ${who(t[1])}`) : (g.title || g.text || '');
-    // « A reçoit B » : A à domicile ; « A visite B » : B à domicile. Toujours « Chez les … », puis la salle si connue.
-    const home = t.length === 2 ? (g.verb === 'visite' ? t[1] : t[0]) : null;
-    const where = [home ? `Chez les ${home.name}` : '', g.venue || ''].filter(Boolean).join(' · ');
-    return `<span class="li-l1">${esc(`${g.emoji || ''} ${sportLabelFr(g.sport, g.sportKey)} · ${vs}`.trim())}</span><span class="li-l2">${esc([g.when, where].filter(Boolean).join(' · '))}</span>`;
-  };
   const total = items.length;
   const pages = tiktok ? [
     tiktokCoverPage(model, lead, cover, total),
     ...items.map((it) => tiktokArticlePage(it, model)),
-    tiktokFinalePage(sports, shows, sportLine, isSail),
+    ...plan.pages.map((blk) => sportsPage(blk, { tiktok: true })),
+    tiktokFinalePage(plan, shows),
   ] : [
 
     `<section class="li-page li-cover">
@@ -153,14 +318,15 @@ function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
   ${creditsLine('li-credits--cover')}
 </section>`,
     ...items.map((it, i) => articlePage(it, i, total, model)),
+    ...plan.pages.map((blk) => sportsPage(blk)),
     `<section class="li-page li-end">
   <header class="li-top">${BRAND_SM}<span class="li-count">Et aussi</span></header>
   <div class="li-end__body">
-  ${sports.length ? `<h2 class="li-h">🏟️ Sport étudiant</h2><ul class="li-list li-list--2l">${sports.map((g) => `<li${isSail(g) ? ' data-keep="1"' : ''}>${sportLine(g)}</li>`).join('')}</ul>` : ''}
+  ${plan.inline ? sportsBlock(plan.inline, { inline: true }) : ''}
   ${shows.length ? `<h2 class="li-h">📻 Radios étudiantes</h2><ul class="li-list">${shows.map((s) => `<li><b>${esc(fmLabel(s.station))}</b> · ${esc(s.title)} · ${esc(s.when || '')}</li>`).join('')}</ul>` : ''}
   </div>
   <div class="li-cta"><p>Toutes les revues, avec les liens vers chaque média :</p><p class="li-url">${esc(REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</p></div>
-  <footer class="li-foot"><p>Journaux, radios et sports étudiants du Québec, réunis au même endroit</p>${sports.length ? `<p class="li-datasrc">${sports.some((g) => g.venue) ? 'Calendrier et salles' : 'Calendrier'} : RSEQ. Horaires : stations de radio étudiantes.</p>` : ''}${creditsLine()}</footer>
+  <footer class="li-foot"><p>Journaux, radios et sports étudiants du Québec, réunis au même endroit</p>${plan.inline || shows.length ? `<p class="li-datasrc">${[plan.inline ? sportsSource(plan.inline) : '', shows.length ? 'Horaires : stations de radio étudiantes.' : ''].filter(Boolean).join(' ')}</p>` : ''}${creditsLine()}</footer>
 </section>`,
   ];
   return `<!doctype html>
@@ -222,6 +388,34 @@ html, body { background: #111; }
 .li-cta { position: absolute; left: 64px; right: 64px; bottom: 190px; background: var(--ink); color: #fff; border-radius: 18px; padding: 34px 38px; }
 .li-cta p { font: 600 30px/1.35 var(--sans); }
 .li-cta .li-url { margin-top: 10px; font: 700 46px/1.1 var(--serif); color: #f3c1e3; }
+/* Pages sport (30 nov. 2026) : même disposition que les stories de listes de matchs (PR 609), en clair. Tout est dans le
+   flux de .li-sp-list : un nom long allonge sa ligne, il ne recouvre jamais rien. --fs et --tw : fixés par fitSportsLists. */
+.li-sp { position: absolute; top: 112px; left: 64px; right: 64px; bottom: 196px; display: flex; flex-direction: column; }
+.li-sp-head { flex: none; }
+.li-sp-title { margin-top: 18px; font: 700 64px/1.05 var(--serif); white-space: nowrap; }
+.li-sp-sub { margin-top: 10px; font: 600 30px/1.2 var(--sans); color: #555; }
+.li-sp-list { --fs: 40px; --tw: 0px; flex: 1 1 auto; min-height: 0; margin-top: 26px; display: flex; flex-direction: column; gap: calc(var(--fs) * .5); overflow: hidden; }
+.li-sp-inline { flex: none; max-height: 480px; margin: 18px 64px 0; }
+.li-sp-sec { display: flex; flex-direction: column; gap: calc(var(--fs) * .32); min-width: 0; }
+.li-sp-h { font: 700 40px/1.1 var(--serif); color: var(--ink); }
+.li-sp-grp { display: flex; flex-direction: column; gap: calc(var(--fs) * .24); min-width: 0; }
+.li-sp-day { display: flex; align-items: center; gap: 14px; font: 800 max(22px, calc(var(--fs) * .58))/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+.li-sp-day::after { content: ''; flex: 1; height: 2px; background: rgba(179,71,143,.35); }
+.li-sp-row { display: grid; grid-template-columns: var(--tw) minmax(0, 1fr); column-gap: calc(var(--fs) * .45); align-items: start; background: #fff; border-left: 8px solid var(--accent); border-radius: 12px; padding: calc(var(--fs) * .28) calc(var(--fs) * .45) calc(var(--fs) * .3) calc(var(--fs) * .4); min-width: 0; box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+.li-sp-res .li-sp-row { grid-template-columns: minmax(0, 1fr); }
+.li-sp-t { font: 700 var(--fs)/1.15 var(--serif); white-space: nowrap; text-align: right; color: var(--ink); }
+.li-sp-body { display: flex; flex-direction: column; min-width: 0; }
+.li-sp-tl { display: flex; align-items: baseline; gap: calc(var(--fs) * .28); min-width: 0; font: 700 var(--fs)/1.15 var(--sans); white-space: nowrap; color: var(--ink); }
+.li-sp-tl.wrap { white-space: normal; }
+.li-sp-tl.lose { color: #6f6f6f; font-weight: 600; }
+.li-sp-tn { min-width: 0; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.li-sp-vb { flex: none; font-weight: 500; font-size: .7em; color: #666; }
+.li-sp-sc { flex: none; margin-left: auto; padding-left: calc(var(--fs) * .4); font: 700 1.08em/1 var(--serif); font-variant-numeric: tabular-nums; }
+.li-sp-sp { display: block; margin-top: calc(var(--fs) * .14); font: 600 max(20px, calc(var(--fs) * .6))/1.25 var(--sans); color: #555; white-space: nowrap; }
+.li-sp-sp.wrap, .li-sp-day.wrap { white-space: normal; }
+.li-sp-more { flex: none; margin-top: 16px; font: 700 26px/1.25 var(--sans); color: var(--accent); }
+.li-sp-more[hidden] { display: none; }
+.li-end .li-sp-more { margin: 12px 64px 0; }
 ${tiktok ? `
 /* TikTok 9:16 (1080×1920) : zones mesurées le 28 nov. 2026 (Pixel, affiches/social-une.css).
    Haut y 0–240, bas dès y 1736, colonne d’actions x ≥ 934 de y 1104 à 1736.
@@ -251,6 +445,11 @@ ${tiktok ? `
 .li-l1 { font: 600 30px/1.28 var(--sans); }
 .li-l2 { margin-top: 2px; font: 400 22px/1.3 var(--sans); }
 .li-cta { left: 56px; right: 216px; bottom: 270px; padding: 24px 28px; }
+.li-sports .li-sp { top: 356px; left: 56px; right: 216px; bottom: 300px; }
+.li-sports .li-kicker { margin-bottom: 4px; }
+.li-sp-title { font-size: 56px; }
+.li-end .li-sp-inline, .li-end .li-sp-more { margin-left: 0; margin-right: 0; }
+.li-sp-inline { max-height: 520px; }
 .li-cta p { font-size: 24px; }
 .li-cta .li-url { font-size: 36px; }
 .li-foot { left: 56px; right: 216px; bottom: 220px; border-top: 0; padding-top: 0; font: 400 18px/1.35 var(--sans); color: #555; font-weight: 400; }
@@ -271,12 +470,24 @@ function carouselAlts(model = {}) {
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const ed = `${model.edition?.label || 'La revue'} du Radar, ${frDate(model.edition?.day)}`;
   const lead = items[0];
+  const plan = sportsPlan(model, items.length), shows = (model.radio || []).some((r) => (r.shows || []).length);
   return [
     `Couverture : ${ed}.${lead?.title ? ` À la une : ${lead.title} (${lead.source || ''}).` : ''} ${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec.`,
     ...items.map((it, i) => `Article ${i + 1} sur ${items.length} : ${it.title}. ${authorsOf(it) ? `Par ${authorsOf(it)}, ` : ''}${it.source || ''}.${it.resume || it.excerpt ? ' ' + clip(it.resume || it.excerpt, 230) : ''}`),
-    `Et aussi : sport étudiant et radios étudiantes. Toutes les revues sur ${REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, '')}.`,
-  ].map((s) => s.replace(/\s+/g, ' ').trim());
+    ...plan.pages.map((blk) => `${blk.title}${blk.sub ? `, ${blk.sub.replace(/^./, (c) => c.toLowerCase())}` : ''} : ${sportsAlt(blk)}`),
+    `Et aussi : ${plan.inline ? `sport étudiant (${sportsAlt(plan.inline)})${shows ? ' et ' : ''}` : ''}${shows ? 'radios étudiantes' : ''}${plan.inline || shows ? '. ' : ''}Toutes les revues sur ${REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, '')}.`,
+  ].map((s) => s.replace(/\s+/g, ' ').replace(/\u2011/g, '-').trim());
+}
+
+/** Texte alternatif d'un bloc de rencontres : chaque rencontre, dans l'ordre affiché, avec le jour. */
+function sportsAlt(blk) {
+  const rows = blk.sections.flatMap((x) => x.rows.map((r) => {
+    const day = r.date ? core.frDay(r.date) : '';
+    if (x.list === 'resultats') return `${day}, ${r.sportName}, ${r.a}${r.sa ? ' ' + r.sa : ''}${r.b ? `, ${r.b}${r.sb ? ' ' + r.sb : ''}` : ''}`;
+    return `${[day, r.time].filter(Boolean).join(' à ')}, ${r.sportName}, ${r.a}${r.b ? ` ${r.verb || 'contre'} ${r.b}` : ''}`;
+  }));
+  return `${rows.join(' ; ')}${blk.more ? ` ; et ${blk.more} autres sur le-radar.ca/sports` : ''}`;
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };

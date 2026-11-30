@@ -24,15 +24,27 @@ assert.doesNotMatch(html, /undefined|NaN|\[object/);
 assert.equal((html.match(/class="li-brand(-sm)?"><img src="\/assets\/icon-512\.png"/g) || []).length, pages.length, 'logo sur chaque page');
 assert.doesNotMatch(html, /<span class="li-brand-sm">LE-RADAR/, 'pas de marque en texte simple');
 // Radios : « FM » après la fréquence, comme La une ; AM inchangé.
-// Sport : sport et équipes, puis date, heure et lieu sur une 2e ligne ; sans salle connue : « Chez les … » (équipe locale).
+// Sport (30 nov. 2026) : pages « Résultats récents » / « Prochains matchs » (revue-linkedin.js → sportsPlan), une équipe
+// par ligne, heure en colonne, « reçoit » / « visite » devant l'équipe hôte ou visitée ; jamais de « Chez les … » deviné.
+// Disposition et chevauchements : tests/revue-sports-pages.spec.mjs.
 {
-  const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
-  const h1 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [g] } });
-  assert.match(h1, /<span class="li-l1">🏀 Basketball féminin · Citadins \(UQAM\) vs Gaiters \(Bishop’s\)<\/span><span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters<\/span>/);
+  const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', date: '2026-11-26', time: '18:00', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
+  const one = { ...model, items: model.items.slice(0, 1) };
+  const h1 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [g] } });
+  // Un seul match : sur la page de fin (jamais seul sur une page), l'en-tête du jour dit la liste.
+  assert.match(h1, /<h4 class="li-sp-day">À venir · Jeudi 26 novembre<\/h4>/);
+  assert.match(h1, /<b class="li-sp-t">18 h<\/b><div class="li-sp-body"><p class="li-sp-tl"><span class="li-sp-tn">Citadins \(UQAM\)<\/span><\/p><p class="li-sp-tl"><span class="li-sp-vb">visite<\/span><span class="li-sp-tn">Gaiters \(Bishop’s\)<\/span><\/p><small class="li-sp-sp">🏀 Basketball féminin<\/small>/);
+  assert.doesNotMatch(h1, /Chez les/);
   assert.match(h1, /Calendrier : RSEQ\./);
-  const h2 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });
-  assert.match(h2, /<span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters · Centre sportif Bishop’s<\/span>/);
+  const h2 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });
+  assert.match(h2, /<small class="li-sp-sp">🏀 Basketball féminin · Centre sportif Bishop’s<\/small>/);
   assert.match(h2, /Calendrier et salles : RSEQ\./);
+  // Résultat : pointage en colonne, gagnant en gras, perdant atténué ; jamais « Chez les » pour un résultat.
+  const r = { emoji: '🏀', sport: 'Basketball (F)', kind: 'resultat', date: '2026-11-29', venue: 'Cégep Garneau', teams: [{ name: 'Lions', inst: 'Champlain St. Lawrence', score: 84 }, { name: 'Élans', inst: 'Garneau', score: 51 }] };
+  const h3 = renderLinkedInCarousel({ ...one, sports: { results: [r], next: [] } });
+  assert.match(h3, /<p class="li-sp-tl win"><span class="li-sp-tn">Lions \(Champlain St\. Lawrence\)<\/span><b class="li-sp-sc">84<\/b><\/p><p class="li-sp-tl lose"><span class="li-sp-tn">Élans \(Garneau\)<\/span><b class="li-sp-sc">51<\/b><\/p>/);
+  assert.doesNotMatch(h3, /Chez les/);
+  assert.match(h3, /Résultats et salles : RSEQ\./);
   const { withVenues } = await import('../scripts/revue/revue-social-pick.mjs');
   const id = '91669338-645a-4ef0-8c47-d678db17ce23';
   const v = await withVenues({ sports: { results: [], next: [{ ...g, gameId: id }, { ...g }] } }, { fetchImpl: async (u) => ({ ok: true, json: async () => ({ SportFacilityDescription: u.includes(id) ? 'Gymnase  Bishop’s' : '' }) }) });
@@ -152,10 +164,15 @@ assert.match(noimg, /li-article--noimg/);
   const sail = { emoji: '⛵', sport: 'Voile', sportKey: 'sailing', kind: 'avenir', date: '2026-11-28', event: 'Régate', text: 'voile', teams: [{ name: 'Rouge et Or', inst: 'ULaval' }] };
   const picked = P.pickSports({ sports: { results: [], next: [coll, uni, derby, hockey, sail] } });
   assert.equal(picked.next[0].text, 'voile', 'voile en tête malgré une note plus basse');
-  const many = Array.from({ length: 8 }, (_, i) => g({ text: `m${i}` }));
-  const html = renderLinkedInCarousel({ ...model, sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
-  assert.equal((html.match(/<span class="li-l1">/g) || []).length, 6, 'voile + 5 matchs (hors plafond)');
-  assert.match(html, /<li data-keep="1"><span class="li-l1">⛵ Voile/, 'voile protégée de l’ajustement de la page');
+  const many = Array.from({ length: 8 }, (_, i) => g({ text: `m${i}`, teams: [{ name: `A${i}`, inst: 'X' }, { name: `B${i}`, inst: 'Y' }] }));
+  const html = renderLinkedInCarousel({ ...model, items: model.items.slice(0, 1), sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
+  assert.equal((html.match(/<div class="li-sp-row"/g) || []).length, 6, 'voile + 5 matchs (hors plafond)');
+  assert.match(html, /<div class="li-sp-row" data-date="2026-11-28" data-keep="1">/, 'voile protégée de l’ajustement de la page');
+  assert.match(html, /Et 3\u00a0autres sur le\u2011radar\.ca\/sports/, 'le reste annoncé, jamais retiré en silence');
+  // Carrousel plein (8 articles) : 3 rencontres au plus sur la page de fin (+ la voile).
+  const full = renderLinkedInCarousel({ ...model, sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
+  assert.equal((full.match(/<div class="li-sp-row"/g) || []).length, 4, 'voile + 3 matchs sur la page de fin');
+  assert.equal((full.match(/<section class="li-page/g) || []).length, 10, '10 images au plus');
   // Radio : FM > AM > web ; en ondes ou bientôt ; grande écoute ; une émission par station, stations par note.
   const at = (h) => h * 60;
   assert.ok(P.showScore('CHYZ 94,3', { start: '19:30', end: '21:30' }, at(19.5)) > P.showScore('CJLO 1690AM', { start: '19:30', end: '21:30' }, at(19.5)), 'FM avant AM');

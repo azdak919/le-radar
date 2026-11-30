@@ -31,10 +31,18 @@ const UPCOMING = [
   g('2026-12-04', '19:30', 'Basketball (H)', 'basketball', T('Aigles', 'Ahuntsic'), 'visite', T('Filons', 'Thetford')),
   g('2026-12-04', '20:30', 'Basketball (H)', 'basketball', T('Cavaliers', 'Champlain Saint-Lambert'), 'visite', T('Nomades', 'Montmorency')),
 ];
+// Noms les plus longs des résultats RSEQ du 29 nov. 2026 (le perdant passait sous le pointage, 30 nov.).
+const LONG_RESULTS = [
+  r('2026-11-29', 'Volleyball (H)', 'volleyball', T('Cavaliers', 'Champlain Saint-Lambert', 2), T('Cyclones', 'Lanaudière à L’Assomption', 0)),
+  r('2026-11-29', 'Volleyball (F)', 'volleyball', T('Bleu Marin', 'la Gaspésie et des Îles', 2), T('Panthères', 'Mérici collégial privé', 0)),
+  r('2026-11-29', 'Volleyball (F)', 'volleyball', T('Portageuses', 'Rivière-du-Loup', 2), T('Bleu Marin', 'la Gaspésie et des Îles', 0)),
+  r('2026-11-29', 'Volleyball (H)', 'volleyball', T('Dynamiques', 'Jean-de-Brébeuf', 2), T('Cyclones', 'Lanaudière à L’Assomption', 0)),
+];
 const DAY = '2026-11-30';
 const pages = (items, list, title) => L.paginate(L.chronological(items, { desc: list === 'resultats' })).map((chunk, i, all) => ({ kind: 'more', list, title, date: DAY, wave: list, page: i + 1, pages: all.length, uni: false, time: '', items: chunk }));
 const CASES = [
   ...pages(RESULTS, 'resultats', 'Résultats récents').map((m) => [`résultats ${m.page}/${m.pages}`, m]),
+  ...pages(LONG_RESULTS, 'resultats', 'Résultats récents').map((m) => [`résultats, noms longs ${m.page}/${m.pages}`, { ...m, longs: true }]),
   ...pages(UPCOMING, 'avenir', 'À venir').map((m) => [`à venir ${m.page}/${m.pages}`, m]),
   // Jour chargé : les mêmes rencontres le même jour, en « Aussi aujourd'hui » (au plus L.MORE_MAX lignes et un renvoi).
   ['aussi aujourd’hui', { kind: 'more', date: '2026-12-04', wave: 'soir', uni: false, time: '', items: L.chronological(UPCOMING.map((x) => ({ ...x, kind: 'game', date: '2026-12-04' }))) }],
@@ -90,7 +98,9 @@ for (const format of ['match-story', 'match-tiktok']) {
       expect(a.minTeamPx, 'équipes lisibles au téléphone').toBeGreaterThanOrEqual(26);
       expect(a.lastRow, 'la liste finit au-dessus du pied').toBeLessThan(a.footTop - 8);
       expect(a.rows, 'au plus 6 matchs par image').toBeLessThanOrEqual(L.MORE_MAX);
-      if (m.list === 'resultats') {
+      if (m.longs) {
+        expect(a.heading).toBe('Résultats récents'); expect(a.sub).toBe('Dimanche 29 novembre');
+      } else if (m.list === 'resultats') {
         expect(a.pill).toBe('Résultats'); expect(a.heading).toBe('Résultats récents');
         expect(a.sub, 'sous-titre exact (jamais « horaire du jour »)').toBe(m.page === 1 ? 'Du 28 au 29 novembre' : 'Vendredi 27 novembre');
         if (m.page === 1) expect(a.days, 'du plus récent au plus ancien').toEqual(['Dimanche 29 novembre', 'Samedi 28 novembre']);

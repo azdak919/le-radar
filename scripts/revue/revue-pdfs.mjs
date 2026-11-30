@@ -19,10 +19,10 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
-import { socialModel, withVenues } from './revue-social-pick.mjs';
+import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -94,7 +94,15 @@ async function printLinkedIn(browser, id) {
   const file = join(root, 'data/revue/reviews', `${id}.json`);
   if (!existsSync(file)) { console.log(`   (carrousel LinkedIn sauté : ${file} absent)`); return; }
   // Réseaux seulement : les meilleurs articles (note sociale). La page et les PDF d'impression restent complets.
-  const model = await withVenues(socialModel(JSON.parse(readFileSync(file, 'utf8')), { root }));
+  // Pages sport : jamais un match déjà commencé à la dernière publication prévue (formats.revue), et « Prochains matchs »
+  // complété par les matchs réels de sports-masthead.json quand la fenêtre de la revue (3 jours) en donne moins de 5.
+  const raw = JSON.parse(readFileSync(file, 'utf8'));
+  const { CFG: REVUE_CFG } = await import('../social/revue-post.mjs');
+  const notBefore = latestPostTime(REVUE_CFG.slots, raw.edition?.id);
+  let masthead = null;
+  try { masthead = JSON.parse(readFileSync(join(root, 'sports-masthead.json'), 'utf8')); } catch { /* sans complément */ }
+  const model = await withVenues(socialModel(raw, { root, notBefore, extra: extraSports(masthead, raw.edition?.day) }));
+  console.log(`   sport : matchs annoncés à partir de ${notBefore || '—'} le ${raw.edition?.day}`);
   const html = renderLinkedInCarousel(model);
   const page = await browser.newPage({ viewport: { width: LI_W, height: LI_H } });
   // Servi depuis la même origine que le site local : sinon (about:blank) les polices du site sont refusées.
@@ -111,6 +119,10 @@ async function printLinkedIn(browser, id) {
     } catch { await route.continue(); }
   });
   await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  // Pages sport : police mesurée, aucun chevauchement (revue-linkedin.js → fitSportsLists, 30 nov. 2026) ; avant le
+  // retrait des lignes de radio de la page de fin, qui dépend de la place laissée par le sport.
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (4:5)', JSON.stringify(await page.evaluate(fitSportsLists)));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
@@ -170,6 +182,8 @@ async function printTikTok(browser, id, model) {
     } catch { await route.continue(); }
   });
   await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (TikTok)', JSON.stringify(await page.evaluate(fitSportsLists)));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));

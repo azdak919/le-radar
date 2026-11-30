@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { frontRanks, scoreItem } from '../social/selection.mjs';
 import { rseqVenue, popularity } from '../social/match-story-lib.mjs';
+import { pickSports as pickMasthead } from '../social/une-lib.mjs';
 
 /** Couverture + 8 articles + page finale = 10 pages, le maximum d'un carrousel Instagram ou Facebook. */
 export const SOCIAL_MAX = 8;
@@ -33,8 +34,16 @@ export function pickSocialItems(items = [], { ranks = new Map(), now = Date.now(
     .map((x) => ({ ...x.it, title: cleanTitle(x.it.title, x.it.source) }));
 }
 
-/** Modèle de la revue pour le carrousel : mêmes données, articles choisis (rangs de l'accueil lus dans news.json). */
-export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX } = {}) {
+/**
+ * Modèle de la revue pour le carrousel : mêmes données, articles choisis (rangs de l'accueil lus dans news.json).
+ * `notBefore` (« HH:MM », Montréal) : heure de publication la plus tardive prévue pour ce carrousel ; un match du jour même
+ * qui commence avant (ou sans heure connue) n'est pas annoncé — il serait déjà commencé (revue du soir du 29 nov. :
+ * « Torrents reçoit Piranhas, 20 h » publié à 20 h 45 et 21 h 15). `extra` ({ next }) : matchs à venir réels de
+ * sports-masthead.json (extraSports) pour compléter « Prochains matchs » jusqu'à 5 quand la fenêtre de la revue
+ * (3 jours) en donne moins (revue du 30 nov. matin : 2 matchs le 3 déc., alors que la story du même matin en listait
+ * 9 les 3 et 4 déc.).
+ */
+export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, notBefore = '', extra = null } = {}) {
   const now = Date.parse(model.datePublished || '') || Date.now();
   let ranks = new Map();
   try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
@@ -42,7 +51,48 @@ export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX } = 
   // Couverture : la photo de l'article en tête du carrousel (pas celle de la revue complète), sinon celle de la revue.
   const lead = items.find((it) => it.image && !it.imageStock);
   const image = items[0] && lead === items[0] ? { url: lead.image, credit: lead.credit, source: lead.source, title: lead.title } : model.image;
-  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports(model), radio: pickRadio(model) };
+  const day = model.edition?.day || '';
+  const sp = model.sports || {};
+  const next = topUpNext((sp.next || []).filter((g) => notStarted(g, day, notBefore)), (extra?.next || []).filter((g) => notStarted(g, day, notBefore)));
+  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports({ sports: { ...sp, next } }), radio: pickRadio(model) };
+}
+
+/** Pas encore commencé à `notBefore` (« HH:MM ») le jour `day` : les jours suivants, ou le jour même à une heure connue ≥ notBefore. */
+export function notStarted(g, day, notBefore = '') {
+  if (!notBefore || !day || !g?.date || g.date > day) return !g?.date || !day || g.date >= day;
+  if (g.date < day) return false;
+  const t = String(g.time || '').match(/^(\d{1,2}):(\d{2})/);
+  return !!t && `${t[1].padStart(2, '0')}:${t[2]}` >= notBefore;
+}
+
+/** Heure de publication la plus tardive prévue pour un créneau de la revue (formats.revue.slots.<id>.networks), « HH:MM ». */
+export function latestPostTime(slots = {}, id = '') {
+  return Object.values(slots?.[id]?.networks || {}).map((t) => String(t).match(/^(\d{1,2}):(\d{2})$/)).filter(Boolean)
+    .map((m) => `${m[1].padStart(2, '0')}:${m[2]}`).sort().at(-1) || '';
+}
+
+/**
+ * Matchs à venir réels de sports-masthead.json (même module que la revue et les stories) du jour `day` à `day + nextDays`,
+ * deux équipes ou épreuve nommée. Résultats : pas de complément (ceux des revues précédentes ne sont jamais répétés).
+ */
+export function extraSports(masthead, day, { nextDays = 7 } = {}) {
+  if (!masthead || !day) return { next: [] };
+  const { next } = pickMasthead(masthead, day, { max: 1000, days: 0, nextDays });
+  return { next: next.filter((r) => r.date >= day && r.teams?.length) };
+}
+
+const who = (t) => `${t?.name || ''}|${t?.inst || ''}`;
+const nextKey = (g) => [g.date, g.sport, g.event || '', ...(g.teams || []).map(who).sort()].join('§');
+/** Complète la liste de la revue jusqu'à `n` matchs (hors voile) avec les plus populaires de `extra`, sans doublon. */
+export function topUpNext(list = [], extra = [], n = 5) {
+  const out = [...list], have = new Set(list.map(nextKey));
+  const count = () => out.filter((g) => !isSail(g)).length;
+  for (const g of rankSports(extra.filter((g) => !isSail(g)))) {
+    if (count() >= n) break;
+    const k = nextKey(g); if (have.has(k)) continue;
+    have.add(k); out.push(g);
+  }
+  return out;
 }
 
 /** Salle de chaque match du carrousel (API publique du RSEQ, comme la story Jour de match) ; inconnue : rien. */
@@ -50,7 +100,8 @@ export async function withVenues(model, { fetchImpl = fetch } = {}) {
   const add = async (list = []) => Promise.all(list.map(async (g) => (g.venue || !g.gameId ? g : { ...g, venue: await rseqVenue(g.gameId, { fetchImpl }) || '' })));
   const sp = model.sports || {};
   const cut = (list = [], n) => [...list.filter(isSail), ...list.filter((g) => !isSail(g)).slice(0, n)];
-  return { ...model, sports: { ...sp, results: await add(cut(sp.results, 2)), next: await add(cut(sp.next, 5)) } };
+  // Au plus 5 résultats et 5 matchs à venir (une page sport chacun, scripts/revue/revue-linkedin.js → sportsPlan).
+  return { ...model, sports: { ...sp, results: await add(cut(sp.results, 5)), next: await add(cut(sp.next, 5)) } };
 }
 
 // ── Dernière page : sport et radio choisis par popularité (réseaux seulement) ──────────────────────────────────────

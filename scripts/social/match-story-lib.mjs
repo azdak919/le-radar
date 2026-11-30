@@ -3,6 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pickSports, frShort, frHour, frDay, torontoMinutes, institutionColor, institutionSigle } from './une-lib.mjs';
+// Listes de matchs : logique partagée avec les pages sport du carrousel de la revue (scripts/revue/revue-linkedin.js).
+import listCore from './match-list-core.cjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 /** Dossier des logos d'équipes, déposés à la main (aucun téléchargement automatique) : <registryId>.png|.svg|.webp. */
@@ -50,13 +52,8 @@ export function montrealDay(now = Date.now()) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(now));
 }
 
-/** « Basketball (F) » → « Basketball féminin » ; (H) → masculin ; voile sans catégorie → mixte (flottes mixtes). */
-export function sportLabelFr(label, sportKey = '') {
-  const s = String(label || '').trim();
-  const m = s.match(/^(.*?)\s*\((F|H|M|mixte)\)$/i);
-  if (m) return `${m[1]} ${{ f: 'féminin', h: 'masculin', m: 'masculin', mixte: 'mixte' }[m[2].toLowerCase()]}`;
-  return sportKey === 'sailing' && !/mixte/i.test(s) ? `${s} mixte` : s;
-}
+/** « Basketball (F) » → « Basketball féminin » ; (H) → masculin ; voile sans catégorie → mixte (match-list-core.cjs). */
+export const sportLabelFr = listCore.sportLabelFr;
 const slug = (x) => String(x || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
 /** Clé d'état stable : jour + identifiant RSEQ (repli : équipes et heure) ; régate : jour + épreuve. */
@@ -104,19 +101,12 @@ export function todaysMatches(masthead, day, { max = 6, notBefore = -1 } = {}) {
  * à venir du plus proche au plus lointain) et au plus `perPage` matchs par image — au-delà, une 2e image (pagination
  * équilibrée : 9 → 5 + 4), jamais une liste tassée.
  */
-export const LIST_PER_PAGE = 5;
+export const LIST_PER_PAGE = listCore.LIST_PER_PAGE;
 /** « Aussi aujourd'hui » (jour chargé, un seul jour) : au plus MORE_MAX lignes, le reste en renvoi vers le-radar.ca/sports. */
 export const MORE_MAX = 6;
-const chronoKey = (x) => `${x.date || ''}T${/^\d{1,2}:\d{2}/.test(String(x.time || '')) ? String(x.time).padStart(5, '0') : '99:99'}`;
-/** Tri chronologique (desc : du plus récent au plus ancien). Stable : à égalité, l'ordre de popularité reste. */
-export const chronological = (list, { desc = false } = {}) => [...list].sort((a, b) => (desc ? chronoKey(b).localeCompare(chronoKey(a)) : chronoKey(a).localeCompare(chronoKey(b))));
-/** Découpe en pages équilibrées d'au plus `perPage` (9 → 5 + 4, 10 → 5 + 5, 11 → 4 + 4 + 3). */
-export function paginate(items, perPage = LIST_PER_PAGE) {
-  if (!items.length) return [];
-  const n = Math.ceil(items.length / Math.max(1, perPage)), out = [];
-  for (let i = 0, from = 0; i < n; i++) { const size = Math.ceil((items.length - from) / (n - i)); out.push(items.slice(from, from + size)); from += size; }
-  return out;
-}
+/** Tri chronologique (desc : du plus récent au plus ancien) et pages équilibrées (9 → 5 + 4) : match-list-core.cjs. */
+export const chronological = listCore.chronological;
+export const paginate = listCore.paginate;
 export function quietDayLists(masthead, day, { resultDays = 3, nextDays = 7, max = 9, perPage = LIST_PER_PAGE } = {}) {
   const { results, next } = pickSports(masthead, day, { max: 1000, days: resultDays, nextDays });
   const sail = (r) => r.sportKey === 'sailing' || /^voile\b/i.test(String(r.sport || ''));
@@ -290,15 +280,8 @@ export function planWave(stories, { maxPerWave = 4 } = {}) {
 export const allOrNone = (list) => (list.length && list.every((x) => x.logo) ? list : list.map((x) => ({ ...x, logo: '' })));
 
 const cap = (s) => String(s || '').replace(/^./, (c) => c.toUpperCase());
-/** « 27 novembre », « 1er décembre » (sans jour de la semaine). */
-const dayMonth = (ymd) => { const d = new Date(`${ymd}T12:00:00Z`); const n = d.getUTCDate(); return `${n === 1 ? '1er' : n}\u00a0${new Intl.DateTimeFormat('fr-CA', { month: 'long', timeZone: 'UTC' }).format(d)}`; };
 /** Période réellement couverte : « Vendredi 27 novembre », « Du 27 au 29 novembre », « Du 28 novembre au 2 décembre ». */
-export function dayRange(from, to) {
-  if (!from) return '';
-  if (!to || to === from) return cap(frDay(from));
-  const same = from.slice(0, 7) === to.slice(0, 7), f = dayMonth(from);
-  return `Du ${same ? f.split('\u00a0')[0] : f} au ${dayMonth(to)}`;
-}
+export const dayRange = listCore.dayRange;
 
 /** Modèle de la page (affiches/social-une.html, format « match-story ») : seulement ce que l'affiche montre. */
 export function matchStoryModel(m, { index = 0, total = 1, root = ROOT } = {}) {
