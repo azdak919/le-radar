@@ -29,6 +29,13 @@ export function weekendWindow(now = Date.now(), { sundayFromHour = null } = {}) 
 }
 
 export const shortCollege = s => String(s || '').replace(/^(Collège|Cégep|College)\s+(de la |de l'|de |du |d'|des )?/i, '').replace(/^Collège\s+/i, '').trim();
+/** Retire le type d’établissement (College, Cégep, …) encore présent dans le nom, sans inventer de sigle. */
+export function compactSchool(name) {
+  return String(name || '')
+    .replace(/\b(C[ée]gep|Coll[eè]ge|College|Universit[ée])\b/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 const isInt = n => Number.isInteger(n) && n >= 0;
 
 /**

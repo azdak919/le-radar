@@ -8,7 +8,7 @@ import {
   buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, coverSportEmojis, ICON_ASSET, RESULTS_TITLE, SLOGAN,
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
-  paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint,
+  paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint, compactSchool,
 } from '../scripts/social/formats-carousel.mjs';
 import { PHOTO_TILE_VEIL, photoTileBackground, brandColorFor } from '../scripts/social/result-tile.mjs';
 
@@ -62,6 +62,26 @@ assert.equal(officialSigle({ full: 'Cégep Ahuntsic', name: 'Ahuntsic' }, 'colle
 assert.equal(displaySide({ name: 'Carabins', full: 'Université de Montréal' }, 'universitaire').label, 'Carabins (UdeM)');
 assert.equal(displaySide({ name: 'Era', full: 'Cégep Ahuntsic' }, 'collegial').label, 'Era (Ahuntsic)', 'nom court déjà dans les données, pas un sigle inventé');
 assert.equal(displaySide({ nick: 'Era', name: 'Ahuntsic', full: 'Cégep Ahuntsic' }, 'collegial').label, 'Era (Ahuntsic)', 'surnom + nom court (sortie de collectGames)');
+assert.equal(compactSchool('Champlain College Lennoxville'), 'Champlain Lennoxville');
+assert.equal(compactSchool('Champlain College Saint-Lambert'), 'Champlain Saint-Lambert');
+assert.equal(compactSchool('John Abbott College'), 'John Abbott');
+assert.equal(compactSchool('Dawson College'), 'Dawson');
+assert.equal(displaySide({ name: 'Cougars', full: 'Champlain College Lennoxville' }, 'collegial').label, 'Cougars (Champlain Lennoxville)');
+assert.equal(displaySide({ name: 'Cavaliers', full: 'Champlain College Saint-Lambert' }, 'collegial').sigle, 'Champlain Saint-Lambert');
+
+const longOpp = {
+  key: 'cham1', date: '2026-11-27', sport: 'basketball', sex: 'F', sector: 'collegial', division: 'D1',
+  A: { name: 'Cavaliers', full: 'Champlain College Saint-Lambert', score: 72 },
+  B: { name: 'Cougars', full: 'Champlain College Lennoxville', score: 41 },
+  tie: false,
+};
+const longHtml = buildPageHtmls({ window: { start: '2026-11-27', end: '2026-11-29' }, uni: [], coll: [longOpp], otherCount: 0 }, '3x4')
+  .pages.filter(p => p.kind === 'list').map(p => p.html).join('\n');
+assert.match(longHtml, /contre Cougars \(Champlain Lennoxville\)/);
+assert.doesNotMatch(longHtml, /Champlain College Lennoxville/, 'pas le nom long au complet');
+assert.match(longHtml, /Champlain Saint-Lambert/);
+assert.match(longHtml, /<p class="vs"/);
+
 
 assert.equal(officialSigle({ full: 'Cégep Ahuntsic', name: 'Era' }, 'collegial'), '');
 
@@ -104,7 +124,8 @@ for (const size of ['3x4', '4x5']) {
   assert.match(built.pages[0].html, /box-shadow: 0 0 0 16px/, size + ' : marge du masque sous les ondes');
   assert.match(built.pages[0].html, /column-gap: 20px/, size + ' : écart fixe point–texte');
   assert.match(built.pages[0].html, /class="k-emo"/, size + ' : emoji de sport isolé du H');
-  assert.match(html, /padding-inline-end: 18px/, size + ' : 🏒 ne touche pas le H');
+  assert.match(html, /\.tile-page \.head h1 \{[^}]*gap: 0;/, size + ' : un espace normal entre emoji et titre');
+  assert.match(html, /padding-inline-end: 0\.2em/, size + ' : dégagement du glyphe, pas 40 px');
   assert.match(built.pages[0].html, /ms-foot-ink/);
   assert.match(html, /glissez/);
   assert.match(html, /Projet indépendant, sans affiliation/);
@@ -226,8 +247,13 @@ assert.ok(visColor.fill, 'couleur de l’institution gagnante');
 
 assert.equal(tileDate('2026-11-26'), '26 nov.');
 const tileCss = resultTilePageCss(1080, 1440);
-assert.match(tileCss, /padding-inline-end: 18px/, 'emoji du titre : écart avant le H');
-assert.match(tileCss, /\.g-23 \.sc \{ font-size: 72px/, '2x3 : scores assez petits pour laisser emoji et genre');
+assert.match(tileCss, /\.tile-page \.head h1 \{[^}]*gap: 0;/, 'emoji du titre : pas de gouttière de 22 px');
+assert.match(tileCss, /padding-inline-end: 0\.2em/, 'dégagement du glyphe seulement');
+assert.match(tileCss, /\.tile p \{ margin: 0/, 'pas de marge 1em parasite dans la tuile');
+assert.match(tileCss, /justify-content: center/);
+assert.match(tileCss, /\.tile-page \.ms-foot \{[^}]*box-sizing: border-box/, 'pied sans chevauchement des tuiles');
+assert.match(tileCss, /overflow-wrap: anywhere/);
+assert.match(tileCss, /\.g-23 \.sc \{ font-size: 72px/);
 assert.match(tileCss, /\.g-23 \.emo \{ font-size: 26px/);
 
 

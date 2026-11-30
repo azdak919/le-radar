@@ -141,7 +141,7 @@ export function resultTileHtml({
   const bg = isPhoto ? photoTileBackground(cssUrl(src), fill) : `background:${fill};`;
   const credit = vis.credit || '';
   const cls = ['tile', extraClass, isPhoto ? 'photo' : ''].filter(Boolean).join(' ');
-  const day = date ? `<span class="vs-date">· ${esc(date)}</span>` : '';
+  const day = date ? `<span class="vs-date">·\u00A0${esc(date)}</span>` : '';
   return `<article class="${cls}" style="${bg}color:${fg}">
     ${emoji ? `<p class="emo">${esc(emoji)}</p>` : ''}
     ${sportLabel ? `<p class="sp">${esc(sportLabel)}</p>` : ''}
@@ -163,8 +163,8 @@ export function resultTilePageCss(w, h) {
 .tile-page .head { position: absolute; top: 0; left: 0; right: 0; height: ${headH}px; padding: 36px 56px 20px; background: ${PAPER}; z-index: 2; box-sizing: border-box; }
 .tile-page .head .row { display: flex; align-items: center; justify-content: space-between; }
 .tile-page .head .kicker { margin-top: 18px; font: 700 22px/1.2 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; }
-.tile-page .head h1 { margin: 10px 0 0; font: 700 44px/1.2 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 22px; }
-.tile-page .head h1 .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; flex: none; padding-inline-end: 18px; }
+.tile-page .head h1 { margin: 10px 0 0; font: 700 44px/1.2 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 0; }
+.tile-page .head h1 .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; flex: none; padding-inline-end: 0.2em; }
 .tile-page .head .when { margin: 0; font: 700 24px/1.2 Inter, sans-serif; color: ${INK}; text-align: right; max-width: 640px; }
 .tile-page .grid { position: absolute; top: ${headH}px; left: 0; right: 0; bottom: ${footH}px; display: grid; gap: 0; }
 .g-hero { grid-template-columns: 1fr 1fr; grid-template-rows: 1.2fr 1fr; }
@@ -179,29 +179,28 @@ export function resultTilePageCss(w, h) {
 .g-23b .tile:nth-child(5) { grid-column: 5 / 7; }
 .g-12 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
 .g-full { grid-template-columns: 1fr; grid-template-rows: 1fr; }
-.tile { padding: 28px 28px 24px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; overflow: hidden; box-sizing: border-box; }
-.tile .emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-size: 40px; line-height: 1; margin-bottom: 6px; }
-.tile .sp { font: 700 22px/1.15 Inter, sans-serif; letter-spacing: 0.02em; }
-.tile .sc { margin: 8px 0 4px; font: 700 108px/0.82 'Source Serif 4', Georgia, serif; letter-spacing: -0.05em; }
+.tile { padding: 12px 16px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; overflow: hidden; box-sizing: border-box; min-width: 0; container-type: inline-size; }
+.tile p { margin: 0; max-width: 100%; }
+.tile .emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-size: 40px; line-height: 1; margin: 0 0 4px; }
+.tile .sp { font: 700 22px/1.15 Inter, sans-serif; letter-spacing: 0.02em; margin: 0 0 2px; }
+.tile .sc { margin: 6px 0 2px; font: 700 108px/0.82 'Source Serif 4', Georgia, serif; letter-spacing: -0.05em; }
 .tile .win { font: 700 40px/1.05 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; }
-.tile .sg { margin-top: 4px; font: 600 22px/1.15 Inter, sans-serif; }
-.tile .vs { margin-top: 8px; font: 600 22px/1.3 Inter, sans-serif; max-width: 100%; padding: 0 10px; overflow-wrap: break-word; }
+.tile .sg { margin-top: 2px; font: 600 22px/1.15 Inter, sans-serif; }
+.tile .vs { margin-top: 6px; font: 600 22px/1.25 Inter, sans-serif; max-width: 100%; padding: 0 8px; box-sizing: border-box; overflow-wrap: anywhere; font-size: clamp(15px, 4.2cqi, 22px); }
 .tile .vs-date { white-space: nowrap; }
-.tile .ph-credit { margin-top: 10px; font: 600 16px/1.3 Inter, sans-serif; color: ${PAPER}; text-shadow: 0 1px 4px ${INK}; }
-.g-23 .vs, .g-23b .vs { font-size: 20px; }
+.tile .ph-credit { margin-top: 8px; font: 600 16px/1.3 Inter, sans-serif; color: ${PAPER}; text-shadow: 0 1px 4px ${INK}; }
+.g-23 .vs, .g-23b .vs { font-size: clamp(15px, 4.4cqi, 20px); }
 .g-hero .hero .sc, .g-full .sc { font-size: ${heroSc}px; }
 .g-hero .hero .win, .g-full .win { font-size: 56px; }
 .g-hero .hero .sp, .g-full .sp { font-size: 26px; }
-.g-23 { }
-.g-23 .tile { padding: 12px 18px 12px; justify-content: center; }
-.g-23 .emo { font-size: 26px; margin-bottom: 0; }
+.g-23 .emo { font-size: 26px; margin-bottom: 2px; }
 .g-23 .sp { font-size: 18px; }
 .g-23 .sc { font-size: 72px; margin: 4px 0 2px; }
 .g-23 .win { font-size: 30px; }
 .g-23 .sg { font-size: 18px; }
 .g-23b .sc { font-size: 92px; }
 .g-23 .ph-credit, .g-23b .ph-credit { font-size: 14px; }
-.tile-page .ms-foot { height: ${footH}px; justify-content: center; padding-top: 16px; }
+.tile-page .ms-foot { height: ${footH}px; box-sizing: border-box; justify-content: center; padding: 12px 56px 16px; }
 `.trim();
 }
 

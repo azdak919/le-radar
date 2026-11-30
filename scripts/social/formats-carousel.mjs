@@ -5,7 +5,7 @@
 // Genre en toutes lettres. Sigles officiels : institution-labels-lib, jamais inventés.
 // Pas de formule « Chez les … » sur les tuiles.
 import { createRequire } from 'node:module';
-import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
+import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege, compactSchool } from './formats.mjs';
 import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
 import { winnerBlipPaint } from './winner-blip.mjs';
 import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS } from './formats-carousel-cover.mjs';
@@ -25,7 +25,7 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL };
+export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL, compactSchool };
 /** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
 export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
@@ -43,9 +43,9 @@ export function displaySide(side, sector) {
   if (sector !== 'universitaire') {
     // Surnom de l’équipe, puis nom court déjà dans les données (shortCollege / sigle fourni). On n’invente aucun sigle.
     const nick = side.nick || '';
-    const school = (side.sigle && ![nick, side.name].filter(Boolean).map(s => s.toLowerCase()).includes(side.sigle.toLowerCase()) ? side.sigle : '')
+    const school = compactSchool((side.sigle && ![nick, side.name].filter(Boolean).map(s => s.toLowerCase()).includes(side.sigle.toLowerCase()) ? side.sigle : '')
       || shortCollege(side.full || side.instName || '')
-      || '';
+      || '');
     const team = nick || (side.name && side.name.toLowerCase() !== school.toLowerCase() ? side.name : '') || school;
     if (school && team && school.toLowerCase() !== team.toLowerCase()) return { name: team, sigle: school, label: `${team} (${school})` };
     return { name: team, sigle: '', label: team };
