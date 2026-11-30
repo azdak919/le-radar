@@ -9,7 +9,7 @@ import { createRequire } from 'node:module';
 import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
 import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
 import { winnerBlipPaint } from './winner-blip.mjs';
-import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts } from './formats-carousel-cover.mjs';
+import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS } from './formats-carousel-cover.mjs';
 import { tileVisual, winnerPaint, brandColorFor } from './result-tile.mjs';
 import { harvestStudentSportPhotos, matchPhotoForGame } from './student-sport-photos.mjs';
 
@@ -26,7 +26,7 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml };
+export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS };
 /** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
 export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
@@ -294,7 +294,7 @@ ${socialFootCss({ align: 'start', inset: 64 })}
 .sections { position: absolute; top: 120px; left: 64px; right: 64px; bottom: 190px; overflow: hidden; display: flex; flex-direction: column; }
 .level { font: 700 28px/1 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; margin: 8px 0 10px; flex: 0 0 auto; }
 .sport { font: 700 52px/1.2 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; flex: 0 0 auto; display: flex; align-items: baseline; gap: 22px; }
-.sport .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 42px; line-height: 1; flex: none; padding-inline-end: 10px; }
+.sport .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 42px; line-height: 1; flex: none; padding-inline-end: 18px; }
 .game { padding: 18px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; }
 .g1 { margin: 0; font: 600 46px/1.22 Inter, sans-serif; }
 .g1 .win { font-weight: 700; }

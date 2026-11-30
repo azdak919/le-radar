@@ -7,7 +7,7 @@ import {
   carouselGames, weekendCarouselModel, officialSigle, displaySide, paginateList, planPages,
   buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, coverSportEmojis, ICON_ASSET, RESULTS_TITLE, SLOGAN,
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
-  harvestStudentSportPhotos,
+  harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
 } from '../scripts/social/formats-carousel.mjs';
 import { PHOTO_TILE_VEIL, photoTileBackground, brandColorFor } from '../scripts/social/result-tile.mjs';
 
@@ -95,6 +95,11 @@ for (const size of ['3x4', '4x5']) {
   assert.match(built.pages[0].html, /Carabins \(UdeM\)/, size + ' : sigle sous les équipes en couverture');
   assert.match(built.pages[0].html, /font: 700 124px/, size + ' : scores nettement plus gros');
   assert.match(built.pages[0].html, /\.radar-cover \.contact p \{ margin: 0; \}/, size + ' : pas de marge parasite sous le score');
+  assert.match(built.pages[0].html, /class="contact-text"/, size + ' : masque d’encre derrière le texte');
+  assert.match(built.pages[0].html, /box-shadow: 0 0 0 16px/, size + ' : marge du masque sous les ondes');
+  assert.match(built.pages[0].html, /column-gap: 20px/, size + ' : écart fixe point–texte');
+  assert.match(built.pages[0].html, /class="k-emo"/, size + ' : emoji de sport isolé du H');
+  assert.match(html, /padding-inline-end: 18px/, size + ' : 🏒 ne touche pas le H');
   assert.match(built.pages[0].html, /ms-foot-ink/);
   assert.match(html, /glissez/);
   assert.match(html, /Projet indépendant, sans affiliation/);
@@ -235,3 +240,39 @@ assert.equal(brandColorFor('Université du Québec à Montréal').color, '#0A55A
 assert.equal(brandColorFor('Université Concordia').color, '#912338');
 assert.equal(brandColorFor('Université de Montréal').color, '#0057AC');
 assert.equal(brandColorFor('Université du Québec à Trois-Rivières').color, '#006534');
+
+// Disposition générique : aucun bloc de texte ne croise un point ni un autre bloc.
+assert.equal(COVER_METRICS.blipGap, 20);
+assert.equal(false, boxesOverlap({ x: 0, y: 0, w: 10, h: 10 }, { x: 10, y: 0, w: 10, h: 10 }));
+assert.equal(true, boxesOverlap({ x: 0, y: 0, w: 10, h: 10 }, { x: 9, y: 0, w: 10, h: 10 }));
+
+function layoutOf(games, w, h) {
+  return layoutCoverClusters(computeCoverContacts(games), w, h);
+}
+
+const fixtureLayout34 = layoutCoverClusters(computeCoverContacts([...(model.uni || []), ...(model.coll || [])]), 1080, 1440);
+assertCoverLayoutClear(fixtureLayout34);
+assertCoverLayoutClear(layoutCoverClusters(computeCoverContacts([...(model.uni || []), ...(model.coll || [])]), 1080, 1350));
+
+const packedGames = [...packUni, ...packColl];
+assertCoverLayoutClear(layoutOf(packedGames, 1080, 1440));
+assertCoverLayoutClear(layoutOf(packedGames, 1080, 1350));
+
+// Jeu synthétique large (scores à trois chiffres, noms longs) : pas de valeurs en dur pour une semaine donnée.
+const bulky = [
+  { date: '2026-01-01', sport: 'hockey', sex: 'F', sector: 'universitaire', sportLabel: 'Hockey féminin', A: { name: 'Martlets', full: 'Université McGill', score: 108 }, B: { name: 'Rouge et Or', full: 'Université Laval', score: 107 } },
+  { date: '2026-01-02', sport: 'basketball', sex: 'M', sector: 'universitaire', sportLabel: 'Basketball masculin', A: { name: 'Gaiters', full: "Bishop's University", score: 99 }, B: { name: 'Citadins', full: "Université du Québec à Montréal", score: 97 } },
+  { date: '2026-01-03', sport: 'volleyball', sex: 'F', sector: 'universitaire', sportLabel: 'Volleyball féminin', A: { name: 'Patriotes', full: 'Université du Québec à Trois-Rivières', score: 3 }, B: { name: 'Stingers', full: 'Université Concordia', score: 2 } },
+  { date: '2026-01-04', sport: 'volleyball', sex: 'M', sector: 'universitaire', sportLabel: 'Volleyball masculin', A: { name: 'REDS', full: 'University of New Brunswick', score: 3 }, B: { name: 'Vert & Or', full: 'Université de Sherbrooke', score: 2 } },
+];
+const bulkyLayout = layoutOf(bulky, 1080, 1440);
+assert.equal(bulkyLayout.clusters.length, 4);
+assertCoverLayoutClear(bulkyLayout);
+const bulkyHtml = radarCoverHtml({ uni: bulky, coll: [], window: { label: 'test' } }, 1080, 1440, { title: 'Résultats de la fin de semaine', when: 'vendredi 1 au dimanche 3 janvier 2026' });
+assert.match(bulkyHtml, /Résultats<br\/>de la<br\/>fin de semaine/);
+assert.match(bulkyHtml, /class="contact-text"/);
+assertCoverLayoutClear(layoutCoverClusters(computeCoverContacts(bulky), 1080, 1350));
+
+assert.equal(brandColorFor('Université de Sherbrooke').color, '#00A759', 'UdeS : vert fierté officiel');
+assert.equal(brandColorFor("Bishop's University").color, '#582C83', 'Bishop’s : pourpre officiel');
+assert.equal(brandColorFor('University of New Brunswick').color, '#E4002B', 'UNB : rouge Pantone 185, hexa web usuel');

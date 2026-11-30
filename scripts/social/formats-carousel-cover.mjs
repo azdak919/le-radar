@@ -95,6 +95,119 @@ function coverSideLabel(side, sector) {
   return name;
 }
 
+
+/** Métriques de couverture : un seul contrat pour le HTML, le point et les tests. */
+export const COVER_METRICS = {
+  inset: 56,
+  blipOuterR: 26,
+  blipInnerR: 13,
+  blipGap: 20,
+  maskPad: 16,
+  scoreSize: 124,
+  scoreLh: 0.84,
+  kickerSize: 22,
+  kickerLh: 1.1,
+  nameSize: 24,
+  nameLh: 1.2,
+  nameLines: 2,
+  nameGap: 6,
+  emoReserve: 40,
+  footerReserve: 200,
+  titleGap: 28,
+};
+
+export function estimateTextWidth(text, fontPx, em = 0.62) {
+  return Math.ceil(String(text || '').length * fontPx * em + fontPx * 0.2);
+}
+
+export function boxesOverlap(a, b, pad = 0) {
+  return a.x < b.x + b.w + pad && a.x + a.w + pad > b.x
+    && a.y < b.y + b.h + pad && a.y + a.h + pad > b.y;
+}
+
+export function contactMetrics(g) {
+  const sector = coverSector(g);
+  const aLab = coverSideLabel(g.A, sector);
+  const bLab = coverSideLabel(g.B, sector);
+  const score = `${g.A.score}–${g.B.score}`;
+  const kicker = g.sportLabel || sportTitle(g.sport, g.sex) || '';
+  const m = COVER_METRICS;
+  const kickerH = m.kickerSize * m.kickerLh;
+  const scoreH = m.scoreSize * m.scoreLh;
+  const namesH = m.nameGap + m.nameSize * m.nameLh * m.nameLines;
+  const w = Math.max(
+    estimateTextWidth(score, m.scoreSize, 0.68),
+    m.emoReserve + estimateTextWidth(kicker, m.kickerSize, 0.58),
+    estimateTextWidth(aLab, m.nameSize, 0.58),
+    estimateTextWidth(bLab, m.nameSize, 0.58),
+  );
+  return { w, h: kickerH + scoreH + namesH, kickerH, scoreH, namesH, aLab, bLab, score, kicker };
+}
+
+/**
+ * Place les blocs à droite, empilés dans des créneaux égaux (indépendant des scores).
+ * Le point est toujours à gauche du bloc, à blipGap du bord du texte.
+ */
+export function layoutCoverClusters(contacts = [], w = 1080, h = 1440) {
+  const m = COVER_METRICS;
+  const n = contacts.length;
+  const titleTop = h === 1350 ? 108 : 118;
+  const line = h === 1350 ? 66 : 72;
+  const titleH = line * 0.95 * 3 + 22 + 28;
+  const contentTop = titleTop + titleH + m.titleGap;
+  const contentBottom = h - m.footerReserve;
+  const slots = Math.max(n, 1);
+  const slotH = (contentBottom - contentTop) / slots;
+  const clusters = [];
+  for (let i = 0; i < n; i++) {
+    const g = contacts[i];
+    const met = contactMetrics(g);
+    const ty = contentTop + i * slotH + Math.max(0, (slotH - met.h) / 2);
+    const textRight = w - m.inset;
+    const textLeft = textRight - met.w;
+    const text = { kind: 'text', x: textLeft, y: ty, w: met.w, h: met.h, i };
+    const blipSize = m.blipOuterR * 2;
+    const blipCx = textLeft - m.blipGap - m.blipOuterR;
+    const blipCy = ty + met.kickerH + met.scoreH / 2;
+    const blip = {
+      kind: 'blip',
+      x: blipCx - m.blipOuterR,
+      y: blipCy - m.blipOuterR,
+      w: blipSize,
+      h: blipSize,
+      cx: blipCx,
+      cy: blipCy,
+      i,
+    };
+    clusters.push({ g, met, text, blip, ty, textRight });
+  }
+  return { clusters, contentTop, contentBottom, slotH, w, h };
+}
+
+/** Lève si une boîte de texte croise un point ou un autre bloc. */
+export function assertCoverLayoutClear(layout) {
+  const { clusters } = layout;
+  const texts = clusters.map(c => c.text);
+  const blips = clusters.map(c => c.blip);
+  for (let i = 0; i < texts.length; i++) {
+    for (let j = i + 1; j < texts.length; j++) {
+      if (boxesOverlap(texts[i], texts[j])) {
+        throw new Error(`bloc de texte ${i} croise le bloc ${j}`);
+      }
+    }
+    for (let j = 0; j < blips.length; j++) {
+      if (boxesOverlap(texts[i], blips[j])) {
+        throw new Error(`bloc de texte ${i} croise le point ${j}`);
+      }
+    }
+    const gap = clusters[i].text.x - (clusters[i].blip.x + clusters[i].blip.w);
+    if (gap < COVER_METRICS.blipGap - 0.51) {
+      throw new Error(`écart point–texte ${i} trop petit : ${gap}`);
+    }
+  }
+  return true;
+}
+
 export function radarCoverCss(w, h) {
   const inset = 56;
   return `
@@ -112,9 +225,14 @@ ${socialFootCss({ align: 'start', inset })}
 .radar-cover .antenna { position: absolute; z-index: 2; pointer-events: none; }
 .radar-cover .antenna-mark { width: 100%; height: 100%; display: block; overflow: visible; }
 .radar-cover .ms-foot { padding-bottom: 20px; }
-.radar-cover .contact { position: absolute; z-index: 4; width: auto; max-width: 500px; }
+.radar-cover .title { background: ${INK}; box-shadow: 0 0 0 12px ${INK}; border-radius: 8px; }
+.radar-cover .when-top { background: ${INK}; box-shadow: 0 0 0 10px ${INK}; border-radius: 6px; }
+.radar-cover .contact { position: absolute; z-index: 4; display: flex; flex-direction: row; align-items: flex-start; column-gap: 20px; width: auto; max-width: 560px; }
+.radar-cover .contact .blip { flex: none; display: block; }
+.radar-cover .contact-text { background: ${INK}; box-shadow: 0 0 0 16px ${INK}; border-radius: 10px; }
 .radar-cover .contact p { margin: 0; }
-.radar-cover .contact .k { font: 700 22px/1.1 Inter, sans-serif; color: ${ORANGE}; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
+.radar-cover .contact .k { display: flex; align-items: baseline; justify-content: flex-end; gap: 10px; font: 700 22px/1.1 Inter, sans-serif; color: ${ORANGE}; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
+.radar-cover .contact .k .k-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 22px; line-height: 1; flex: none; padding-inline-end: 10px; }
 .radar-cover .contact .s { margin-top: 0; font: 700 124px/0.84 'Source Serif 4', Georgia, serif; letter-spacing: -0.05em; color: ${PAPER}; text-shadow: 0 3px 0 ${INK}, 0 0 18px ${INK}, 0 0 36px ${INK}; }
 .radar-cover .contact .n { margin-top: 6px; font: 600 24px/1.2 Inter, sans-serif; color: #f0ebe3; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
 .radar-cover .contact .n span { display: block; }
@@ -151,57 +269,44 @@ export function radarCoverHtml(model, w, h, { title = RESULTS_TITLE, when = '', 
     `<path d="${arcPath(r, aStart, aEnd)}" fill="none" stroke="${ORANGE}" stroke-width="${sw.toFixed(2)}" stroke-opacity="${op.toFixed(3)}" stroke-linecap="round"/>`
   ).join('');
 
-  const places = [
-    { x: 590, y: 735 * sy, tx: 628, ty: 618 * sy, align: 'left' },
-    { x: 710, y: 945 * sy, right: 56, ty: 832 * sy, align: 'right' },
-    { x: 720, y: 440 * sy, right: 64, ty: 288 * sy, align: 'right' },
-    { x: 600, y: 1135 * sy, tx: 710, ty: 1035 * sy, align: 'left' },
-  ];
-
   const games = [...(model.uni || []), ...(model.coll || []), ...(model.games || [])];
-  // Prefer uni+coll already split; if only games, use that list uniquely.
   const pool = (model.uni || model.coll)
     ? [...(model.uni || []), ...(model.coll || [])]
     : games;
   const contacts = computeCoverContacts(pool);
+  const layout = layoutCoverClusters(contacts, w, h);
+  const m = COVER_METRICS;
 
-  const blips = contacts.map((g, i) => {
-    const pl = places[i];
-    if (!pl) return '';
+  const cards = layout.clusters.map(({ g, met, ty }) => {
     const bp = winnerBlipForGame(g);
-    return `<g class="blip">
-      <circle cx="${pl.x}" cy="${pl.y.toFixed(1)}" r="16" fill="${INK}"/>
-      <circle cx="${pl.x}" cy="${pl.y.toFixed(1)}" r="13" fill="${bp.fill}"/>
-      <circle cx="${pl.x}" cy="${pl.y.toFixed(1)}" r="13" fill="none" stroke="${PAPER}" stroke-width="2" stroke-opacity="0.92"/>
-      <circle cx="${pl.x}" cy="${pl.y.toFixed(1)}" r="26" fill="none" stroke="${bp.fill}" stroke-width="2.5" stroke-opacity="0.9"/>
-    </g>`;
-  }).join('');
-
-  const cards = contacts.map((g, i) => {
-    const pl = places[i];
-    if (!pl) return '';
-    const score = `${g.A.score}–${g.B.score}`;
-    const sector = coverSector(g);
-    const aLab = coverSideLabel(g.A, sector);
-    const bLab = coverSideLabel(g.B, sector);
-    const pos = pl.align === 'right'
-      ? `right:${pl.right}px;top:${pl.ty.toFixed(1)}px;text-align:right;width:auto;max-width:500px;`
-      : `left:${pl.tx}px;top:${pl.ty.toFixed(1)}px;width:auto;max-width:500px;`;
-    return `<div class="contact" style="${pos}">
-      <p class="k">${g.emoji} ${esc(g.sportLabel)}</p>
-      <p class="s">${esc(score)}</p>
-      <p class="n"><span>${esc(aLab)}</span><span>${esc(bLab)}</span></p>
-    </div>`;
+    const blipMt = met.kickerH + met.scoreH / 2 - m.blipOuterR;
+    return `<div class="contact" style="right:${m.inset}px;top:${ty.toFixed(1)}px;text-align:right;">
+    <svg class="blip" width="${m.blipOuterR * 2}" height="${m.blipOuterR * 2}" viewBox="0 0 ${m.blipOuterR * 2} ${m.blipOuterR * 2}" aria-hidden="true" style="margin-top:${blipMt.toFixed(1)}px;">
+      <circle cx="${m.blipOuterR}" cy="${m.blipOuterR}" r="16" fill="${INK}"/>
+      <circle cx="${m.blipOuterR}" cy="${m.blipOuterR}" r="${m.blipInnerR}" fill="${bp.fill}"/>
+      <circle cx="${m.blipOuterR}" cy="${m.blipOuterR}" r="${m.blipInnerR}" fill="none" stroke="${PAPER}" stroke-width="2" stroke-opacity="0.92"/>
+      <circle cx="${m.blipOuterR}" cy="${m.blipOuterR}" r="${m.blipOuterR}" fill="none" stroke="${bp.fill}" stroke-width="2.5" stroke-opacity="0.9"/>
+    </svg>
+    <div class="contact-text">
+      <p class="k"><span class="k-emo" aria-hidden="true">${g.emoji}</span><span class="k-lab">${esc(g.sportLabel)}</span></p>
+      <p class="s">${esc(met.score)}</p>
+      <p class="n"><span>${esc(met.aLab)}</span><span>${esc(met.bLab)}</span></p>
+    </div>
+  </div>`;
   }).join('');
 
   const weekTitle = title === RESULTS_TITLE || title === 'Résultats de la semaine';
-  const h1Inner = weekTitle ? 'Résultats<br/>de la<br/>semaine' : esc(title);
-  const h1Attr = weekTitle ? ` aria-label="${esc(title || RESULTS_TITLE)}"` : '';
+  const weekendTitle = title === 'Résultats de la fin de semaine';
+  const h1Inner = weekTitle
+    ? 'Résultats<br/>de la<br/>semaine'
+    : weekendTitle
+      ? 'Résultats<br/>de la<br/>fin de semaine'
+      : esc(title);
+  const h1Attr = (weekTitle || weekendTitle) ? ` aria-label="${esc(title || RESULTS_TITLE)}"` : '';
 
   return `<div class="page radar-cover" style="width:${w}px;height:${h}px">
   <svg class="radar" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true" shape-rendering="geometricPrecision">
     ${arcs}
-    ${blips}
   </svg>
   <div class="antenna" style="left:${antLeft}px;top:${antTop}px;width:${ant}px;height:${ant}px;">ANTENNA_MARK_SVG</div>
   <div class="top"><div class="brand"><img src="ICON_SRC" alt="" /><span>LE\u2011RADAR.ca</span></div><p class="when-top">${esc(when)}</p></div>
