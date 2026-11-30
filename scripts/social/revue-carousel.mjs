@@ -37,3 +37,21 @@ export async function revueCarousel(slotKey, { fetchImpl = fetch } = {}) {
     return pages.map((p) => ({ url: base + p.file, alt: String(p.alt || '') }));
   } catch { return null; }
 }
+
+/**
+ * Carrousel TikTok 9:16 : revues/<id>/tiktok-<n>.jpg, liste dans tiktok.json. null s’il n’est pas en ligne.
+ */
+export async function tiktokCarousel(slotKey, { fetchImpl = fetch } = {}) {
+  const id = String(slotKey || '').replace(':', '-');
+  if (!/^\d{4}-\d{2}-\d{2}-(matin|soir)$/.test(id)) return null;
+  const base = `https://le-radar.ca/revues/${id}/`;
+  try {
+    const r = await fetchImpl(`${base}tiktok.json`, { signal: AbortSignal.timeout(15000) });
+    if (!r.ok) return null;
+    const pages = ((await r.json())?.pages || []).filter((p) => /^tiktok-\d+\.jpg$/.test(p?.file || '')).slice(0, 10);
+    if (pages.length < 2) return null;
+    const heads = await Promise.all(pages.map((p) => fetchImpl(base + p.file, { method: 'HEAD', signal: AbortSignal.timeout(15000) })));
+    if (heads.some((h) => !h.ok)) return null;
+    return pages.map((p) => ({ url: base + p.file, alt: String(p.alt || '') }));
+  } catch { return null; }
+}
