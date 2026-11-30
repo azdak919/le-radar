@@ -2,19 +2,25 @@
 // Visuel : tous les matchs universitaires + tous les matchs collégiaux D1.
 // Texte des publications : toujours publishedModel / selectResults (inchangé).
 // Genre en toutes lettres (29 nov. 2026, Charles). Sigles officiels : institution-labels-lib, jamais inventés.
-// Couverture : affiche studio du kit (assets/kit/affiche-11x17.jpg), sans photo générée ni logo d’université.
+// Couverture : fond propre typographique, logo officiel (assets/icon-512.png) à gauche de « LE-RADAR.ca ».
+// On n’applique pas l’affiche 11×17 en fond (son mot-symbole et son slogan se doubleraient avec notre titre).
 import { createRequire } from 'node:module';
-import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames } from './formats.mjs';
+import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
 
 const require = createRequire(import.meta.url);
 const { buildAcronymMap } = require('../institution-labels-lib.js');
 const ACRONYMS = buildAcronymMap();
 
 export const SIZES = { '3x4': { w: 1080, h: 1440, budget: 1120 }, '4x5': { w: 1080, h: 1350, budget: 1030 } };
-export const COVER_ASSET = 'assets/kit/affiche-11x17.jpg';
+export const ICON_ASSET = 'assets/icon-512.png';
 export const RESULTS_TITLE = 'Résultats de la fin de semaine';
 export const RESULTS_URL = 'le-radar.ca/sports';
 export const GLIDE = 'glissez →';
+export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis au même endroit';
+export const KICKER = 'Sport étudiant';
+
+const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
+export const CREDITS_SPORT = `<span class="nowrap">Calendrier : U SPORTS et RSEQ.</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -26,8 +32,18 @@ export function officialSigle(side, sector) {
 }
 
 export function displaySide(side, sector) {
-  const sigle = officialSigle(side, sector);
+  if (sector !== 'universitaire') {
+    // Surnom de l’équipe, puis nom court déjà dans les données (shortCollege / sigle fourni). On n’invente aucun sigle.
+    const nick = side.nick || '';
+    const school = (side.sigle && ![nick, side.name].filter(Boolean).map(s => s.toLowerCase()).includes(side.sigle.toLowerCase()) ? side.sigle : '')
+      || shortCollege(side.full || side.instName || '')
+      || '';
+    const team = nick || (side.name && side.name.toLowerCase() !== school.toLowerCase() ? side.name : '') || school;
+    if (school && team && school.toLowerCase() !== team.toLowerCase()) return { name: team, sigle: school, label: `${team} (${school})` };
+    return { name: team, sigle: '', label: team };
+  }
   const name = side.name || side.nick || '';
+  const sigle = officialSigle(side, sector);
   if (sigle && name && sigle.toLowerCase() !== name.toLowerCase()) return { name, sigle, label: `${name} (${sigle})` };
   return { name, sigle, label: name || sigle };
 }
@@ -90,9 +106,10 @@ export function coverLead({ uni, coll, otherCount }) {
   return `${u}${c}.${rest}`;
 }
 
-/** Pagination variante A : on ne coupe pas un sport en bas de page sur un seul match s’il en reste. */
+/** Pagination variante A : on ne coupe pas un sport en bas de page sur un seul match s’il en reste.
+ *  Hauteur estimée : 175 px (universitaire, une ligne) / 255 px (collégial D1, noms plus longs). */
 export function paginateList(uni, coll, perPage) {
-  const gameH = () => 175;
+  const gameH = collegial => (collegial ? 255 : 175);
   const blocks = [];
   const pushLevel = (list, label, collegial) => {
     const groups = groupGames(list);
@@ -173,17 +190,18 @@ export function paginateList(uni, coll, perPage) {
   }
   flush();
   const out = pages.filter(p => p.some(u => u.kind === 'game'));
+  let lastSector = '';
   for (const page of out) {
     const gi = page.findIndex(u => u.kind === 'game');
     const si = page.findIndex(u => u.kind === 'sport');
     if (gi >= 0 && (si < 0 || si > gi) && page[gi].sport) page.splice(gi, 0, { kind: 'sport', gr: page[gi].sport, h: 86 });
-    if (!page.some(u => u.kind === 'level')) {
-      const g = page.find(u => u.kind === 'game');
-      if (g) {
-        const collegial = g.g.sector !== 'universitaire';
-        page.unshift({ kind: 'level', label: collegial ? 'RSEQ collégial' : 'U SPORTS', h: 56 });
-      }
+    const g = page.find(u => u.kind === 'game');
+    if (!g) continue;
+    const sector = g.g.sector === 'universitaire' ? 'uni' : 'coll';
+    if (sector !== lastSector && !page.some(u => u.kind === 'level')) {
+      page.unshift({ kind: 'level', label: sector === 'coll' ? 'RSEQ collégial' : 'U SPORTS', h: 56 });
     }
+    lastSector = sector;
   }
   return out;
 }
@@ -216,6 +234,14 @@ function gameRow(g) {
   return `<div class="game"><p class="g1">${names}</p><p class="g2">${esc(meta)}</p></div>`;
 }
 
+function brandBar() {
+  return `<div class="top"><div class="brand"><img src="ICON_SRC" alt="" /><span>LE\u2011RADAR.ca</span></div></div>`;
+}
+
+function foot(credits, sm = false) {
+  return `<div class="foot"><p class="credits${sm ? ' sm' : ''}">${credits}</p></div>`;
+}
+
 export function pageCss(w, h) {
   return `
 @font-face { font-family: 'Source Serif 4'; src: url(FONT_SERIF_700) format('woff2'); font-weight: 700; font-style: normal; }
@@ -223,48 +249,55 @@ export function pageCss(w, h) {
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_400) format('woff2'); font-weight: 400; font-style: normal; }
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_600) format('woff2'); font-weight: 600; font-style: normal; }
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_700) format('woff2'); font-weight: 700; font-style: normal; }
-html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #111; }
-.page { position: relative; width: ${w}px; height: ${h}px; overflow: hidden; color: #111; font-family: Inter, system-ui, sans-serif; background: #f4f1ea; }
-.page.cover { background: #1a1218; color: #F1F2F4; }
-.cover-bg { position: absolute; inset: 0; background: var(--cover) ${h === 1350 ? 'center 22%' : 'center top'} / cover no-repeat; }
-.cover-shade { position: absolute; left: 0; right: 0; bottom: 0; height: 52%; background: linear-gradient(180deg, rgba(18,10,16,0) 0%, rgba(18,10,16,.82) 28%, rgba(18,10,16,.96) 62%, #120a10 100%); }
-.cover-band { position: absolute; left: 72px; right: 72px; bottom: 56px; }
-.cover-band h1 { margin: 0 0 14px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: ${h === 1350 ? 64 : 72}px; line-height: 1.05; letter-spacing: -0.02em; }
-.cover-band .when { margin: 0 0 18px; font: 600 28px/1.25 Inter, sans-serif; color: #E6E2DC; }
-.cover-band .lead { margin: 0 0 22px; font: 400 26px/1.35 Inter, sans-serif; color: #DDD8D2; max-width: 900px; }
-.cover-band .glide { margin: 0; font: 700 28px/1 Inter, sans-serif; letter-spacing: 0.04em; text-transform: lowercase; }
-.top { display: flex; justify-content: space-between; align-items: center; padding: 36px 64px 8px; }
-.brand { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; }
-.body { padding: 8px 64px 40px; }
-.level { margin: 8px 0 0; font: 700 22px/1.2 Inter, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: #6C2163; }
-.sport { font: 700 52px/1.12 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; }
-.game { margin: 0 0 18px; }
-.g1 { margin: 0; font: 600 42px/1.22 Inter, sans-serif; }
-.g1 .win, .g1 .lose { white-space: nowrap; }
+html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #faf8f4; }
+.page { position: relative; width: ${w}px; height: ${h}px; overflow: hidden; color: #111; font-family: Inter, system-ui, sans-serif; background: #faf8f4; }
+.cl { display: inline-block; transform: scaleX(-1); }
+.nowrap { white-space: nowrap; }
+.top { position: absolute; top: 36px; left: 64px; right: 64px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; }
+.brand span { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; }
+.foot { position: absolute; left: 64px; right: 64px; bottom: 36px; }
+.credits { margin: 0; font: 400 20px/1.35 Inter, sans-serif; color: #555; }
+.credits.sm { font-size: 18px; }
+.kicker { font: 700 26px/1.2 Inter, sans-serif; color: #b3478f; letter-spacing: 0.04em; text-transform: uppercase; }
+.cover-main { position: absolute; left: 64px; right: 64px; top: 160px; }
+.cover-main h1 { margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: ${h === 1350 ? 72 : 78}px; line-height: 1.05; letter-spacing: -0.02em; }
+.cover-main .when { margin: 18px 0 0; font: 600 32px/1.3 Inter, sans-serif; }
+.cover-main .slogan { margin: 28px 0 0; font: 400 28px/1.4 Inter, sans-serif; color: #333; max-width: 900px; }
+.cover-main .lead { margin: 36px 0 0; font: 600 28px/1.35 Inter, sans-serif; }
+.cover-main .glide { margin: 22px 0 0; font: 600 28px/1.3 Inter, sans-serif; }
+.sections { position: absolute; top: 120px; left: 64px; right: 64px; bottom: 170px; overflow: hidden; display: flex; flex-direction: column; }
+.level { font: 700 28px/1 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; margin: 8px 0 10px; flex: 0 0 auto; }
+.sport { font: 700 52px/1.12 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; flex: 0 0 auto; }
+.game { padding: 18px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; }
+.g1 { margin: 0; font: 600 46px/1.22 Inter, sans-serif; }
 .g1 .win { font-weight: 700; }
 .g1 .sc { font-weight: 700; }
 .g1 .lose { font-weight: 400; color: #333; }
 .g2 { margin: 6px 0 0; font: 400 30px/1.35 Inter, sans-serif; color: #555; }
-.foot { position: absolute; left: 64px; right: 64px; bottom: 36px; }
-.credits { margin: 0; font: 500 20px/1.3 Inter, sans-serif; color: #666; }
-.finale { display: flex; flex-direction: column; justify-content: center; padding: 80px 72px; height: 100%; box-sizing: border-box; }
-.finale h2 { margin: 0 0 24px; font: 700 56px/1.1 'Source Serif 4', Georgia, serif; }
-.finale .url { margin: 0 0 28px; font: 700 44px/1.15 Inter, sans-serif; color: #6C2163; }
-.finale .note { margin: 0; font: 400 28px/1.35 Inter, sans-serif; color: #333; }
+.finale-main { position: absolute; left: 64px; right: 64px; top: 160px; }
+.finale-main h1 { margin: 0; font: 700 64px/1.08 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; }
+.cta { position: absolute; left: 64px; right: 64px; bottom: 200px; background: #111; color: #fff; border-radius: 18px; padding: 28px 34px; }
+.cta p { margin: 0; font: 600 28px/1.35 Inter, sans-serif; }
+.cta .url { margin: 8px 0 0; font: 700 44px/1.1 'Source Serif 4', Georgia, serif; color: #f3c1e3; }
 `.trim();
 }
 
 export function coverHtml(model, w, h) {
   const when = longWeekendLabel(model.window.start, model.window.end);
   const lead = coverLead(model);
-  return `<div class="page cover" style="width:${w}px;height:${h}px">
-    <div class="cover-bg"></div><div class="cover-shade"></div>
-    <div class="cover-band">
+  return `<div class="page" style="width:${w}px;height:${h}px">
+    ${brandBar()}
+    <div class="cover-main">
+      <p class="kicker">${esc(KICKER)}</p>
       <h1>${esc(RESULTS_TITLE)}</h1>
       <p class="when">${esc(when)}</p>
+      <p class="slogan">${esc(SLOGAN)}</p>
       <p class="lead">${esc(lead)}</p>
       <p class="glide">${esc(GLIDE)}</p>
     </div>
+    ${foot(CREDITS_SPORT)}
   </div>`;
 }
 
@@ -276,22 +309,24 @@ export function listPageHtml(units, w, h, index, total) {
     else if (u.kind === 'game') body += gameRow(u.g);
   }
   return `<div class="page" style="width:${w}px;height:${h}px">
-    <div class="top"><div class="brand">LE\u2011RADAR.ca</div><div class="credits">${index}/${total}</div></div>
-    <div class="body">${body}</div>
-    <div class="foot"><p class="credits">${esc(RESULTS_TITLE)}</p></div>
+    ${brandBar()}
+    <div class="sections">${body}</div>
+    ${foot(CREDITS_SPORT, true)}
   </div>`;
 }
 
 export function finaleHtml(model, w, h) {
-  const note = model.otherCount > 0
-    ? `Les résultats des autres divisions sont aussi sur ${RESULTS_URL}.`
-    : `Toute la fin de semaine est sur ${RESULTS_URL}.`;
   return `<div class="page" style="width:${w}px;height:${h}px">
-    <div class="finale">
-      <h2>Tous les résultats</h2>
-      <p class="url">${esc(RESULTS_URL)}</p>
-      <p class="note">${esc(note)}</p>
+    ${brandBar()}
+    <div class="finale-main">
+      <p class="kicker">Et aussi</p>
+      <h1>${esc(SLOGAN)}</h1>
     </div>
+    <div class="cta">
+      <p>Tous les résultats :</p>
+      <p class="url">${esc(RESULTS_URL)}</p>
+    </div>
+    ${foot(CREDITS_SPORT)}
   </div>`;
 }
 

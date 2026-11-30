@@ -27,7 +27,7 @@ export function weekendWindow(now = Date.now(), { sundayFromHour = null } = {}) 
   return { start: addDays(sunday, -2), end: sunday, key: sunday, label: frenchRange(addDays(sunday, -2), sunday) };
 }
 
-const shortCollege = s => String(s || '').replace(/^(Collège|Cégep|College)\s+(de la |de l'|de |du |d'|des )?/i, '').replace(/^Collège\s+/i, '').trim();
+export const shortCollege = s => String(s || '').replace(/^(Collège|Cégep|College)\s+(de la |de l'|de |du |d'|des )?/i, '').replace(/^Collège\s+/i, '').trim();
 const isInt = n => Number.isInteger(n) && n >= 0;
 
 /**

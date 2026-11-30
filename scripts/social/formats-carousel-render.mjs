@@ -1,10 +1,10 @@
 // Rendu JPEG Playwright du carrousel des résultats (3:4 et 4:5).
-// Polices SIL OFL du dépôt (Source Serif 4, Inter). Couverture : assets/kit/affiche-11x17.jpg.
+// Polices SIL OFL du dépôt (Source Serif 4, Inter). Logo officiel : assets/icon-512.png.
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import { spawnSync } from 'node:child_process';
-import { COVER_ASSET, SIZES, buildPageHtmls, weekendCarouselModel } from './formats-carousel.mjs';
+import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel } from './formats-carousel.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const FONT = {
@@ -25,9 +25,7 @@ function hydrateHtml(html) {
   for (const [token, rel] of Object.entries(FONT)) {
     out = out.split(token).join(dataUri(rel, 'font/woff2'));
   }
-  const cover = dataUri(COVER_ASSET, 'image/jpeg');
-  out = out.replace(/var\(--cover\)/g, `url("${cover}")`);
-  // cover-bg uses background: var(--cover) — after replace: background: url("data:...") center top / cover
+  out = out.split('ICON_SRC').join(dataUri(ICON_ASSET, 'image/png'));
   return out;
 }
 
