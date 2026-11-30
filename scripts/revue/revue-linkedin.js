@@ -56,6 +56,61 @@ function articlePage(it, i, total, model) {
 </section>`;
 }
 
+
+function photoCredit(text) {
+  return text ? `<span class="li-credit">${esc(text)}</span>` : '';
+}
+
+function tiktokCoverPage(model, lead, cover, total) {
+  const credit = model.image?.credit || lead.credit || '';
+  const swipe = model.totalItems > total
+    ? `${total} articles choisis parmi les ${model.totalItems} de la revue`
+    : `${total} article${total > 1 ? 's' : ''} des médias étudiants du Québec`;
+  return `<section class="li-page li-cover li-tt-cover">
+  <header class="li-top">${BRAND_SM}</header>
+  ${cover ? `<div class="li-photo li-photo-full"><img src="${esc(cover)}" alt="" style="object-position:center 30%" />${photoCredit(credit)}</div>` : ''}
+  <div class="li-cover-text">
+    <p class="li-kicker">${esc(model.edition?.emoji || '')} ${esc(model.edition?.label || 'La revue')}</p>
+    <p class="li-date">${esc(frDate(model.edition?.day))}</p>
+    ${lead.title ? `<p class="li-lead-k">À la une · ${esc(lead.source || '')}</p><h1 class="li-lead">${esc(clip(lead.title, 120))}</h1>` : ''}
+    <p class="li-swipe">${swipe} · glissez →</p>
+  </div>
+  <footer class="li-foot">${creditsLine()}</footer>
+</section>`;
+}
+
+function tiktokArticlePage(it, model) {
+  const img = it.image ? `<div class="li-photo li-photo-full"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(it.credit)}</span>` : ''}</div>` : '';
+  const kicker = [it.theme, it.source, it.institution].filter(Boolean).map(esc).join(' · ');
+  const text = it.resume || it.excerpt || '';
+  return `<section class="li-page li-article${img ? '' : ' li-article--noimg'}">
+  <header class="li-top">${BRAND_SM}</header>
+  ${img}
+  <div class="li-body">
+    <p class="li-kicker">${kicker}</p>
+    <h2 class="li-title">${esc(clip(it.title, 140))}</h2>
+    <p class="li-byline">${authorsOf(it) ? `Par ${esc(authorsOf(it))} · ` : ''}${esc(it.source || '')}</p>
+    ${text ? `<p class="li-text">${esc(clip(text, 230))}</p>` : ''}
+  </div>
+  <footer class="li-foot"><p>${esc(model.edition?.label || 'La revue')} · ${esc(frDate(model.edition?.day))}</p>${creditsLine()}</footer>
+</section>`;
+}
+
+function tiktokFinalePage(sports, shows, sportLine, isSail) {
+  const sportHtml = sports.length
+    ? `<p class="li-kicker">Et aussi</p><h2 class="li-h">Sport étudiant</h2><ul class="li-list li-list--2l">${sports.map((g) => `<li${isSail(g) ? ' data-keep="1"' : ''}>${sportLine(g)}</li>`).join('')}</ul>`
+    : `<p class="li-kicker">Et aussi</p>`;
+  const radioHtml = shows.length
+    ? `<h2 class="li-h">Radios étudiantes</h2><ul class="li-list">${shows.map((s) => `<li><span class="li-l1">${esc(fmLabel(s.station))} · ${esc(s.title)}</span><span class="li-l2">${esc(s.when || '')}</span></li>`).join('')}</ul>`
+    : '';
+  return `<section class="li-page li-end">
+  <header class="li-top">${BRAND_SM}</header>
+  <div class="li-end__body">${sportHtml}${radioHtml}</div>
+  <div class="li-cta"><p>Toutes les revues, avec les liens vers chaque média :</p><p class="li-url">${esc(REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</p></div>
+  <footer class="li-foot">${creditsLine()}</footer>
+</section>`;
+}
+
 function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
   const W = 1080, H = tiktok ? 1920 : 1350;
   const items = (model.items || []).slice(0, MAX_ARTICLES);
@@ -78,7 +133,12 @@ function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
     return `<span class="li-l1">${esc(`${g.emoji || ''} ${sportLabelFr(g.sport, g.sportKey)} · ${vs}`.trim())}</span><span class="li-l2">${esc([g.when, where].filter(Boolean).join(' · '))}</span>`;
   };
   const total = items.length;
-  const pages = [
+  const pages = tiktok ? [
+    tiktokCoverPage(model, lead, cover, total),
+    ...items.map((it) => tiktokArticlePage(it, model)),
+    tiktokFinalePage(sports, shows, sportLine, isSail),
+  ] : [
+
     `<section class="li-page li-cover">
   ${cover ? `<img class="li-cover__img" src="${esc(cover)}" alt="" />` : ''}
   <div class="li-cover__shade"></div>
@@ -165,22 +225,37 @@ html, body { background: #111; }
 ${tiktok ? `
 /* TikTok 9:16 (1080×1920) : zones mesurées le 28 nov. 2026 (Pixel, affiches/social-une.css).
    Haut y 0–240, bas dès y 1736, colonne d’actions x ≥ 934 de y 1104 à 1736.
-   Photo pleine largeur au-dessus de y 1104 ; texte de la moitié basse : marge droite ~160. */
-.li-top { top: 248px; right: 160px; }
-.li-photo { top: 248px; left: 40px; right: 40px; height: 840px; border-radius: 12px; }
-.li-body { top: 1116px; left: 64px; right: 160px; bottom: 200px; }
-.li-title { font-size: 48px; }
-.li-cover__content { inset: 260px 160px 200px 64px; }
-.li-cover__img { left: 0; right: 0; width: 100%; height: 1104px; object-fit: cover; }
-.li-lead-k { margin-top: 700px; }
-.li-swipe { margin-top: 18px; }
-.li-end__body { top: 260px; right: 160px; bottom: 430px; }
-.li-end .li-h { font-size: 40px; }
-.li-l1 { font-size: 26px; }
-.li-l2 { font-size: 22px; }
-.li-cta { left: 64px; right: 160px; bottom: 220px; padding: 28px 32px; }
-.li-cta .li-url { font-size: 40px; }
-.li-foot { left: 64px; right: 160px; bottom: 36px; }
+   Maquette approuvée : fond clair, photo pleine largeur au-dessus de y 1104, titre dessous.
+   Tout le texte, crédits compris, reste entre y 240 et 1736 ; à partir de y 1104, x < 934. */
+.li-page { background: #faf8f4; color: #111; }
+.li-cover, .li-tt-cover { background: #faf8f4; color: #111; }
+.li-top { top: 288px; left: 56px; right: 56px; }
+.li-brand-sm { font-size: 36px; gap: 14px; }
+.li-brand-sm img { width: 56px; height: 56px; border-radius: 10px; }
+.li-photo, .li-photo-full { top: 360px; left: 56px; right: 56px; height: 728px; border-radius: 18px; }
+.li-tt-cover .li-photo-full { top: 348px; height: 736px; }
+.li-cover-text { position: absolute; top: 1100px; left: 56px; right: 216px; }
+.li-date { margin-top: 8px; font: 600 32px/1.3 var(--sans); color: var(--ink); }
+.li-lead-k { margin-top: 14px; font: 700 24px/1.2 var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+.li-lead { margin-top: 8px; font: 700 64px/1.08 var(--serif); color: var(--ink); }
+.li-swipe { margin-top: 18px; font: 600 28px/1.3 var(--sans); color: var(--ink); }
+.li-body { top: 1110px; left: 56px; right: 216px; bottom: 260px; }
+.li-title { margin-top: 10px; font-size: 56px; line-height: 1.12; }
+.li-byline { margin-top: 14px; font-size: 28px; }
+.li-text { margin-top: 16px; font-size: 28px; }
+.li-end__body { top: 380px; left: 56px; right: 216px; bottom: 360px; overflow: hidden; }
+.li-end .li-h { margin: 8px 0 6px; font: 700 44px/1.1 var(--serif); }
+.li-end .li-kicker { margin-bottom: 8px; }
+.li-end .li-list { margin: 0; }
+.li-end .li-list li { padding: 8px 0; }
+.li-l1 { font: 600 30px/1.28 var(--sans); }
+.li-l2 { margin-top: 2px; font: 400 22px/1.3 var(--sans); }
+.li-cta { left: 56px; right: 216px; bottom: 270px; padding: 24px 28px; }
+.li-cta p { font-size: 24px; }
+.li-cta .li-url { font-size: 36px; }
+.li-foot { left: 56px; right: 216px; bottom: 220px; border-top: 0; padding-top: 0; font: 400 18px/1.35 var(--sans); color: #555; font-weight: 400; }
+.li-credits, .li-datasrc { margin-top: 0; font: 400 18px/1.35 var(--sans); color: #555; }
+.li-credit { font: 600 18px/1 var(--sans); }
 ` : ''}
 </style></head>
 <body>

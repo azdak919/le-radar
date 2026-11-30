@@ -1,7 +1,7 @@
 // Rendu JPEG Playwright des cartes « À écouter ce soir » (3:4 et 4:5).
 import fs from 'node:fs';
 import path from 'node:path';
-import { listenHtml, SIZES } from './formats-listen.mjs';
+import { listenHtml, SIZES, ICON_ASSET } from './formats-listen.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const FONT = {
@@ -14,7 +14,7 @@ const dataUri = (rel, mime) => `data:${mime};base64,${fs.readFileSync(path.join(
 const hydrate = html => {
   let out = html;
   for (const [tok, rel] of Object.entries(FONT)) out = out.split(tok).join(dataUri(rel, 'font/woff2'));
-  return out;
+  return out.split('ICON_SRC').join(dataUri(ICON_ASSET, 'image/png'));
 };
 
 export async function renderListenCards(model, outDir) {

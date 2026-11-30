@@ -181,4 +181,18 @@ const tt = renderTikTokCarousel(model);
 assert.match(tt, new RegExp(`size: ${TT_W}px ${TT_H}px`), 'pages TikTok 9:16 1080 × 1920');
 assert.equal(TT_W, 1080); assert.equal(TT_H, 1920);
 assert.match(tt, /colonne d’actions x ≥ 934/);
+assert.match(tt, /li-tt-cover/, 'couverture typographique, fond clair');
+assert.doesNotMatch(tt, /<div class="li-cover__shade">/, 'pas de photo plein cadre assombrie');
+assert.match(tt, /li-photo-full/, 'photo pleine largeur au-dessus de y 1104');
+assert.match(tt, /li-cover-text/, 'titre sous la photo');
+assert.match(tt, /bottom: 220px/, 'pied hors de la zone basse y ≥ 1736');
+const ttPages = tt.split(/<section class="li-page/).slice(1);
+assert.ok(ttPages.length >= 3);
+const articlePages = ttPages.filter((p) => p.includes('li-article'));
+for (const [i, p] of articlePages.entries()) {
+  const hasImg = p.includes('li-photo');
+  if (hasImg) assert.match(p, /li-credit/, `crédit photo sur la page d’article ${i + 1}`);
+  assert.match(p, /li-credits/, `crédits de pied sur la page d’article ${i + 1}`);
+  assert.doesNotMatch(p, /li-credits--cover/);
+}
 console.log('revue-linkedin (genre et TikTok 9:16) : ok');
