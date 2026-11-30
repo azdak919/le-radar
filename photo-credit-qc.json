@@ -1,37 +1,15 @@
 {
-  "updated": "2026-11-30T16:42:09.402Z",
+  "updated": "2026-11-30T16:54:05.876Z",
   "total": 1202,
   "withImage": 1071,
   "withCredit": 1071,
-  "cited": 773,
+  "cited": 774,
   "pending": 191,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 2,
-  "fallbackNew": 58,
-  "samples": [
-    {
-      "title": "Les dessous de la grève du 10 novembre",
-      "source": "Le Collectif",
-      "credit": "Photo : NicolasHamel",
-      "cited": true,
-      "method": "filename-credit"
-    },
-    {
-      "title": "Trois facultés de l’UdeS en grève",
-      "source": "Le Collectif",
-      "credit": "Photo : Le Collectif",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Remembering Oliver Jones",
-      "source": "The Tribune",
-      "credit": "Photo : Eliot Loose",
-      "cited": true,
-      "method": "figcaption-attribution"
-    }
-  ]
+  "updatedCount": 0,
+  "citedNew": 0,
+  "fallbackNew": 60,
+  "samples": []
 }

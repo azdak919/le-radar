@@ -2502,16 +2502,6 @@
       "via": "resize-proxy",
       "nameKey": "dsc0212.jpg"
     },
-    "97a7e828761102f8": {
-      "local": "assets/news-images/97a7e828761102f8.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_QuebecSolidaireStephanieVachon_SourcePageFacebookDeStephanieVachon-1024x683.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 96330,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-27T14:40:00.744Z",
-      "via": "origin",
-      "nameKey": "societe_quebecsolidairestephanievachon_sourcepagefacebookdestephanievachon.jpg"
-    },
     "85ba277d93ce0299": {
       "local": "assets/news-images/85ba277d93ce0299.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Toddler_clothes_Isobel_Budding_900_1277_90.jpeg",
@@ -3127,24 +3117,6 @@
       "via": "disk",
       "nameKey": "mbappeclassico.jpg"
     },
-    "7eaacc77a4689dd4": {
-      "local": "assets/news-images/7eaacc77a4689dd4.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_MobilisationRemunerationDesStages10Novembre_CreditNicolasHamel.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 259851,
-      "updatedAt": "2026-11-30T16:39:48.517Z",
-      "via": "disk",
-      "nameKey": "campus_mobilisationremunerationdesstages10novembre_creditnicolashamel.jpg"
-    },
-    "5485d6c423b2ac5e": {
-      "local": "assets/news-images/5485d6c423b2ac5e.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Image1-Nicolas-Hamel.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 259851,
-      "updatedAt": "2026-11-30T16:39:48.521Z",
-      "via": "disk",
-      "nameKey": "image1-nicolas-hamel.jpg"
-    },
     "166a364774d63a8c": {
       "local": "assets/news-images/166a364774d63a8c.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/17_analogique_simone.png",
@@ -3154,9 +3126,38 @@
       "updatedAt": "2026-11-30T16:40:19.995Z",
       "via": "resize-proxy",
       "nameKey": "17_analogique_simone.png"
+    },
+    "fdd360a3c045b9c9": {
+      "local": "assets/news-images/fdd360a3c045b9c9.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_QuebecSolidaireStephanieVachon_SourcePageFacebookDeStephanieVachon.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 245509,
+      "updatedAt": "2026-11-30T16:51:48.311Z",
+      "via": "disk",
+      "nameKey": "societe_quebecsolidairestephanievachon_sourcepagefacebookdestephanievachon.jpg"
+    },
+    "73bdcffe07c9be64": {
+      "local": "assets/news-images/73bdcffe07c9be64.png",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/09/5-infos-marquantes-de-lete-1024x703.png",
+      "host": "quartierlibre.ca",
+      "bytes": 204148,
+      "contentType": "image/png",
+      "updatedAt": "2026-11-30T16:51:48.915Z",
+      "via": "origin",
+      "nameKey": "5-infos-marquantes-de-lete.png"
+    },
+    "e0e31b83ec36dc0e": {
+      "local": "assets/news-images/e0e31b83ec36dc0e.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/20261002_153932303_iOS.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 117410,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-30T16:52:28.205Z",
+      "via": "resize-proxy",
+      "nameKey": "20261002_153932303_ios.jpg"
     }
   },
-  "updatedAt": "2026-11-30T16:40:49.232Z",
+  "updatedAt": "2026-11-30T16:52:28.209Z",
   "count": 326,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
