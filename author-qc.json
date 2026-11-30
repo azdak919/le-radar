@@ -1,10 +1,18 @@
 {
-  "updated": "2026-11-30T16:49:56.004Z",
-  "total": 1202,
-  "withAuthor": 1202,
-  "mismatches": 60,
+  "updated": "2026-11-30T17:07:44.971Z",
+  "total": 1203,
+  "withAuthor": 1203,
+  "mismatches": 61,
   "ok": true,
   "samples": [
+    {
+      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
+      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
+      "reason": "page-byline"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
@@ -156,15 +164,7 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
-    },
-    {
-      "title": "On avance quand même",
-      "link": "https://quartierlibre.ca/on-avance-quand-meme-la-peur",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 60
+  "fixed": 61
 }
