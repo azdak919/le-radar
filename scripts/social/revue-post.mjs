@@ -26,6 +26,7 @@ import { linkedinCarousel, revueCarousel } from './revue-carousel.mjs';
 import { socialModel } from '../revue/revue-social-pick.mjs';
 import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
+import { torontoWeekday } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const STATE = path.join(ROOT, 'data/social/revue-state.json');
@@ -254,7 +255,13 @@ export function instagramRevueAllowed({ slot, igState = {}, now = montrealInstan
   const sent = igState.sent || {};
   const posted = Object.values(sent).filter((s) => s && s.day === slot.day && !s.failed && s.id).length;
   const uneSoirPending = slot.id === 'soir' && !sent[`une:${slot.day}:soir`]?.id ? 1 : 0;
-  return instagramSlotAllowed({ now, slotId: slot.id, format: 'revue', cfg, posted: posted + uneSoirPending, dedupKey: `revue:${slot.revueId}`, state: igState });
+  const allowed = instagramSlotAllowed({ now, slotId: slot.id, format: 'revue', cfg, posted: posted + uneSoirPending, dedupKey: `revue:${slot.revueId}`, state: igState });
+  // Lundi, dès que les résultats Instagram sont dans la phase (jour 15, 6 déc. 2026) :
+  // sauter la revue de 21 h 15, la 3e place du jour est réservée aux résultats (12 h–16 h).
+  if (allowed.ok && slot.id === 'soir' && (allowed.phase?.formats || []).includes('weekend_results') && torontoWeekday(montrealInstant(slot.day, '12:00')) === 1) {
+    return { ok: false, day: allowed.day, phase: allowed.phase, why: 'lundi : la revue Instagram de 21 h 15 est sautée, la 3e publication du jour est réservée aux résultats de la semaine (12 h–16 h)' };
+  }
+  return allowed;
 }
 
 export function gate({ now = Date.now(), state = rd(STATE, {}), forced = '', dry = false } = {}) {
