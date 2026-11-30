@@ -1,28 +1,40 @@
 {
-  "updated": "2026-11-30T12:09:56.125Z",
+  "updated": "2026-11-30T13:38:49.239Z",
   "total": 1202,
-  "withPhoto": 980,
+  "withPhoto": 990,
   "withStock": 130,
   "withCampusBank": 108,
-  "fullyCovered": 1078,
-  "leadReadyPhotos": 1027,
-  "pageScraped": 11,
-  "photosRecovered": 11,
+  "fullyCovered": 1088,
+  "leadReadyPhotos": 1037,
+  "pageScraped": 18,
+  "photosRecovered": 18,
   "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 19,
-  "campusBankFound": 16,
+  "stockSearches": 10,
+  "stockFound": 25,
+  "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "La femme parfaite est un objet",
-      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "title": "Huîtres, drogues et les tournants de la vie",
+      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Bulletins La Pige radio 26 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
+      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
       "reason": "no-stock-match",
       "image": null
     },
@@ -33,16 +45,34 @@
       "image": null
     },
     {
-      "title": "Searching For a Third Space",
-      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "A Tradition on the Edge: The Future of Homecoming",
+      "link": "https://thebucampus.ca/2026/09/30/a-tradition-on-the-edge-the-future-of-homecoming",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Three arrested at anti-austerity student protest",
+      "link": "https://theconcordian.com/2026/11/3-arrests-at-anti-austerity-protest/",
+      "reason": "no-stock-match",
+      "image": "https://theconcordian.com/wp-content/uploads/2026/11/MSP26-1113-laCRUESprotest-2479.jpg"
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Reportages La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
