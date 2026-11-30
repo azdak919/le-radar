@@ -15,6 +15,7 @@ import { resolveImage } from './image-resolve.mjs';
 import { createMastodon, idemKey, mastodonInstance } from './channels/mastodon.mjs';
 import { plan, freshCandidates, titleKey } from './rate-limit.mjs';
 import { jitterMs } from './schedule.mjs';
+import { articleSeulRefuse, volumeFor } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const STATE = path.join(ROOT, 'data/mastodon-sent.json');
@@ -22,6 +23,13 @@ const instance = mastodonInstance(), token = process.env.MASTODON_TOKEN || '';
 const acct = process.env.MASTODON_ACCT || 'leradar';
 let dry = process.env.DRY_RUN === 'true' || process.argv.includes('--dry-run');
 if (!token) { console.log('MASTODON_TOKEN absent : mode essai.'); dry = true; }
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('mastodon');
+if (volSeul && volSeul.perDay === 0) {
+  console.log('Articles un à un arrêtés sur mastodon (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };
 const len = s => [...String(s).replace(/https?:\/\/\S+/g, 'x'.repeat(23))].length; // Mastodon : lien = 23
