@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:16:46.670Z",
+  "updatedAt": "2026-11-30T16:40:28.959Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -337,9 +337,9 @@
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 36
@@ -405,23 +405,9 @@
         {
           "day": 0,
           "start": "15:00",
-          "end": "16:00",
-          "title": "La Grapevine",
-          "url": "https://cism893.ca/emissions/la-grapevine"
-        },
-        {
-          "day": 0,
-          "start": "16:00",
-          "end": "17:00",
-          "title": "Le grand repos",
-          "url": "https://cism893.ca/emissions/le-grand-repos"
-        },
-        {
-          "day": 0,
-          "start": "17:00",
           "end": "19:00",
-          "title": "Symbiose",
-          "url": "https://cism893.ca/emissions/symbiose"
+          "title": "Le 21e GAMIQ en direct sur les ondes!",
+          "url": "https://cism893.ca/emissions/le-gala-alternatif-de-la-musique-emergente-du-quebec-gamiq-2026"
         },
         {
           "day": 0,
@@ -1120,9 +1106,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1733,9 +1719,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2593,9 +2579,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2903,9 +2889,9 @@
         "cfak:https://www.cfak.ca/programmation/",
         "published-page-data:https://www.cfak.ca/_nuxt/static/1795544435/programmation/payload.js"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 50
@@ -3119,9 +3105,9 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-11-30T15:16:46.670Z",
+      "checkedAt": "2026-11-30T16:40:28.959Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T15:16:46.670Z",
+      "attemptedAt": "2026-11-30T16:40:28.959Z",
       "id": "choq",
       "name": "CHOQ.ca",
       "coveragePercent": 18
