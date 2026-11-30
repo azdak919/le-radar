@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:06:45.519Z",
+  "updatedAt": "2026-11-30T12:36:35.292Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,114 +21,113 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T07:06:27.232Z"
+      "checkedAt": "2026-11-30T12:36:18.715Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le char de marge (reprise)",
+        "title": "Yallah! Lâcher prise avec Rhabibiii",
         "source": "schedule",
-        "start": "02:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/le-char-de-marge"
+        "start": "07:00",
+        "end": "08:00",
+        "url": "https://cism893.ca/emissions/yallah-lacher-prise-avec-rhabibiii"
       },
       "next": {
-        "title": "Le Séismix",
+        "title": "La collation",
         "source": "schedule",
-        "start": "04:00",
-        "end": "05:30",
-        "url": "https://cism893.ca/emissions/le-seismix"
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
       },
       "track": "",
-      "showTitle": "Le char de marge (reprise)",
+      "showTitle": "Yallah! Lâcher prise avec Rhabibiii",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T07:06:28.599Z"
+      "checkedAt": "2026-11-30T12:36:20.118Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Roots, Rock, Reggae",
+        "title": "Unmuted",
         "source": "api-live",
-        "start": "01:00",
-        "end": "04:00"
+        "start": "07:00",
+        "end": "08:00"
       },
       "next": {
-        "title": "Adventures In Music",
+        "title": "Le Lendemain de la veille",
         "source": "api-live",
-        "start": "04:00",
-        "end": "07:00"
+        "start": "08:00",
+        "end": "09:00"
       },
       "track": "",
-      "showTitle": "Roots, Rock, Reggae",
+      "showTitle": "Unmuted",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T07:06:32.413Z"
+      "checkedAt": "2026-11-30T12:36:23.069Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO Late Night",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
-      },
-      "next": {
         "title": "Experiments",
         "source": "schedule-live",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/experiments"
       },
+      "next": {
+        "title": "Trawling the Megahertz",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/trawling-the-megahertz"
+      },
       "track": "",
-      "showTitle": "CJLO Late Night",
+      "showTitle": "Experiments",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T07:06:34.534Z"
+      "checkedAt": "2026-11-30T12:36:25.743Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:01",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-30T07:06:35.517Z"
+      "checkedAt": "2026-11-30T12:36:26.791Z"
     },
     "choq": {
       "id": "choq",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-30T07:06:45.168Z"
+      "checkedAt": "2026-11-30T12:36:34.941Z"
     }
   }
 }

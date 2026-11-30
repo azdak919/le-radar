@@ -1,19 +1,25 @@
 {
-  "updated": "2026-11-30T07:06:06.528Z",
-  "total": 1214,
-  "withPhoto": 959,
-  "withStock": 138,
-  "withCampusBank": 110,
-  "fullyCovered": 1059,
-  "leadReadyPhotos": 965,
-  "pageScraped": 9,
-  "photosRecovered": 9,
+  "updated": "2026-11-30T12:09:56.125Z",
+  "total": 1202,
+  "withPhoto": 980,
+  "withStock": 130,
+  "withCampusBank": 108,
+  "fullyCovered": 1078,
+  "leadReadyPhotos": 1027,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 0,
-  "stockSearches": 3,
-  "stockFound": 20,
+  "stockSearches": 5,
+  "stockFound": 19,
   "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -24,6 +30,12 @@
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
+      "image": null
+    },
+    {
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "reason": "no-stock-match",
       "image": null
     },
     {
