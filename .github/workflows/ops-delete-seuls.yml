@@ -28,8 +28,9 @@ jobs:
           node-version: '24'
       - name: Supprimer les publications vérifiées
         env:
-          DRY_RUN: ${{ github.event_name == 'push' github.event_name == 'push' && 'false'github.event_name == 'push' && 'false' 'true' || (inputs.dry_run && 'true' || 'false') }}
-          DELETE_SCOPE: ${{ github.event_name == 'push' && 'all' || inputs.scope }}
+          # Premier passage : essai seulement. Un commit ultérieur passera DRY_RUN à false.
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run && 'true' || 'false') || 'true' }}
+          DELETE_SCOPE: ${{ github.event_name == 'workflow_dispatch' && inputs.scope || 'all' }}
           BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
