@@ -356,9 +356,18 @@ console.log('Ordre des stories (minute par rang, vague figée) : ok');
   assert.equal(withMatches.length, 3);
   assert.equal(withMatches[1].m.kind, 'more', 'des matchs : la page reste');
   assert.deepEqual(withMatches.map((x) => `${x.i + 1} de ${x.total}`), ['1 de 3', '2 de 3', '3 de 3']);
-  const mh = JSON.parse(fs.readFileSync(new URL('../sports-masthead.json', import.meta.url), 'utf8'));
-  const today = L.todaysStories(mh, day, { max: 200, notBefore: -1 }).filter((m) => L.waveOf(m) === 'matin');
-  assert.ok(today.length > 0, '29 nov. 2026 : des matchs du matin');
+  // Calendrier figé (assez de matchs du matin pour forcer « Aussi aujourd'hui » avec 5 places).
+  // Pas sports-masthead.json : le fichier vivant se réduit en journée, et le test cassait dès qu'il
+  // ne restait plus que 5 matchs (29 nov. 2026, Vérification sur main après la PR 597).
+  const sports = ['hockey', 'basketball', 'volleyball'];
+  const morning = Array.from({ length: 8 }, (_, i) => ({
+    kind: 'avenir', date: day, gameId: `m${i}`, verb: 'reçoit', time: `${String(7 + i).padStart(2, '0')}:00`,
+    sport: sports[i % 3], sportKey: sports[i % 3], uni: i < 3,
+    teams: [{ name: `A${i}` }, { name: `B${i}` }],
+  }));
+  const mixed = [...morning, { ...game('soir'), time: '18:00' }];
+  const today = mixed.filter((m) => L.waveOf(m) === 'matin');
+  assert.equal(today.length, morning.length, 'la vague du matin écarte le match de 18 h');
   const wave = L.fitWave(today, 5);
   const numbered = R.finalizeStoryPlan(wave.map((m, i) => ({ m, i, total: 99, key: L.matchKey(m) })));
   assert.deepEqual(numbered.map((x) => x.i), numbered.map((_, i) => i));
@@ -366,6 +375,7 @@ console.log('Ordre des stories (minute par rang, vague figée) : ok');
   const covered = numbered.flatMap((x) => (x.m.kind === 'more' ? x.m.items : [x.m]));
   assert.equal(covered.length, today.length, 'chaque match du jour est sur une page (affiche ou liste)');
   assert.ok(numbered.some((x) => x.m.kind === 'more' && x.m.items.length), 'la page des autres matchs du jour est là');
+  assert.equal(numbered.length, 5, '5 places : 4 affiches et la liste du reste');
   const split = R.finalizeWaves([
     { m: game('a'), wave: 'matin', i: 0, total: 5 },
     { m: null, wave: 'matin', i: 1, total: 5 },

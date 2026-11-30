@@ -1,5 +1,5 @@
 {
- "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d’une publication par réseau et par créneau. Purge après 21 jours.",
+ "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
  "2026-11-13:soir": {
   "key": "2026-11-13:soir",
   "at": "2026-11-14T00:37:41.900Z",
@@ -2359,6 +2359,204 @@
     "attempts": 1,
     "error": "Buffer createPost en erreur : An unknown error has occurred. Please retry the post again, and get in touch if this persists.",
     "lastTry": "2026-11-30T00:37:59.706Z"
+   }
+  }
+ },
+ "usedIds": [
+  "26fe570dbb517450",
+  "46dc41b85e115cf0",
+  "2aca1f68c24d8e27",
+  "d15a2729b3900240",
+  "f44ee18499375e10",
+  "2f583673f005178d",
+  "7eade26c2a980047",
+  "9bb0a61a55cdd579",
+  "6517f8ad307f2201",
+  "0473fbdea41d8a21",
+  "00a812574f29a0dd",
+  "e9f1023b20148749",
+  "04478c6ff794e9cf",
+  "35176805b188bd02",
+  "cbc00ea16341b646",
+  "9763bdf42909ca99",
+  "f62e1ce0b7bb66a6",
+  "f4bbfbcffd245b62",
+  "45c0d1f072035cae",
+  "612e6f3766c69fe3",
+  "b34f7fe91f867369",
+  "d3c357b2be4df3e3",
+  "fb48edf8d004b6f0",
+  "b7804ad7a65f5604",
+  "70960a1d2c516ce3",
+  "248c30180fe7fe16",
+  "be48f37db710aca6",
+  "2912b3191309849f",
+  "59697759eb19346b",
+  "4a90143c1dbb72ae",
+  "af496ec3960b21bf",
+  "1e58a6ab08a50494",
+  "044a8a6ff7971c40",
+  "9b6755bef3c5a63e",
+  "5619f1c5f9d83351",
+  "5833923c5ffe358f",
+  "c96105e7538006cf",
+  "df4c32e1a455d8f9",
+  "f0e6d31f137d8db0",
+  "044a916ff7972825",
+  "c9ca2099bb97038c",
+  "f487dc8f0e535495",
+  "dac64fa8d6a7b3df",
+  "62794c8700c756e7",
+  "6b2aad6f19e0c7ac",
+  "46713dc6d779cee5",
+  "a96f8c63ec1c3e50",
+  "bd16e9f24703ae34",
+  "1eaca5ccd07e1da3",
+  "044a906ff7972672",
+  "b0cb8719d66bcd4f",
+  "aa9f16be6a64e9f6",
+  "7d286ce6138b61f9",
+  "3679e4b0d3ff8fd9",
+  "044a956ff7972ef1",
+  "3994348df00c9d4e",
+  "356cacaea2915331",
+  "3511ed8e294affd8",
+  "926a8deeea0e24bf",
+  "a608ec798d6aa809",
+  "0ac42ddec9a1a8f3",
+  "279a8cf848470524",
+  "082636f1b816f5a8",
+  "0477136ff7bd3ff6",
+  "245cd2e2135cb564",
+  "90372ae971cb8c2c",
+  "539f0205ef3e7e60",
+  "afd9445ad25ed82a",
+  "8f07828bb7faab1a",
+  "2c86a7654331cbdf",
+  "5f701f9d775195a1",
+  "fcf8746ff3d2ff07",
+  "747658340ecee2e4",
+  "56ad86f54727f5f0",
+  "86bcaf1c57c45215",
+  "d0adb45f57fdfb9f",
+  "98f6b2367c145316",
+  "61e3d980bee0740d",
+  "d27de41d19be4d57",
+  "63c112abc264db0a",
+  "d034b5575c8d2796",
+  "c27e28cb3c9c19df",
+  "fcf8736ff3d2fd54",
+  "d5ceb586d2ab08f3",
+  "02b7b390204c9a76",
+  "bc49e8de3e851d7e",
+  "0035ccef5da09650",
+  "191e8112dd74a732",
+  "8df81121f8eeda56",
+  "c8e743afc97da658",
+  "1f9c7ccdc9c091e7",
+  "fcf8756ff3d300ba",
+  "a1966c73625169d9",
+  "ce4b767b6b066d4e",
+  "04771e6ff7bd52a7",
+  "3028204756f07a99",
+  "a9034f040190db62",
+  "7d2875e6138b7144",
+  "ab1f22b36385a58b",
+  "5bd43024872028ae",
+  "ccbb8db9fdecba4c",
+  "c8303d5ac6a86c29",
+  "b37b7da082d25886"
+ ],
+ "2026-11-30:matin": {
+  "key": "2026-11-30:matin",
+  "at": "2026-11-30T14:25:34.877Z",
+  "ids": [
+   "5bd43024872028ae",
+   "ccbb8db9fdecba4c",
+   "c8303d5ac6a86c29",
+   "b37b7da082d25886"
+  ],
+  "texts": {
+   "bluesky": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n▪️ 12 jours d’action contre la v… — Laury-Ann Savard · La Pige\n\nhttps://le-radar.ca/article/5bd43024872028ae/\n\n#MédiasÉtudiants",
+   "mastodon": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n1. 12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/5bd43024872028ae/\n\n2. Les fans ont-ils percé les secrets de Doomsday ?\n✍️ Laurence Drouin · Le Délit\nhttps://le-radar.ca/article/ccbb8db9fdecba4c/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #CégepDeJonquière #McGill #Québec",
+   "x": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n12 jours d’action contre la v…\n✍️ Laury-Ann Savard · La Pige\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#CégepDeJonquière",
+   "tumblr": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n1. 12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/5bd43024872028ae/\n\n2. Les fans ont-ils percé les secrets de Doomsday ?\n✍️ Laurence Drouin · Le Délit\nhttps://le-radar.ca/article/ccbb8db9fdecba4c/\n\n3. Musée ou mausolée ?\n✍️ Alice Papon · The McGill Daily\nhttps://le-radar.ca/article/c8303d5ac6a86c29/\n\n4. STEP : vers une grève pour la fin de session ?\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/b37b7da082d25886/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n\nToute la une : https://le-radar.ca/",
+   "facebook": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n1. 12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/5bd43024872028ae/\n\n2. Les fans ont-ils percé les secrets de Doomsday ?\n✍️ Laurence Drouin · Le Délit\nhttps://le-radar.ca/article/ccbb8db9fdecba4c/\n\n3. Musée ou mausolée ?\n✍️ Alice Papon · The McGill Daily\nhttps://le-radar.ca/article/c8303d5ac6a86c29/\n\n4. STEP : vers une grève pour la fin de session ?\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/b37b7da082d25886/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n🏀 Basketball (H) · Blues (Dawson) reçoit Islanders (John-Abbott) · jeu. 3 déc. · 19 h 30\n🏀 Basketball (H) · Nomades (Montmorency) visite Cheminots (Saint-Jérôme) · jeu. 3 déc. · 19 h 30\n\n📻 À l’écoute (radio étudiante) :\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\nI Think You Might Like This · CJLO 1690AM · lun. 30 nov. · 11 h\nAPRIORI · CHYZ 94,3 FM · lun. 30 nov. · 11 h\nLe palmarès · CISM 89,3 FM · lun. 30 nov. · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 FM · lun. 30 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. 12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/5bd43024872028ae/\n\n2. Les fans ont-ils percé les secrets de Doomsday ?\n✍️ Laurence Drouin · Le Délit\nhttps://le-radar.ca/article/ccbb8db9fdecba4c/\n\n3. Musée ou mausolée ?\n✍️ Alice Papon · The McGill Daily\nhttps://le-radar.ca/article/c8303d5ac6a86c29/\n\n4. STEP : vers une grève pour la fin de session ?\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/b37b7da082d25886/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n🏀 Basketball (H) · Blues (Dawson) reçoit Islanders (John-Abbott) · jeu. 3 déc. · 19 h 30\n🏀 Basketball (H) · Nomades (Montmorency) visite Cheminots (Saint-Jérôme) · jeu. 3 déc. · 19 h 30\n\n📻 À l’écoute (radio étudiante) :\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\nI Think You Might Like This · CJLO 1690AM · lun. 30 nov. · 11 h\nAPRIORI · CHYZ 94,3 FM · lun. 30 nov. · 11 h\nLe palmarès · CISM 89,3 FM · lun. 30 nov. · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 FM · lun. 30 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-30-matin/\n\n12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\n\nAussi à la une : Les fans ont-ils percé les secrets de Doomsday ? · Musée ou mausolée ? · STEP : vers une grève pour la fin de session ?\n\nhttps://le-radar.ca/",
+   "instagram": "☀️ La une du matin du Radar · lundi 30 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. 12 jours d’action contre la violence faite aux femmes\n✍️ Laury-Ann Savard · La Pige\n\n2. Les fans ont-ils percé les secrets de Doomsday ?\n✍️ Laurence Drouin · Le Délit\n\n3. Musée ou mausolée ?\n✍️ Alice Papon · The McGill Daily\n\n4. STEP : vers une grève pour la fin de session ?\n✍️ Léann Laquerre · Impact Campus\n\n🏟️ Sport étudiant :\n\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n🏀 Basketball (H) · Blues (Dawson) reçoit Islanders (John-Abbott) · jeu. 3 déc. · 19 h 30\n🏀 Basketball (H) · Nomades (Montmorency) visite Cheminots (Saint-Jérôme) · jeu. 3 déc. · 19 h 30\n\n📻 À l’écoute (radio étudiante) :\n\nFolkswagen · CFAK 88,3 FM · 7 h\nI Think You Might Like This · CJLO 1690AM · 11 h\nAPRIORI · CHYZ 94,3 FM · 11 h\nLe palmarès · CISM 89,3 FM · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 FM · 15 h\n\nToute la une : le-radar.ca\n\n📸 Laury-Ann Savard\n\n#MédiasÉtudiants #CégepDeJonquière #McGill #ULaval #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "la pige",
+   "cégepdejonquière",
+   "le délit",
+   "mcgill",
+   "the mcgill daily"
+  ],
+  "alt": "Affiche « La une du matin » du Radar, lundi 30 novembre. À la une : 12 jours d’action contre la violence faite aux femmes, par Laury-Ann Savard, La Pige. Aussi : Les fans ont-ils percé les secrets de Doomsday ? (Laurence Drouin, Le Délit) ; Musée ou mausolée ? (Alice Papon, The McGill Daily) ; STEP : vers une grève pour la fin de session ? (Léann Laquerre, Impact Campus). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/a34981c61e33e92e3134ebc3f033ab7519739c1b/une/2026-11-30/matin-portrait.jpg"
+  },
+  "nets": {
+   "facebook": {
+    "at": "2026-11-30T14:25:39.704Z",
+    "id": "6b0d875fcdce11e789ebdae2",
+    "status": "sent"
+   },
+   "linkedin": {
+    "at": "2026-11-30T14:25:50.264Z",
+    "id": "6b0d8764cdce11e789ebde8d",
+    "status": "sending"
+   },
+   "bluesky": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "mastodon": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "x": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "threads": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "tumblr": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "instagram": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "facebook-story": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
+   },
+   "instagram-story": {
+    "at": "2026-11-30T14:25:50.354Z",
+    "skipped": true,
+    "reason": "pas d’envoi, 30 nov. 2026 (Charles) : Facebook (fil) et LinkedIn seulement ; les autres réseaux conservent leur publication déjà parue ou ne reçoivent pas cette republication."
    }
   }
  }

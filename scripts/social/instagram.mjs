@@ -113,7 +113,7 @@ export function postsOnDay(state, day) {
 /**
  * La montée autorise-t-elle ce format maintenant ?
  * Jours 1-3 : au plus une une du soir. Dès le jour 4 : La une du matin et La une du soir (2 par jour).
- * Dès le jour 15 : résultats sportifs en après-midi (écartés de La une), au plus un par fin de semaine.
+ * Dès le jour 15 : résultats de la semaine en après-midi (12 h–16 h, lundi, mardi en filet), au plus un par semaine, écartés de La une.
  */
 export function instagramSlotAllowed({ now = Date.now(), slotId = '', format = 'une', cfg = {}, posted = 0, dedupKey = '', state = {} } = {}) {
   if (dedupKey && state?.sent?.[dedupKey]?.id) return { ok: false, why: 'déjà publié pour cette période' };
@@ -142,6 +142,8 @@ export function instagramSlotAllowed({ now = Date.now(), slotId = '', format = '
 /** Seulement le visuel 3:4 dessiné pour Instagram. Jamais le portrait d'un autre réseau. */
 export function chooseInstagramImage(images = {}) {
   if (images.grille) return { ...IG_IMAGE.primary, ref: images.grille, fallback: false };
+  const ig = images.ig3x4 || images['3x4'] || images.carousel3x4;
+  if (ig) return { ...IG_IMAGE.primary, ref: Array.isArray(ig) ? ig[0] : ig, fallback: false };
   return null;
 }
 

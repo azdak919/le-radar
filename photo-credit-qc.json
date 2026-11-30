@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-29T21:10:34.835Z",
-  "total": 1213,
-  "withImage": 950,
-  "withCredit": 950,
-  "cited": 665,
-  "pending": 179,
+  "updated": "2026-11-30T13:49:16.485Z",
+  "total": 1202,
+  "withImage": 1023,
+  "withCredit": 1023,
+  "cited": 731,
+  "pending": 186,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 15,
+  "updatedCount": 2,
   "citedNew": 2,
   "fallbackNew": 58,
   "samples": [
@@ -20,81 +20,11 @@
       "method": "figcaption-trailing-fr"
     },
     {
-      "title": "Les dessous de la grève du 10 novembre",
-      "source": "Le Collectif",
-      "credit": "Photo : NicolasHamel",
-      "cited": true,
-      "method": "filename-credit"
-    },
-    {
-      "title": "Trois facultés de l’UdeS en grève",
-      "source": "Le Collectif",
-      "credit": "Photo : Le Collectif",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "70 years of ‘Giovanni’s Room’",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Proches aidants : une semaine pour reconnaître ceux qu’on ne voit pas",
+      "title": "La littérature québécoise : encore intéressante pour les jeunes",
       "source": "La Pige",
-      "credit": "Photo : La Pige",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Redbirds rally past UQTR to reach RSEQ final",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Galaxy evolution: The expansion of our universe",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Harry Kane’s Ballon d’Or deserves a closer look at who awarded it",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Off-road engineering",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Lessons from a singing mouse",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Beyond the baseline: Racism persists in professional tennis",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Take The Tribune’s Science & Technology midterm review quiz",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
+      "credit": "Photo : Julianne Pilon",
+      "cited": true,
+      "method": "figcaption-paren-kind"
     }
   ]
 }
