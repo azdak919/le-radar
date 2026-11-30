@@ -1145,15 +1145,6 @@
       "via": "disk",
       "nameKey": "img_8852.jpg"
     },
-    "4fb1d3eb457b00b6": {
-      "local": "assets/news-images/4fb1d3eb457b00b6.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/combined-image-2.jpg",
-      "host": "theconcordian.com",
-      "bytes": 170136,
-      "updatedAt": "2026-11-17T10:04:14.147Z",
-      "via": "disk",
-      "nameKey": "combined-image-2.jpg"
-    },
     "9f7cd4e71064c31d": {
       "local": "assets/news-images/9f7cd4e71064c31d.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/IMG_0208.jpg",
@@ -3144,9 +3135,19 @@
       "updatedAt": "2026-11-30T17:09:10.717Z",
       "via": "origin",
       "nameKey": "letters.jpg"
+    },
+    "ed026c84aee3891a": {
+      "local": "assets/news-images/ed026c84aee3891a.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/EDITO_Guignolee_SourceLaguignoleedesmedias-edited.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 66147,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-30T17:38:49.464Z",
+      "via": "origin",
+      "nameKey": "edito_guignolee_sourcelaguignoleedesmedias-edited.jpg"
     }
   },
-  "updatedAt": "2026-11-30T17:09:18.858Z",
+  "updatedAt": "2026-11-30T17:38:49.471Z",
   "count": 325,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6165,6 +6166,10 @@
     "07a583b9abc8d6db": {
       "reason": "budget",
       "at": "2026-11-30T17:09:18.857Z"
+    },
+    "4fb1d3eb457b00b6": {
+      "reason": "budget",
+      "at": "2026-11-30T17:38:49.469Z"
     }
   }
 }
