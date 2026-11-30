@@ -111,11 +111,11 @@ assert.equal(approvedText, [
   '',
   '🏈 Carabins 28, Redbirds 21',
   '🏈 Rouge et Or 42, Stingers 4',
-  '🏒 Carabins 4, Martlets 0 (F)',
-  '🏒 Gaiters 5, Rouge et Or 1 (F)',
+  '🏒 Carabins 4, Martlets 0 · féminin',
+  '🏒 Gaiters 5, Rouge et Or 1 · féminin',
   '',
   'https://le-radar.ca/sports/',
-  '#USports #RSEQ #FootballU #HockeyU #Carabins #RougeEtOr #SportÉtudiant #Québec',
+  '#USports #RSEQ #FootballU #HockeyU #Carabins #SportÉtudiant #Québec',
 ].join('\n'));
 assert.deepEqual(checkText(approvedText, NET_SPEC.x, { model: approved, teamAcc }), []);
 assert.ok(NET_SPEC.x.len(approvedText) <= 280, 'exemple approuvé dans la limite X');

@@ -142,6 +142,8 @@ export function instagramSlotAllowed({ now = Date.now(), slotId = '', format = '
 /** Seulement le visuel 3:4 dessiné pour Instagram. Jamais le portrait d'un autre réseau. */
 export function chooseInstagramImage(images = {}) {
   if (images.grille) return { ...IG_IMAGE.primary, ref: images.grille, fallback: false };
+  const ig = images.ig3x4 || images['3x4'] || images.carousel3x4;
+  if (ig) return { ...IG_IMAGE.primary, ref: Array.isArray(ig) ? ig[0] : ig, fallback: false };
   return null;
 }
 

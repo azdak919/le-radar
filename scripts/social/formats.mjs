@@ -61,10 +61,13 @@ export function collectGames(teams, win) {
     const [A, B] = meFirst ? [me, op] : [op, me];
     const sector = t.sector, name = s => sector === 'universitaire' ? (s.nick || shortCollege(s.full)) : shortCollege(s.full || s.nick);
     if (!name(A) || !name(B)) { rejected.push({ key, why: 'nom manquant' }); continue; }
+    const hostNick = r.home === true ? (t.nickname || name(me)) : r.home === false ? (r.opponentNickname || name(op)) : '';
     games.push({
       key, date: r.date, sport: r.sport || t.sport, sex: t.sex, sector, division: t.division || null, competition: r.competition || t.leagueLabel || '',
       A: { ...A, name: name(A) }, B: { ...B, name: name(B) }, tie: r.scoreFor === r.scoreAgainst, confirmed: views.length === 2,
       priority: Math.min(...views.map(v => Number.isFinite(v.t.priority) ? v.t.priority : 99)), url: r.url || '',
+      home: r.home === true ? true : r.home === false ? false : null,
+      chez: hostNick ? `Chez les ${hostNick}` : '',
     });
   }
   return { games, rejected };
@@ -188,11 +191,19 @@ export function resultsTumblrTags(model, teamAcc = {}) {
   return [...new Set(t.map(x => x.replace(/[#,]/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean))].slice(0, 15);
 }
 
-const sexMark = g => (g.sex === 'F' && g.sport !== 'football' ? ' (F)' : '');
-/** Ligne d'un match : « 🏒 Carabins 4, Martlets 0 (F) ». `mention(side)` reste disponible mais le format résultats ne l'utilise plus. */
+/** Libellé français d’un sport, genre en toutes lettres (29 nov. 2026, Charles) : « Basketball féminin », « Volleyball masculin ». */
+export const SPORT_FR = { football: 'Football', 'flag-football': 'Flag-football', hockey: 'Hockey', basketball: 'Basketball', volleyball: 'Volleyball', soccer: 'Soccer', rugby: 'Rugby', badminton: 'Badminton', sailing: 'Voile', voile: 'Voile', cheerleading: 'Cheerleading' };
+export function sportTitle(sport, sex) {
+  const name = SPORT_FR[sport] || String(sport || '').replace(/^./, c => c.toUpperCase());
+  if (sex === 'F') return `${name} féminin`;
+  if (sex === 'M' || sex === 'H') return `${name} masculin`;
+  return name;
+}
+/** Ligne d’un match (texte court) : « 🏒 Carabins 4, Martlets 0 · féminin ». Plus de (F)/(H)/(M). */
 export function gameLine(g, mention = () => '') {
   const side = s => { const m = mention(s); return `${s.name}${m ? ` (${m})` : ''} ${s.score}`; };
-  return `${SPORT_EMOJI[g.sport] || '🏅'} ${side(g.A)}, ${side(g.B)}${sexMark(g)}`;
+  const genre = g.sport === 'football' ? '' : g.sex === 'F' ? ' · féminin' : (g.sex === 'M' || g.sex === 'H') ? ' · masculin' : '';
+  return `${SPORT_EMOJI[g.sport] || '🏅'} ${side(g.A)}, ${side(g.B)}${genre}`;
 }
 
 /**

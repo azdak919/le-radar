@@ -9,6 +9,9 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { POLICY, torontoDay, torontoHour, torontoWeekday, mentionLedger } from './policy.mjs';
 import { weekendModel, pendingSunday, weekendWindow, publishedModel, buildResultsText, resultsTags, resultsTumblrTags, listenModel, buildListenText, listenTags, checkText, NET_SPEC } from './formats.mjs';
+import { truncateCarousel } from './formats-carousel.mjs';
+import { renderCarousel, hostCarouselImages } from './formats-carousel-render.mjs';
+import { instagramSlotAllowed, instagramResultsCaption, INSTAGRAM_METADATA } from './instagram.mjs';
 import { postRecord, facets, graphemes } from './bluesky.mjs';
 import { createBluesky } from './channels/bluesky.mjs';
 import { createMastodon, idemKey, mastodonInstance } from './channels/mastodon.mjs';
@@ -69,39 +72,50 @@ export function previewMarkdown(built, { dry, willPublish, reason }) {
 
 // ── Publication ──────────────────────────────────────────────────────────────
 const LANG = 'fr';
-async function publishOne(net, text, built, cfg, env, { dueAt } = {}) {
+const MAX_IMAGES = { x: 4, facebook: 10, linkedin: 9, instagram: 10, bluesky: 4, mastodon: 4, tumblr: 1 };
+const coverUrl = (urls, cfg) => urls?.[0]?.url || cfg.image;
+
+async function publishOne(net, text, built, cfg, env, { dueAt, images } = {}) {
   const link = cfg.link, title = built.format === 'weekend_results' ? 'Résultats de la fin de semaine : U SPORTS et RSEQ' : 'À écouter ce soir sur les radios campus';
   const desc = built.format === 'weekend_results' ? 'Résultats des matchs universitaires du Québec, mis à jour par LE-RADAR.ca.' : 'Les émissions de la soirée sur les radios campus du Québec.';
   const header = text.split('\n')[0];
+  const all = Array.isArray(images) && images.length ? images : [{ url: cfg.image, alt: title }];
+  const imgs = truncateCarousel(all, MAX_IMAGES[net] || all.length);
+  const cover = coverUrl(imgs, cfg);
   if (net === 'bluesky') {
     const bs = createBluesky({ handle: env.BLUESKY_HANDLE || 'le-radar.ca', password: env.BLUESKY_APP_PASSWORD });
     await bs.login();
     const recent = await bs.listPosts(50); if (recent.some(p => p.text.startsWith(header))) return { dedup: true };
     const dids = new Map(); for (const a of Object.values(env.teamAcc.stations || {})) if (a.bluesky && a.did) dids.set(a.bluesky.slice(1).toLowerCase(), a.did);
-    const thumb = await bs.uploadImage(cfg.image); if (!thumb) throw new Error('image Bluesky refusée');
+    const thumb = await bs.uploadImage(cover); if (!thumb) throw new Error('image Bluesky refusée');
     const p = await bs.post(postRecord({ text, lang: LANG, dids, card: { uri: link, title, description: desc, thumb } }));
     return { url: p.url, uri: p.uri };
   }
   if (net === 'mastodon') {
     const md = createMastodon({ instance: mastodonInstance(env), token: env.MASTODON_TOKEN, acct: env.MASTODON_ACCT || 'leradar' });
     const recent = await md.listStatuses(40); if (recent.some(s => String(s.content || '').includes(header.replace(/^🏆 /, '').slice(0, 30)))) return { dedup: true };
-    const mediaId = await md.uploadImage(cfg.image, title); if (!mediaId) throw new Error('image Mastodon refusée');
+    const mediaId = await md.uploadImage(cover, title); if (!mediaId) throw new Error('image Mastodon refusée');
     const p = await md.post({ status: text, mediaId, lang: LANG, key: idemKey(`${built.format}:${built.window?.key || torontoDay(Date.now())}:mastodon:${text}`) });
     return { url: p.url, id: p.id };
   }
   if (net === 'tumblr') {
     const tb = tumblrFromEnv(env);
-    const content = npfFromText(text, { image: { url: cfg.image, alt: title }, link: { url: link, title, description: desc } });
+    const content = npfFromText(text, { image: { url: cover, alt: title }, link: { url: link, title, description: desc } });
     const p = await tb.post({ content, tags: built.networks.tumblr.tags.join(','), source_url: link });
     if (!p.created) throw new Error(`Tumblr ${p.status} (pas 201 Created)`);
     return { url: p.url, id: p.id };
   }
-  // X, Facebook, LinkedIn : Buffer (publication immédiate, une seule fois)
+  if (net === 'instagram') {
+    const ch = createXBuffer({ key: env.BUFFER_INSTAGRAM_API_KEY, service: 'instagram', channelName: 'le.radar.ca', fallbackId: env.BUFFER_INSTAGRAM_CHANNEL_ID || null });
+    if (dueAt && (await ch.queued()).some(p => String(p.text || '').startsWith(header))) return { dedup: true, dueAt };
+    const post = await ch.add({ text, images: imgs, ...(dueAt ? { dueAt } : { now: true }), metadata: INSTAGRAM_METADATA });
+    return { id: post.id, status: post.status || '', ...(dueAt ? { dueAt: post.dueAt || dueAt } : {}) };
+  }
+  // X, Facebook, LinkedIn : Buffer
   const pages = env.pages || {}, key = env.BUFFER_API_KEY;
   const ch = net === 'x' ? createXBuffer({ key, fallbackId: env.BUFFER_CHANNEL_ID || undefined }) : createXBuffer({ key, service: pages[net].service, channelName: pages[net].name, fallbackId: (net === 'facebook' ? env.BUFFER_FACEBOOK_CHANNEL_ID : env.BUFFER_LINKEDIN_CHANNEL_ID) || null });
-  // Garde : la même publication déjà en file (état non commité après un passage précédent) n'est jamais ajoutée deux fois.
   if (dueAt && (await ch.queued()).some(p => String(p.text || '').startsWith(header))) return { dedup: true, dueAt };
-  const post = await ch.add({ text, image: cfg.image, ...(dueAt ? { dueAt } : { now: true }), metadata: net === 'facebook' ? postMetadata('facebook') : undefined });
+  const post = await ch.add({ text, images: imgs, ...(dueAt ? { dueAt } : { now: true }), metadata: net === 'facebook' ? postMetadata('facebook') : undefined });
   return { id: post.id, status: post.status || '', ...(dueAt ? { dueAt: post.dueAt || dueAt } : {}) };
 }
 
@@ -170,16 +184,40 @@ async function main() {
     console.log(`\n=== ${format} : ${reason}`);
     if (format === 'weekend_results') console.log(`Mode : ${rm.mode === 'prepare' ? `préparation, Buffer (X, Facebook, LinkedIn) programmé pour ${tz(Date.parse(rm.dueAt))}` : rm.mode === 'now' ? 'publication immédiate (fenêtre lundi-mardi)' : 'hors fenêtre'}${waiting.length ? ` · en attente : ${waiting.map(w => `${w.team} ${w.time}`).join(', ')}` : ''}`);
     for (const [n, v] of Object.entries(built.networks)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text || '(aucun texte)'}`);
+    let hosted = null;
+    if (format === 'weekend_results') {
+      try {
+        const rendered = await renderCarousel(sports, { now, cfg, outDir: path.join(out, format) });
+        built.carousel = { uni: rendered.model.uni.length, collD1: rendered.model.coll.length, other: rendered.model.otherCount, pages: { '3x4': rendered.sizes['3x4'].files.length, '4x5': rendered.sizes['4x5'].files.length } };
+        console.log(`Carrousel : ${built.carousel.pages['3x4']} pages en 3:4 (Instagram), ${built.carousel.pages['4x5']} pages en 4:5 (autres réseaux) — ${built.carousel.uni} U SPORTS + ${built.carousel.collD1} collégial D1.`);
+        summary[summary.length - 1] += `\n\nCarrousel variante A : ${built.carousel.uni} universitaires, ${built.carousel.collD1} collégiaux D1, ${built.carousel.pages['3x4']} pages 3:4 et ${built.carousel.pages['4x5']} pages 4:5 (couverture : assets/kit/affiche-11x17.jpg).`;
+        if (will) hosted = await hostCarouselImages(rendered, key);
+      } catch (e) {
+        console.log(`::warning::carrousel : rendu impossible (${String(e.message).slice(0, 200)}).`);
+        if (will) { console.log('::warning::aucun visuel de carrousel : on n\'envoie pas les résultats.'); continue; }
+      }
+    }
     if (!will) continue;
     const env = { ...process.env, teamAcc, pages: rd('data/social/buffer-pages.json') };
+    const images4x5 = hosted?.['4x5'] || [];
+    const images3x4 = hosted?.['3x4'] || [];
+    const igCfg = POLICY.formats?.une?.prepared?.instagram || {};
+    const igRamp = instagramSlotAllowed({ now, format: 'weekend_results', cfg: igCfg, state: {} });
+    if (format === 'weekend_results' && images3x4.length) {
+      const pubModel = publishedModel(weekendModel(sports, now, cfg), cfg.sections);
+      const igText = instagramResultsCaption(pubModel, { teamAcc });
+      if (igRamp.ok && igText && env.BUFFER_INSTAGRAM_API_KEY) nets.push('instagram'), built.networks.instagram = { text: igText, tags: [], len: [...igText].length, limit: 2200, problems: [] };
+      else console.log(`instagram : ${igRamp.ok ? (igText ? 'clé Buffer Instagram absente' : 'légende invalide') : igRamp.why} — pas d'envoi (lundi-mardi 12 h–16 h, après le jour 15).`);
+    }
     for (const n of nets) {
       const act = netAction(n, { done, rm });
       if (act === 'skip-done') { console.log(`${n} : déjà ${done[n].dueAt ? 'programmé' : 'publié'} pour ${key} (${done[n].url || done[n].id || 'ok'}).`); continue; }
       if (act === 'skip-failed') { console.log(`::warning::${n} : 3 échecs pour ${key}, abandon (voir l'état).`); continue; }
       // Dimanche soir : seulement les réseaux Buffer, programmés pour lundi 8 h ; les autres attendent le lundi.
-      if (act === 'wait-monday') { console.log(`${n} : publié lundi dès ${cfg.hourFrom ?? 8} h (pas de programmation sur ce réseau).`); continue; }
+      // Instagram n'est jamais programmé à 8 h : fenêtre 12 h–16 h (montée Instagram, jour 15).
+      if (act === 'wait-monday' || (n === 'instagram' && act === 'schedule')) { console.log(`${n} : publié lundi dès ${n === 'instagram' ? '12 h (après-midi)' : (cfg.hourFrom ?? 8) + ' h'} (pas de programmation sur ce réseau).`); continue; }
       try {
-        const r = await publishOne(n, built.networks[n].text, built, cfg, env, act === 'schedule' ? { dueAt: rm.dueAt } : {});
+        const r = await publishOne(n, built.networks[n].text, built, cfg, env, { ...(act === 'schedule' ? { dueAt: rm.dueAt } : {}), images: n === 'instagram' ? images3x4 : images4x5 });
         done[n] = { at: new Date().toISOString(), ...r }; published++;
         console.log(`→ ${n} : ${r.dedup ? 'déjà présent (vérifié dans le compte), noté' : r.url || r.id}${r.dueAt ? ` (programmé pour ${tz(Date.parse(r.dueAt))})` : ''}`);
       } catch (e) {
