@@ -1,0 +1,99 @@
+name: Ops — republier la une du matin sur Facebook et LinkedIn
+
+# Branche de travail. Utilise scripts/social/une-run.mjs (logique normale),
+# limité à Facebook (fil) et LinkedIn. Jamais BUFFER_INSTAGRAM_API_KEY.
+on:
+  push:
+    branches: [ops/une-repub-fb-li-2026-11-30]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writers-social
+  cancel-in-progress: false
+
+jobs:
+  une:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Cache Playwright Chromium
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: playwright-cache
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: npx playwright install chromium
+      - name: Police émoji (émojis de sport dans les images)
+        run: sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null || echo "::warning::police émoji indisponible"
+      - name: Préparer l'état (nouvelle sélection, identifiants déjà parus exclus)
+        run: node scripts/social/une-prepare-repub-fb-li.mjs
+      - name: Limiter une-run à Facebook et LinkedIn (copie du coureur seulement)
+        run: |
+          python3 << 'PY'
+          from pathlib import Path
+          p = Path('scripts/social/une-run.mjs')
+          t = p.read_text()
+          needle = "export const CFG = POLICY.formats?.une || { publish: false, networks: [], slots: SLOTS };"
+          if needle not in t:
+              raise SystemExit('ancre CFG introuvable')
+          hook = needle + """
+          if (process.env.UNE_ONLY_NETS) {
+            CFG.networks = process.env.UNE_ONLY_NETS.split(',').map((s) => s.trim()).filter(Boolean);
+            if (CFG.story) CFG.story.publish = false;
+            if (CFG.prepared?.instagram) CFG.prepared.instagram.enabled = false;
+          }
+          """
+          t = t.replace(needle, hook, 1)
+          old = "if (entry.texts?.instagram) await instagramPass({ now, slot, text: entry.texts.instagram, problems: [], images: entry.images || {}, dry: false, alt: entry.alt || '' });"
+          new = "if (!process.env.UNE_ONLY_NETS && entry.texts?.instagram) await instagramPass({ now, slot, text: entry.texts.instagram, problems: [], images: entry.images || {}, dry: false, alt: entry.alt || '' });"
+          if old not in t:
+              raise SystemExit('ancre instagramPass introuvable')
+          p.write_text(t.replace(old, new, 1))
+          print('une-run limité à UNE_ONLY_NETS, stories et Instagram coupés.')
+          PY
+      - name: Sélection, images et publication Facebook/LinkedIn
+        env:
+          UNE_SLOT: matin
+          DRY_RUN: 'false'
+          UNE_ONLY_NETS: facebook,linkedin
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_FACEBOOK_CHANNEL_ID: ${{ vars.BUFFER_FACEBOOK_CHANNEL_ID }}
+          BUFFER_LINKEDIN_CHANNEL_ID: ${{ vars.BUFFER_LINKEDIN_CHANNEL_ID }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/social/une-run.mjs --slot matin --out une-preview
+      - name: Marquer les autres réseaux comme non renvoyés
+        if: always()
+        run: node scripts/social/une-mark-other-nets.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: apercu-une-fb-li
+          path: une-preview/
+          if-no-files-found: ignore
+      - name: Publier l'état sur main seulement
+        if: always()
+        run: |
+          set -euo pipefail
+          test -f data/social/une-state.json
+          cp data/social/une-state.json /tmp/une-state.new.json
+          git fetch origin main
+          git checkout -B tmp-une-state origin/main
+          cp /tmp/une-state.new.json data/social/une-state.json
+          git diff --quiet -- data/social/une-state.json && { echo "État inchangé."; exit 0; }
+          git config user.name "Azdak"
+          git config user.email "azdak-qc@proton.me"
+          git add data/social/une-state.json
+          git commit -s -m "bot(social): une du matin du 30 nov., Facebook et LinkedIn seulement"
+          GITHUB_REF_NAME=main bash scripts/bot-push.sh --verify "node -e 'JSON.parse(require(\"fs\").readFileSync(\"data/social/une-state.json\"))'"
