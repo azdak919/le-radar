@@ -1,17 +1,24 @@
 {
-  "updated": "2026-11-29T21:10:34.835Z",
-  "total": 1213,
-  "withImage": 950,
-  "withCredit": 950,
-  "cited": 665,
-  "pending": 179,
+  "updated": "2026-11-30T07:07:50.914Z",
+  "total": 1214,
+  "withImage": 954,
+  "withCredit": 954,
+  "cited": 669,
+  "pending": 175,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 15,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 3,
+  "citedNew": 9,
+  "fallbackNew": 51,
   "samples": [
+    {
+      "title": "José Mourinho : « The Special One »",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte X de Fabrizio Romano",
+      "cited": true,
+      "method": "tiree-attribution"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "source": "Quartier Libre",
@@ -20,81 +27,11 @@
       "method": "figcaption-trailing-fr"
     },
     {
-      "title": "Les dessous de la grève du 10 novembre",
-      "source": "Le Collectif",
-      "credit": "Photo : NicolasHamel",
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
       "cited": true,
-      "method": "filename-credit"
-    },
-    {
-      "title": "Trois facultés de l’UdeS en grève",
-      "source": "Le Collectif",
-      "credit": "Photo : Le Collectif",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "70 years of ‘Giovanni’s Room’",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Proches aidants : une semaine pour reconnaître ceux qu’on ne voit pas",
-      "source": "La Pige",
-      "credit": "Photo : La Pige",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Redbirds rally past UQTR to reach RSEQ final",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Galaxy evolution: The expansion of our universe",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Harry Kane’s Ballon d’Or deserves a closer look at who awarded it",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Off-road engineering",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Lessons from a singing mouse",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Beyond the baseline: Racism persists in professional tennis",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Take The Tribune’s Science & Technology midterm review quiz",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
+      "method": "via-attribution"
     }
   ]
 }
