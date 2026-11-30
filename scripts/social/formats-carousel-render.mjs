@@ -8,6 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 const { unpackSportsPayload } = createRequire(import.meta.url)('../sports-payload-lib.js');
 import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel, antennaMarkSvg } from './formats-carousel.mjs';
+import { POLICY } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 
@@ -22,6 +23,7 @@ function radioCfg(cfg = {}) {
   if (!out.radioShows) out.radioShows = readJsonIfPresent('data/social/radio-sports-shows.json');
   if (!out.radioSchedules) out.radioSchedules = readJsonIfPresent('radio-schedules.json');
   if (!out.radioStations) out.radioStations = readJsonIfPresent('radios.json');
+  if (!out.instagram) out.instagram = POLICY.formats?.une?.prepared?.instagram;
   return out;
 }
 
@@ -88,9 +90,14 @@ export async function renderCarousel(sportsData, { now = Date.now(), cfg = {}, o
       }
     } catch {}
   }
-  const model = weekendCarouselModel(data, now, radioCfg(cfg));
-  const out = { model, sizes: {} };
+  const base = radioCfg(cfg);
+  // 3:4 = Instagram (fenêtre sports.hourFrom–hourTo, typiquement 12 h–16 h) ;
+  // 4:5 = X, Facebook, LinkedIn (prepare.mondayAt) et Bluesky/Mastodon (hourFrom), aujourd’hui 8 h.
+  const out = { sizes: {} };
   for (const sizeKey of ['3x4', '4x5']) {
+    const network = sizeKey === '3x4' ? 'instagram' : 'x';
+    const model = weekendCarouselModel(data, now, { ...base, network });
+    if (!out.model) out.model = model;
     out.sizes[sizeKey] = await renderSize(model, sizeKey, path.join(outDir, sizeKey));
   }
   return out;

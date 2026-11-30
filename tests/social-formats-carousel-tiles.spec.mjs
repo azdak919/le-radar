@@ -199,6 +199,13 @@ test('page radio : titres, stations et heures restent dans le cadre, rien ne se 
       const showTitles = [...document.querySelectorAll('.radio-show h2')].map((h) => h.textContent.trim());
       const dup = showTitles.filter((x, i) => showTitles.indexOf(x) !== i);
       if (dup.length) issues.push({ kind: 'repeat', dup });
+      const footSrc = [...document.querySelectorAll('.ms-foot .ind')].map((el) => (el.textContent || '').trim());
+      if (!footSrc.some((s) => s.includes('Horaires : grilles officielles des stations.'))) {
+        issues.push({ kind: 'radio-footer-missing', footSrc });
+      }
+      if (footSrc.some((s) => s.includes('Résultats : U SPORTS et RSEQ.'))) {
+        issues.push({ kind: 'results-footer-on-radio', footSrc });
+      }
       return { issues, showTitles, titles };
     }, size);
     expect(report.issues, `${size.key} : ${JSON.stringify(report.issues)}`).toEqual([]);

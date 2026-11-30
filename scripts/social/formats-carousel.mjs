@@ -6,12 +6,12 @@
 // Pas de formule « Chez les … » sur les tuiles.
 import { createRequire } from 'node:module';
 import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege, compactSchool } from './formats.mjs';
-import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
+import { socialFootHtml, socialFootCss, RESULTS_SOURCE, RADIO_SCHEDULE_SOURCE } from './social-foot.mjs';
 import { winnerBlipPaint } from './winner-blip.mjs';
 import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS } from './formats-carousel-cover.mjs';
 import { tileVisual, winnerPaint, brandColorFor, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL } from './result-tile.mjs';
 import { harvestStudentSportPhotos, matchPhotoForGame } from './student-sport-photos.mjs';
-import { collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER } from './radio-sports-week.mjs';
+import { collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, carouselPublishAt } from './radio-sports-week.mjs';
 
 const require = createRequire(import.meta.url);
 const { buildAcronymMap } = require('../institution-labels-lib.js');
@@ -26,7 +26,7 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export { RESULTS_SOURCE, collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL, compactSchool };
+export { RESULTS_SOURCE, RADIO_SCHEDULE_SOURCE, collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, carouselPublishAt, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL, compactSchool };
 /** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
 export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
@@ -90,6 +90,9 @@ export function weekendCarouselModel(sportsData, now = Date.now(), cfg = {}) {
     stations: cfg.radioStations,
     now,
     sundayFromHour: cfg.prepare?.fromHour ?? null,
+    cfg,
+    network: cfg.network,
+    publishAt: cfg.publishAt,
   });
   return { window: win, ...carouselGames(games), rejected, games, photos, radio };
 }
@@ -403,7 +406,7 @@ export function radioPageHtml(radio, w, h, { when = '' } = {}) {
     <h1><span class="sport-emo" aria-hidden="true">📻</span><span class="ttl">${esc(title)}</span></h1>
   </header>
   <div class="radio-list">${items}</div>
-  ${socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RESULTS_SOURCE, glide: GLIDE, tone: 'ink' })}
+  ${socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RADIO_SCHEDULE_SOURCE, glide: GLIDE, tone: 'ink' })}
 </div>`;
 }
 
