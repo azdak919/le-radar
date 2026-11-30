@@ -1664,5 +1664,17 @@ const QUEBEC_BACKGROUNDS = [
     place: "Université Laval",
     season: "automne",
     tags: ["mat"],
+  },
+  {
+    url: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Avant_L_Ascension_%28211688289%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    credit: "Alexandre Ultré",
+    link: "https://commons.wikimedia.org/wiki/File:Avant%20L%20Ascension%20(211688289).jpeg",
+    license: "CC BY-SA 3.0",
+    title: "Avant L Ascension (211688289)",
+    width: 1280,
+    height: 853,
+    place: "Montréal",
+    season: "hiver",
+    tags: ["mat"],
   }
 ];

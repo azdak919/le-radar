@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "masthead",
-  "lastFaceDetect": "2026-11-23T18:57:00.230Z",
+  "lastFaceDetect": "2026-11-30T19:49:55.639Z",
   "maxBank": 200,
   "seasonInventory": {
     "floors": {
@@ -14,18 +14,18 @@
       "printemps": 18,
       "ete": 40,
       "automne": 35,
-      "hiver": 20,
+      "hiver": 21,
       "untagged": 11
     },
     "gaps": [
       "printemps",
       "hiver"
     ],
-    "updated": "2026-11-23T18:48:44.661Z"
+    "updated": "2026-11-30T19:41:03.466Z"
   },
   "lastSessionCleanup": "2026-09-01",
   "lastSessionId": "automne",
-  "updated": "2026-11-23T19:09:43.818Z",
+  "updated": "2026-11-30T20:02:24.582Z",
   "photos": [
     {
       "id": "1eb2382981cc",
@@ -4184,6 +4184,28 @@
       "sessionId": "automne",
       "bank": "masthead",
       "season": "automne",
+      "tags": [
+        "mat"
+      ]
+    },
+    {
+      "id": "a02337781696",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Avant_L_Ascension_%28211688289%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "link": "https://commons.wikimedia.org/wiki/File:Avant%20L%20Ascension%20(211688289).jpeg",
+      "title": "Avant L Ascension (211688289)",
+      "credit": "Alexandre Ultré",
+      "license": "CC BY-SA 3.0",
+      "description": "500px provided description: This is a libre photo. Feel free to copy it, to modify it, to use it as you want, as long as you say my name and give the same freedom to your public (whenever it is a modified version of my photo or not). For more details about what you can and cannot do, please read the Free Art License: artlibre.org/licence/lal/en/ [#canada ,#winter ,#montreal ,#quebec]",
+      "categories": "FAL|Winter in Quebec|Photos imported with import-500px",
+      "width": 1280,
+      "height": 853,
+      "aspect": 1.501,
+      "mime": "image/jpeg",
+      "source": "commons-cat",
+      "addedAt": "2026-11-30T19:38:14.025Z",
+      "sessionId": "automne",
+      "bank": "masthead",
+      "season": "hiver",
       "tags": [
         "mat"
       ]
