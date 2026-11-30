@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { collectGames, weekendWindow, sportTitle, gameLine } from '../scripts/social/formats.mjs';
 import {
   carouselGames, weekendCarouselModel, officialSigle, displaySide, paginateList, planPages,
-  buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, ICON_ASSET, RESULTS_TITLE, SLOGAN,
+  buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, coverSportEmojis, ICON_ASSET, RESULTS_TITLE, SLOGAN,
 } from '../scripts/social/formats-carousel.mjs';
 
 const team = (x, extra = {}) => ({ sector: 'universitaire', division: null, sex: 'M', nickname: 'X', fullName: 'Université de Montréal', results: [], ...x, ...extra });
@@ -65,6 +65,9 @@ const model = weekendCarouselModel({ teams, fetchedAt: '2026-11-29T18:00:00-05:0
 assert.match(longWeekendLabel(model.window.start, model.window.end), /novembre 2026/);
 assert.match(coverLead(model), /2 résultats U SPORTS et 1 résultat RSEQ collégial D1/);
 assert.match(coverLead(model), /le-radar\.ca\/sports/);
+assert.deepEqual(coverSportEmojis(model), ['🏀', '🏐', '⚽'], 'emojis officiels, ordre de poids, sports présents seulement');
+assert.deepEqual(coverSportEmojis({ uni: [{ sport: 'hockey' }], coll: [{ sport: 'hockey' }, { sport: 'basketball' }] }), ['🏒', '🏀']);
+
 
 for (const size of ['3x4', '4x5']) {
   const built = buildPageHtmls(model, size);
@@ -82,6 +85,8 @@ for (const size of ['3x4', '4x5']) {
   assert.match(built.pages[0].html, /Sport étudiant/);
   assert.match(built.pages[0].html, new RegExp(SLOGAN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   assert.ok(!/cover-bg|cover-shade/.test(built.pages[0].html), size + ' : pas d’affiche assombrie');
+  assert.match(built.pages[0].html, /class="cover-mark"/, size + ' : antenne du logo dans la moitié basse');
+  assert.match(built.pages[0].html, /🏀/, size + ' : emoji des sports présents');
   assert.match(html, /glissez/);
   assert.match(html, /Projet indépendant, sans affiliation/);
   assert.match(html, /Calendrier : U SPORTS et RSEQ/);

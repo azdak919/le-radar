@@ -2,8 +2,9 @@
 // Visuel : tous les matchs universitaires + tous les matchs collégiaux D1.
 // Texte des publications : toujours publishedModel / selectResults (inchangé).
 // Genre en toutes lettres (29 nov. 2026, Charles). Sigles officiels : institution-labels-lib, jamais inventés.
-// Couverture : fond propre typographique, logo officiel (assets/icon-512.png) à gauche de « LE-RADAR.ca ».
-// On n’applique pas l’affiche 11×17 en fond (son mot-symbole et son slogan se doubleraient avec notre titre).
+// Couverture : haut typographique (fond clair, logo à gauche de « LE-RADAR.ca », titre, dates, texte).
+// Moitié basse : visuel de marque net — grande antenne du logo officiel (assets/icon-512.png),
+// aplat noir arrondi du kit, sans texte d’affiche ni dégradé — et ligne d’emojis des sports présents.
 import { createRequire } from 'node:module';
 import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
 
@@ -97,6 +98,18 @@ export function shortDate(iso) {
   const [y, m, d] = String(iso).split('-').map(Number);
   const dt = new Date(Date.UTC(y, m - 1, d, 12));
   return new Intl.DateTimeFormat('fr-CA', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(dt);
+}
+
+/** Emojis officiels (SPORT_EMOJI) des sports présents, dans l’ordre de poids du Radar. */
+export function coverSportEmojis(model = {}) {
+  const seen = new Set();
+  for (const g of [...(model.uni || []), ...(model.coll || [])]) {
+    if (g?.sport) seen.add(g.sport);
+  }
+  return [...seen]
+    .sort((a, b) => (SPORT_WEIGHT[b] ?? 0) - (SPORT_WEIGHT[a] ?? 0) || String(a).localeCompare(String(b)))
+    .map(s => SPORT_EMOJI[s])
+    .filter(Boolean);
 }
 
 export function coverLead({ uni, coll, otherCount }) {
@@ -267,6 +280,9 @@ html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #
 .cover-main .slogan { margin: 28px 0 0; font: 400 28px/1.4 Inter, sans-serif; color: #333; max-width: 900px; }
 .cover-main .lead { margin: 36px 0 0; font: 600 28px/1.35 Inter, sans-serif; }
 .cover-main .glide { margin: 22px 0 0; font: 600 28px/1.3 Inter, sans-serif; }
+.cover-brand { position: absolute; left: 64px; right: 64px; top: ${h === 1350 ? 680 : 740}px; bottom: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+.cover-brand .sports-line { margin: 0; font-size: ${h === 1350 ? 44 : 48}px; letter-spacing: 0.28em; line-height: 1; }
+.cover-brand .cover-mark { width: ${h === 1350 ? 400 : 460}px; height: ${h === 1350 ? 400 : 460}px; object-fit: contain; display: block; }
 .sections { position: absolute; top: 120px; left: 64px; right: 64px; bottom: 170px; overflow: hidden; display: flex; flex-direction: column; }
 .level { font: 700 28px/1 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; margin: 8px 0 10px; flex: 0 0 auto; }
 .sport { font: 700 52px/1.12 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; flex: 0 0 auto; }
@@ -287,6 +303,7 @@ html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #
 export function coverHtml(model, w, h) {
   const when = longWeekendLabel(model.window.start, model.window.end);
   const lead = coverLead(model);
+  const emojis = coverSportEmojis(model);
   return `<div class="page" style="width:${w}px;height:${h}px">
     ${brandBar()}
     <div class="cover-main">
@@ -296,6 +313,10 @@ export function coverHtml(model, w, h) {
       <p class="slogan">${esc(SLOGAN)}</p>
       <p class="lead">${esc(lead)}</p>
       <p class="glide">${esc(GLIDE)}</p>
+    </div>
+    <div class="cover-brand">
+      ${emojis.length ? `<p class="sports-line">${emojis.map(esc).join(' ')}</p>` : ''}
+      <img class="cover-mark" src="ICON_SRC" alt="" />
     </div>
     ${foot(CREDITS_SPORT)}
   </div>`;
