@@ -1,15 +1,37 @@
 {
-  "updated": "2026-11-30T21:15:47.975Z",
-  "total": 1207,
-  "withImage": 1078,
-  "withCredit": 1078,
-  "cited": 778,
-  "pending": 195,
+  "updated": "2026-11-30T22:11:25.226Z",
+  "total": 1210,
+  "withImage": 1081,
+  "withCredit": 1081,
+  "cited": 781,
+  "pending": 192,
   "missingHero": 0,
   "ok": false,
-  "checked": 11,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 11,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 3,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Normand Legault raconte l’épopée de Gilles Villeneuve",
+      "source": "Le Collectif",
+      "credit": "Photo : Karine Couillard UdeS",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Sélection de cadeaux culturels pour soutenir nos artistes et compagnies d’ici",
+      "source": "Le Collectif",
+      "credit": "Photo : Émy Roy",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Débordement lors d’une manif à Montréal : récits d’étudiants de l’UdeS",
+      "source": "Le Collectif",
+      "credit": "Photo : compte Instagram de la CRUES",
+      "cited": true,
+      "method": "body-tail"
+    }
+  ]
 }

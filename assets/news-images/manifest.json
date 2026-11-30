@@ -1681,16 +1681,6 @@
       "via": "resize-proxy",
       "nameKey": "hwzflzvwwaacb3q-edited.jpg"
     },
-    "4ffb316f2d658d51": {
-      "local": "assets/news-images/4ffb316f2d658d51.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-3.jpeg",
-      "host": "leclubecole.com",
-      "bytes": 334858,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-23T19:05:45.765Z",
-      "via": "origin",
-      "nameKey": "image-3.jpeg"
-    },
     "0dc94ff7d0c3cf70": {
       "local": "assets/news-images/0dc94ff7d0c3cf70.jpg",
       "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-7.png",
@@ -3144,10 +3134,40 @@
       "updatedAt": "2026-11-30T18:11:18.817Z",
       "via": "origin",
       "nameKey": "campus_un-projet-de-fin-detudes-qui-mene-jusqua-kuujjuaq_sourcephoto-fournie-par-lequipe.jpeg"
+    },
+    "43cf4e49d4a4a9f6": {
+      "local": "assets/news-images/43cf4e49d4a4a9f6.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_Debordements-Manif-Montreal_Source-Compte-Instagram-de-la-CRUES.png",
+      "host": "lecollectif.ca",
+      "bytes": 64980,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-30T22:09:20.273Z",
+      "via": "resize-proxy",
+      "nameKey": "campus_debordements-manif-montreal_source-compte-instagram-de-la-crues.png"
+    },
+    "73d40741aea15d0b": {
+      "local": "assets/news-images/73d40741aea15d0b.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_Cadeaux-culturels_IMAGE_Magnific_persona-sosteniendo-caja-regalo-navidad-frente-arbol-decora-edited.png",
+      "host": "lecollectif.ca",
+      "bytes": 31973,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-30T22:09:22.227Z",
+      "via": "resize-proxy",
+      "nameKey": "culture_cadeaux-culturels_image_magnific_persona-sosteniendo-caja-regalo-navidad-frente-arbol-decora-edited.png"
+    },
+    "26912659f4bd5796": {
+      "local": "assets/news-images/26912659f4bd5796.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57.png",
+      "host": "lecollectif.ca",
+      "bytes": 116457,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-11-30T22:10:02.073Z",
+      "via": "resize-proxy",
+      "nameKey": "capture-decran-le-2026-11-30-a-16.54.57.png"
     }
   },
-  "updatedAt": "2026-11-30T21:13:37.638Z",
-  "count": 325,
+  "updatedAt": "2026-11-30T22:10:02.150Z",
+  "count": 327,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6181,6 +6201,10 @@
     "88b89352679de58d": {
       "reason": "budget",
       "at": "2026-11-30T18:11:57.047Z"
+    },
+    "4ffb316f2d658d51": {
+      "reason": "budget",
+      "at": "2026-11-30T22:10:02.149Z"
     }
   }
 }
