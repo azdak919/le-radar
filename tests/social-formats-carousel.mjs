@@ -6,6 +6,8 @@ import { collectGames, weekendWindow, sportTitle, gameLine } from '../scripts/so
 import {
   carouselGames, weekendCarouselModel, officialSigle, displaySide, paginateList, planPages,
   buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, coverSportEmojis, ICON_ASSET, RESULTS_TITLE, SLOGAN,
+  winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
+  harvestStudentSportPhotos,
 } from '../scripts/social/formats-carousel.mjs';
 
 const team = (x, extra = {}) => ({ sector: 'universitaire', division: null, sex: 'M', nickname: 'X', fullName: 'Université de Montréal', results: [], ...x, ...extra });
@@ -82,14 +84,18 @@ for (const size of ['3x4', '4x5']) {
   assert.match(html, /Chez les Carabins/);
   assert.match(built.pages[0].html, new RegExp(RESULTS_TITLE));
   assert.match(built.pages[0].html, /ICON_SRC/, 'logo officiel dans l’en-tête');
-  assert.match(built.pages[0].html, /Sport étudiant/);
-  assert.match(built.pages[0].html, new RegExp(SLOGAN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  assert.match(built.pages[built.pages.length - 1].html, new RegExp(SLOGAN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   assert.ok(!/cover-bg|cover-shade/.test(built.pages[0].html), size + ' : pas d’affiche assombrie');
-  assert.match(built.pages[0].html, /class="cover-mark"/, size + ' : antenne du logo dans la moitié basse');
-  assert.match(built.pages[0].html, /🏀/, size + ' : emoji des sports présents');
+  assert.match(built.pages[0].html, /class="antenna"/, size + ' : antenne du logo, émetteur conservé');
+  assert.match(built.pages[0].html, /ANTENNA_MARK_SVG/, size + ' : pictogramme officiel (barres grasses retirées au rendu)');
+  assert.match(built.pages[0].html, /class="when-top"/, size + ' : date renforcée');
+  assert.match(built.pages[0].html, /radar-cover/, size + ' : couverture radar');
+  assert.match(built.pages[0].html, /ms-foot-ink/);
   assert.match(html, /glissez/);
   assert.match(html, /Projet indépendant, sans affiliation/);
-  assert.match(html, /Calendrier : U SPORTS et RSEQ/);
+  assert.match(html, /Résultats : U SPORTS et RSEQ/);
+  assert.match(html, /Le Réseau Académique de Découverte et d’Agrégation de Ressources/);
+  assert.match(html, /class="sport-emo"/);
   assert.equal((html.match(/class="brand"><img src="ICON_SRC"/g) || []).length, built.pages.length, size + ' : logo à gauche du mot-symbole sur chaque page');
   const packed = paginateList(model.uni, model.coll, built.budget);
   assert.ok(packed.every(page => page.some(u => u.kind === 'game')));
@@ -149,3 +155,71 @@ assert.ok(counts[0] >= 5, 'première page de liste bien remplie (hockey + basket
 assert.ok(counts.every(n => n >= 2), 'aucune page presque vide, comptes : ' + counts.join(','));
 
 console.log('social-formats-carousel : ok');
+
+
+// Point radar : couleur de l’institution gagnante, lisible sur le fond encre.
+const mcgill = winnerBlipPaint('#ED1B2F');
+assert.equal(mcgill.fill, '#ED1B2F');
+assert.equal(mcgill.lightened, false);
+const uqtr = winnerBlipPaint('#006534');
+assert.ok(uqtr.lightened, 'UQTR #006534 trop sombre sur #0A0A0B : éclairci');
+assert.notEqual(uqtr.fill, '#006534');
+assert.ok(uqtr.contrast >= 3, 'contraste du point UQTR ' + uqtr.contrast);
+assert.equal(uqtr.official, '#006534');
+assert.equal(uqtr.ring.toLowerCase(), '#faf8f4');
+
+
+// Couverture radar : pas de barres grasses, contacts selon la règle d’écart.
+const rawMark = '<svg xmlns="http://www.w3.org/2000/svg"><path fill="#99AAB5" d="M0"/><path fill="#FFAC33" d="M1"/><path fill="#FFAC33" d="M2"/><path fill="#CCD6DD" d="M3"/></svg>';
+const stripped = antennaMarkSvg(rawMark);
+assert.match(stripped, /class="antenna-mark"/);
+assert.ok(!/FFAC33/.test(stripped), 'barres orange du logo retirées');
+assert.match(stripped, /99AAB5/);
+assert.match(stripped, /CCD6DD/);
+
+const contacts = computeCoverContacts([
+  { date: '2026-11-29', sport: 'hockey', sex: 'F', sector: 'universitaire', A: { name: 'Martlets', full: 'Université McGill', score: 5 }, B: { name: 'Rouge et Or', full: 'Université Laval', score: 4 } },
+  { date: '2026-11-27', sport: 'hockey', sex: 'F', sector: 'universitaire', A: { name: 'Carabins', full: 'Université de Montréal', score: 3 }, B: { name: 'Stingers', full: 'Université Concordia', score: 2 } },
+  { date: '2026-11-29', sport: 'basketball', sex: 'M', sector: 'universitaire', A: { name: 'Rouge et Or', full: 'Université Laval', score: 87 }, B: { name: 'Citadins', full: 'Université du Québec à Montréal', score: 84 } },
+]);
+assert.equal(contacts[0].A.name, 'Martlets', 'hockey : plus petit écart à date égale, ici 5–4 le 29');
+assert.ok(contacts.some(g => g.sport === 'basketball' && g.A.score === 87));
+
+// Photo du même match seulement ; sinon aplat.
+const photos = [{
+  date: '2026-11-27', sport: 'hockey', title: 'Courtney Rice and the Stingers defeat the Gaiters',
+  url: 'https://theconcordian.com/2026/11/stingers-defeat-gaiters-womens-hockey/',
+  imageUrl: 'https://theconcordian.com/photo.jpg',
+  creator: 'Brendan Schwartz', medium: 'The Concordian',
+  teams: ['Stingers', 'Gaiters'],
+}];
+const same = { date: '2026-11-27', sport: 'hockey', A: { name: 'Stingers', full: 'Université Concordia', score: 4 }, B: { name: 'Gaiters', full: "Bishop's University", score: 2 } };
+const other = { date: '2026-11-29', sport: 'hockey', A: { name: 'Martlets', full: 'Université McGill', score: 5 }, B: { name: 'Rouge et Or', full: 'Université Laval', score: 4 } };
+assert.ok(matchPhotoForGame(same, photos));
+assert.equal(matchPhotoForGame(other, photos), null, 'pas la photo d’un autre match');
+const visPhoto = tileVisual(same, { photos });
+assert.equal(visPhoto.kind, 'photo');
+assert.match(visPhoto.credit, /📸 Brendan Schwartz · The Concordian/);
+const visColor = tileVisual(other, { photos });
+assert.equal(visColor.kind, 'color');
+assert.equal(visColor.credit, '');
+assert.ok(visColor.fill, 'couleur de l’institution gagnante');
+
+const harvested = harvestStudentSportPhotos([
+  {
+    date: '2026-11-27', source: 'The Concordian', url: 'https://theconcordian.com/2026/11/stingers-defeat-gaiters-womens-hockey/',
+    title: 'Courtney Rice and the Stingers defeat the Gaiters', sourceImageUrl: 'https://theconcordian.com/photo.jpg',
+    sourceImageCreator: 'Brendan Schwartz', sourceImageCreditCited: true, sourceImageCreditFrom: 'article',
+  },
+  {
+    date: '2026-11-27', source: 'Pixabay', url: 'https://example.com/x', title: 'hockey',
+    sourceImageUrl: 'https://pixabay.com/x.jpg', sourceImageCreator: 'Someone', sourceImageCreditCited: true,
+  },
+  {
+    date: '2026-11-24', source: 'The Link', url: 'https://thelinknewspaper.ca/article/1', title: 'A look ahead',
+    sourceImageUrl: 'https://thelinknewspaper.ca/x.jpg', sourceImageCreator: 'Santiago Sánchez Arbouin',
+    // pas de crédit cité
+  },
+], { seeds: [{ name: 'The Concordian', url: 'https://theconcordian.com' }, { name: 'The Link', url: 'https://thelinknewspaper.ca' }] });
+assert.equal(harvested.length, 1);
+assert.equal(harvested[0].creator, 'Brendan Schwartz');

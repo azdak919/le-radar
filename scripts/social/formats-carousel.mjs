@@ -7,6 +7,11 @@
 // aplat noir arrondi du kit, sans texte d’affiche ni dégradé — et ligne d’emojis des sports présents.
 import { createRequire } from 'node:module';
 import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
+import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
+import { winnerBlipPaint } from './winner-blip.mjs';
+import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts } from './formats-carousel-cover.mjs';
+import { tileVisual, winnerPaint, brandColorFor } from './result-tile.mjs';
+import { harvestStudentSportPhotos, matchPhotoForGame } from './student-sport-photos.mjs';
 
 const require = createRequire(import.meta.url);
 const { buildAcronymMap } = require('../institution-labels-lib.js');
@@ -21,7 +26,9 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export const CREDITS_SPORT = `<span class="nowrap">Calendrier : U SPORTS et RSEQ.</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
+export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml };
+/** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
+export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -251,8 +258,8 @@ function brandBar() {
   return `<div class="top"><div class="brand"><img src="ICON_SRC" alt="" /><span>LE\u2011RADAR.ca</span></div></div>`;
 }
 
-function foot(credits, sm = false) {
-  return `<div class="foot"><p class="credits${sm ? ' sm' : ''}">${credits}</p></div>`;
+function foot({ sm = false, tone = 'paper' } = {}) {
+  return socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RESULTS_SOURCE, tone });
 }
 
 export function pageCss(w, h) {
@@ -262,6 +269,7 @@ export function pageCss(w, h) {
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_400) format('woff2'); font-weight: 400; font-style: normal; }
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_600) format('woff2'); font-weight: 600; font-style: normal; }
 @font-face { font-family: 'Inter'; src: url(FONT_SANS_700) format('woff2'); font-weight: 700; font-style: normal; }
+@font-face { font-family: 'Noto Color Emoji'; src: url(FONT_EMOJI) format('truetype'); font-weight: 400; font-style: normal; }
 html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #faf8f4; }
 .page { position: relative; width: ${w}px; height: ${h}px; overflow: hidden; color: #111; font-family: Inter, system-ui, sans-serif; background: #faf8f4; }
 .cl { display: inline-block; transform: scaleX(-1); }
@@ -270,22 +278,23 @@ html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #
 .brand { display: flex; align-items: center; gap: 14px; }
 .brand img { width: 44px; height: 44px; border-radius: 10px; }
 .brand span { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; }
-.foot { position: absolute; left: 64px; right: 64px; bottom: 36px; }
+${socialFootCss({ align: 'start', inset: 64 })}
 .credits { margin: 0; font: 400 20px/1.35 Inter, sans-serif; color: #555; }
 .credits.sm { font-size: 18px; }
 .kicker { font: 700 26px/1.2 Inter, sans-serif; color: #b3478f; letter-spacing: 0.04em; text-transform: uppercase; }
 .cover-main { position: absolute; left: 64px; right: 64px; top: 160px; }
 .cover-main h1 { margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: ${h === 1350 ? 72 : 78}px; line-height: 1.05; letter-spacing: -0.02em; }
-.cover-main .when { margin: 18px 0 0; font: 600 32px/1.3 Inter, sans-serif; }
+.cover-main .when { margin: 18px 0 0; font: 700 36px/1.3 Inter, sans-serif; color: #0A0A0B; }
 .cover-main .slogan { margin: 28px 0 0; font: 400 28px/1.4 Inter, sans-serif; color: #333; max-width: 900px; }
 .cover-main .lead { margin: 36px 0 0; font: 600 28px/1.35 Inter, sans-serif; }
 .cover-main .glide { margin: 22px 0 0; font: 600 28px/1.3 Inter, sans-serif; }
-.cover-brand { position: absolute; left: 64px; right: 64px; top: ${h === 1350 ? 680 : 740}px; bottom: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+.cover-brand { position: absolute; left: 64px; right: 64px; top: ${h === 1350 ? 680 : 740}px; bottom: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
 .cover-brand .sports-line { margin: 0; font-size: ${h === 1350 ? 44 : 48}px; letter-spacing: 0.28em; line-height: 1; }
 .cover-brand .cover-mark { width: ${h === 1350 ? 400 : 460}px; height: ${h === 1350 ? 400 : 460}px; object-fit: contain; display: block; }
-.sections { position: absolute; top: 120px; left: 64px; right: 64px; bottom: 170px; overflow: hidden; display: flex; flex-direction: column; }
+.sections { position: absolute; top: 120px; left: 64px; right: 64px; bottom: 190px; overflow: hidden; display: flex; flex-direction: column; }
 .level { font: 700 28px/1 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; margin: 8px 0 10px; flex: 0 0 auto; }
-.sport { font: 700 52px/1.12 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; flex: 0 0 auto; }
+.sport { font: 700 52px/1.2 'Source Serif 4', Georgia, serif; margin: 20px 0 6px; flex: 0 0 auto; display: flex; align-items: baseline; gap: 22px; }
+.sport .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 42px; line-height: 1; flex: none; padding-inline-end: 10px; }
 .game { padding: 18px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; }
 .g1 { margin: 0; font: 600 46px/1.22 Inter, sans-serif; }
 .g1 .win { font-weight: 700; }
@@ -294,7 +303,7 @@ html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #
 .g2 { margin: 6px 0 0; font: 400 30px/1.35 Inter, sans-serif; color: #555; }
 .finale-main { position: absolute; left: 64px; right: 64px; top: 160px; }
 .finale-main h1 { margin: 0; font: 700 64px/1.08 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; }
-.cta { position: absolute; left: 64px; right: 64px; bottom: 200px; background: #111; color: #fff; border-radius: 18px; padding: 28px 34px; }
+.cta { position: absolute; left: 64px; right: 64px; bottom: 220px; background: #111; color: #fff; border-radius: 18px; padding: 28px 34px; }
 .cta p { margin: 0; font: 600 28px/1.35 Inter, sans-serif; }
 .cta .url { margin: 8px 0 0; font: 700 44px/1.1 'Source Serif 4', Georgia, serif; color: #f3c1e3; }
 `.trim();
@@ -302,37 +311,21 @@ html, body { margin: 0; padding: 0; width: ${w}px; height: ${h}px; background: #
 
 export function coverHtml(model, w, h) {
   const when = longWeekendLabel(model.window.start, model.window.end);
-  const lead = coverLead(model);
-  const emojis = coverSportEmojis(model);
-  return `<div class="page" style="width:${w}px;height:${h}px">
-    ${brandBar()}
-    <div class="cover-main">
-      <p class="kicker">${esc(KICKER)}</p>
-      <h1>${esc(RESULTS_TITLE)}</h1>
-      <p class="when">${esc(when)}</p>
-      <p class="slogan">${esc(SLOGAN)}</p>
-      <p class="lead">${esc(lead)}</p>
-      <p class="glide">${esc(GLIDE)}</p>
-    </div>
-    <div class="cover-brand">
-      ${emojis.length ? `<p class="sports-line">${emojis.map(esc).join(' ')}</p>` : ''}
-      <img class="cover-mark" src="ICON_SRC" alt="" />
-    </div>
-    ${foot(CREDITS_SPORT)}
-  </div>`;
+  return radarCoverHtml(model, w, h, { title: RESULTS_TITLE, when, glide: GLIDE });
 }
+
 
 export function listPageHtml(units, w, h, index, total) {
   let body = '';
   for (const u of units) {
     if (u.kind === 'level') body += `<p class="level">${esc(u.label)}</p>`;
-    else if (u.kind === 'sport') body += `<h2 class="sport">${esc(SPORT_EMOJI[u.gr.sport] || '🏅')} ${esc(sportTitle(u.gr.sport, u.gr.sex))}</h2>`;
+    else if (u.kind === 'sport') body += `<h2 class="sport"><span class="sport-emo" aria-hidden="true">${SPORT_EMOJI[u.gr.sport] || '🏅'}</span> ${esc(sportTitle(u.gr.sport, u.gr.sex))}</h2>`;
     else if (u.kind === 'game') body += gameRow(u.g);
   }
   return `<div class="page" style="width:${w}px;height:${h}px">
     ${brandBar()}
     <div class="sections">${body}</div>
-    ${foot(CREDITS_SPORT, true)}
+    ${foot({ sm: true })}
   </div>`;
 }
 
@@ -347,7 +340,7 @@ export function finaleHtml(model, w, h) {
       <p>Tous les résultats :</p>
       <p class="url">${esc(RESULTS_URL)}</p>
     </div>
-    ${foot(CREDITS_SPORT)}
+    ${foot()}
   </div>`;
 }
 
@@ -356,9 +349,9 @@ export function buildPageHtmls(model, sizeKey) {
   const plan = planPages(model, sizeKey);
   const { w, h, content, total } = plan;
   const css = pageCss(w, h);
-  const wrap = inner => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>${css}</style></head><body>${inner}</body></html>`;
+  const wrap = (inner, extra = '') => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>${css}${extra}</style></head><body>${inner}</body></html>`;
   const pages = [
-    { kind: 'cover', html: wrap(coverHtml(model, w, h)) },
+    { kind: 'cover', html: wrap(coverHtml(model, w, h), radarCoverCss(w, h)) },
     ...content.map((units, i) => ({ kind: 'list', html: wrap(listPageHtml(units, w, h, i + 2, total)), units })),
     { kind: 'finale', html: wrap(finaleHtml(model, w, h)) },
   ];

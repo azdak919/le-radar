@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import { spawnSync } from 'node:child_process';
-import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel } from './formats-carousel.mjs';
+import { pathToFileURL } from 'node:url';
+import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel, antennaMarkSvg } from './formats-carousel.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const FONT = {
@@ -26,6 +27,10 @@ function hydrateHtml(html) {
     out = out.split(token).join(dataUri(rel, 'font/woff2'));
   }
   out = out.split('ICON_SRC').join(dataUri(ICON_ASSET, 'image/png'));
+  const emoji = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf';
+  out = out.split('FONT_EMOJI').join(pathToFileURL(emoji).href);
+  const mark = antennaMarkSvg(fs.readFileSync(path.join(ROOT, 'assets/icon-mark.svg'), 'utf8'));
+  out = out.split('ANTENNA_MARK_SVG').join(mark);
   return out;
 }
 
