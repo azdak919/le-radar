@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-30T19:59:33.506Z",
+  "updated": "2026-11-30T21:09:35.345Z",
   "updatedSlot": null,
   "count": 1207,
   "freshnessSessions": 3,
   "sources": {
     "Quartier Libre": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 10,
-      "freshArticleCount": 10,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 138,
+      "freshArticleCount": 138,
       "lastArticle": "2026-11-29T21:00:00.000Z",
-      "lastFetchOk": "2026-11-30T19:58:36.709Z"
+      "lastFetchOk": null
     },
     "Montréal Campus": {
       "fetchOk": true,
@@ -18,7 +18,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-11-23T15:05:39.000Z",
-      "lastFetchOk": "2026-11-30T19:58:37.103Z"
+      "lastFetchOk": "2026-11-30T21:06:35.916Z"
     },
     "Le Délit": {
       "fetchOk": true,
@@ -26,7 +26,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-11-25T21:04:15.000Z",
-      "lastFetchOk": "2026-11-30T19:58:39.165Z"
+      "lastFetchOk": "2026-11-30T21:06:38.860Z"
     },
     "The McGill Daily": {
       "fetchOk": true,
@@ -34,7 +34,7 @@
       "articleCount": 15,
       "freshArticleCount": 15,
       "lastArticle": "2026-11-30T17:00:21.000Z",
-      "lastFetchOk": "2026-11-30T19:58:39.542Z"
+      "lastFetchOk": "2026-11-30T21:06:39.580Z"
     },
     "The Link": {
       "fetchOk": true,
@@ -42,7 +42,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-11-27T16:40:00.000Z",
-      "lastFetchOk": "2026-11-30T19:58:40.882Z"
+      "lastFetchOk": "2026-11-30T21:06:41.132Z"
     },
     "Zone Campus": {
       "fetchOk": true,
@@ -50,7 +50,7 @@
       "articleCount": 10,
       "freshArticleCount": 0,
       "lastArticle": "2026-05-08T14:20:26.000Z",
-      "lastFetchOk": "2026-11-30T19:58:41.540Z"
+      "lastFetchOk": "2026-11-30T21:06:42.388Z"
     },
     "L'Exemplaire": {
       "fetchOk": true,
@@ -58,7 +58,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-11-24T18:19:34.000Z",
-      "lastFetchOk": "2026-11-30T19:58:43.093Z"
+      "lastFetchOk": "2026-11-30T21:06:43.901Z"
     },
     "Le Collectif": {
       "fetchOk": true,
@@ -66,7 +66,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-11-30T17:47:14.000Z",
-      "lastFetchOk": "2026-11-30T19:58:44.356Z"
+      "lastFetchOk": "2026-11-30T21:06:44.851Z"
     },
     "Exil": {
       "fetchOk": true,
@@ -74,7 +74,7 @@
       "articleCount": 10,
       "freshArticleCount": 1,
       "lastArticle": "2026-11-24T18:02:12.000Z",
-      "lastFetchOk": "2026-11-30T19:58:44.692Z"
+      "lastFetchOk": "2026-11-30T21:06:45.394Z"
     },
     "La Pige": {
       "fetchOk": true,
@@ -82,15 +82,15 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-11-27T20:44:02.000Z",
-      "lastFetchOk": "2026-11-30T19:58:45.261Z"
+      "lastFetchOk": "2026-11-30T21:06:46.367Z"
     },
     "Le Polyscope": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 20,
-      "freshArticleCount": 9,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 18,
+      "freshArticleCount": 18,
       "lastArticle": "2026-11-06T21:21:04.110Z",
-      "lastFetchOk": "2026-11-30T19:58:45.895Z"
+      "lastFetchOk": null
     },
     "The Tribune": {
       "fetchOk": true,
@@ -98,7 +98,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-09-08T15:35:43.000Z",
-      "lastFetchOk": "2026-11-30T19:58:49.138Z"
+      "lastFetchOk": "2026-11-30T21:06:48.285Z"
     },
     "The Campus": {
       "fetchOk": true,
@@ -106,7 +106,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-11-16T23:42:52.000Z",
-      "lastFetchOk": "2026-11-30T19:58:49.535Z"
+      "lastFetchOk": "2026-11-30T21:06:48.768Z"
     },
     "The Plant": {
       "fetchOk": true,
@@ -114,7 +114,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-11-22T22:46:10.000Z",
-      "lastFetchOk": "2026-11-30T19:58:49.657Z"
+      "lastFetchOk": "2026-11-30T21:06:49.044Z"
     },
     "L'Oisif": {
       "fetchOk": true,
@@ -122,7 +122,7 @@
       "articleCount": 3,
       "freshArticleCount": 0,
       "lastArticle": "2019-08-23T18:43:43.000Z",
-      "lastFetchOk": "2026-11-30T19:58:52.548Z"
+      "lastFetchOk": "2026-11-30T21:06:51.509Z"
     },
     "La Gifle": {
       "fetchOk": true,
@@ -130,7 +130,7 @@
       "articleCount": 10,
       "freshArticleCount": 0,
       "lastArticle": "2018-05-19T20:19:20.000Z",
-      "lastFetchOk": "2026-11-30T19:58:52.668Z"
+      "lastFetchOk": "2026-11-30T21:06:51.717Z"
     },
     "Le Trait d'Union": {
       "fetchOk": true,
@@ -138,15 +138,15 @@
       "articleCount": 10,
       "freshArticleCount": 0,
       "lastArticle": "2024-11-14T14:41:41.000Z",
-      "lastFetchOk": "2026-11-30T19:58:53.391Z"
+      "lastFetchOk": "2026-11-30T21:06:52.614Z"
     },
     "The Concordian": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 6,
-      "freshArticleCount": 6,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 220,
+      "freshArticleCount": 220,
       "lastArticle": "2026-11-28T07:56:41.000Z",
-      "lastFetchOk": "2026-11-30T19:58:53.786Z"
+      "lastFetchOk": null
     },
     "Impact Campus": {
       "fetchOk": false,
@@ -162,7 +162,7 @@
       "articleCount": 10,
       "freshArticleCount": 8,
       "lastArticle": "2026-10-27T15:51:37.000Z",
-      "lastFetchOk": "2026-11-30T19:59:06.229Z"
+      "lastFetchOk": "2026-11-30T21:07:17.367Z"
     },
     "Le Club-École": {
       "fetchOk": true,
@@ -170,7 +170,7 @@
       "articleCount": 9,
       "freshArticleCount": 9,
       "lastArticle": "2026-11-30T04:52:03.000Z",
-      "lastFetchOk": "2026-11-30T19:59:06.837Z"
+      "lastFetchOk": "2026-11-30T21:07:19.049Z"
     }
   },
   "items": [
@@ -317,7 +317,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "letters.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:23.198Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:05.423Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.mcgilldaily.com/wp-content/uploads/2019/11/letters.jpg|",
       "leadImageCheckedAt": "2026-11-30T17:08:56.314Z",
@@ -371,7 +371,7 @@
       "excerpt": "Voici les nouvelles qui ont marqué l’actualité des derniers jours. Pour consulter les nouvelles de la semaine passée, cliquer ici.",
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
       "authorCheckedAt": "2026-11-29T21:06:32.536Z",
-      "authorAttemptAt": "2026-11-29T21:06:32.536Z",
+      "authorAttemptAt": "2026-11-30T21:09:54.101Z",
       "sourceImageCredit": "Illustration : Mathilde Ségar",
       "sourceImageCreator": "Mathilde Ségar",
       "sourceImageCreditUrl": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
@@ -388,7 +388,8 @@
       "leadExcerpt": "La mairesse de Montréal, Soraya Martinez Ferrada, a annoncé une hausse historique des taxes foncières, de 9,8 % en moyenne, brisant ainsi sa promesse électorale de ne pas augmenter les taxes à un taux supérieur à celui de l’inflation. Lors d’une entrevue avec Urbania, elle a expliqué cette augmentation en comparant la gestion des finances publiques au fait de manger du Kraft Dinner au lieu d’un filet mignon dans le but d’économiser. À la suite de cette déclaration, de nombreux internautes ont critiqué Mme Ferrada sur les réseaux sociaux et un rassemblement baptisé « Soraya Dinner » a été organisé devant l’hôtel de ville de Montréal le jeudi 26 novembre.",
       "imageLocal": "assets/news-images/70d779abf4792bc3.png",
       "imageLocalKey": "70d779abf4792bc3",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -412,7 +413,7 @@
       "sourceImageCreditTriedAt": "2026-11-29T04:10:46.111Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://leclubecole.com/wp-content/uploads/2026/11/image-46.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://leclubecole.com/wp-content/uploads/2026/11/image-46.png|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "L’athlète de 22 ans a atteint son meilleur classement ATP en 2026 : il s’est hissé au 4e rang mondial en juin dernier. Il a remporté un titre au tournoi de Montpellier, s’est incliné en finale à Rotterdam et a atteint les quarts de finale de tournoi du Grand Chelem à deux reprises, à Roland-Garros et à Wimbledon. Il a toutefois changé d’entraîneur en juillet, se séparant de Frédéric Fontang pour engager Ivan Ljubiči. Une période d’adaptation à la suite de ce changement pourrait expliquer sa fin de saison plus difficile. Il a aussi dû composer avec certaines petites blessures.",
@@ -447,7 +448,8 @@
       "leadExcerpt": "Claude Morin, in his first full year as Director of Concordia Recreation and Athletics, has now elected to remain in-house for both varsity program coaching hires made this season. The decision to remove the interim tag from Saint-Vilien’s title comes a few months after a similar decision was made for Damian Buckley’s position as head coach of Concordia men’s varsity basketball. The decision comes ahead of Dec. 1, which Saint-Vilien had asked Stingers’ leadership for, given its importance for recruitment amid provincial championships at the CEGEP level.",
       "imageLocal": "assets/news-images/223aaf7f7cd6b5b4.webp",
       "imageLocalKey": "223aaf7f7cd6b5b4",
-      "imageLocalVia": "photon-resize"
+      "imageLocalVia": "photon-resize",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -493,14 +495,13 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/MedecinsImage.png",
       "authorCheckedAt": "2026-11-30T07:03:21.464Z",
       "authorAttemptAt": "2026-11-30T07:03:21.464Z",
-      "_pageAuthor": "Charles-David Desrochers",
       "sourceImageCredit": "Photo : Quartier Libre",
       "sourceImageCreditUrl": "https://quartierlibre.ca/medecins-perspectives-releve-post-legault/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "medecinsimage.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:24.042Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:29.578Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/MedecinsImage.png|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -509,7 +510,8 @@
       "leadExcerpt": "Le rendement et les honoraires des médecins ont fait couler beaucoup d’encre ces dernières années au Québec, notamment en raison de la loi 2 du gouvernement Legault. Face à la polarisation des discours entourant cette profession, Quartier libre a rencontré deux étudiantes de la relève ainsi qu’un professeur en médecine à l’Université de Montréal afin de mieux cerner les motivations, les défis et les craintes des futurs médecins québécois. Lorsque Quartier Libre demande à l’étudiante de cinquième année au doctorat en médecine à l’Université Laval Marjorie Coulombe de donner un conseil aux futurs étudiant·e·s en médecine, elle n’hésite pas à rappeler que les erreurs font partie de l’apprentissage et que celles-ci seront « inévitables ». Elle souligne aussi l’importance d’avoir du plaisir et de se reposer durant ses études, puisqu’« un médecin qui rentre sur le marché du travail brûlé, c’est un médecin qui n’a pas envie de travailler, et ça, c’est le pire médecin ».",
       "imageLocal": "assets/news-images/42cdc92d906c225b.jpg",
       "imageLocalKey": "42cdc92d906c225b",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -561,7 +563,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "img_0549-3.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:25.166Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:30.977Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_0549-3.jpg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -595,9 +597,9 @@
       "sourceImageCreditTriedAt": "2026-11-27T19:07:08.708Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/DSC03942.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/DSC03942.jpg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadExcerpt": "Depuis peu, l’Équipe du renouveau démocratique Saguenay (ERD) prend un nouveau souffle. Le parti politique municipal s’est maintenant doté d’un nouveau président et son conseil d’administration a pourvu plusieurs postes vacants. On se rappelle, en mai dernier, l’ERD était au bord de la dissolution tandis que leur Assemblée générale annuelle (AGA) n’a pas pu se tenir par manque de membres sur place. C’est aussi huit des onze membres du conseil d’administration qui avaient quitté.",
       "imageLocal": "assets/news-images/a38dd70dc277adb4.webp",
       "imageLocalKey": "a38dd70dc277adb4",
@@ -731,7 +733,8 @@
       "leadExcerpt": "“By doing this event, you’re wearing the pink shirt; you’re modelling the way for others. You’re inspiring others,” said Denise Vourtzoumis, president of Pink in the City.",
       "imageLocal": "assets/news-images/e59689c2c2c96d41.webp",
       "imageLocalKey": "e59689c2c2c96d41",
-      "imageLocalVia": "photon-resize"
+      "imageLocalVia": "photon-resize",
+      "_retainedFromCache": true
     },
     {
       "source": "Quartier Libre",
@@ -747,14 +750,13 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/24hpause.png",
       "authorCheckedAt": "2026-11-30T07:04:59.872Z",
       "authorAttemptAt": "2026-11-30T07:04:59.872Z",
-      "_pageAuthor": "Julie Bertille",
       "sourceImageCredit": "Photo : Quartier Libre",
       "sourceImageCreditUrl": "https://quartierlibre.ca/ecrans-une-generation-en-quete-dequilibre/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "24hpause.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:25.792Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:55.133Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/24hpause.png|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -763,7 +765,8 @@
       "leadExcerpt": "Les téléphones occupent une place essentielle dans le quotidien de nombreuses personnes, que ce soit pour être en contact avec ses proches, écouter de la musique, ou simplement utiliser un GPS. Face à cette réalité, de plus en plus de jeunes cherchent à rééquilibrer leur rapport au numérique. En participant au défi 24 h PAUSE, des milliers de Québécois·es choisissent chaque année de mettre leur téléphone de côté le temps d’une journée afin de réfléchir à la place qu’occupent les écrans dans leur vie.",
       "imageLocal": "assets/news-images/fee7daa6aa35b457.jpg",
       "imageLocalKey": "fee7daa6aa35b457",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The McGill Daily",
@@ -786,7 +789,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "untitled_artwork.jpeg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:26.355Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:56.295Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/Untitled_Artwork.jpeg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -849,7 +852,7 @@
       "sourceImageCreditTriedAt": "2026-11-27T00:55:54.816Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://leclubecole.com/wp-content/uploads/2026/11/image-36.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://leclubecole.com/wp-content/uploads/2026/11/image-36.png|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "Avant même le coup d’envoi, tous les regards étaient tournés vers les joueurs absents. Khvicha Kvaratskhelia s’est rompu les ligaments croisés il y a un mois. Désiré Doué, sorti sur civière à Nice, a subi la même blessure et a dû s’absenter pour le reste de la saison.",
@@ -909,7 +912,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image1-1.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:27.326Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:57.781Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image1-1.jpg|",
       "leadImageCheckedAt": "2026-11-30T18:10:51.514Z",
@@ -996,14 +999,13 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/image1-2.jpg",
       "authorCheckedAt": "2026-11-30T11:05:59.858Z",
       "authorAttemptAt": "2026-11-30T11:05:59.858Z",
-      "_pageAuthor": "Louise Chonier",
       "sourceImageCredit": "Photo : Quartier Libre",
       "sourceImageCreditUrl": "https://quartierlibre.ca/gaza-journalisme-eveille-udem/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image1-2.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:28.059Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:15:21.940Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/image1-2.jpg|",
       "leadImageCheckedAt": "2026-11-30T19:38:35.811Z",
@@ -1012,7 +1014,8 @@
       "leadExcerpt": "Invité par deux professeurs du DESS en journalisme de l’Université de Montréal (UdeM) à présenter son documentaire Inside Gaza, le journaliste gazaoui de l’Agence France-Presse (AFP) Adel Zaanoun est venu transmettre aux étudiants une leçon brute de courage et de rigueur. Quand le journalisme de terrain frôle l’impossible à Gaza, que retient la relève à Montréal ?",
       "imageLocal": "assets/news-images/ca34faf22ef4969d.jpg",
       "imageLocalKey": "ca34faf22ef4969d",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -1064,7 +1067,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "png-image.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:28.612Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:15:22.963Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/PNG-image.jpg|",
       "leadImageCheckedAt": "2026-11-30T11:09:11.156Z",
@@ -1245,7 +1248,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "screenshot-2026-11-18-at-8.42.10-pm.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:29.130Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:15:23.664Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/Screenshot-2026-11-18-at-8.42.10-PM.png|",
       "leadImageCheckedAt": "2026-11-30T16:51:11.823Z",
@@ -1435,7 +1438,7 @@
       "sourceImageCreditTriedAt": "2026-11-25T12:40:47.520Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Untitled_Artwork.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Untitled_Artwork.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Il est huit heures du matin ; je viens de me réveiller. Mon premier réflexe est d’ouvrir l’application météo sur laquelle je consulte les prévisions heure par heure de la journée. Sans cela, il me serait impossible de choisir une tenue. Cette habitude illustre un réflexe devenu quasi universel : celui de vouloir tout anticiper pour éliminer la moindre part d’inconnu. Mais à force de vouloir tout contrôler, quelles sont les réelles conséquences sur notre cerveau ?",
@@ -1681,6 +1684,39 @@
       "region": "Montréal",
       "type": "universite",
       "lang": "fr",
+      "title": "Pain au chocolat ou chocolatine ?",
+      "link": "https://www.delitfrancais.com/2026/11/25/pain-au-chocolat-ou-chocolatine/",
+      "author": "Joséphine Miton",
+      "date": "2026-11-25T07:00:00.000Z",
+      "excerpt": "Derrière une viennoiserie, le doute du « bon » français.",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png",
+      "featured": true,
+      "authorCheckedAt": "2026-11-25T12:36:57.062Z",
+      "authorAttemptAt": "2026-11-25T12:36:57.062Z",
+      "sourceImageCredit": "Photo : Félix Fournier",
+      "sourceImageCreator": "Félix Fournier",
+      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/25/pain-au-chocolat-ou-chocolatine/",
+      "sourceImageCreditFrom": "article",
+      "sourceImageCreditCited": true,
+      "sourceImageCreditImageKey": "painauchocolatine.png",
+      "sourceImageCreditRev": 18,
+      "sourceImageCreditTriedAt": "2026-11-25T12:40:49.104Z",
+      "leadImageReady": true,
+      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png|",
+      "leadImageCheckedAt": "2026-11-30T16:51:11.823Z",
+      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png|",
+      "imageHealthAt": "2026-11-30T16:52:36.171Z",
+      "leadExcerpt": "En arrivant à McGill, j’ai combiné ma première année d’études avec un petit boulot dans une boulangerie. La première fois qu’un client m’a dit « chocolatine », j’ai souri. Un sourire amusé, dont je reconnais aujourd’hui le petit jugement : « on ne dit pas comme ça ». Toute ma vie, j’avais dit « pain au chocolat ». Aujourd’hui, je dis plus souvent « chocolatine », je passe sans cesse de l’un à l’autre, et j’en ressens une forme de honte : peut-être celle d’avoir souri, celle d’avoir dit « chocolatine » devant des Français, ou les deux.",
+      "imageLocal": "assets/news-images/29ac435940173012.jpg",
+      "imageLocalKey": "29ac435940173012",
+      "imageLocalVia": "resize-proxy"
+    },
+    {
+      "source": "Le Délit",
+      "institution": "Université McGill",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
       "title": "Les professeurs en grève",
       "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
       "author": "Matteo Fracassi",
@@ -1734,7 +1770,7 @@
       "sourceImageCreditTriedAt": "2026-11-25T12:40:49.448Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Manifs-etudiantes-.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Manifs-etudiantes-.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un avenir étudiant qui demeure incertain : la mobilisation étudiante contre l’austérité s’est achevée le vendredi 13 novembre dernier dans la confrontation, au centre-ville de Montréal. Au-delà de l’intervention policière, une inquiétude persiste. Pour les étudiants mobilisés, poursuivre ses études suppose de réussir ses cours, mais aussi de pouvoir financer la prochaine session.",
@@ -1834,45 +1870,12 @@
       "sourceImageCreditTriedAt": "2026-11-25T12:40:48.932Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/ARG.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/ARG.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années ou les jeux de meurtre et de mystère, dont la valeur au marché global va sûrement passer de 2,02 milliards en 2025 à 3,58 milliards de dollars américains en 2030 selon The Business Research Company, le public cherche des récits dans lesquels il peut s’immerger. Ce ne sont pourtant que des jeux, et ça, tout le monde le sait.",
       "imageLocal": "assets/news-images/40e8351efe3ea556.jpg",
       "imageLocalKey": "40e8351efe3ea556",
-      "imageLocalVia": "resize-proxy"
-    },
-    {
-      "source": "Le Délit",
-      "institution": "Université McGill",
-      "region": "Montréal",
-      "type": "universite",
-      "lang": "fr",
-      "title": "Pain au chocolat ou chocolatine ?",
-      "link": "https://www.delitfrancais.com/2026/11/25/pain-au-chocolat-ou-chocolatine/",
-      "author": "Joséphine Miton",
-      "date": "2026-11-25T07:00:00.000Z",
-      "excerpt": "Derrière une viennoiserie, le doute du « bon » français.",
-      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png",
-      "featured": true,
-      "authorCheckedAt": "2026-11-25T12:36:57.062Z",
-      "authorAttemptAt": "2026-11-25T12:36:57.062Z",
-      "sourceImageCredit": "Photo : Félix Fournier",
-      "sourceImageCreator": "Félix Fournier",
-      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/25/pain-au-chocolat-ou-chocolatine/",
-      "sourceImageCreditFrom": "article",
-      "sourceImageCreditCited": true,
-      "sourceImageCreditImageKey": "painauchocolatine.png",
-      "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-25T12:40:49.104Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png|",
-      "leadImageCheckedAt": "2026-11-30T16:51:11.823Z",
-      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/PainAuChocolatine.png|",
-      "imageHealthAt": "2026-11-30T16:52:36.171Z",
-      "leadExcerpt": "En arrivant à McGill, j’ai combiné ma première année d’études avec un petit boulot dans une boulangerie. La première fois qu’un client m’a dit « chocolatine », j’ai souri. Un sourire amusé, dont je reconnais aujourd’hui le petit jugement : « on ne dit pas comme ça ». Toute ma vie, j’avais dit « pain au chocolat ». Aujourd’hui, je dis plus souvent « chocolatine », je passe sans cesse de l’un à l’autre, et j’en ressens une forme de honte : peut-être celle d’avoir souri, celle d’avoir dit « chocolatine » devant des Français, ou les deux.",
-      "imageLocal": "assets/news-images/29ac435940173012.jpg",
-      "imageLocalKey": "29ac435940173012",
       "imageLocalVia": "resize-proxy"
     },
     {
@@ -1924,7 +1927,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "22_propre-marque.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-11-30T20:01:29.943Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:15:47.818Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque.jpg|",
       "leadImageCheckedAt": "2026-11-30T16:39:25.935Z",
@@ -1933,7 +1936,8 @@
       "leadExcerpt": "Pour obtenir un stage ou un premier emploi, le savoir-faire n’est plus suffisant. La démarche exige à présent une visibilité publique bien étudiée, mais à quel moment la vérité personnelle s’éloigne-t-elle trop de la mise en marché de sa personnalité ? Entre la peur d’être invisible et l’affliction de se survendre, les jeunes finissant·e·s cherchent l’équilibre. Sont-ils tous devenus leur propre marque ? La pression qu’exerce le fait de devoir se vendre a toujours existé. Le marché est sélectif, les emplois et les stages sont parfois rares, et les embauches le sont encore plus. C’est dans cette optique que les entrevues deviennent « déterminantes », selon la conseillère en développement professionnel à l’Université de Sherbrooke, Sandrine Cousineau. Elles visent à évaluer la compatibilité professionnelle d’un·e candidat·e au-delà de ses compétences.",
       "imageLocal": "assets/news-images/b3d8217bf49ce950.jpg",
       "imageLocalKey": "b3d8217bf49ce950",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -1970,8 +1974,7 @@
       "imageLocal": "assets/news-images/24ff2cac543aec49.jpg",
       "imageLocalKey": "24ff2cac543aec49",
       "imageLocalVia": "resize-proxy",
-      "stockImageLocal": "assets/stock-images/12e8dcf14099d480.jpg",
-      "sourceImageCreditHintRev": 1
+      "stockImageLocal": "assets/stock-images/12e8dcf14099d480.jpg"
     },
     {
       "source": "Le Collectif",
@@ -1995,7 +1998,7 @@
       "sourceImageCreditTriedAt": "2026-11-24T18:41:04.880Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_QuebecSolidaireStephanieVachon_SourcePageFacebookDeStephanieVachon.jpg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_QuebecSolidaireStephanieVachon_SourcePageFacebookDeStephanieVachon.jpg|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Alors que les partis politiques sont dans la préparation pour la rentrée parlementaire, le 1er décembre prochain, Québec solidaire (QS) veut être reconnu comme un groupe parlementaire. La formation de gauche se bute actuellement aux autres partis. Élu lors du dernier scrutin avec 12,42 % des votes et neuf députés, la formation solidaire ne respecte pas le règlement de l’Assemblée national qui stipule qu’il faut au moins 12 députés ou 20 % du suffrage pour être reconnu comme tel. Si une formation n’obtient pas un ou l’autre de ces chiffres, elle doit négocier une entente unanime avec les autres partis.",
@@ -2097,8 +2100,7 @@
       "imageLocal": "assets/news-images/db627307a50c994a.jpg",
       "imageLocalKey": "db627307a50c994a",
       "imageLocalVia": "origin",
-      "stockImageLocal": "assets/stock-images/a7235a00dd7907ee.jpg",
-      "sourceImageCreditHintRev": 1
+      "stockImageLocal": "assets/stock-images/a7235a00dd7907ee.jpg"
     },
     {
       "source": "L'Exemplaire",
@@ -2135,8 +2137,7 @@
       "imageLocal": "assets/news-images/2cda93cfeeaa7556.jpg",
       "imageLocalKey": "2cda93cfeeaa7556",
       "imageLocalVia": "resize-proxy",
-      "stockImageLocal": "assets/stock-images/e058b3e1e6284d55.jpg",
-      "sourceImageCreditHintRev": 1
+      "stockImageLocal": "assets/stock-images/e058b3e1e6284d55.jpg"
     },
     {
       "source": "L'Exemplaire",
@@ -2178,7 +2179,7 @@
       "excerpt": "",
       "image": "https://cdn.impactcampus.ca/wp-content/uploads/2026/11/24102458/issuu_web-1.png",
       "authorCheckedAt": "2026-11-27T09:07:01.198Z",
-      "authorAttemptAt": "2026-11-30T19:59:52.521Z",
+      "authorAttemptAt": "2026-11-30T21:10:18.344Z",
       "sourceImageCredit": "Photo : Impact Campus",
       "sourceImageCreditUrl": "https://impactcampus.ca/le-mag/le-mag-insouciance-automne-2026/",
       "sourceImageCreditFrom": "media",
@@ -2253,7 +2254,7 @@
       "sourceImageCreditTriedAt": "2026-11-24T14:11:22.849Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "The Laval Rocket fell short against the Calgary Wranglers during their first-ever game at the Bell Centre on Nov. 22, losing 3-1 in a physical match-up.",
@@ -2349,7 +2350,7 @@
       "sourceImageCreditTriedAt": "2026-11-24T14:11:28.199Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/SSA_26_1112_Men_s_BB_8930_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/SSA_26_1112_Men_s_BB_8930_900_600_90.jpg|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "After finishing second that season in the Réseau du sport étudiant du Québec (RSEQ), the Stingers were given a wild card spot in the Final 8 national tournament hosted by the University of British Columbia (UBC). Concordia would go on to upset RSEQ rival Bishop’s University as well as UBC to take fifth place in the tournament. Unfortunately for Concordia, injuries and close losses riddled their promising 2025-26 campaign. They were able to scrape together a 10-9 record in the regular season, good enough for a third-place RSEQ finish. The Stingers would go on to lose to the Université Laval Rouge et Or in the semifinals of the playoffs, missing out on the national tournament.",
@@ -2568,7 +2569,7 @@
       "sourceImageCreditTriedAt": "2026-11-24T14:11:40.623Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/AMC26_1004_PSPP_1553_900_600_90.jpeg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/AMC26_1004_PSPP_1553_900_600_90.jpeg|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "Concordia University students are raising concerns about the future of tuition fees and international enrolment following the Parti Québécois (PQ)'s victory in the Oct. 5 provincial election.",
@@ -2600,7 +2601,7 @@
       "sourceImageCreditTriedAt": "2026-11-24T14:11:42.445Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-22_(Nov_13__2026)_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-22_(Nov_13__2026)_900_600_90.jpg|",
       "imageHealthAt": "2026-11-30T18:12:00.143Z",
       "leadExcerpt": "The province-wide strikes were organized by the Coalition de résistance pour l’unité étudiante syndicale (CRUES) and lasted from Nov. 9 to Nov. 13. On Nov. 10, students held a sit-in at Concordia University’s Henry F. Hall Building, and on Nov. 13, thousands of students took to the streets of Montreal. These events did not come out of the blue. They were born out of years of provincial neglect and deliberate policy choices targeting post-secondary schools. Last year, Quebec’s network of 48 CEGEPs reported that they were facing a combined $150 million shortfall. This report came after the Quebec government announced it would reduce its financing for the 2025-2026 school year.",
@@ -2827,7 +2828,8 @@
       "imageProvider": "campus-bank",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_F._Hall_Building_01.JPG",
       "leadExcerpt": "Human rights watchdogs are warning Concordia University’s partnership with Vietnam could enable its Ministry of Public Security to increase the capacity of the authoritarian regime to crack down on those it deems to be dissidents.",
-      "stockImageLocal": "assets/stock-images/582ef31c64537478.jpg"
+      "stockImageLocal": "assets/stock-images/582ef31c64537478.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -2853,7 +2855,8 @@
       "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
       "imageHealthKey": "https://theconcordian.com/wp-content/uploads/2026/11/4.jpg|",
       "imageHealthAt": "2026-11-30T11:09:41.124Z",
-      "leadExcerpt": "At around 5 p.m. on Tuesday, Nov. 10, an anonymous group of 50 or so masked and hooded individuals barricaded themselves into a corner of the Henry F. Hall Building mezzanine. They used tables, chairs, couches, newsstands and other university furniture to sequester themselves into an imposing, chaotic bunker. Four hours later, over two dozen heavily armed Service de police de la Ville de Montréal (SPVM) officers entered the university, pepper spray and tear gas in hand, causing all but one of the protesters to flee the building."
+      "leadExcerpt": "At around 5 p.m. on Tuesday, Nov. 10, an anonymous group of 50 or so masked and hooded individuals barricaded themselves into a corner of the Henry F. Hall Building mezzanine. They used tables, chairs, couches, newsstands and other university furniture to sequester themselves into an imposing, chaotic bunker. Four hours later, over two dozen heavily armed Service de police de la Ville de Montréal (SPVM) officers entered the university, pepper spray and tear gas in hand, causing all but one of the protesters to flee the building.",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -2883,7 +2886,8 @@
       "leadExcerpt": "This semester, Concordia University launched its 2026-30 Sustainability Action Plan (SAP). The strategy outlines sustainability goals to be achieved over the next four years, focusing on five operational streams: climate, biodiversity, procurement, food and waste. The plan also includes the engagement streams of curriculum and research. Overall, the new goals follow those of the 2020-25 strategy, with the biggest additions being the procurement and biodiversity streams. According to the final progress report of the last SAP, only 72 per cent of targets and 62 per cent of strategies were completed, leaving many initiatives to be completed in the current plan.",
       "imageLocal": "assets/news-images/0437039d01380c9b.jpg",
       "imageLocalKey": "0437039d01380c9b",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -2913,7 +2917,8 @@
       "leadExcerpt": "This strike would begin following Feb. 15, 2027. This is only a mandate, and not an official call to strike. For this strike to happen, “20,000 students on three different campuses obtain a General Unlimited Strike mandate in the context of the CRUES campaign.” The “militant student union” represents a total of 30,000 members — including Concordia’s Sociology & Anthropology Student Union (SASU), Geography Undergraduate Student Society (GUSS), School of Community and Public Affairs Student Association (SCPASA), and Women’s and Sexuality Studies Student Association (WSSSA).",
       "imageLocal": "assets/news-images/edb91cd4b88bbd2e.jpg",
       "imageLocalKey": "edb91cd4b88bbd2e",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -3304,7 +3309,8 @@
       "leadExcerpt": "Les étudiant·e·s en archivistique entament leurs études sous le signe de l’incertitude. La multiplication des coupes budgétaires dans les institutions et l’essor du numérique transforment en profondeur leur futur métier, forçant une réinvention de celui-ci. Pour mieux comprendre cette réalité, Quartier Libre est allé à leur rencontre, ainsi qu’à celle de spécialistes du secteur. Bien qu’il soit aujourd’hui en pleine évolution, le métier d’archiviste a longtemps souffert d’une image stéréotypée. « Traditionnellement, les archivistes ont toujours eu l’image vieillotte d’une personne qui est dans le fond de son sous-sol et attend qu’il y ait des visiteurs ou des chercheurs qui viennent consulter ses archives », explique l’experte-conseil en gestion de l’information dans le domaine de l’éducation Florence Rousseau.",
       "imageLocal": "assets/news-images/7f3b1d413afcbc26.jpg",
       "imageLocalKey": "7f3b1d413afcbc26",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Link",
@@ -3633,7 +3639,8 @@
       "imageLicense": "by",
       "imageProvider": "openverse",
       "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=148282871",
-      "stockImageLocal": "assets/stock-images/c4ba6cfd62c20185.jpg"
+      "stockImageLocal": "assets/stock-images/c4ba6cfd62c20185.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -3757,7 +3764,8 @@
       "leadExcerpt": "Des rameur·euse·s ont ainsi effectué une course sur une distance de cinq kilomètres sur la rivière Rideau. Incursion dans l’univers d’une journée de régate, au cours de laquelle les bateaux, pouvant accueillir un·e, deux, quatre ou huit rameur·euse·s, ont dû être montés et inspectés avant la compétition, avant d’être remis sur une remorque.",
       "imageLocal": "assets/news-images/ef9d41281ebe1801.jpg",
       "imageLocalKey": "ef9d41281ebe1801",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -4329,7 +4337,7 @@
       "sourceImageCreditTriedAt": "2026-11-20T14:08:41.738Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_DeuilParSuicide_Source-Hope-Cope.jpg|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_DeuilParSuicide_Source-Hope-Cope.jpg|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "leadExcerpt": "Le deuil à la suite d’un suicide laisse des traces qui peuvent persister pendant des années. À l’approche de la Journée internationale des personnes endeuillées par suicide, le 21 novembre, l’Association québécoise de prévention du suicide (AQPS), le Centre de recherche interdisciplinaire sur le suicide et ses enjeux éthiques (CRISE) et le Centre de prévention du suicide de Montréal (CPSM) dévoilent les premiers résultats d’une enquête menée auprès de 304 personnes ayant vécu cette épreuve au Québec.",
@@ -4367,7 +4375,8 @@
       "leadExcerpt": "Depuis près d’un mois, des lycéen·ne·s français·es bloquent leurs établissements scolaires et manifestent par centaines de milliers pour réclamer plus de professeur·e·s, des locaux dignes et une réforme de la plateforme Parcoursup. Né dans un lycée de la banlieue parisienne, le mouvement met le gouvernement sous pression, à six mois de la présidentielle. Tout a commencé le 17 septembre dernier au lycée Saint-Exupéry de Créteil, dans le Val-de-Marne, où des professeur·e·s faisaient grève contre des postes non pourvus. Les élèves ont ensuite bloqué l’établissement, et la contestation a rapidement gagné tout le pays. Le 6 octobre, 266 000 personnes ont défilé dans les rues de France, selon le ministère de l’Intérieur, 450 000 selon les organisateur·rice·s. Les parents d’élèves et le personnel enseignant soutiennent les jeunes dans leurs revendications, et des organisations plus traditionnelles des mouvements sociaux ont décidé de se joindre à la mobilisation, à l’image des syndicats de l’Éducation nationale et de partis politiques de gauche, comme La France insoumise (LFI).",
       "imageLocal": "assets/news-images/d61fa8d6c0e1c0b8.jpg",
       "imageLocalKey": "d61fa8d6c0e1c0b8",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -4762,7 +4771,8 @@
       "leadExcerpt": "À l’âge de 10 ans, Jérémy Gagnon découvre le parkour dans une vidéo de l’acrobate Damien Walters et sait immédiatement qu’il veut en faire sa discipline. Aujourd’hui entraîneur à l’ACTN3 – Ninja Warrior & Parkour à Montréal, il enchaîne les figures acrobatiques en toute tranquillité. Derrière ce calme se cache pourtant une pratique où chaque mouvement doit être maîtrisé, afin d’éviter la moindre erreur. Quelques minutes avant l’ouverture d’ACTN3, à Montréal, la salle est encore silencieuse. Les tapis sont immobiles, les barres attendent les premier·ère·s pratiquant·e·s. Jérémy Gagnon, 25 ans, est déjà là. Calme et discret, il est loin de l’image spectaculaire que peut renvoyer le parkour.",
       "imageLocal": "assets/news-images/1477266ce236d071.jpg",
       "imageLocalKey": "1477266ce236d071",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -4971,7 +4981,7 @@
       "sourceImageCreditTriedAt": "2026-11-18T14:41:36.759Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_SanteQuebec_SourceSanteQuebec.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_SanteQuebec_SourceSanteQuebec.png|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "leadExcerpt": "Deux ans après la création de Santé Québec, quoi garder et quoi réformer ? Ce qui s’annonçait comme un projet mettant à l’avant-plan l’efficience, semble pourtant ajouter un poids sur la bureaucratie dans un ministère déjà alourdi. Le premier ministre du Québec, Paul St-Pierre Plamondon, avait promis d’abolir Santé Québec lors de la plus récente campagne. Ce dernier semble pourtant se rétracter et parle désormais d’une « réforme », en ne conservant que les éléments fonctionnels.",
@@ -5658,7 +5668,7 @@
       "sourceImageCreditTriedAt": "2026-11-30T20:02:07.722Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-16-a-18.08.13.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-16-a-18.08.13.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "With the temperatures nearing 20°C in Sherbrooke in November, it’s the kind of weather that makes you check the date. So, with the rising winter temperatures, it feels fitting that Bishop’s offered a screening of YUMI – The Whole World, which highlights the devastating effects climate change has on the world, especially in the Pacific. YUMI shows that the signs of a changing climate are harder to take in stride. In Vanuatu, heavy rain can topple papaya trees and damage the food families grow. Along Fiji’s coast, rising seas and erosion are washing away some communities, and forcing others to move inland.",
@@ -6614,7 +6624,7 @@
       "image": "https://lecollectif.ca/wp-content/uploads/2026/11/ENVIRONNEMENT_SaumonAtlantique_Credit-Martyn-Unsworth.jpg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/ENVIRONNEMENT_SaumonAtlantique_Credit-Martyn-Unsworth.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/ENVIRONNEMENT_SaumonAtlantique_Credit-Martyn-Unsworth.jpg|",
       "imageHealthAt": "2026-11-30T19:38:54.785Z",
       "sourceImageCreditTriedAt": "2026-11-22T20:09:22.994Z",
@@ -6676,7 +6686,7 @@
       "image": "https://lecollectif.ca/wp-content/uploads/2026/11/Media-1.jpeg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/Media-1.jpeg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/Media-1.jpeg|",
       "imageHealthAt": "2026-11-30T19:38:54.785Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:04:40.709Z",
@@ -6708,7 +6718,7 @@
       "leadExcerpt": "L’intelligence artificielle (IA) s’impose dans de nombreux domaines, qu’ils soient universitaires, culturels ou politiques. À quel moment doit-on l’utiliser? Remplacera-t-elle certains emplois? Représente-t-elle un risque pour la cybersécurité? Ces questions sont légitimes et le milieu de la culture et des arts est particulièrement touché par ces enjeux. L’art est souvent décrit comme le reflet de l’humanité, comme un véhicule de l’âme humaine. Que devient cette dimension humaine à l’heure où l’intelligence artificielle s’invite dans l’écriture, le cinéma et la musique?",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_poster-du-film-Last-one_-IMAGE_-Agence-Crimson-Spark.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_poster-du-film-Last-one_-IMAGE_-Agence-Crimson-Spark.png|",
       "imageHealthAt": "2026-11-30T19:38:54.785Z",
       "imageCropSafe": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_poster-du-film-Last-one_-IMAGE_-Agence-Crimson-Spark.png",
@@ -6802,7 +6812,7 @@
       "leadExcerpt": "L’arrivée à l’université peut faire en sorte que les personnes étudiantes se retrouvent en colocation dans un même appartement. Chaque locataire a ses droits et obligations. Tout d’abord, distinguons un locateur d’un locataire. Selon le Code civil du Québec (C.c.Q.), le locateur est la personne qui fournit l’appartement. En d’autres mots, c’est le propriétaire. Le locataire est la personne qui habite dans l’appartement en fournissant un paiement mensuel au propriétaire. Il est possible d’avoir plusieurs locataires ou personnes habitant au sein d’un même appartement.",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_Colocataires_SourceLocataire.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_Colocataires_SourceLocataire.png|",
       "imageHealthAt": "2026-11-30T19:38:54.785Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:04:43.960Z",
@@ -7148,7 +7158,7 @@
       "sourceImageCreditRev": 18,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/11/image13.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://theplantnews.com/wp-content/uploads/2026/11/image13.png|",
       "imageHealthAt": "2026-11-30T09:16:44.662Z",
       "leadExcerpt": "Do you remember your high school teacher telling you that the angles in a triangle always sum to 180°? (When I asked this at the Plant office, almost all hands went up.) Well, your teacher didn’t tell the truth. Those angles can sum up to pretty much anything you like. To see why, grab some yarn and a slightly surprising but revolutionary mathematical tool: the crochet hook. This story begins in Ancient Greece, with a textbook: Euclid’s Elements. Spanning 13 volumes, it’s an impressive attempt to rigorously prove the field of mathematics as it was known at the time, with only the ruler and the compass for tools. In order to prove mathematical theorems, Euclid had to start somewhere. He settled on five obviously true statements, or “axioms,” from which he was able to derive all other theorems. One axiom, for example, is “all right angles are equal.” An immense success, the Elements remained the leading mathematical textbook up until the early 19th century.",
@@ -7212,7 +7222,7 @@
       "sourceImageCreditTriedAt": "2026-11-22T20:09:24.873Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/11/image-2766bdaf.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://theplantnews.com/wp-content/uploads/2026/11/image-2766bdaf.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Depuis le 18 septembre 2026, un sujet d’actualité prime sur nos médias et nos réseaux sociaux. Le mouvement lycéen de 2026 en France soulève plusieurs débats dans les sphères politiques. Que se soit des vidéos de citoyens déguisés en Captain America ou des extraits d’un orchestre qui rythme la marche des manifestants, il met surtout en lumière des dénonciations universelles et la violence choquante à l’encontre de jeunes étudiants du corps policier. Les étudiants marchent contre les conditions d’enseignements et de scolarité: pas assez de profs, des horaires scolaires insoutenables et des salles de classes en ruine. Ils militent également pour la suppression de l’application d’admission aux études supérieures Parcoursup, une plateforme longuement critiquée pour son manque de transparence au niveau des critères d’admissibilité et sa restriction de places disponibles. En 2025, près de 39 000 candidats n’avaient reçu aucune proposition d’universités à la fin de la procédure, soit 6,5% des demandeurs selon les calculs du Monde.",
@@ -7243,7 +7253,7 @@
       "sourceImageCreditRev": 18,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/11/image5.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://theplantnews.com/wp-content/uploads/2026/11/image5.png|",
       "imageHealthAt": "2026-11-30T09:16:44.662Z",
       "leadExcerpt": "The machine asks about aménagement but it answers with phrases that are about développement. Aménagement comes from ménager, to manage a household in French. How can we picture vacancy differently, not by aluminum gates and a lack of development or as places to be urbexed but as homes that haven’t been cared for enough? The rooftop-farming movement in Montreal differs from conventional development, because it is more of an aménagement: re-using and re-arranging the overlooked spaces into places full of life.",
@@ -7676,20 +7686,13 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": false,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif|https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
-      "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif|https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
+      "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif|",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadExcerpt": "La saison de la branche Bâtiment durable Québec pour le Saguenay–Lac-Saint-Jean a donné son coup d’envoi ce mardi à l’Université du Québec à Chicoutimi. Le maire de Saguenay, Luc Boivin, mis de l’avant avant l’importance « de construire de manière réfléchie » lors de son discours. Alors que la question climatique est davantage au cœur des discussions, elle se pose également en matière d’infrastructures. La conférence « Les structures hybrides : 1000 possibilités » a permis de présenter aux professionnels et aux étudiants du milieu de la construction différentes approches pour se tourner vers des bâtiments plus durables. Plusieurs experts sont venus présenter les opportunités dans le domaine de la construction.",
       "imageLocal": "assets/news-images/ebfd0e0cb64e1419.jpg",
       "imageLocalKey": "ebfd0e0cb64e1419",
       "imageLocalVia": "disk",
-      "stockImage": "https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
-      "imageTitle": "El Niño intensifying",
-      "imageCredit": "Photo : tonynetone / CC BY · Openverse",
-      "imageCreator": "tonynetone",
-      "imageLicense": "by",
-      "imageProvider": "openverse",
-      "imageSourceUrl": "https://www.flickr.com/photos/26208889@N05/19873557183",
       "_retainedFromCache": true
     },
     {
@@ -8115,9 +8118,9 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "8_peur-de-vieillir.png",
       "sourceImageCreditRev": 17,
-      "leadImageReady": true,
+      "leadImageReady": false,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/8_peur-de-vieillir.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/8_peur-de-vieillir.png|",
       "imageHealthAt": "2026-11-30T19:38:54.785Z",
       "leadExcerpt": "L’idée de vivre jeune et au meilleur de sa forme le plus longtemps possible sans vieillir semble charmer de plus en plus. Le terme « longévité » a été trois fois plus recherché sur Google à la fin de l’année 2025 qu’en janvier de la même année, selon l’American Medical Center. D’après une étude du congrès scientifique International Master Course on Aging Science, les 18-34 ans étaient plus nombreux à recourir à la médecine esthétique que les personnes âgées de 50 ans et plus en 2019.",
@@ -8642,6 +8645,36 @@
       "region": "Montréal",
       "type": "universite",
       "lang": "fr",
+      "title": "Et si on parlait de la mort ?",
+      "link": "https://www.delitfrancais.com/2026/11/11/et-si-on-parlait-de-la-mort/",
+      "author": "Laurence Drouin",
+      "date": "2026-11-11T07:00:00.000Z",
+      "excerpt": "OISEAU : une pièce qui dit les vérités qu’on préfère taire.",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg",
+      "featured": true,
+      "sourceImageCredit": "Photo : Christophe Raynaud",
+      "sourceImageCreator": "Christophe Raynaud",
+      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/et-si-on-parlait-de-la-mort/",
+      "sourceImageCreditFrom": "article",
+      "sourceImageCreditCited": true,
+      "sourceImageCreditImageKey": "00.-oiseau-@-christophe-raynaud-de-lage-2.jpg",
+      "sourceImageCreditRev": 17,
+      "leadImageReady": true,
+      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg|",
+      "leadImageCheckedAt": "2026-11-30T19:38:35.811Z",
+      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg|",
+      "imageHealthAt": "2026-11-30T16:52:36.171Z",
+      "leadExcerpt": "On porte des chandails à l’effigie de chanteurs décédés, on continue d’enseigner les théories de grands penseurs anciens, mais pourquoi est-il si difficile de parler de la mort de nos proches ? La mort semble occuper une place importante dans notre culture et notre histoire, mais elle demeure un sujet délicat quand elle touche notre entourage. Cet étrange paradoxe est soulevé par les personnages de la pièce de théâtre OISEAU d’Anna Nozière. Ce spectacle a ouvert la deuxième édition du festival international La mèche courte, qui se déroule du 4 au 8 novembre à Montréal et qui a pour but d’initier les jeunes au théâtre. OISEAU a été présentée en France en 2023 devant plus de 25 000 enfants, comme l’explique la coprésidente du festival, Mélanie Dumont, dans son discours lors de la soirée de première à Montréal. Écrite, adaptée et mise en scène par Anne Nozière, la pièce est une réflexion sur le monde des morts et des vivants et est jouée à la Maison Théâtre, près du Cégep du Vieux Montréal. On y suit le regard de Mustafa et Pamela, deux amis qui ont environ six ans et qui vivent le deuil.",
+      "imageLocal": "assets/news-images/9e270dc02c612b36.jpg",
+      "imageLocalKey": "9e270dc02c612b36",
+      "imageLocalVia": "resize-proxy"
+    },
+    {
+      "source": "Le Délit",
+      "institution": "Université McGill",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
       "title": "Élections de mi-mandat : l’Amérique résiste",
       "link": "https://www.delitfrancais.com/2026/11/11/elections-de-mi-mandat-lamerique-resiste/",
       "author": "Matteo Fracassi",
@@ -8658,7 +8691,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "leadExcerpt": "Mardi soir, dans les locaux de Gerts, le rideau est tiré. La question posée et le débat, lancé : qui devrait nous représenter ? Voici la question posée lors de l’édition de Pints and Politics du mardi 3 novembre, une organisation qui engage le débat politique sur le campus autour d’un breuvage. Habituellement structurée autour de trois questions, la discussion sur la représentation lancée par le club mcgillois a cette fois laissé place, pour sa dernière partie, à la projection d’une carte des États-Unis.",
@@ -8694,36 +8727,6 @@
       "leadExcerpt": "Évidemment, peu de choses laissent penser que l’utilisation de l’IA atteindra une telle ubiquité. Même si cette technologie est sporadiquement utilisée comme soutien, l’enseignement de contenus originaux est aujourd’hui la norme et le demeurera sûrement. Cependant, lorsque des professeur·e·s de McGill nous déclarent ouvertement avoir utilisé l’IA pour agrémenter leurs diapositives, ou bien pour générer leurs exemples pédagogiques, la question persiste : quelle devrait être la place de l’IA au sein de l’Université McGill ?",
       "imageLocal": "assets/news-images/86357e7a01d4e116.jpg",
       "imageLocalKey": "86357e7a01d4e116",
-      "imageLocalVia": "resize-proxy"
-    },
-    {
-      "source": "Le Délit",
-      "institution": "Université McGill",
-      "region": "Montréal",
-      "type": "universite",
-      "lang": "fr",
-      "title": "Et si on parlait de la mort ?",
-      "link": "https://www.delitfrancais.com/2026/11/11/et-si-on-parlait-de-la-mort/",
-      "author": "Laurence Drouin",
-      "date": "2026-11-11T07:00:00.000Z",
-      "excerpt": "OISEAU : une pièce qui dit les vérités qu’on préfère taire.",
-      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg",
-      "featured": true,
-      "sourceImageCredit": "Photo : Christophe Raynaud",
-      "sourceImageCreator": "Christophe Raynaud",
-      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/et-si-on-parlait-de-la-mort/",
-      "sourceImageCreditFrom": "article",
-      "sourceImageCreditCited": true,
-      "sourceImageCreditImageKey": "00.-oiseau-@-christophe-raynaud-de-lage-2.jpg",
-      "sourceImageCreditRev": 17,
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg|",
-      "leadImageCheckedAt": "2026-11-30T19:38:35.811Z",
-      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg|",
-      "imageHealthAt": "2026-11-30T16:52:36.171Z",
-      "leadExcerpt": "On porte des chandails à l’effigie de chanteurs décédés, on continue d’enseigner les théories de grands penseurs anciens, mais pourquoi est-il si difficile de parler de la mort de nos proches ? La mort semble occuper une place importante dans notre culture et notre histoire, mais elle demeure un sujet délicat quand elle touche notre entourage. Cet étrange paradoxe est soulevé par les personnages de la pièce de théâtre OISEAU d’Anna Nozière. Ce spectacle a ouvert la deuxième édition du festival international La mèche courte, qui se déroule du 4 au 8 novembre à Montréal et qui a pour but d’initier les jeunes au théâtre. OISEAU a été présentée en France en 2023 devant plus de 25 000 enfants, comme l’explique la coprésidente du festival, Mélanie Dumont, dans son discours lors de la soirée de première à Montréal. Écrite, adaptée et mise en scène par Anne Nozière, la pièce est une réflexion sur le monde des morts et des vivants et est jouée à la Maison Théâtre, près du Cégep du Vieux Montréal. On y suit le regard de Mustafa et Pamela, deux amis qui ont environ six ans et qui vivent le deuil.",
-      "imageLocal": "assets/news-images/9e270dc02c612b36.jpg",
-      "imageLocalKey": "9e270dc02c612b36",
       "imageLocalVia": "resize-proxy",
       "_retainedFromCache": true
     },
@@ -8833,9 +8836,9 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2024/06/campus_votersurlecampus-1.jpg",
       "authorCheckedAt": "2026-11-30T11:18:22.777Z",
       "authorAttemptAt": "2026-11-30T11:18:22.777Z",
-      "leadImageReady": true,
+      "leadImageReady": false,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2024/06/campus_votersurlecampus-1.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2024/06/campus_votersurlecampus-1.jpg|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "sourceImageCreditTriedAt": "2026-11-21T21:08:53.624Z",
@@ -9201,7 +9204,7 @@
       "date": "2026-11-10T18:50:39.000Z",
       "excerpt": "Club owner Joey Saputo did not rule out selling to buyers who would move the team, though it would not be his preference.",
       "image": "https://theconcordian.com/wp-content/uploads/2026/11/107300.jpg",
-      "authorAttemptAt": "2026-11-30T20:00:05.316Z",
+      "authorAttemptAt": "2026-11-30T21:10:31.271Z",
       "imageHealthKey": "https://theconcordian.com/wp-content/uploads/2026/11/107300.jpg|",
       "imageHealthAt": "2026-11-30T16:52:36.171Z",
       "sourceImageCreditTriedAt": "2026-11-22T20:09:33.098Z",
@@ -11484,7 +11487,7 @@
       "date": "2026-11-07T02:49:45.000Z",
       "excerpt": "The Concordian is at a critical point in its history. A fee levy increase is the best way to ensure we can continue bringing you high-quality journalism and hold the institutions that impact our lives accountable for their actions.",
       "image": "https://theconcordian.com/wp-content/uploads/2026/11/combined-image-2.jpg",
-      "authorAttemptAt": "2026-11-30T20:00:06.451Z",
+      "authorAttemptAt": "2026-11-30T21:10:32.344Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theconcordian.com/wp-content/uploads/2026/11/combined-image-2.jpg|",
       "leadImageCheckedAt": "2026-11-30T08:09:36.297Z",
@@ -11637,7 +11640,8 @@
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FportraitGenieMath.png?alt=media&token=3113ab51-1f59-4142-8d92-a62179e5bbe3|",
       "imageHealthAt": "2026-11-30T07:06:31.424Z",
       "imageCropSafe": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FportraitGenieMath.png?alt=media&token=3113ab51-1f59-4142-8d92-a62179e5bbe3",
-      "imageCropFocalY": 0.2
+      "imageCropFocalY": 0.2,
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -12034,7 +12038,7 @@
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Vieux-Theatre-La-Baie.jpeg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Vieux-Theatre-La-Baie.jpeg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Vieux-Theatre-La-Baie.jpeg|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "sourceImageCreditTriedAt": "2026-11-18T13:11:52.894Z",
@@ -12061,7 +12065,7 @@
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/rsi_envrionnement_usine.jpg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/rsi_envrionnement_usine.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/rsi_envrionnement_usine.jpg|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:28:57.759Z",
@@ -12146,7 +12150,7 @@
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/image0.jpeg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/image0.jpeg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/image0.jpeg|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:28:59.353Z",
@@ -12231,9 +12235,9 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/6-7_peur_cassie-et-julie.png",
       "authorCheckedAt": "2026-11-30T16:37:39.179Z",
       "authorAttemptAt": "2026-11-30T16:37:39.179Z",
-      "leadImageReady": true,
+      "leadImageReady": false,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/6-7_peur_cassie-et-julie.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/6-7_peur_cassie-et-julie.png|",
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "imageCropSafe": "https://quartierlibre.ca/wp-content/uploads/2026/11/6-7_peur_cassie-et-julie.png",
@@ -12659,7 +12663,7 @@
       "imageHealthAt": "2026-11-30T16:40:52.271Z",
       "sourceImageCreator": "Lia Chayer",
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/image.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "leadImageReady": true,
       "sourceImageCreditTriedAt": "2026-11-19T21:06:52.049Z",
       "sourceImageCredit": "Photo : Lia Chayer",
@@ -12694,7 +12698,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/billets_canadiens.png|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "_retainedFromCache": true
     },
     {
@@ -12721,7 +12725,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_9646.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "_retainedFromCache": true
     },
     {
@@ -12748,7 +12752,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/20261026_190024677_iOS.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "_retainedFromCache": true
     },
     {
@@ -12929,11 +12933,11 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/1_Couverture-peur-724x1024.jpg",
       "authorCheckedAt": "2026-11-30T16:37:42.141Z",
       "authorAttemptAt": "2026-11-30T16:37:42.141Z",
-      "leadImageReady": true,
+      "leadImageReady": false,
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/1_Couverture-peur-724x1024.jpg|",
       "imageHealthAt": "2026-11-29T21:09:22.439Z",
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/1_Couverture-peur-724x1024.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageCropSafe": "https://quartierlibre.ca/wp-content/uploads/2026/11/1_Couverture-peur-724x1024.jpg",
       "sourceImageCreditTriedAt": "2026-11-19T21:14:16.884Z",
       "sourceImageCredit": "Photo : Illustration de Wendy Kim Pires",
@@ -12958,7 +12962,7 @@
       "excerpt": "L’église de Saint-Félix-d’Otis changera de vocation prochainement, en raison de la fréquentation de plus en plus basse. Un déjeuner-causerie a eu lieu vendredi matin afin de parler de ce qui changera pour le bâtiment religieux. Le comité organisateur a pris le pouls de la",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_1144.jpg",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_1144.jpg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:29:12.276Z",
       "sourceImageCredit": "Photo : Colin Perron",
       "sourceImageCreator": "Colin Perron",
@@ -12969,7 +12973,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_1144.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "_retainedFromCache": true
     },
     {
@@ -12985,7 +12989,7 @@
       "excerpt": "Friperie “Objet rejet” située à Jonquière. (Photo: Marine De Ville) La promesse de retirer la TVQ sur les biens d’occasion réjouit les friperies de Jonquière, mais un professeur de l’UQAC la juge trop ponctuelle. « Je trouve que c’est seulement logique de ne pas taxer un produit",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/unnamed.jpg",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/unnamed.jpg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "sourceImageCreditTriedAt": "2026-11-17T10:29:13.540Z",
       "sourceImageCredit": "Photo : Marine De Ville",
       "sourceImageCreator": "Marine De Ville",
@@ -12996,7 +13000,7 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/unnamed.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "_retainedFromCache": true
     },
     {
@@ -13515,19 +13519,19 @@
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-30T15:10:34.508Z",
       "leadImageReady": false,
-      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/Caricature-Passation-CAQ-vers-PC.png.png|https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
-      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/Caricature-Passation-CAQ-vers-PC.png.png|https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "imageHealthAt": "2026-11-30T20:01:21.622Z",
+      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/Caricature-Passation-CAQ-vers-PC.png.png|https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
+      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/Caricature-Passation-CAQ-vers-PC.png.png|https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadExcerpt": "Les Québécois ont voté à 66,9 % lors de la dernière élection. Ce n’est cependant pas dans toutes les circonscriptions de la province où le taux de vote a été aussi haut. Certaines circonscriptions ont vu des baisses et d’autres des hausses marquées dans la participation de leurs citoyens. Que s'est-il passé plus précisément ?",
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "imageTitle": "Pavillon DKN, Université Laval 05",
-      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
-      "imageCreator": "Cephas",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageTitle": "Pavillon Palasis-Prince, Université Laval",
+      "imageCredit": "Photo : Wilfredor / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Wilfredor",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon%20DKN%2C%20Universit%C3%A9%20Laval%2005.jpg",
-      "stockImageLocal": "assets/stock-images/b5ddec82ff714881.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon%20Palasis-Prince%2C%20Universit%C3%A9%20Laval.jpg",
+      "stockImageLocal": "assets/stock-images/092de80c27d19529.jpg"
     },
     {
       "source": "Quartier Libre",
@@ -13609,7 +13613,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FIMG_2252.jpeg?alt=media&token=2040dd1d-16e0-4b0f-83eb-698437eceb28|",
       "leadImageCheckedAt": "2026-11-30T08:09:36.297Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FIMG_2252.jpeg?alt=media&token=2040dd1d-16e0-4b0f-83eb-698437eceb28|",
-      "imageHealthAt": "2026-11-30T07:06:31.424Z"
+      "imageHealthAt": "2026-11-30T07:06:31.424Z",
+      "_retainedFromCache": true
     },
     {
       "source": "The Plant",
@@ -13850,18 +13855,18 @@
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-30T07:06:37.618Z",
       "leadImageReady": false,
-      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/aVelo-passe-de-10-a-225.jpg|https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
-      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/aVelo-passe-de-10-a-225.jpg|https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
-      "imageHealthAt": "2026-11-30T20:01:21.622Z",
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
-      "imageTitle": "Pavillon Abitibi-Price",
-      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
-      "imageCreator": "Cephas",
+      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/aVelo-passe-de-10-a-225.jpg|https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
+      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/aVelo-passe-de-10-a-225.jpg|https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageTitle": "Snowy park at Universite Laval at night",
+      "imageCredit": "Photo : Wilfredor / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Wilfredor",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Abitibi-Price_02.jpg",
-      "stockImageLocal": "assets/stock-images/407561b39acb9670.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy%20park%20at%20Universite%20Laval%20at%20night.jpg",
+      "stockImageLocal": "assets/stock-images/7ac333d0f43fcd4c.jpg"
     },
     {
       "source": "La Pige",
@@ -13895,7 +13900,7 @@
       "excerpt": "Argent, blanc, noir, gris : dans un stationnement, les verts et jaunes pétants sont plus rares d’après Axalta. (Photo : Diego Pinto de Queiros). Où sont passés le bleu, le vert, le rouge et le jaune ? En quelques décennies, la couleur s’est faite discrète dans notre quotidien,",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_2266.jpeg",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_2266.jpeg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_2266.jpeg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -13922,11 +13927,11 @@
       "excerpt": "Bien qu’il soit à la tête du conseil de ville depuis un an, Luc Boivin a remporté les élections de justesse. Il avait obtenu 232 voix de plus qu’Andrée Laforest (Photo d’archive : Lyra Larouche). Il y a un an jour pour jour, 44,96 % des Saguenéens ont élu Luc Boivin comme",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-1-750x375-1.jpeg",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-1-750x375-1.jpeg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-1-750x375-1.jpeg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
-      "sourceImageCreditTriedAt": "2026-11-29T21:09:39.373Z",
+      "sourceImageCreditTriedAt": "2026-11-30T21:14:04.387Z",
       "sourceImageCredit": "Photo : La Pige",
       "sourceImageCreator": "",
       "sourceImageCreditUrl": "https://lapige.atmjonquiere.com/2026/11/02/luc-boivin-fait-lunanimite-chez-les-organismes-pour-linstant",
@@ -13949,7 +13954,7 @@
       "excerpt": "Des zones comme le Moyen-Orient sont considérées dangereuses par Reporters sans Frontières. (Photo: Istock) La Journée internationale de la fin de l’impunité pour les crimes commis contre des journalistes permet de mettre en lumière la situation de la presse autour du globe. Une",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/istockphoto-1183370267-612x612-1.jpg",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/istockphoto-1183370267-612x612-1.jpg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/istockphoto-1183370267-612x612-1.jpg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
@@ -14216,7 +14221,7 @@
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AUCLAIR_CRYPTO_IA_3.jpg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AUCLAIR_CRYPTO_IA_3.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AUCLAIR_CRYPTO_IA_3.jpg|",
       "imageHealthAt": "2026-11-30T07:06:31.424Z",
       "sourceImageCreditTriedAt": "2026-11-21T18:10:44.403Z",
@@ -14243,7 +14248,7 @@
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_0017.jpg",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_0017.jpg|",
-      "leadImageCheckedAt": "2026-11-29T21:08:58.820Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_0017.jpg|",
       "imageHealthAt": "2026-11-30T07:06:31.424Z",
       "sourceImageCreditTriedAt": "2026-11-17T11:41:58.170Z",
@@ -14272,7 +14277,7 @@
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Aucune-description-de-photo-disponible_.png|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Aucune-description-de-photo-disponible_.png|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "sourceImageCreditTriedAt": "2026-11-17T11:41:59.337Z",
       "sourceImageCredit": "Photo : Fondation du Domaine-du-Roy",
       "sourceImageCreator": "Fondation du Domaine-du-Roy",
@@ -14299,7 +14304,7 @@
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Photo-rue-De-Quen.jpeg|",
       "leadImageCheckedAt": "2026-11-30T07:06:08.623Z",
       "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Photo-rue-De-Quen.jpeg|",
-      "imageHealthAt": "2026-11-29T21:09:22.439Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "sourceImageCreditTriedAt": "2026-11-17T11:42:00.512Z",
       "sourceImageCredit": "Photo : Émile Beauséjour",
       "sourceImageCreator": "Émile Beauséjour",
@@ -21653,7 +21658,8 @@
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2F04c4a050-9f16-42f1-9d8c-105cfc148422.jpeg?alt=media&token=0b042590-65ec-4454-ab18-f1e9eafed527|",
       "imageHealthAt": "2026-11-30T09:16:44.662Z",
       "imageCropSafe": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2F04c4a050-9f16-42f1-9d8c-105cfc148422.jpeg?alt=media&token=0b042590-65ec-4454-ab18-f1e9eafed527",
-      "imageCropFocalY": 0.2
+      "imageCropFocalY": 0.2,
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -22370,7 +22376,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Fbourses_sep.png?alt=media&token=8353fe47-ac3c-4cf7-8d47-ae677a785f76|",
       "leadImageCheckedAt": "2026-11-30T12:09:58.576Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Fbourses_sep.png?alt=media&token=8353fe47-ac3c-4cf7-8d47-ae677a785f76|",
-      "imageHealthAt": "2026-11-30T09:16:44.662Z"
+      "imageHealthAt": "2026-11-30T09:16:44.662Z",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Polyscope",
@@ -22394,7 +22401,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FCapture%20d%E2%80%99%C3%A9cran%202026-10-07%20111839.png?alt=media&token=48cf0e83-5ace-41a5-a731-509794f102dd|",
       "leadImageCheckedAt": "2026-11-30T12:09:58.576Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FCapture%20d%E2%80%99%C3%A9cran%202026-10-07%20111839.png?alt=media&token=48cf0e83-5ace-41a5-a731-509794f102dd|",
-      "imageHealthAt": "2026-11-30T09:16:44.662Z"
+      "imageHealthAt": "2026-11-30T09:16:44.662Z",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -26522,9 +26530,9 @@
       "authorAttemptAt": "2026-11-30T08:07:23.091Z",
       "leadImageReady": false,
       "leadImageCheckedKey": "|https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z",
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z",
       "imageHealthKey": "|",
-      "imageHealthAt": "2026-11-30T20:01:21.622Z",
+      "imageHealthAt": "2026-11-30T21:14:01.109Z",
       "_retainedFromCache": true
     },
     {
@@ -28684,7 +28692,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FP1%2CS3%2CSS2%2CD4%2CP02%203ieme%20avenue%20Val%20d'Or%2Centre%206e%20et%207e%20rue.jpg?alt=media&token=bc84bb13-4f79-4e7e-98d1-66f123eadfe1|",
       "leadImageCheckedAt": "2026-11-30T13:47:10.032Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FP1%2CS3%2CSS2%2CD4%2CP02%203ieme%20avenue%20Val%20d'Or%2Centre%206e%20et%207e%20rue.jpg?alt=media&token=bc84bb13-4f79-4e7e-98d1-66f123eadfe1|",
-      "imageHealthAt": "2026-11-30T11:09:41.124Z"
+      "imageHealthAt": "2026-11-30T11:09:41.124Z",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -33080,7 +33089,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Fmotivation_absence.png?alt=media&token=90423a72-bd6f-4216-a5aa-a875fac93763|",
       "leadImageCheckedAt": "2026-11-30T16:39:25.935Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Fmotivation_absence.png?alt=media&token=90423a72-bd6f-4216-a5aa-a875fac93763|",
-      "imageHealthAt": "2026-11-30T11:21:12.832Z"
+      "imageHealthAt": "2026-11-30T11:21:12.832Z",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -33401,7 +33411,7 @@
       "imageTitle": "Arts Building, McGill University",
       "imageProvider": "campus-bank",
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z"
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z"
     },
     {
       "source": "Le Collectif",
@@ -34057,7 +34067,7 @@
       "imageTitle": "McGill University downtown campus 16",
       "imageProvider": "campus-bank",
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-11-30T20:00:57.983Z"
+      "leadImageCheckedAt": "2026-11-30T21:13:16.320Z"
     },
     {
       "source": "The Tribune",
@@ -34587,7 +34597,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FCapture%20d'%C3%A9cran%202026-04-24%20094521.png?alt=media&token=f60779b8-d053-49ac-b2c4-d7190e2eb998|",
       "leadImageCheckedAt": "2026-11-30T16:39:25.935Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FCapture%20d'%C3%A9cran%202026-04-24%20094521.png?alt=media&token=f60779b8-d053-49ac-b2c4-d7190e2eb998|",
-      "imageHealthAt": "2026-11-30T11:21:12.832Z"
+      "imageHealthAt": "2026-11-30T11:21:12.832Z",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Polyscope",
@@ -34611,7 +34622,8 @@
       "leadImageCheckedKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Felephant_code_qr.png?alt=media&token=ced37e6b-12b1-4369-8289-3f2dacb19067|",
       "leadImageCheckedAt": "2026-11-30T16:39:25.935Z",
       "imageHealthKey": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2Felephant_code_qr.png?alt=media&token=ced37e6b-12b1-4369-8289-3f2dacb19067|",
-      "imageHealthAt": "2026-11-30T11:21:12.832Z"
+      "imageHealthAt": "2026-11-30T11:21:12.832Z",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
