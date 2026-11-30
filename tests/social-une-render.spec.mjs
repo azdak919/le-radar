@@ -357,7 +357,7 @@ test('instagram 3:4 sport : trois résultats réels dans le carré @ci-critical'
   await page.goto('/affiches/social-une.html', { waitUntil: 'load' });
   const model = {
     poster: 'sport',
-    slot: { label: 'Résultats de la fin de semaine', dayLabel: '14-16 nov.' },
+    slot: { label: 'Résultats de la semaine', dayLabel: '14-16 nov.' },
     media: 'U SPORTS · RSEQ',
     results: [
       { emoji: '🏈', sport: 'Football (H)', a: 'Rouge et Or', as: '24', b: 'Carabins', bs: '17' },

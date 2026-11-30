@@ -43,7 +43,9 @@ assert.deepEqual(R.whenFor(matin('2026-11-30'), 'facebook', at('2026-11-30T17:20
 // Instagram suit la montée : pas de revue avant le jour 15 (6 déc.) ; ensuite plafond de 3, la une du soir garde sa place.
 const sent = (day, keys) => ({ sent: Object.fromEntries(keys.map((k) => [k, { day, id: 'x' }])) });
 assert.equal(R.instagramRevueAllowed({ slot: soir('2026-11-30'), igState: sent('2026-11-30', ['une:2026-11-30:matin']) }).ok, false, 'jour 9 : format revue hors phase');
-assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('2026-12-07', ['une:2026-12-07:matin']) }).ok, true, 'jour 16 : une du matin + revue + une du soir = 3');
+assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-09'), igState: sent('2026-12-09', ['une:2026-12-09:matin']) }).ok, true, 'mercredi jour 18 : une du matin + revue + une du soir = 3');
+assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('2026-12-07', ['une:2026-12-07:matin']) }).ok, false, 'lundi : revue Instagram 21 h 15 sautée pour les résultats 12 h–16 h');
+assert.match(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('2026-12-07', ['une:2026-12-07:matin']) }).why, /résultats de la semaine/);
 assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('2026-12-07', ['une:2026-12-07:matin', 'results:2026-12-07']) }).ok, false, 'avec les résultats du lundi : la une du soir garde sa place');
 assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('2026-12-07', ['une:2026-12-07:matin', 'revue:2026-12-07-soir']) }).ok, false, 'déjà publiée');
 

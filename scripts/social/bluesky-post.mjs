@@ -6,7 +6,7 @@
 // le surplus est SAUTÉ (jamais remis en file). Idempotent : data/bluesky-sent.json + derniers
 // posts du compte. Cron GitHub autonome ; le Worker news-trigger peut seulement l'avancer.
 // Sans BLUESKY_APP_PASSWORD : essai. SHARE_NOW=true : un article frais au hasard, tout de suite.
-import { loadFrontRanks, scorer, recentUneKeys, articleKey } from './selection.mjs';
+import { loadFrontRanks, scorer, recentPublishedKeys, articleKey } from './selection.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseFeed, markImages, stripUtm, siteLink } from './lib.mjs';
@@ -44,7 +44,8 @@ const repeated = markImages(items);
 // Sélection commune (selection.mjs) : note par article ; rien de ce qui vient de paraître dans La une sur bluesky (24 h).
 const SEL_ROOT = new URL('../../', import.meta.url);
 const SCORE = scorer({ ranks: loadFrontRanks(new URL('news.json', SEL_ROOT)) });
-const IN_UNE = (() => { try { return recentUneKeys(JSON.parse(fs.readFileSync(new URL('data/social/une-state.json', SEL_ROOT), 'utf8')), 'bluesky'); } catch { return new Set(); } })();
+// Pas de doublon : article paru en une ou en revue sur bluesky depuis 48 h (29 nov. 2026).
+const IN_UNE = recentPublishedKeys(SEL_ROOT, 'bluesky');
 const pl = plan(items, state.sent, { network: 'bluesky', liveSince: state.liveSince, accounts: ACCOUNTS, score: SCORE, excluded: it => IN_UNE.has(articleKey(it)) });
 const { limits, status } = pl;
 console.log(`Bluesky ${handle} : ${status.hour}/${limits.perHour} cette heure, ${status.day}/${limits.perDay} sur 24 h (poids horaire ${limits.weight}, rodage ×${limits.ramp}) · ${pl.now.length} maintenant, ${pl.hold.length} au prochain passage, ${pl.skip.length} sauté(s) (doublon).`);

@@ -48,22 +48,27 @@
   "_doc": "Formats natifs. `publish` = false : aperçu seulement (jamais d'envoi). Passer à true est un changement explicite de la config.",
   "weekend_results": {
    "publish": true,
-   "story": { "_doc": "Story 9:16 1080×1920 : publication DÉSACTIVÉE (Charles, 13 nov. 2026 : « À revoir entièrement »). Rendue en aperçu seulement ; ne passer à true qu’après validation de Charles dans une PR.", "publish": false },
+   "story": { "_doc": "Story 9:16 des résultats : publication DÉSACTIVÉE (Charles, 13 nov. 2026, confirmé le 29 nov. : pas de story des résultats). Rendue en aperçu seulement ; ne passer à true qu’après validation de Charles dans une PR.", "publish": false },
    "networks": [
     "bluesky",
     "mastodon",
     "x",
-    "tumblr",
     "facebook",
     "linkedin"
    ],
    "maxPerWeekendPerNetwork": 1,
+   "maxPerWeekPerNetwork": 1,
    "eligibleWeekdays": [
     1,
     2
    ],
    "hourFrom": 8,
    "hourTo": 21,
+   "prepare": {
+    "_doc": "Résultats de la semaine (lundi au dimanche précédents) préparés le dimanche soir (dès fromHour, heure de Montréal) et programmés dans Buffer (X, Facebook, LinkedIn) pour lundi mondayAt. Bluesky et Mastodon publient au premier passage du lundi dès hourFrom. Instagram (dès le jour 15 de la montée, 6 déc. 2026) : fenêtre 12 h–16 h le lundi (mardi en filet). On attend si un match universitaire du dimanche n’est pas fini ; jamais deux fois la même semaine (formats-state.json, clé = dimanche). Pas de Tumblr, pas de story 9:16.",
+    "fromHour": 20,
+    "mondayAt": "08:00"
+   },
    "link": "https://le-radar.ca/sports/",
    "hashtags": {
     "_doc": "Hashtags propres à ce format (ligues, sports U, équipes, #SportÉtudiant #Québec), au plus 8. Tumblr : étiquettes natives, pas de # dans le texte. Aucune mention @.",
@@ -80,6 +85,7 @@
    },
    "maxMentionsX": 0,
    "image": "https://le-radar.ca/assets/og-cover.png",
+   "_image": "Repli seulement. Le carrousel (29 nov. 2026) rend une couverture à partir de assets/kit/affiche-11x17.jpg, en 3:4 (Instagram) et 4:5 (autres réseaux), et remplace og-cover.",
    "maxDataAgeH": 36,
    "sections": [
     "uni"
@@ -116,7 +122,7 @@
    "_waves": "Deux vagues (scripts/social/match-story-lib.mjs → WAVES) : matin 9 h – 15 h (matchs avant 15 h, régates, résultats de voile de la veille) et fin d'après-midi 15 h – 19 h 30 (matchs de soirée, 2 à 3 h avant). Chaque story ramène le compte en tête de la barre des stories : deux vagues courtes > une rafale. Au plus maxPerWave stories par vague, la plus forte d'abord (universitaire, voile, collégial ; un sport différent avant de répéter) ; au-delà, la dernière devient « Aussi aujourd'hui ». Aucun match : aucune story (jamais de remplissage)."
   },
   "revue": {
-   "_doc": "« La revue » sur les réseaux (scripts/social/revue-post.mjs, workflow social-revue.yml), publication DISTINCTE de La une (décision de Charles, 26 nov. 2026) : carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en plusieurs photos sur Facebook, carrousel à glisser sur Instagram ; 8 meilleurs articles (note sociale), sport et radio par popularité, voile toujours montrée. Une heure par réseau (voir slots._doc), programmée dans Buffer. LinkedIn le matin en semaine seulement. Minimum, comme La une : une revue publiée (articles, ou sport et radio sans nouvel article) ; rien si la revue est sautée ou refusée, rien sans carrousel en ligne. Instagram selon la montée du compte : format « revue » à partir du jour 15 (6 déc.), plafond de 3 par jour, sans jamais prendre la place de La une. Mise à jour du 27 nov. 2026 (Charles) : 6 stories au plus par vague (5 grandes affiches, la plus populaire d'abord, puis « Aussi aujourd'hui ») ; chaque vague est préparée et programmée dans Buffer au plus 2 h avant son heure (dès 7 h pour 9 h, dès 13 h pour 15 h : calendrier du soir relu à 13 h, une seule vague en file) ; sa taille suit les places libres de la file Buffer (10 par canal, 2 gardées pour La une et La revue), le surplus passe dans « Aussi aujourd'hui » ; logos d'équipes : les deux ou aucun ; jour sans match : « Résultats récents » et « À venir ».",
+   "_doc": "« La revue » sur les réseaux (scripts/social/revue-post.mjs, workflow social-revue.yml), publication DISTINCTE de La une (décision de Charles, 26 nov. 2026) : carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en plusieurs photos sur Facebook, carrousel à glisser sur Instagram ; 8 meilleurs articles (note sociale), sport et radio par popularité, voile toujours montrée. Une heure par réseau (voir slots._doc), programmée dans Buffer. LinkedIn le matin en semaine seulement. Minimum, comme La une : une revue publiée (articles, ou sport et radio sans nouvel article) ; rien si la revue est sautée ou refusée, rien sans carrousel en ligne. Instagram selon la montée du compte : format « revue » à partir du jour 15 (6 déc.), plafond de 3 par jour, sans jamais prendre la place de La une. Lundi, dès le jour 15 de la montée (6 déc. 2026) : la revue Instagram de 21 h 15 est sautée, pour rester à 3 publications (une du matin, résultats de la semaine 12 h–16 h, une du soir). Mise à jour du 27 nov. 2026 (Charles) : 6 stories au plus par vague (5 grandes affiches, la plus populaire d'abord, puis « Aussi aujourd'hui ») ; chaque vague est préparée et programmée dans Buffer au plus 2 h avant son heure (dès 7 h pour 9 h, dès 13 h pour 15 h : calendrier du soir relu à 13 h, une seule vague en file) ; sa taille suit les places libres de la file Buffer (10 par canal, 2 gardées pour La une et La revue), le surplus passe dans « Aussi aujourd'hui » ; logos d'équipes : les deux ou aucun ; jour sans match : « Résultats récents » et « À venir ».",
    "publish": true,
    "tiktok": { "enabled": true, "channelName": "*", "_doc": "Carrousel photo TikTok de la revue du soir (20 h 30, pic étudiant), compte Buffer d'Instagram (3e canal gratuit, secret BUFFER_INSTAGRAM_API_KEY). Connecté par Charles le 27 nov. 2026 ; channelName « * » = le seul canal TikTok de ce compte. Première publication réelle à surveiller (Buffer n'a pas de mode essai) ; enabled à false pour couper." },
    "slots": {
