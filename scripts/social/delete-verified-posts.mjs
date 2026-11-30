@@ -91,22 +91,10 @@ for (const item of list) {
   } catch (e) {
     const msg = String(e.message || '');
     const m = msg.match(/reprise (20\d{2}-\d{2}-\d{2}T[0-9:.]+Z)/);
-    if (/\b429\b/.test(msg) && m) {
-      const wait = Math.max(5000, Date.parse(m[1]) + 2000 - Date.now());
-      console.log(`Plafond atteint, pause ${Math.ceil(wait/1000)} s jusqu'à ${m[1]} puis nouvel essai de ${label}.`);
-      await new Promise((r) => setTimeout(r, wait));
-      try {
-        if (item.net === 'mastodon') {
-          await md.deleteStatus(item.id);
-          console.log(`Supprimé (reprise) : ${label} (${item.reason})`);
-          ok++;
-          continue;
-        }
-      } catch (e2) {
-        failed++;
-        console.log(`ÉCHEC ${label} (reprise) : ${String(e2.message).slice(0, 200)}`);
-        continue;
-      }
+    if (/\b429\b/.test(msg)) {
+      console.log(`ARRÊT : plafond Mastodon atteint sur ${label}${m ? ' (reprise ' + m[1] + ')' : ''}. Les identifiants non traités restent pour une passe ultérieure.`);
+      console.log(`Bilan partiel (${dry ? 'essai' : 'réel'}, portée ${only}) : ok=${ok} absents=${missing} refusés=${skipped} échecs=${failed + 1} arrêté_sur=${item.id}`);
+      process.exit(0);
     }
     failed++;
     console.log(`ÉCHEC ${label} : ${msg.slice(0, 200)}`);

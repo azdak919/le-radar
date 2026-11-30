@@ -1,18 +1,10 @@
 name: Ops — supprimer articles seuls Bluesky/Mastodon
 
 # Branche de travail seulement. Relit chaque publication avant suppression.
+# Pas de déclenchement à chaque push : seulement un lancement manuel, pour
+# respecter le plafond Mastodon (reprise à 10 h 30 heure de Montréal).
 on:
-  push:
-    branches: [ops/social-delete-seuls-2026-11-30]
   workflow_dispatch:
-    inputs:
-      dry_run:
-        type: boolean
-        default: true
-      scope:
-        type: choice
-        options: [explicit, others, all]
-        default: explicit
 
 permissions:
   contents: read
@@ -20,7 +12,7 @@ permissions:
 jobs:
   delete:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
