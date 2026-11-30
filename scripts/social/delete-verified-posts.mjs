@@ -89,10 +89,29 @@ for (const item of list) {
       console.log(`REFUS : réseau inconnu ${item.net}`); skipped++;
     }
   } catch (e) {
+    const msg = String(e.message || '');
+    const m = msg.match(/reprise (20\d{2}-\d{2}-\d{2}T[0-9:.]+Z)/);
+    if (/\b429\b/.test(msg) && m) {
+      const wait = Math.max(5000, Date.parse(m[1]) + 2000 - Date.now());
+      console.log(`Plafond atteint, pause ${Math.ceil(wait/1000)} s jusqu'à ${m[1]} puis nouvel essai de ${label}.`);
+      await new Promise((r) => setTimeout(r, wait));
+      try {
+        if (item.net === 'mastodon') {
+          await md.deleteStatus(item.id);
+          console.log(`Supprimé (reprise) : ${label} (${item.reason})`);
+          ok++;
+          continue;
+        }
+      } catch (e2) {
+        failed++;
+        console.log(`ÉCHEC ${label} (reprise) : ${String(e2.message).slice(0, 200)}`);
+        continue;
+      }
+    }
     failed++;
-    console.log(`ÉCHEC ${label} : ${String(e.message).slice(0, 200)}`);
+    console.log(`ÉCHEC ${label} : ${msg.slice(0, 200)}`);
   }
-  await new Promise((r) => setTimeout(r, 200));
+  await new Promise((r) => setTimeout(r, item.net === "mastodon" ? 2500 : 200));
 }
 console.log(`\nBilan (${dry ? 'essai' : 'réel'}, portée ${only}) : ok=${ok} absents=${missing} refusés=${skipped} échecs=${failed} total=${list.length}`);
 if (failed) process.exit(1);
