@@ -38,10 +38,19 @@ export const UNE_THREADS_TOPIC = 'Médias étudiants';
 export const threadsEnabled = () => { try { return rd('data/social/buffer-pages.json').threads?.enabled === true; } catch { return false; } };
 export const CFG = POLICY.formats?.une || { publish: false, networks: [], slots: SLOTS };
 
-/** Garde l'état court : créneaux des `days` derniers jours seulement. */
+const UNE_STATE_DOC = "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.";
+
+/** Garde les créneaux des `days` derniers jours, mais conserve tous les identifiants déjà parus (`usedIds`) pour que la une ne les reprenne jamais. */
 export function pruneState(state, now = Date.now(), days = 21) {
   const cut = new Date(now - days * 864e5).toISOString().slice(0, 10);
-  for (const k of Object.keys(state)) if (/^\d{4}-\d{2}-\d{2}:/.test(k) && k.slice(0, 10) < cut) delete state[k];
+  const kept = new Set(Array.isArray(state.usedIds) ? state.usedIds.filter(Boolean) : []);
+  for (const k of Object.keys(state)) {
+    if (!/^\d{4}-\d{2}-\d{2}:/.test(k)) continue;
+    for (const id of state[k]?.ids || []) if (id) kept.add(id);
+    if (k.slice(0, 10) < cut) delete state[k];
+  }
+  state.usedIds = [...kept];
+  state._doc = UNE_STATE_DOC;
   return state;
 }
 /** Le créneau doit-il tourner ? (porte légère du workflow : pas de navigateur si rien n'est dû). */
