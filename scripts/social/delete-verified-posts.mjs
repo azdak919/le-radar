@@ -64,6 +64,7 @@ let ok = 0, skipped = 0, missing = 0, failed = 0;
 for (const item of list) {
   const label = `${item.net} ${item.id}`;
   try {
+    if (!item.id) { console.log(`Absent (pas d'identifiant, entrée dédup ou jamais publiée) : ${item.net} ${item.at || ''} ${item.reason || ''}`); missing++; continue; }
     if (item.net === 'bluesky') {
       if (!/^[a-z0-9]{10,20}$/.test(item.id)) throw new Error('rkey invalide');
       const post = await readBluesky(bs, did, item.id);
