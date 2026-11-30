@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { POLICY, volumeActive, volumeFor, allowedByNow, torontoDay, torontoHour, mentionLedger, accountsForPost, mentionedIn, noteMention, postedToday } from '../scripts/social/policy.mjs';
+import { POLICY, volumeActive, volumeFor, allowedByNow, torontoDay, torontoHour, mentionLedger, accountsForPost, mentionedIn, noteMention, postedToday, articleSeulRefuse } from '../scripts/social/policy.mjs';
 import { plan, NETWORKS } from '../scripts/social/rate-limit.mjs';
 import { buildXText, selectDaily, xlen } from '../scripts/social/lib.mjs';
 const T = iso => Date.parse(iso);
@@ -18,11 +18,16 @@ assert.equal(volumeActive(T('2027-06-01T16:00:00Z')), true, 'permanent');
 assert.equal(volumeActive(T('2026-11-24T04:30:00Z'), OLD), true, 'mécanisme : dernier jour inclus');
 assert.equal(volumeActive(T('2026-11-24T05:30:00Z'), OLD), false, 'mécanisme : lendemain hors fenêtre');
 assert.equal(volumeActive(T('2026-12-15T17:00:00Z'), { volume: { ...POLICY.volume, active: false } }), false, 'active:false coupe tout');
-for (const n of ['bluesky', 'mastodon', 'tumblr']) assert.equal(volumeFor(n, T('2026-12-02T17:00:00Z')).perDay, 3, n);
-assert.equal(volumeFor('x', T('2026-12-02T17:00:00Z')).perDay, 2);
+for (const n of ['bluesky', 'mastodon', 'tumblr', 'x']) assert.equal(volumeFor(n, T('2026-12-02T17:00:00Z')).perDay, 0, n);
 for (const n of ['facebook', 'linkedin', 'threads', 'inconnu']) assert.equal(volumeFor(n, T('2026-12-02T17:00:00Z')), null, `${n} : hors volume (arrêté dans son module)`);
-assert.deepEqual(POLICY.volume.xSlots, ['14:30', '17:30'], 'X : entre la revue de 12 h et la une de 19 h 30');
-assert.ok(POLICY.volume.minPerDay === 2 && Object.values(POLICY.volume.perDay).every(v => v >= 2 && v <= 3), '2 à 3 par jour et par réseau');
+assert.deepEqual(POLICY.volume.xSlots, ['14:30', '17:30']);
+assert.equal(POLICY.volume.minPerDay, 0);
+assert.ok(Object.values(POLICY.volume.perDay).every(v => v === 0), 'plafond 0 sur tous les réseaux listés');
+// 0 est un vrai zéro ; un réseau absent ou à null n'a pas de plafond réduit.
+const zeroP = { volume: { ...POLICY.volume, perDay: { ...POLICY.volume.perDay, x: 0 } } };
+assert.equal(volumeFor('x', T('2026-12-02T17:00:00Z'), zeroP).perDay, 0, 'perDay 0 n’est pas traité comme une absence de plafond');
+const nullP = { volume: { ...POLICY.volume, perDay: { ...POLICY.volume.perDay, x: null } } };
+assert.equal(volumeFor('x', T('2026-12-02T17:00:00Z'), nullP), null, 'perDay null : pas de plafond réduit');
 
 // ── pacing : 0 la nuit, croissant, perDay en fin de journée
 assert.equal(allowedByNow('bluesky', 5, T('2026-11-10T08:00:00Z')), 0, '3 h : rien');
@@ -36,24 +41,24 @@ const it = (id, source, min, img = 'https://img.ex/' + id + '.jpg', credit = 'Ma
 const day = Array.from({ length: 9 }, (_, i) => it('s' + i, 'Src' + i, 20 + i * 30));
 const liveSince = ago(60 * 24 * 30).toISOString();
 const p0 = plan(day, {}, { network: 'bluesky', liveSince, now });
-assert.equal(p0.limits.reduced, true); assert.equal(p0.limits.perDay, 3);
-assert.ok(p0.now.length >= 1 && p0.now.length <= NETWORKS.bluesky.perRun, 'pas de rafale');
-assert.equal(new Set(p0.now.map(i => i.source)).size, p0.now.length, 'une publication par source');
+assert.equal(p0.limits.reduced, true); assert.equal(p0.limits.perDay, 0);
+assert.equal(p0.now.length, 0, 'plafond 0 : aucune publication d’article seul');
+assert.equal(p0.status.dayLeft, 0);
 const sentToday = n => Object.fromEntries(Array.from({ length: n }, (_, i) => [`d${i}`, { at: new Date(T('2026-12-01T15:00:00Z') + i * 3600e3).toISOString(), uri: 'at://x/' + i, source: 'Autre' + i }]));
 assert.equal(postedToday(sentToday(4), now).length, 4);
-assert.equal(plan(day, sentToday(3), { network: 'bluesky', liveSince, now }).now.length, 0, '3 déjà publiés aujourd’hui : plafond du jour');
+assert.equal(plan(day, sentToday(3), { network: 'bluesky', liveSince, now }).now.length, 0, 'déjà publiés : rien de plus, plafond 0');
 assert.equal(plan(day, sentToday(3), { network: 'bluesky', liveSince, now }).status.dayLeft, 0);
 const sameSrc = [it('a1', 'Src0', 20), it('a2', 'Src0', 40), it('b1', 'Src1', 50)];
-assert.ok(plan(sameSrc, {}, { network: 'bluesky', liveSince, now }).now.filter(i => i.source === 'Src0').length <= 1, '≤ 1 par source et par jour');
-assert.equal(plan(sameSrc, { x: { at: new Date(T('2026-12-01T16:00:00Z')).toISOString(), uri: 'u', source: 'Src0' } }, { network: 'bluesky', liveSince, now }).now.filter(i => i.source === 'Src0').length, 0, 'source déjà publiée aujourd’hui');
+assert.equal(plan(sameSrc, {}, { network: 'bluesky', liveSince, now }).now.length, 0, 'plafond 0 : rien, y compris pour une même source');
+assert.equal(plan(sameSrc, { x: { at: new Date(T('2026-12-01T16:00:00Z')).toISOString(), uri: 'u', source: 'Src0' } }, { network: 'bluesky', liveSince, now }).now.length, 0, 'plafond 0 même si une source a déjà été publiée');
 // sans photo du flux : seulement après 17 h et tant que le minimum du jour (2) n'est pas atteint
 const weak = [it('w1', 'W1', 20, ''), it('w2', 'W2', 30, '')];
 assert.equal(plan(weak, {}, { network: 'bluesky', liveSince, now: T('2026-12-01T17:00:00Z') }).now.length, 0, '12 h : article sans photo du flux : attend');
-assert.ok(plan(weak, {}, { network: 'bluesky', liveSince, now }).now.length >= 1, '21 h, sous le minimum du jour : on complète');
-assert.equal(plan(weak, sentToday(2), { network: 'bluesky', liveSince, now }).now.length, 0, 'minimum atteint : jamais de sans-photo');
+assert.equal(plan(weak, {}, { network: 'bluesky', liveSince, now }).now.length, 0, '21 h, plafond 0 : on ne complète plus');
+assert.equal(plan(weak, sentToday(2), { network: 'bluesky', liveSince, now }).now.length, 0, 'plafond 0 : jamais de sans-photo');
 // volume permanent : toujours réduit, longtemps après (plus de retour au volume de base)
 const later = T('2027-03-16T17:00:00Z');
-assert.equal(plan(day.map(x => ({ ...x, date: new Date(later - 3600e3) })), {}, { network: 'bluesky', liveSince, now: later }).limits.reduced, true, 'mars 2027 : toujours 3 par jour');
+assert.equal(plan(day.map(x => ({ ...x, date: new Date(later - 3600e3) })), {}, { network: 'bluesky', liveSince, now: later }).limits.perDay, 0, 'mars 2027 : toujours réduit, 0 par jour');
 assert.equal(plan(day, {}, { network: 'bluesky', liveSince, now, schedule: false }).limits.reduced, undefined, 'schedule:false (tests) : base');
 
 // ── hashtags : plafonds par réseau, X = 2 et Facebook = 1 (modules), jamais #PresseÉtudiante

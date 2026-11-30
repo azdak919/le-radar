@@ -16,6 +16,7 @@ import { buildTumblrText, npfBody, detectLang, isHaltStatus, tumblrEnabled, tumb
 import { plan, freshCandidates, titleKey } from './rate-limit.mjs';
 import { withHook } from './ai-hook.mjs';
 import { gateArticleImage } from './ai-image.mjs';
+import { articleSeulRefuse, volumeFor } from './policy.mjs';
 
 if (!tumblrEnabled()) { console.log(`${PAUSED_MSG} Rien de publié ni noté.`); process.exit(0); }
 const MAX_POSTS_PER_RUN = Math.max(1, Number.parseInt(process.env.MAX_POSTS_PER_RUN, 10) || 3);
@@ -29,6 +30,12 @@ const blog = tumblrBlog();
 let dry = process.env.DRY_RUN === 'true' || process.argv.includes('--dry-run');
 const hasKeys = hasTumblrKeys();
 if (!hasKeys) { console.log('Clés Tumblr absentes : mode essai.'); dry = true; }
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('tumblr');
+if (volSeul && volSeul.perDay === 0 && process.env.SHARE_NOW !== 'true') {
+  console.log('Articles un à un arrêtés sur tumblr (29 nov. 2026, Charles : plafond 0).');
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };
 const tb = tumblrFromEnv(process.env, { gapMs });

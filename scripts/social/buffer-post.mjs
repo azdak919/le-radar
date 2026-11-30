@@ -13,7 +13,7 @@ import { createXBuffer, AuthError } from './channels/x-buffer.mjs';
 import { withHook } from './ai-hook.mjs';
 import { withEnAccroche } from './accroche-en.mjs';
 import { gateArticleImage } from './ai-image.mjs';
-import { volumeFor, torontoDay, mentionLedger, accountsForPost, mentionedIn, noteMention, POLICY } from './policy.mjs';
+import { volumeFor, torontoDay, mentionLedger, accountsForPost, mentionedIn, noteMention, POLICY, articleSeulRefuse } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const STATE = path.join(ROOT, 'data/buffer-sent.json');
@@ -63,6 +63,8 @@ if (channel) { const gone = reconcileSent(state.sent, queued.map(p => p.id)); if
 const byPost = new Map(Object.values(state.sent).filter(s => s.postId).map(s => [s.postId, s.source]));
 const queuedSources = queued.map(p => byPost.get(p.id) || items.find(i => inText(p.text, i))?.source).filter(Boolean);
 const maxNew = parseInt(process.env.MAX_NEW || '', 10);
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
 const shareNow = process.env.SHARE_NOW === 'true';
 // Publication immédiate : n'occupe pas la file. Sinon, X_RESERVE places restent pour La une, La revue et les formats.
 const slots = Math.min(shareNow ? QUEUE_MAX : articlePlaces(queued.length, errored.length), maxNew > 0 ? maxNew : QUEUE_MAX);

@@ -18,6 +18,7 @@ import { jitterMs } from './schedule.mjs';
 import { withHook } from './ai-hook.mjs';
 import { withEnAccroche } from './accroche-en.mjs';
 import { gateArticleImage } from './ai-image.mjs';
+import { articleSeulRefuse, volumeFor } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const STATE = path.join(ROOT, 'data/bluesky-sent.json');
@@ -25,6 +26,12 @@ const ACCOUNTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social/bluesky
 const handle = process.env.BLUESKY_HANDLE || 'le-radar.ca', password = process.env.BLUESKY_APP_PASSWORD || '';
 let dry = process.env.DRY_RUN === 'true' || process.argv.includes('--dry-run');
 if (!password) { console.log('BLUESKY_APP_PASSWORD absent : mode essai.'); dry = true; }
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('bluesky');
+if (volSeul && volSeul.perDay === 0 && process.env.SHARE_NOW !== 'true') {
+  console.log('Articles un à un arrêtés sur bluesky (29 nov. 2026, Charles : plafond 0).');
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };
 
