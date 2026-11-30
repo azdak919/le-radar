@@ -5,6 +5,8 @@ import path from 'node:path';
 import os from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { createRequire } from 'node:module';
+const { unpackSportsPayload } = createRequire(import.meta.url)('../sports-payload-lib.js');
 import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel, antennaMarkSvg } from './formats-carousel.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
@@ -61,7 +63,17 @@ export async function renderSize(model, sizeKey, destDir) {
 
 /** Rend 3:4 et 4:5 dans `outDir/{3x4,4x5}/`. */
 export async function renderCarousel(sportsData, { now = Date.now(), cfg = {}, outDir } = {}) {
-  const model = weekendCarouselModel(sportsData, now, cfg);
+  let data = unpackSportsPayload(sportsData || {});
+  if (!data.news) {
+    try {
+      const newsFile = path.join(ROOT, 'news.json');
+      if (fs.existsSync(newsFile)) {
+        const raw = JSON.parse(fs.readFileSync(newsFile, 'utf8'));
+        data = { ...data, news: Array.isArray(raw) ? raw : (raw.items || []) };
+      }
+    } catch {}
+  }
+  const model = weekendCarouselModel(data, now, cfg);
   const out = { model, sizes: {} };
   for (const sizeKey of ['3x4', '4x5']) {
     out.sizes[sizeKey] = await renderSize(model, sizeKey, path.join(outDir, sizeKey));

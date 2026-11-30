@@ -8,6 +8,7 @@ import {
   buildPageHtmls, truncateCarousel, coverLead, longWeekendLabel, coverSportEmojis, ICON_ASSET, RESULTS_TITLE, SLOGAN,
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
+  paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint,
 } from '../scripts/social/formats-carousel.mjs';
 import { PHOTO_TILE_VEIL, photoTileBackground, brandColorFor } from '../scripts/social/result-tile.mjs';
 
@@ -82,7 +83,11 @@ for (const size of ['3x4', '4x5']) {
   assert.match(html, /Volleyball masculin/);
   assert.ok(!/\(F\)|\(H\)|\(M\)/.test(html), size + ' : plus de (F)/(H)/(M)');
   assert.match(html, /Carabins \(UdeM\)/);
-  assert.match(html, /Chez les Carabins/);
+  assert.doesNotMatch(html, /Chez les/, size + ' : plus de « Chez les … » sur les tuiles');
+  assert.match(html, /contre /);
+  assert.match(html, /class="tile"/);
+  assert.match(html, /tile-page/);
+  assert.match(html, /class="when"/);
   assert.match(built.pages[0].html, new RegExp(RESULTS_TITLE));
   assert.match(built.pages[0].html, /ICON_SRC/, 'logo officiel dans l’en-tête');
   assert.match(built.pages[built.pages.length - 1].html, new RegExp(SLOGAN.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
@@ -107,13 +112,9 @@ for (const size of ['3x4', '4x5']) {
   assert.match(html, /Le Réseau Académique de Découverte et d’Agrégation de Ressources/);
   assert.match(html, /class="sport-emo"/);
   assert.equal((html.match(/class="brand"><img src="ICON_SRC"/g) || []).length, built.pages.length, size + ' : logo à gauche du mot-symbole sur chaque page');
-  const packed = paginateList(model.uni, model.coll, built.budget);
-  assert.ok(packed.every(page => page.some(u => u.kind === 'game')));
-  assert.ok(packed.every(page => {
-    const games = page.filter(u => u.kind === 'game');
-    const sports = page.filter(u => u.kind === 'sport');
-    return games.length && (sports.length || true);
-  }));
+  const packed = paginateTilePages(model.uni, model.coll);
+  assert.ok(packed.every(page => page.games && page.games.length), size + ' : chaque page a des tuiles');
+  assert.ok(packed.every(page => page.layout && page.emoji && page.level), size + ' : page de tuiles typée');
 }
 
 assert.deepEqual(truncateCarousel(['c', '2', '3', '4', '5', 'f'], 4), ['c', '2', '3', 'f']);
@@ -158,11 +159,18 @@ const built34 = buildPageHtmls(packedModel, '3x4');
 assert.ok(built34.total >= 8 && built34.total <= 10, '3:4 : 8 à 10 pages au total, obtenu ' + built34.total);
 const allHtml = built34.pages.map(p => p.html).join('\n');
 assert.match(allHtml, /Hockey féminin/, 'hockey universitaire présent');
-assert.equal((allHtml.match(/class="game"/g) || []).length, 32, '15 universitaires + 17 collégiaux D1, aucun match perdu');
+assert.equal((allHtml.match(/<article class="tile/g) || []).length, 32, '15 universitaires + 17 collégiaux D1, aucun match perdu');
+assert.doesNotMatch(allHtml, /Chez les/, 'tuiles : pas de « Chez les … »');
+assert.match(allHtml, /contre Stingers \(Concordia\)/);
+assert.match(allHtml, /contre Rouge et Or \(ULaval\)/);
 const listPages = built34.pages.filter(p => p.kind === 'list');
-const counts = listPages.map(p => (p.units || []).filter(u => u.kind === 'game').length);
-assert.ok(counts[0] >= 5, 'première page de liste bien remplie (hockey + basketball), obtenu ' + counts[0]);
+const counts = listPages.map(p => (p.page || p).games.length);
+assert.ok(listPages[0].page.sport.includes('Hockey'), 'première page de tuiles : hockey');
+assert.equal(listPages[0].page.layout, 'hero2');
 assert.ok(counts.every(n => n >= 2), 'aucune page presque vide, comptes : ' + counts.join(','));
+assert.ok(listPages.every(p => p.page.level === 'U SPORTS' || p.page.level === 'RSEQ collégial'));
+const levels = listPages.map(p => p.page.level);
+assert.ok(levels.lastIndexOf('U SPORTS') < levels.indexOf('RSEQ collégial') || !levels.includes('RSEQ collégial'), 'U SPORTS avant le collégial');
 
 console.log('social-formats-carousel : ok');
 
@@ -215,6 +223,58 @@ assert.equal(visColor.kind, 'color');
 assert.equal(visColor.credit, '');
 assert.ok(visColor.fill, 'couleur de l’institution gagnante');
 
+
+assert.equal(tileDate('2026-11-26'), '26 nov.');
+const tileCss = resultTilePageCss(1080, 1440);
+assert.match(tileCss, /padding-inline-end: 18px/, 'emoji du titre : écart avant le H');
+assert.match(tileCss, /\.g-23 \.sc \{ font-size: 72px/, '2x3 : scores assez petits pour laisser emoji et genre');
+assert.match(tileCss, /\.g-23 \.emo \{ font-size: 26px/);
+
+
+// Texte sombre si le contraste sur l’aplat clair l’exige (Cégep de Thetford).
+const thetfordGame = {
+  date: '2026-11-27', sport: 'basketball', sex: 'F', sector: 'collegial',
+  A: { name: 'Cheetahs', full: 'Cégep de Thetford', score: 80 },
+  B: { name: 'Aigles', full: 'Cégep Ahuntsic', score: 70 },
+};
+const thetfordPaint = winnerPaint(thetfordGame);
+assert.equal(thetfordPaint.fill.toUpperCase(), '#C8B884');
+assert.equal(thetfordPaint.fg, '#0A0A0B', 'aplat clair : texte sombre');
+const thetfordHtml = resultTileHtml({
+  visual: tileVisual(thetfordGame),
+  score: '80–70', winnerName: 'Cheetahs', winnerSigle: 'Thetford',
+  against: 'Aigles (Ahuntsic)', date: '27 nov.',
+  sportLabel: 'Basketball féminin', emoji: '🏀',
+});
+assert.match(thetfordHtml, /color:#0A0A0B/);
+assert.doesNotMatch(thetfordHtml, /Chez les/);
+
+// Photo du même match : voile renforcé et crédit 📸 sur la tuile.
+const photoTile = resultTileHtml({
+  visual: visPhoto,
+  score: '4–2', winnerName: 'Stingers', winnerSigle: 'Concordia',
+  against: "Gaiters (Bishop's)", date: '27 nov.',
+  sportLabel: 'Hockey féminin', emoji: '🏒',
+});
+assert.match(photoTile, /class="tile photo"/);
+assert.match(photoTile, /📸 Brendan Schwartz · The Concordian/);
+assert.match(photoTile, /rgba\(10,10,11,0\.90\)/);
+assert.match(photoTile, /url\(/);
+
+const builtPhoto = buildPageHtmls({
+  window: { start: '2026-11-27', end: '2026-11-29' },
+  uni: [same],
+  coll: [],
+  otherCount: 0,
+  photos,
+}, '3x4');
+const photoHtml = builtPhoto.pages.filter(p => p.kind === 'list').map(p => p.html).join('\n');
+assert.match(photoHtml, /class="tile photo"/);
+assert.match(photoHtml, /ph-credit/);
+assert.match(photoHtml, /📸 Brendan Schwartz · The Concordian/);
+assert.match(photoHtml, /rgba\(10,10,11,0\.90\)/);
+
+
 const harvested = harvestStudentSportPhotos([
   {
     date: '2026-11-27', source: 'The Concordian', url: 'https://theconcordian.com/2026/11/stingers-defeat-gaiters-womens-hockey/',
@@ -232,6 +292,8 @@ const harvested = harvestStudentSportPhotos([
   },
 ], { seeds: [{ name: 'The Concordian', url: 'https://theconcordian.com' }, { name: 'The Link', url: 'https://thelinknewspaper.ca' }] });
 assert.equal(harvested.length, 1);
+assert.equal(weekendCarouselModel({ teams, news: { items: [] } }, now, { prepare: { fromHour: 20 } }).photos.length, 0, "news.json objet : pas de crash");
+
 assert.equal(harvested[0].creator, 'Brendan Schwartz');
 
 assert.match(PHOTO_TILE_VEIL, /rgba\(10,10,11,0\.90\)/, 'voile renforcé sous l’en-tête des tuiles photo');

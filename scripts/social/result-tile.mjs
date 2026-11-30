@@ -110,4 +110,100 @@ export function tileVisual(game, { photos = [] } = {}) {
   return { kind: 'color', fill: paint.fill, fg: paint.fg, muted: paint.muted, photo: null, credit: '', veil: false, missing: paint.missing };
 }
 
+
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+function cssUrl(src) {
+  return encodeURI(String(src || ''));
+}
+
+/** Date courte de tuile : « 26 nov. », sans jour de la semaine. */
+export function tileDate(iso) {
+  const [y, m, d] = String(iso).split('-').map(Number);
+  if (!y || !m || !d) return '';
+  const dt = new Date(Date.UTC(y, m - 1, d, 12));
+  return new Intl.DateTimeFormat('fr-CA', { timeZone: 'UTC', day: 'numeric', month: 'short' }).format(dt);
+}
+
+/**
+ * Tuile v3 : aplat de l’institution gagnante, ou photo du même match + voile et crédit 📸.
+ * Les libellés (gagnant, sigle, ligne « contre ») sont fournis déjà composés, jamais inventés ici.
+ */
+export function resultTileHtml({
+  visual, score, winnerName, winnerSigle, against, date, sportLabel, emoji, extraClass = '',
+} = {}) {
+  const vis = visual || {};
+  const src = vis.photo?.imageUrl || vis.photo?.src || '';
+  const isPhoto = vis.kind === 'photo' && src;
+  const fill = vis.fill || INK;
+  const fg = vis.fg || PAPER;
+  const muted = vis.muted || (fg === PAPER ? 'rgba(250,248,244,0.82)' : 'rgba(10,10,11,0.72)');
+  const bg = isPhoto ? photoTileBackground(cssUrl(src), fill) : `background:${fill};`;
+  const credit = vis.credit || '';
+  const cls = ['tile', extraClass, isPhoto ? 'photo' : ''].filter(Boolean).join(' ');
+  const day = date ? `<span class="vs-date">· ${esc(date)}</span>` : '';
+  return `<article class="${cls}" style="${bg}color:${fg}">
+    ${emoji ? `<p class="emo">${esc(emoji)}</p>` : ''}
+    ${sportLabel ? `<p class="sp">${esc(sportLabel)}</p>` : ''}
+    <p class="sc">${esc(score)}</p>
+    <p class="win">${esc(winnerName)}</p>
+    ${winnerSigle ? `<p class="sg" style="color:${muted}">${esc(winnerSigle)}</p>` : ''}
+    <p class="vs" style="color:${muted}">contre ${esc(against)} ${day}</p>
+    ${credit ? `<p class="ph-credit">${esc(credit)}</p>` : ''}
+  </article>`;
+}
+
+export function resultTilePageCss(w, h) {
+  const compact = h <= 1350;
+  const headH = compact ? 200 : 220;
+  const footH = compact ? 180 : 200;
+  const heroSc = compact ? 168 : 200;
+  return `
+.tile-page { background: ${PAPER}; color: ${INK}; }
+.tile-page .head { position: absolute; top: 0; left: 0; right: 0; height: ${headH}px; padding: 36px 56px 20px; background: ${PAPER}; z-index: 2; box-sizing: border-box; }
+.tile-page .head .row { display: flex; align-items: center; justify-content: space-between; }
+.tile-page .head .kicker { margin-top: 18px; font: 700 22px/1.2 Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #b3478f; }
+.tile-page .head h1 { margin: 10px 0 0; font: 700 44px/1.2 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 22px; }
+.tile-page .head h1 .sport-emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-weight: 400; font-size: 38px; line-height: 1; flex: none; padding-inline-end: 18px; }
+.tile-page .head .when { margin: 0; font: 700 24px/1.2 Inter, sans-serif; color: ${INK}; text-align: right; max-width: 640px; }
+.tile-page .grid { position: absolute; top: ${headH}px; left: 0; right: 0; bottom: ${footH}px; display: grid; gap: 0; }
+.g-hero { grid-template-columns: 1fr 1fr; grid-template-rows: 1.2fr 1fr; }
+.g-hero .hero { grid-column: 1 / 3; }
+.g-22 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.g-23 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; }
+.g-23b { grid-template-columns: repeat(6, 1fr); grid-template-rows: 1.15fr 1fr; }
+.g-23b .tile:nth-child(1) { grid-column: 1 / 4; }
+.g-23b .tile:nth-child(2) { grid-column: 4 / 7; }
+.g-23b .tile:nth-child(3) { grid-column: 1 / 3; }
+.g-23b .tile:nth-child(4) { grid-column: 3 / 5; }
+.g-23b .tile:nth-child(5) { grid-column: 5 / 7; }
+.g-12 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
+.g-full { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.tile { padding: 28px 28px 24px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; overflow: hidden; box-sizing: border-box; }
+.tile .emo { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; font-size: 40px; line-height: 1; margin-bottom: 6px; }
+.tile .sp { font: 700 22px/1.15 Inter, sans-serif; letter-spacing: 0.02em; }
+.tile .sc { margin: 8px 0 4px; font: 700 108px/0.82 'Source Serif 4', Georgia, serif; letter-spacing: -0.05em; }
+.tile .win { font: 700 40px/1.05 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; }
+.tile .sg { margin-top: 4px; font: 600 22px/1.15 Inter, sans-serif; }
+.tile .vs { margin-top: 8px; font: 600 22px/1.3 Inter, sans-serif; max-width: 100%; padding: 0 10px; overflow-wrap: break-word; }
+.tile .vs-date { white-space: nowrap; }
+.tile .ph-credit { margin-top: 10px; font: 600 16px/1.3 Inter, sans-serif; color: ${PAPER}; text-shadow: 0 1px 4px ${INK}; }
+.g-23 .vs, .g-23b .vs { font-size: 20px; }
+.g-hero .hero .sc, .g-full .sc { font-size: ${heroSc}px; }
+.g-hero .hero .win, .g-full .win { font-size: 56px; }
+.g-hero .hero .sp, .g-full .sp { font-size: 26px; }
+.g-23 { }
+.g-23 .tile { padding: 12px 18px 12px; justify-content: center; }
+.g-23 .emo { font-size: 26px; margin-bottom: 0; }
+.g-23 .sp { font-size: 18px; }
+.g-23 .sc { font-size: 72px; margin: 4px 0 2px; }
+.g-23 .win { font-size: 30px; }
+.g-23 .sg { font-size: 18px; }
+.g-23b .sc { font-size: 92px; }
+.g-23 .ph-credit, .g-23b .ph-credit { font-size: 14px; }
+.tile-page .ms-foot { height: ${footH}px; justify-content: center; padding-top: 16px; }
+`.trim();
+}
+
 export { PAPER, INK };
+

@@ -1,16 +1,15 @@
-// Carrousel « Résultats de la semaine » (lundi–dimanche), variante A (listes).
-// Visuel : tous les matchs universitaires + tous les matchs collégiaux D1.
+// Carrousel « Résultats de la semaine » (lundi–dimanche).
+// Visuel : tous les matchs universitaires + tous les matchs collégiaux D1, en tuiles v3
+// (couleur de l’institution gagnante ou photo du même match, crédit 📸).
 // Texte des publications : toujours publishedModel / selectResults (inchangé).
-// Genre en toutes lettres (29 nov. 2026, Charles). Sigles officiels : institution-labels-lib, jamais inventés.
-// Couverture : haut typographique (fond clair, logo à gauche de « LE-RADAR.ca », titre, dates, texte).
-// Moitié basse : visuel de marque net — grande antenne du logo officiel (assets/icon-512.png),
-// aplat noir arrondi du kit, sans texte d’affiche ni dégradé — et ligne d’emojis des sports présents.
+// Genre en toutes lettres. Sigles officiels : institution-labels-lib, jamais inventés.
+// Pas de formule « Chez les … » sur les tuiles.
 import { createRequire } from 'node:module';
 import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, weekendWindow, collectGames, shortCollege } from './formats.mjs';
 import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
 import { winnerBlipPaint } from './winner-blip.mjs';
 import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS } from './formats-carousel-cover.mjs';
-import { tileVisual, winnerPaint, brandColorFor } from './result-tile.mjs';
+import { tileVisual, winnerPaint, brandColorFor, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL } from './result-tile.mjs';
 import { harvestStudentSportPhotos, matchPhotoForGame } from './student-sport-photos.mjs';
 
 const require = createRequire(import.meta.url);
@@ -26,7 +25,7 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS };
+export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL };
 /** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
 export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
@@ -36,7 +35,8 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 export function officialSigle(side, sector) {
   if (sector !== 'universitaire') return '';
   const full = side.full || side.instName || '';
-  return ACRONYMS[full] || ACRONYMS[String(full).replace(/\s*\([^)]*\)\s*$/, '').trim()] || '';
+  const stripped = String(full).replace(/\s+[—–-]\s+.*$/, '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+  return ACRONYMS[full] || ACRONYMS[stripped] || side.sigle || '';
 }
 
 export function displaySide(side, sector) {
@@ -71,7 +71,19 @@ export function carouselGames(games = []) {
 export function weekendCarouselModel(sportsData, now = Date.now(), cfg = {}) {
   const win = weekendWindow(now, { sundayFromHour: cfg.prepare?.fromHour ?? null });
   const { games, rejected } = collectGames(sportsData.teams, win);
-  return { window: win, ...carouselGames(games), rejected, games };
+  const newsItems = Array.isArray(cfg.photos) ? null
+    : (Array.isArray(sportsData.news) ? sportsData.news
+      : Array.isArray(sportsData.news?.items) ? sportsData.news.items
+      : Array.isArray(cfg.news) ? cfg.news
+      : Array.isArray(cfg.news?.items) ? cfg.news.items
+      : []);
+  const photos = Array.isArray(cfg.photos) ? cfg.photos
+    : harvestStudentSportPhotos(newsItems, {
+      seeds: cfg.seeds || sportsData.seeds || [],
+      since: win.start,
+      until: win.end,
+    });
+  return { window: win, ...carouselGames(games), rejected, games, photos };
 }
 
 export function groupGames(list) {
@@ -126,104 +138,110 @@ export function coverLead({ uni, coll, otherCount }) {
   return `${u}${c}.${rest}`;
 }
 
-/** Pagination variante A : on ne coupe pas un sport en bas de page sur un seul match s’il en reste.
- *  Hauteur estimée : 175 px (universitaire, une ligne) / 255 px (collégial D1, noms plus longs). */
-export function paginateList(uni, coll, perPage) {
-  const gameH = collegial => (collegial ? 255 : 175);
-  const blocks = [];
-  const pushLevel = (list, label, collegial) => {
-    const groups = groupGames(list);
-    groups.forEach((gr, i) => {
-      const units = [];
-      if (i === 0) units.push({ kind: 'level', label, h: 56 });
-      units.push({ kind: 'sport', gr, h: 86 });
-      for (const g of gr.games) units.push({ kind: 'game', g, sport: gr, h: gameH(collegial) });
-      blocks.push(units);
-    });
-  };
-  if (uni.length) pushLevel(uni, 'U SPORTS', false);
-  if (coll.length) pushLevel(coll, 'RSEQ collégial', true);
 
-  const header = u => u && (u.kind === 'level' || u.kind === 'sport');
+const LAYOUT_CLASS = { hero2: 'g-hero', '2x2': 'g-22', '2x3': 'g-23', '2+3': 'g-23b', '1x2': 'g-12', full: 'g-full' };
+
+export function layoutForCount(n) {
+  if (n >= 6) return '2x3';
+  if (n === 5) return '2+3';
+  if (n === 4) return '2x2';
+  if (n === 3) return 'hero2';
+  if (n === 2) return '1x2';
+  return 'full';
+}
+
+function packCounts(n, dense) {
   const pages = [];
-  let cur = [], used = 0;
-  const flush = () => {
-    const trail = [];
-    while (cur.length && header(cur[cur.length - 1])) trail.unshift(cur.pop());
-    if (cur.some(u => u.kind === 'game')) pages.push(cur);
-    cur = trail;
-    used = cur.reduce((s, u) => s + u.h, 0);
-  };
-  const takeFit = (block, room) => {
-    let take = [], acc = 0;
-    for (let i = 0; i < block.length; i++) {
-      const u = block[i], nxt = block[i + 1];
-      const need = u.h + (u.kind === 'sport' && nxt && nxt.kind === 'game' ? nxt.h : 0);
-      if (acc + (u.kind === 'sport' ? need : u.h) > room) break;
-      take.push(u); acc += u.h;
+  let rest = n;
+  while (rest > 0) {
+    let take;
+    if (dense) {
+      if (rest === 7) take = 5;
+      else if (rest >= 6) take = 6;
+      else take = rest;
+    } else {
+      if (rest === 7) take = 4;
+      else if (rest === 6) take = 4;
+      else if (rest === 5) take = 5;
+      else if (rest >= 4) take = 4;
+      else take = rest;
     }
-    while (take.length && header(take[take.length - 1])) take.pop();
-    if (!take.some(u => u.kind === 'game')) return [];
-    const lastSport = [...take].reverse().find(u => u.kind === 'sport');
-    if (lastSport) {
-      const si = block.indexOf(lastSport);
-      const takenGames = take.filter(u => u.kind === 'game' && u.sport === lastSport.gr).length;
-      const totalGames = block.filter((u, i) => i >= si && u.kind === 'game' && u.sport === lastSport.gr).length;
-      if (takenGames === 1 && totalGames > 1) {
-        const cut = take.indexOf(lastSport);
-        take = take.slice(0, cut);
-        while (take.length && header(take[take.length - 1])) take.pop();
-      }
-    }
-    return take.some(u => u.kind === 'game') ? take : [];
-  };
+    pages.push(take);
+    rest -= take;
+  }
+  return pages;
+}
 
-  for (const block of blocks) {
-    const h = block.reduce((s, u) => s + u.h, 0);
-    const place = units => {
-      let rest = units;
-      while (rest.length) {
-        const room = cur.length ? perPage - used : perPage;
-        const take = rest.reduce((s, u) => s + u.h, 0) <= room ? rest : takeFit(rest, room);
-        if (take.length) {
-          cur.push(...take);
-          used += take.reduce((s, u) => s + u.h, 0);
-          rest = rest.slice(take.length);
-          if (rest.length) flush();
-        } else if (cur.length) flush();
-        else { cur.push(...rest); used = rest.reduce((s, u) => s + u.h, 0); rest = []; }
-      }
-    };
-    if (used + h <= perPage) { cur.push(...block); used += h; continue; }
-    if (cur.length) {
-      const take = takeFit(block, perPage - used);
-      if (take.length) {
-        cur.push(...take);
-        used += take.reduce((s, u) => s + u.h, 0);
-        flush();
-        place(block.slice(take.length));
-        continue;
-      }
-      flush();
+function tighterGame(a, b) {
+  return Math.abs(a.A.score - a.B.score) - Math.abs(b.A.score - b.B.score)
+    || (b.A.score + b.B.score) - (a.A.score + a.B.score)
+    || String(b.date).localeCompare(String(a.date));
+}
+
+function withFlagshipFirst(games, layout) {
+  if (layout !== 'hero2' || games.length < 2) return games;
+  const flag = [...games].sort(tighterGame)[0];
+  return [flag, ...games.filter(g => g !== flag)];
+}
+
+function groupTitle(sport, sex, mixed) {
+  return sportTitle(sport, mixed ? '' : sex);
+}
+
+/**
+ * Pages de tuiles : ligue (U SPORTS, puis RSEQ collégial), puis sport.
+ * À l’université, on sépare les sexes si chacun a au moins 3 matchs (titre avec le genre) ;
+ * sinon le titre est le nom du sport et le genre reste sur la tuile.
+ * On évite de laisser un match seul quand on peut remplir 2+3, 1x2 ou hero2.
+ */
+export function paginateTilePages(uni = [], coll = []) {
+  const pages = [];
+  const emit = (list, level, dense) => {
+    if (!list.length) return;
+    const bySport = new Map();
+    for (const g of list) {
+      if (!bySport.has(g.sport)) bySport.set(g.sport, []);
+      bySport.get(g.sport).push(g);
     }
-    place(block);
-  }
-  flush();
-  const out = pages.filter(p => p.some(u => u.kind === 'game'));
-  let lastSector = '';
-  for (const page of out) {
-    const gi = page.findIndex(u => u.kind === 'game');
-    const si = page.findIndex(u => u.kind === 'sport');
-    if (gi >= 0 && (si < 0 || si > gi) && page[gi].sport) page.splice(gi, 0, { kind: 'sport', gr: page[gi].sport, h: 86 });
-    const g = page.find(u => u.kind === 'game');
-    if (!g) continue;
-    const sector = g.g.sector === 'universitaire' ? 'uni' : 'coll';
-    if (sector !== lastSector && !page.some(u => u.kind === 'level')) {
-      page.unshift({ kind: 'level', label: sector === 'coll' ? 'RSEQ collégial' : 'U SPORTS', h: 56 });
+    const sports = [...bySport.keys()].sort((a, b) => (SPORT_WEIGHT[b] ?? 0) - (SPORT_WEIGHT[a] ?? 0) || String(a).localeCompare(String(b)));
+    for (const sport of sports) {
+      const games = bySport.get(sport);
+      const sexes = [...new Set(games.map(g => g.sex).filter(Boolean))];
+      const chunks = [];
+      if (!dense && sexes.length > 1 && sexes.every(s => games.filter(g => g.sex === s).length >= 3)) {
+        for (const sex of ['F', 'M', 'H'].filter(s => sexes.includes(s))) {
+          chunks.push({ games: games.filter(g => g.sex === sex), sex, mixed: false });
+        }
+      } else {
+        const only = sexes.length === 1 ? sexes[0] : '';
+        chunks.push({ games, sex: only, mixed: sexes.length > 1 });
+      }
+      for (const ch of chunks) {
+        let rest = ch.games;
+        for (const take of packCounts(rest.length, dense)) {
+          const slice = withFlagshipFirst(rest.slice(0, take), layoutForCount(take));
+          rest = rest.slice(take);
+          pages.push({
+            level,
+            sport: groupTitle(sport, ch.sex, ch.mixed),
+            sportKey: sport,
+            sex: ch.mixed ? '' : ch.sex,
+            emoji: SPORT_EMOJI[sport] || '🏅',
+            games: slice,
+            layout: layoutForCount(slice.length),
+          });
+        }
+      }
     }
-    lastSector = sector;
-  }
-  return out;
+  };
+  emit(uni, 'U SPORTS', false);
+  emit(coll, 'RSEQ collégial', true);
+  return pages;
+}
+
+/** @deprecated préférer paginateTilePages : conservé pour les appels qui attendent encore un budget en px. */
+export function paginateList(uni, coll, _perPage) {
+  return paginateTilePages(uni, coll);
 }
 
 /** En gardant toujours la couverture en premier et la finale en dernier quand on tronque (limites de 4 images). */
@@ -238,20 +256,40 @@ export function truncateCarousel(pages, max) {
 export function planPages(model, sizeKey) {
   const { w, h, budget } = SIZES[sizeKey];
   const { uni, coll, otherCount } = model;
-  const units = paginateList(uni, coll, budget);
-  return { w, h, budget, content: units, total: units.length + 2, uni, coll, otherCount };
+  const content = paginateTilePages(uni, coll);
+  return { w, h, budget, content, total: content.length + 2, uni, coll, otherCount };
 }
 
-function gameRow(g) {
-  const a = displaySide(g.A, g.sector), b = displaySide(g.B, g.sector);
-  const sc = g.tie
-    ? `<span class="sc">${g.A.score}</span>–<span class="sc">${g.B.score}</span>`
-    : `<span class="sc">${g.A.score}</span>–${g.B.score}`;
-  const names = g.tie
-    ? `${esc(a.label)} ${sc} ${esc(b.label)}`
-    : `<span class="win">${esc(a.label)}</span> ${sc} <span class="lose">${esc(b.label)}</span>`;
-  const meta = [shortDate(g.date), g.chez].filter(Boolean).join(' · ');
-  return `<div class="game"><p class="g1">${names}</p><p class="g2">${esc(meta)}</p></div>`;
+function tileSides(g) {
+  const winner = g.tie ? g.A : (g.A.score >= g.B.score ? g.A : g.B);
+  const loser = winner === g.A ? g.B : g.A;
+  const w = displaySide(winner, g.sector);
+  const l = displaySide(loser, g.sector);
+  const against = l.sigle && l.sigle.toLowerCase() !== String(l.name).toLowerCase()
+    ? `${l.name} (${l.sigle})`
+    : (l.label || l.name);
+  return {
+    winner, loser, w, l,
+    score: `${winner.score}–${loser.score}`,
+    winnerName: w.name || w.label,
+    winnerSigle: w.sigle && w.sigle.toLowerCase() !== String(w.name).toLowerCase() ? w.sigle : '',
+    against,
+  };
+}
+
+function tileForGame(g, { photos = [], extraClass = '' } = {}) {
+  const sides = tileSides(g);
+  return resultTileHtml({
+    visual: tileVisual(g, { photos }),
+    score: sides.score,
+    winnerName: sides.winnerName,
+    winnerSigle: sides.winnerSigle,
+    against: sides.against,
+    date: tileDate(g.date),
+    sportLabel: sportTitle(g.sport, g.sex),
+    emoji: SPORT_EMOJI[g.sport] || '🏅',
+    extraClass,
+  });
 }
 
 function brandBar() {
@@ -311,22 +349,25 @@ ${socialFootCss({ align: 'start', inset: 64 })}
 
 export function coverHtml(model, w, h) {
   const when = longWeekendLabel(model.window.start, model.window.end);
-  return radarCoverHtml(model, w, h, { title: RESULTS_TITLE, when, glide: GLIDE });
+  return radarCoverHtml(model, w, h, { title: model.title || RESULTS_TITLE, when, glide: GLIDE });
 }
 
 
-export function listPageHtml(units, w, h, index, total) {
-  let body = '';
-  for (const u of units) {
-    if (u.kind === 'level') body += `<p class="level">${esc(u.label)}</p>`;
-    else if (u.kind === 'sport') body += `<h2 class="sport"><span class="sport-emo" aria-hidden="true">${SPORT_EMOJI[u.gr.sport] || '🏅'}</span> ${esc(sportTitle(u.gr.sport, u.gr.sex))}</h2>`;
-    else if (u.kind === 'game') body += gameRow(u.g);
-  }
-  return `<div class="page" style="width:${w}px;height:${h}px">
-    ${brandBar()}
-    <div class="sections">${body}</div>
-    ${foot({ sm: true })}
-  </div>`;
+export function listPageHtml(page, w, h, { when = '', photos = [] } = {}) {
+  const tiles = (page.games || []).map((g, i) =>
+    tileForGame(g, { photos, extraClass: i === 0 && page.layout === 'hero2' ? 'hero' : '' })
+  ).join('');
+  const layoutClass = LAYOUT_CLASS[page.layout] || LAYOUT_CLASS[layoutForCount(page.games?.length || 1)];
+  const brand = `<div class="brand"><img src="ICON_SRC" alt="" /><span>LE\u2011RADAR.ca</span></div>`;
+  return `<div class="page tile-page" style="width:${w}px;height:${h}px">
+  <header class="head">
+    <div class="row">${brand}<p class="when">${esc(when)}</p></div>
+    <p class="kicker">${esc(page.level || '')}</p>
+    <h1><span class="sport-emo" aria-hidden="true">${page.emoji || ''}</span> ${esc(page.sport || '')}</h1>
+  </header>
+  <div class="grid ${layoutClass}">${tiles}</div>
+  ${socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RESULTS_SOURCE, glide: GLIDE, tone: 'ink' })}
+</div>`;
 }
 
 export function finaleHtml(model, w, h) {
@@ -352,7 +393,14 @@ export function buildPageHtmls(model, sizeKey) {
   const wrap = (inner, extra = '') => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>${css}${extra}</style></head><body>${inner}</body></html>`;
   const pages = [
     { kind: 'cover', html: wrap(coverHtml(model, w, h), radarCoverCss(w, h)) },
-    ...content.map((units, i) => ({ kind: 'list', html: wrap(listPageHtml(units, w, h, i + 2, total)), units })),
+    ...content.map((page, i) => ({
+      kind: 'list',
+      html: wrap(listPageHtml(page, w, h, {
+        when: (model.window?.start && model.window?.end) ? longWeekendLabel(model.window.start, model.window.end) : '',
+        photos: model.photos || [],
+      }), resultTilePageCss(w, h)),
+      page,
+    })),
     { kind: 'finale', html: wrap(finaleHtml(model, w, h)) },
   ];
   return { ...plan, pages, sizeKey };
