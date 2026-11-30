@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-23T18:53:28.580Z",
+  "updated": "2026-11-30T19:45:27.420Z",
   "healthy": true,
   "needsHuman": false,
   "pipeline": [
     {
       "step": "Quebec masthead landscape bank",
       "ok": true,
-      "ms": 603490
+      "ms": 169937
     },
     {
       "step": "Quebec masthead university bank",
       "ok": true,
-      "ms": 56172
+      "ms": 61178
     },
     {
       "step": "Quebec pomo landscape bank",
       "ok": true,
-      "ms": 136017
+      "ms": 90531
     },
     {
       "step": "Quebec nations/Inuit bank (shared)",
       "ok": true,
-      "ms": 91680
+      "ms": 112173
     }
   ],
   "summary": {
@@ -29,40 +29,40 @@
     "news": {
       "active": 21,
       "dead": 0,
-      "stale": 7,
+      "stale": 5,
       "candidates": 5,
-      "articles": 1055,
-      "withAuthor": 1055,
-      "withExcerpt": 1051,
+      "articles": 1207,
+      "withAuthor": 1207,
+      "withExcerpt": 1199,
       "authorQc": {
         "ok": true,
-        "mismatches": 56
+        "mismatches": 60
       },
       "leadImageQc": {
-        "fullyCovered": 1042,
-        "withPhoto": 961,
-        "withStock": 103,
-        "leadReadyPhotos": 1033,
-        "pageScraped": 9,
+        "fullyCovered": 1179,
+        "withPhoto": 1085,
+        "withStock": 118,
+        "leadReadyPhotos": 1166,
+        "pageScraped": 7,
         "mainPageLeadReady": true
       },
       "photoCreditQc": {
         "ok": false,
-        "withCredit": 956,
-        "cited": 706,
-        "pending": 166,
+        "withCredit": 1078,
+        "cited": 778,
+        "pending": 189,
         "missingHero": 0
       }
     },
     "backgrounds": {
       "masthead": {
-        "count": 124,
+        "count": 125,
         "maxBank": 200,
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
       },
       "universities": {
-        "count": 136,
+        "count": 137,
         "maxBank": 200,
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
@@ -79,7 +79,7 @@
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
       },
-      "count": 124,
+      "count": 125,
       "maxBank": 200,
       "lastSessionCleanup": "2026-09-01",
       "lastSessionId": "automne"
@@ -119,16 +119,6 @@
     {
       "level": "info",
       "code": "stale_news_feed",
-      "message": "Flux inactif : Le Collectif — dernier article 2026-11-20"
-    },
-    {
-      "level": "info",
-      "code": "stale_news_feed",
-      "message": "Flux inactif : Exil — dernier article 2026-04-18"
-    },
-    {
-      "level": "info",
-      "code": "stale_news_feed",
       "message": "Flux inactif : L'Oisif — dernier article 2019-08-23"
     },
     {
@@ -144,12 +134,7 @@
     {
       "level": "info",
       "code": "stale_news_feed",
-      "message": "Flux inactif : Impact Campus — dernier article 2026-11-21"
-    },
-    {
-      "level": "warn",
-      "code": "stale_news_cache",
-      "message": "Cache conservé : Le Collectif — flux indisponible, articles frais du run précédent"
+      "message": "Flux inactif : Impact Campus — dernier article 2026-11-25"
     },
     {
       "level": "warn",
@@ -164,7 +149,7 @@
     {
       "level": "info",
       "code": "lead_stock_gap",
-      "message": "4+ articles sans photo vedette (banques libres consultées)"
+      "message": "3+ articles sans photo vedette (banques libres consultées)"
     }
   ]
 }

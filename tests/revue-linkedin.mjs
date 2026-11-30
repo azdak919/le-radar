@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
-const { renderLinkedInCarousel, MAX_ARTICLES, W, H } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, sportLabelFr, MAX_ARTICLES, W, H, TT_W, TT_H } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
 
 const model = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-25-soir.json', import.meta.url), 'utf8'));
 const html = renderLinkedInCarousel(model);
@@ -28,7 +28,7 @@ assert.doesNotMatch(html, /<span class="li-brand-sm">LE-RADAR/, 'pas de marque e
 {
   const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
   const h1 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [g] } });
-  assert.match(h1, /<span class="li-l1">🏀 Basketball \(F\) · Citadins \(UQAM\) vs Gaiters \(Bishop’s\)<\/span><span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters<\/span>/);
+  assert.match(h1, /<span class="li-l1">🏀 Basketball féminin · Citadins \(UQAM\) vs Gaiters \(Bishop’s\)<\/span><span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters<\/span>/);
   assert.match(h1, /Calendrier : RSEQ\./);
   const h2 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });
   assert.match(h2, /<span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters · Centre sportif Bishop’s<\/span>/);
@@ -169,3 +169,30 @@ assert.match(noimg, /li-article--noimg/);
 }
 assert.doesNotMatch(html, /class="li-count">\d+ \/ \d+/, 'pas de compteur « 1 / 7 » : chaque réseau affiche sa position dans le carrousel');
 console.log('revue-linkedin : OK');
+
+
+assert.equal(sportLabelFr('Basketball (F)'), 'Basketball féminin');
+assert.equal(sportLabelFr('Volleyball (H)'), 'Volleyball masculin');
+assert.equal(sportLabelFr('Volleyball (M)'), 'Volleyball masculin');
+const hH = renderLinkedInCarousel({ ...model, sports: { results: [], next: [{ emoji: '🏐', sport: 'Volleyball (H)', sportKey: 'volleyball', kind: 'resultat', teams: [{ name: 'A', inst: 'X', score: 3 }, { name: 'B', inst: 'Y', score: 1 }] }] } });
+assert.match(hH, /Volleyball masculin/);
+assert.doesNotMatch(hH, /Volleyball \(H\)/);
+const tt = renderTikTokCarousel(model);
+assert.match(tt, new RegExp(`size: ${TT_W}px ${TT_H}px`), 'pages TikTok 9:16 1080 × 1920');
+assert.equal(TT_W, 1080); assert.equal(TT_H, 1920);
+assert.match(tt, /colonne d’actions x ≥ 934/);
+assert.match(tt, /li-tt-cover/, 'couverture typographique, fond clair');
+assert.doesNotMatch(tt, /<div class="li-cover__shade">/, 'pas de photo plein cadre assombrie');
+assert.match(tt, /li-photo-full/, 'photo pleine largeur au-dessus de y 1104');
+assert.match(tt, /li-cover-text/, 'titre sous la photo');
+assert.match(tt, /bottom: 220px/, 'pied hors de la zone basse y ≥ 1736');
+const ttPages = tt.split(/<section class="li-page/).slice(1);
+assert.ok(ttPages.length >= 3);
+const articlePages = ttPages.filter((p) => p.includes('li-article'));
+for (const [i, p] of articlePages.entries()) {
+  const hasImg = p.includes('li-photo');
+  if (hasImg) assert.match(p, /li-credit/, `crédit photo sur la page d’article ${i + 1}`);
+  assert.match(p, /li-credits/, `crédits de pied sur la page d’article ${i + 1}`);
+  assert.doesNotMatch(p, /li-credits--cover/);
+}
+console.log('revue-linkedin (genre et TikTok 9:16) : ok');

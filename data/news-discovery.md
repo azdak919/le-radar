@@ -1,6 +1,6 @@
 # Découverte des médias étudiants — journal du bot
 
-Dernière passe : **2026-11-23 18:58 UTC** · sources actives : **21**.
+Dernière passe : **2026-11-30 19:53 UTC** · sources actives : **21**.
 
 Les médias qui respectent les règles sont **ajoutés automatiquement** au fil. Pour retirer une source hors sujet sans qu'elle revienne : ajouter une entrée dans `data/source-blocklist.json` (nom ou site + raison).
 
