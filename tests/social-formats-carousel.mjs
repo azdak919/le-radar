@@ -9,6 +9,7 @@ import {
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos,
 } from '../scripts/social/formats-carousel.mjs';
+import { PHOTO_TILE_VEIL, photoTileBackground, brandColorFor } from '../scripts/social/result-tile.mjs';
 
 const team = (x, extra = {}) => ({ sector: 'universitaire', division: null, sex: 'M', nickname: 'X', fullName: 'Université de Montréal', results: [], ...x, ...extra });
 const game = (x) => ({ result: 'W', home: true, scoreFor: 1, scoreAgainst: 0, date: '2026-11-28', ...x });
@@ -36,7 +37,7 @@ const teams = {
 
 const now = Date.parse('2026-11-29T20:00:00-05:00');
 const win = weekendWindow(now, { sundayFromHour: 20 });
-assert.equal(win.start, '2026-11-27');
+assert.equal(win.start, '2026-11-23', 'semaine : lundi au dimanche');
 assert.equal(win.end, '2026-11-29');
 const { games, rejected } = collectGames(teams, win);
 assert.equal(rejected.length, 0);
@@ -64,7 +65,7 @@ assert.equal(displaySide({ nick: 'Era', name: 'Ahuntsic', full: 'Cégep Ahuntsic
 assert.equal(officialSigle({ full: 'Cégep Ahuntsic', name: 'Era' }, 'collegial'), '');
 
 const model = weekendCarouselModel({ teams, fetchedAt: '2026-11-29T18:00:00-05:00' }, now, { prepare: { fromHour: 20 } });
-assert.match(longWeekendLabel(model.window.start, model.window.end), /novembre 2026/);
+assert.match(longWeekendLabel(model.window.start, model.window.end), /lundi 23 au dimanche 29 novembre 2026/);
 assert.match(coverLead(model), /2 résultats U SPORTS et 1 résultat RSEQ collégial D1/);
 assert.match(coverLead(model), /le-radar\.ca\/sports/);
 assert.deepEqual(coverSportEmojis(model), ['🏀', '🏐', '⚽'], 'emojis officiels, ordre de poids, sports présents seulement');
@@ -90,6 +91,10 @@ for (const size of ['3x4', '4x5']) {
   assert.match(built.pages[0].html, /ANTENNA_MARK_SVG/, size + ' : pictogramme officiel (barres grasses retirées au rendu)');
   assert.match(built.pages[0].html, /class="when-top"/, size + ' : date renforcée');
   assert.match(built.pages[0].html, /radar-cover/, size + ' : couverture radar');
+  assert.match(built.pages[0].html, /Résultats<br\/>de la<br\/>semaine/, size + ' : titre semaine');
+  assert.match(built.pages[0].html, /Carabins \(UdeM\)/, size + ' : sigle sous les équipes en couverture');
+  assert.match(built.pages[0].html, /font: 700 124px/, size + ' : scores nettement plus gros');
+  assert.match(built.pages[0].html, /\.radar-cover \.contact p \{ margin: 0; \}/, size + ' : pas de marge parasite sous le score');
   assert.match(built.pages[0].html, /ms-foot-ink/);
   assert.match(html, /glissez/);
   assert.match(html, /Projet indépendant, sans affiliation/);
@@ -223,3 +228,10 @@ const harvested = harvestStudentSportPhotos([
 ], { seeds: [{ name: 'The Concordian', url: 'https://theconcordian.com' }, { name: 'The Link', url: 'https://thelinknewspaper.ca' }] });
 assert.equal(harvested.length, 1);
 assert.equal(harvested[0].creator, 'Brendan Schwartz');
+
+assert.match(PHOTO_TILE_VEIL, /rgba\(10,10,11,0\.90\)/, 'voile renforcé sous l’en-tête des tuiles photo');
+assert.match(photoTileBackground('https://example.test/p.jpg', '#912338'), /0\.90/);
+assert.equal(brandColorFor('Université du Québec à Montréal').color, '#0A55A0', 'UQAM : bleu officiel du réseau UQ');
+assert.equal(brandColorFor('Université Concordia').color, '#912338');
+assert.equal(brandColorFor('Université de Montréal').color, '#0057AC');
+assert.equal(brandColorFor('Université du Québec à Trois-Rivières').color, '#006534');

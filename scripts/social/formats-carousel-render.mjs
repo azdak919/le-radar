@@ -110,7 +110,7 @@ export async function hostCarouselImages(rendered, key, repo = process.env.GITHU
       urls[sizeKey] = list.map((r, i) => ({
         url: `https://raw.githubusercontent.com/${repo}/${sha}/${r}`,
         kind: rendered.sizes[sizeKey].files[i].kind,
-        alt: rendered.sizes[sizeKey].files[i].kind === 'cover' ? 'Résultats de la fin de semaine — LE-RADAR.ca' : `Résultats de la fin de semaine, page ${i + 1}`,
+        alt: rendered.sizes[sizeKey].files[i].kind === 'cover' ? 'Résultats de la semaine — LE-RADAR.ca' : `Résultats de la semaine, page ${i + 1}`,
       }));
     }
     return urls;

@@ -1,13 +1,18 @@
 // Couverture radar du carrousel des résultats : ondes fines depuis l’émetteur,
 // antenne et cornet conservés, sans les barres grasses du logo.
-import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle } from './formats.mjs';
+import { createRequire } from 'node:module';
+import { SPORT_EMOJI, SPORT_WEIGHT, sportTitle, shortCollege } from './formats.mjs';
 import { socialFootHtml, socialFootCss, RESULTS_SOURCE } from './social-foot.mjs';
 import { winnerBlipForGame } from './result-tile.mjs';
+
+const require = createRequire(import.meta.url);
+const { buildAcronymMap } = require('../institution-labels-lib.js');
+const ACRONYMS = buildAcronymMap();
 
 const ORANGE = '#FFAC33';
 const INK = '#0A0A0B';
 const PAPER = '#faf8f4';
-const RESULTS_TITLE = 'Résultats de la fin de semaine';
+const RESULTS_TITLE = 'Résultats de la semaine';
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -68,6 +73,28 @@ export function computeCoverContacts(games = []) {
   return contacts.slice(0, 4);
 }
 
+
+function coverSector(g) {
+  return g.sector || (g.uni ? 'universitaire' : 'collegial');
+}
+
+/** « Martlets (McGill) » : sigle officiel à l’université, nom court déjà connu au collégial. Rien n’est inventé. */
+function coverSideLabel(side, sector) {
+  const name = side?.name || side?.nick || '';
+  if (sector === 'universitaire') {
+    const full = side.full || side.instName || side.fullName || '';
+    const stripped = String(full).replace(/\s+[—–-]\s+.*$/, '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+    const sig = ACRONYMS[full] || ACRONYMS[stripped] || side.sigle || '';
+    if (sig && name && sig.toLowerCase() !== name.toLowerCase()) return `${name} (${sig})`;
+    return name;
+  }
+  const school = (side.sigle && ![name].filter(Boolean).map(s => s.toLowerCase()).includes(String(side.sigle).toLowerCase()) ? side.sigle : '')
+    || shortCollege(side.full || side.instName || side.fullName || '')
+    || '';
+  if (school && name && school.toLowerCase() !== name.toLowerCase()) return `${name} (${school})`;
+  return name;
+}
+
 export function radarCoverCss(w, h) {
   const inset = 56;
   return `
@@ -85,10 +112,12 @@ ${socialFootCss({ align: 'start', inset })}
 .radar-cover .antenna { position: absolute; z-index: 2; pointer-events: none; }
 .radar-cover .antenna-mark { width: 100%; height: 100%; display: block; overflow: visible; }
 .radar-cover .ms-foot { padding-bottom: 20px; }
-.radar-cover .contact { position: absolute; z-index: 4; width: 400px; }
-.radar-cover .contact .k { font: 700 26px/1.1 Inter, sans-serif; color: ${ORANGE}; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
-.radar-cover .contact .s { margin-top: 2px; font: 700 92px/0.9 'Source Serif 4', Georgia, serif; letter-spacing: -0.04em; color: ${PAPER}; text-shadow: 0 2px 0 ${INK}, 0 0 18px ${INK}, 0 0 32px ${INK}; }
-.radar-cover .contact .n { margin-top: 6px; font: 600 30px/1.15 Inter, sans-serif; color: #f0ebe3; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
+.radar-cover .contact { position: absolute; z-index: 4; width: auto; max-width: 500px; }
+.radar-cover .contact p { margin: 0; }
+.radar-cover .contact .k { font: 700 22px/1.1 Inter, sans-serif; color: ${ORANGE}; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
+.radar-cover .contact .s { margin-top: 0; font: 700 124px/0.84 'Source Serif 4', Georgia, serif; letter-spacing: -0.05em; color: ${PAPER}; text-shadow: 0 3px 0 ${INK}, 0 0 18px ${INK}, 0 0 36px ${INK}; }
+.radar-cover .contact .n { margin-top: 6px; font: 600 24px/1.2 Inter, sans-serif; color: #f0ebe3; text-shadow: 0 1px 0 ${INK}, 0 0 16px ${INK}, 0 0 28px ${INK}; }
+.radar-cover .contact .n span { display: block; }
 `.trim();
 }
 
@@ -123,10 +152,10 @@ export function radarCoverHtml(model, w, h, { title = RESULTS_TITLE, when = '', 
   ).join('');
 
   const places = [
-    { x: 600, y: 660 * sy, tx: 644, ty: 575 * sy, align: 'left' },
-    { x: 700, y: 885 * sy, right: 56, ty: 800 * sy, align: 'right' },
-    { x: 690, y: 405 * sy, right: 56, ty: 318 * sy, align: 'right' },
-    { x: 650, y: 1110 * sy, tx: 694, ty: 1028 * sy, align: 'left' },
+    { x: 590, y: 735 * sy, tx: 628, ty: 618 * sy, align: 'left' },
+    { x: 710, y: 945 * sy, right: 56, ty: 832 * sy, align: 'right' },
+    { x: 720, y: 440 * sy, right: 64, ty: 288 * sy, align: 'right' },
+    { x: 600, y: 1135 * sy, tx: 710, ty: 1035 * sy, align: 'left' },
   ];
 
   const games = [...(model.uni || []), ...(model.coll || []), ...(model.games || [])];
@@ -148,26 +177,26 @@ export function radarCoverHtml(model, w, h, { title = RESULTS_TITLE, when = '', 
     </g>`;
   }).join('');
 
-  const sideName = s => s?.name || s?.nick || '';
   const cards = contacts.map((g, i) => {
     const pl = places[i];
     if (!pl) return '';
     const score = `${g.A.score}–${g.B.score}`;
-    const names = `${sideName(g.A)} · ${sideName(g.B)}`;
+    const sector = coverSector(g);
+    const aLab = coverSideLabel(g.A, sector);
+    const bLab = coverSideLabel(g.B, sector);
     const pos = pl.align === 'right'
-      ? `right:${pl.right}px;top:${pl.ty.toFixed(1)}px;text-align:right;width:auto;max-width:520px;`
-      : `left:${pl.tx}px;top:${pl.ty.toFixed(1)}px;`;
+      ? `right:${pl.right}px;top:${pl.ty.toFixed(1)}px;text-align:right;width:auto;max-width:500px;`
+      : `left:${pl.tx}px;top:${pl.ty.toFixed(1)}px;width:auto;max-width:500px;`;
     return `<div class="contact" style="${pos}">
       <p class="k">${g.emoji} ${esc(g.sportLabel)}</p>
       <p class="s">${esc(score)}</p>
-      <p class="n">${esc(names)}</p>
+      <p class="n"><span>${esc(aLab)}</span><span>${esc(bLab)}</span></p>
     </div>`;
   }).join('');
 
-  const h1Inner = title === RESULTS_TITLE
-    ? 'Résultats<br/>de la fin<br/>de semaine'
-    : esc(title);
-  const h1Attr = title === RESULTS_TITLE ? ` aria-label="${esc(RESULTS_TITLE)}"` : '';
+  const weekTitle = title === RESULTS_TITLE || title === 'Résultats de la semaine';
+  const h1Inner = weekTitle ? 'Résultats<br/>de la<br/>semaine' : esc(title);
+  const h1Attr = weekTitle ? ` aria-label="${esc(title || RESULTS_TITLE)}"` : '';
 
   return `<div class="page radar-cover" style="width:${w}px;height:${h}px">
   <svg class="radar" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true" shape-rendering="geometricPrecision">

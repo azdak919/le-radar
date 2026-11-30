@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Formats natifs : fenêtre de la fin de semaine, dédoublonnage et cohérence des matchs, sélection, textes par réseau,
+// Formats natifs : fenêtre de la semaine (lundi–dimanche), dédoublonnage et cohérence des matchs, sélection, textes par réseau,
 // @ vérifiés seulement, hashtags, « À écouter ce soir », contrôles et garde de publication.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,10 +9,10 @@ import { POLICY } from '../scripts/social/policy.mjs';
 const T = iso => Date.parse(iso);
 const teamAcc = JSON.parse(fs.readFileSync('data/social/team-accounts.json', 'utf8'));
 
-// ── fenêtre : dernière fin de semaine terminée (ven.-dim., Toronto)
-assert.deepEqual(weekendWindow(T('2026-11-10T14:00:00Z')), { start: '2026-11-06', end: '2026-11-08', key: '2026-11-08', label: '6-8 nov.' }, 'mardi 10 nov.');
+// ── fenêtre : dernière semaine terminée (lun.-dim., Toronto)
+assert.deepEqual(weekendWindow(T('2026-11-10T14:00:00Z')), { start: '2026-11-02', end: '2026-11-08', key: '2026-11-08', label: '2-8 nov.' }, 'mardi 10 nov.');
 assert.equal(weekendWindow(T('2026-11-09T22:00:00Z')).key, '2026-11-08', 'lundi');
-assert.equal(weekendWindow(T('2026-11-15T17:00:00Z')).key, '2026-11-08', 'dimanche : la fin de semaine précédente');
+assert.equal(weekendWindow(T('2026-11-15T17:00:00Z')).key, '2026-11-08', 'dimanche avant 20 h : la semaine précédente');
 assert.equal(weekendWindow(T('2026-11-16T14:00:00Z')).key, '2026-11-15');
 assert.equal(frenchRange('2026-10-30', '2026-11-01'), '30 oct.-1 nov.'); assert.equal(frenchRange('2026-11-06', '2026-11-08'), '6-8 nov.');
 assert.equal(frenchTime('19:00'), '19 h'); assert.equal(frenchTime('18:30'), '18 h 30'); assert.equal(frenchTime('09:05'), '9 h 05');
@@ -68,7 +68,7 @@ for (const n of Object.keys(NET_SPEC)) {
   const text = buildResultsText(pub, spec, { link: 'https://le-radar.ca/sports/', teamAcc, tags });
   assert.ok(text && spec.len(text) <= spec.limit, `${n} : tient dans la limite`);
   assert.deepEqual(checkText(text, spec, { model: pub, teamAcc }), [], `${n} : contrôles`);
-  assert.ok(text.startsWith('🏆 Résultats de la fin de semaine (6-8 nov.)') && text.includes('https://le-radar.ca/sports/'));
+  assert.ok(text.startsWith('🏆 Résultats de la semaine (2-8 nov.)') && text.includes('https://le-radar.ca/sports/'));
   assert.ok(text.includes('Rouge et Or') && /42/.test(text) && !/undefined|NaN/.test(text));
   assert.equal(/@\w/.test(text), false, `${n} : aucune mention @`);
   assert.equal(/(^|\s)#\p{L}/u.test(text), tags.length > 0, `${n} : hashtags selon policy`);
@@ -82,7 +82,7 @@ assert.equal(gameLine(model.uni[0], s => (s.reg === 'ulaval' ? '@rougeetor' : ''
 assert.deepEqual(resultsTags(pub, 4, teamAcc), ['#USports', '#RSEQ', '#FootballU', '#HockeyU']);
 assert.deepEqual(resultsTags(pub, 2, teamAcc), ['#USports', '#RSEQ']);
 assert.deepEqual(resultsTags(pub, 0, teamAcc), []);
-assert.deepEqual(resultsTags(pub, 8, teamAcc), ['#USports', '#RSEQ', '#FootballU', '#HockeyU', '#VolleyU', '#RugbyU', '#SportÉtudiant', '#Québec']);
+assert.deepEqual(resultsTags(pub, 8, teamAcc), ['#USports', '#RSEQ', '#FootballU', '#HockeyU', '#VolleyU', '#SoccerU', '#SportÉtudiant', '#Québec']); // soccer du 4 nov. entre dans la semaine lun.-dim.
 const tt = resultsTumblrTags(pub, teamAcc); assert.ok(tt.length >= 10 && tt.length <= 15 && tt.every(x => x === x.toLowerCase() && !/[#,]/.test(x)) && tt.includes('usports'), tt.join('|'));
 // contrôles : mention @ interdite dans les résultats, ligne en double, score faux
 const spec = NET_SPEC.mastodon;
@@ -107,7 +107,7 @@ const approvedTags = resultsTags(approved, 8, teamAcc);
 assert.deepEqual(approvedTags, ['#USports', '#RSEQ', '#FootballU', '#HockeyU', '#Carabins', '#RougeEtOr', '#SportÉtudiant', '#Québec']);
 const approvedText = buildResultsText(approved, NET_SPEC.x, { link: 'https://le-radar.ca/sports/', teamAcc, tags: approvedTags });
 assert.equal(approvedText, [
-  '🏆 Résultats de la fin de semaine (6-8 nov.)',
+  '🏆 Résultats de la semaine (6-8 nov.)',
   '',
   '🏈 Carabins 28, Redbirds 21',
   '🏈 Rouge et Or 42, Stingers 4',
@@ -115,7 +115,7 @@ assert.equal(approvedText, [
   '🏒 Gaiters 5, Rouge et Or 1 · féminin',
   '',
   'https://le-radar.ca/sports/',
-  '#USports #RSEQ #FootballU #HockeyU #Carabins #SportÉtudiant #Québec',
+  '#USports #RSEQ #FootballU #HockeyU #Carabins #RougeEtOr #SportÉtudiant #Québec',
 ].join('\n'));
 assert.deepEqual(checkText(approvedText, NET_SPEC.x, { model: approved, teamAcc }), []);
 assert.ok(NET_SPEC.x.len(approvedText) <= 280, 'exemple approuvé dans la limite X');
@@ -135,6 +135,9 @@ const W = POLICY.formats.weekend_results;
 assert.equal(W.publish, true); assert.equal(W.maxPerWeekendPerNetwork, 1); assert.deepEqual(W.sections, ['uni']);
 assert.equal(W.maxMentionsX, 0); assert.equal(W.hashtags.x, 8); assert.equal(W.hashtags.mastodon, 8);
 assert.equal(POLICY.formats.listen_tonight.publish, false, 'À écouter ce soir : jamais publié');
+assert.ok(!W.networks.includes('tumblr'), 'pas de Tumblr');
+assert.equal(W.story.publish, false, 'pas de story des résultats');
+assert.equal(W.maxPerWeekPerNetwork, 1);
 assert.equal(inWindow(W, T('2026-11-10T14:00:00Z')), true, 'mardi 9 h');
 assert.equal(inWindow(W, T('2026-11-10T11:00:00Z')), false, 'mardi 6 h : trop tôt');
 assert.equal(inWindow(W, T('2026-11-10T02:30:00Z')), false, 'lundi 21 h 30');

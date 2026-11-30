@@ -11,6 +11,12 @@ try { BRAND = require('../../brand-colors.json'); } catch {}
 const PAPER = '#faf8f4';
 const INK = '#0A0A0B';
 
+/** Voile sous l’en-tête (bas de tuile) : plus dense pour garder scores et crédits lisibles sur la photo. */
+export const PHOTO_TILE_VEIL = 'linear-gradient(to top, rgba(10,10,11,0.90) 0%, rgba(10,10,11,0.62) 28%, rgba(10,10,11,0.22) 52%, rgba(10,10,11,0.00) 78%)';
+export function photoTileBackground(src, fill = INK) {
+  return `background-color:${fill};background-image:${PHOTO_TILE_VEIL}, url("${src}");background-size:cover;background-position:center;`;
+}
+
 // Couleurs publiques sourcées pour des établissements absents de brand-colors.json.
 // Jamais d’alias de ville ou de surnom partagé (Sherbrooke ≠ Cégep de Sherbrooke ;
 // Dynamiques de Brébeuf ≠ Sainte-Foy).
@@ -98,6 +104,7 @@ export function tileVisual(game, { photos = [] } = {}) {
       photo,
       credit: photoCreditLine(photo),
       veil: true,
+      veilCss: PHOTO_TILE_VEIL,
     };
   }
   return { kind: 'color', fill: paint.fill, fg: paint.fg, muted: paint.muted, photo: null, credit: '', veil: false, missing: paint.missing };

@@ -1,4 +1,4 @@
-// Carrousel « Résultats de la fin de semaine », variante A (listes).
+// Carrousel « Résultats de la semaine » (lundi–dimanche), variante A (listes).
 // Visuel : tous les matchs universitaires + tous les matchs collégiaux D1.
 // Texte des publications : toujours publishedModel / selectResults (inchangé).
 // Genre en toutes lettres (29 nov. 2026, Charles). Sigles officiels : institution-labels-lib, jamais inventés.
@@ -19,7 +19,7 @@ const ACRONYMS = buildAcronymMap();
 
 export const SIZES = { '3x4': { w: 1080, h: 1440, budget: 1120 }, '4x5': { w: 1080, h: 1350, budget: 1030 } };
 export const ICON_ASSET = 'assets/icon-512.png';
-export const RESULTS_TITLE = 'Résultats de la fin de semaine';
+export const RESULTS_TITLE = 'Résultats de la semaine';
 export const RESULTS_URL = 'le-radar.ca/sports';
 export const GLIDE = 'glissez →';
 export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis au même endroit';

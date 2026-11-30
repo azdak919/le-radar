@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Formats natifs : « Résultats de la fin de semaine » et « À écouter ce soir ».
+// Formats natifs : « Résultats de la semaine » et « À écouter ce soir » (aperçu seulement).
 //  - Construit les textes par réseau, les contrôle, écrit l'aperçu (dossier + résumé du job).
 //  - Ne publie QUE si : DRY_RUN=false, policy.json formats.<format>.publish = true, fenêtre d'envoi (lun.-mar. 8-21 h heure de Toronto
-//    pour les résultats), aucun doute sur les données, et rien d'envoyé pour cette fin de semaine sur ce réseau (data/social/formats-state.json).
+//    pour les résultats), aucun doute sur les données, et rien d'envoyé pour cette semaine sur ce réseau (data/social/formats-state.json).
 // Usage : node scripts/social/formats-run.mjs [--format weekend_results|listen_tonight|all] [--now ISO] [--out dossier]   (DRY_RUN=false pour publier)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -61,8 +61,8 @@ export function buildAll(format, { sports, radio, teamAcc, policy = POLICY, now 
 }
 
 export function previewMarkdown(built, { dry, willPublish, reason }) {
-  const L = [`## Format « ${built.format === 'weekend_results' ? 'Résultats de la fin de semaine' : 'À écouter ce soir'} » — ${dry ? 'essai (rien n\'est publié)' : willPublish ? 'publication réelle' : 'aperçu seulement'}`, ''];
-  if (built.window) L.push(`Fin de semaine : ${built.window.start} au ${built.window.end}.`, '');
+  const L = [`## Format « ${built.format === 'weekend_results' ? 'Résultats de la semaine' : 'À écouter ce soir'} » — ${dry ? 'essai (rien n\'est publié)' : willPublish ? 'publication réelle' : 'aperçu seulement'}`, ''];
+  if (built.window) L.push(`Semaine : ${built.window.start} au ${built.window.end}.`, '');
   L.push(`Décision : ${reason}`, '');
   if (built.doubts.length) L.push(`Doutes / alertes : ${built.doubts.join(' ; ')}.`, '');
   for (const [n, v] of Object.entries(built.networks)) L.push(`### ${n} (${v.len}/${v.limit})`, '', '```text', v.text || '(aucun texte)', '```', v.problems.length ? `Problèmes : ${v.problems.join(' ; ')}` : 'Contrôles : OK', n === 'tumblr' ? `Étiquettes Tumblr : ${v.tags.join(', ')}` : '', '');
@@ -76,7 +76,7 @@ const MAX_IMAGES = { x: 4, facebook: 10, linkedin: 9, instagram: 10, bluesky: 4,
 const coverUrl = (urls, cfg) => urls?.[0]?.url || cfg.image;
 
 async function publishOne(net, text, built, cfg, env, { dueAt, images } = {}) {
-  const link = cfg.link, title = built.format === 'weekend_results' ? 'Résultats de la fin de semaine : U SPORTS et RSEQ' : 'À écouter ce soir sur les radios campus';
+  const link = cfg.link, title = built.format === 'weekend_results' ? 'Résultats de la semaine : U SPORTS et RSEQ' : 'À écouter ce soir sur les radios campus';
   const desc = built.format === 'weekend_results' ? 'Résultats des matchs universitaires du Québec, mis à jour par LE-RADAR.ca.' : 'Les émissions de la soirée sur les radios campus du Québec.';
   const header = text.split('\n')[0];
   const all = Array.isArray(images) && images.length ? images : [{ url: cfg.image, alt: title }];
@@ -126,7 +126,7 @@ export const BUFFER_NETS = ['x', 'facebook', 'linkedin'];
 /**
  * Mode des résultats (29 nov. 2026) : « prepare » du dimanche `prepare.fromHour` au lundi `prepare.mondayAt` (Buffer programmé
  * pour lundi 8 h, comme La une) ; « now » dans la fenêtre lundi-mardi (publication immédiate, filet) ; '' sinon.
- * `dueAt` : instant (ISO) du lundi `mondayAt` de cette fin de semaine.
+ * `dueAt` : instant (ISO) du lundi `mondayAt` de cette semaine.
  */
 export function resultsMode(cfg, now) {
   const p = cfg.prepare, dow = torontoWeekday(now), h = torontoHour(now);
@@ -145,8 +145,8 @@ export function decide({ format, cfg, nets, now, dry, built, done = {}, key, wai
   if (!cfg.publish) return 'publication désactivée dans data/social/policy.json (publish = false) : aperçu seulement.';
   if (!nets.length) return 'aucun réseau activé pour ce format.';
   if (format === 'weekend_results' && !rm.mode) return `hors de la fenêtre d'envoi (dimanche soir pour lundi ${cfg.prepare?.mondayAt || '8 h'}, puis lundi-mardi ${cfg.hourFrom} h à ${cfg.hourTo} h heure de Montréal) : ${tz(now)}.`;
-  // Garde : jamais deux fois la même fin de semaine (publiée lundi ou programmée dimanche soir).
-  if (format === 'weekend_results' && nets.every(n => done[n]?.at && !done[n].failed)) return `déjà publié ou programmé pour la fin de semaine du ${key} sur tous les réseaux : rien à faire.`;
+  // Garde : jamais deux fois la même semaine (publiée lundi ou programmée dimanche soir).
+  if (format === 'weekend_results' && nets.every(n => done[n]?.at && !done[n].failed)) return `déjà publié ou programmé pour la semaine du ${key} sur tous les réseaux : rien à faire.`;
   if (waiting.length) return `${waiting.length} match(s) du dimanche pas encore terminé(s) (${waiting.map(w => `${w.team}${w.time ? ' ' + w.time : ''}`).join(', ')}) : on attend le prochain passage.`;
   if (built.hardDoubt.length) return `DOUTE sur les données, rien n'est publié : ${built.hardDoubt.join(' ; ')}.`;
   if (bad.length) return `contrôle de texte échoué (${bad.map(([n, v]) => n + ' : ' + v.problems.join(', ')).join(' | ')}), rien n'est publié.`;

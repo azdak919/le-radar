@@ -64,14 +64,15 @@ fs.rmSync(root, { recursive: true, force: true });
   assert.equal(U.selectUne(news, slot, { now, state: old }).ids.length, 3, 'plus de 48 h : permis');
 }
 
-// ── Résultats de la fin de semaine : préparés dimanche soir, programmés dans Buffer pour lundi 8 h ──
+// ── Résultats de la semaine : préparés dimanche soir, programmés dans Buffer pour lundi 8 h ──
 {
   const cfg = POLICY.formats.weekend_results;
   assert.deepEqual([cfg.prepare.fromHour, cfg.prepare.mondayAt], [20, '08:00']);
   assert.deepEqual(BUFFER_NETS, ['x', 'facebook', 'linkedin']);
-  // Dimanche 29 nov. 20 h 17 (HNE) : la fin de semaine qui se termine (avant : la précédente).
+  // Dimanche 29 nov. 20 h 17 (HNE) : la semaine qui se termine (avant : la précédente).
   const sun = T('2026-11-30T01:17:00Z');
   assert.equal(weekendWindow(sun, { sundayFromHour: 20 }).key, '2026-11-29');
+  assert.equal(weekendWindow(sun, { sundayFromHour: 20 }).start, '2026-11-23', 'lundi au dimanche');
   assert.equal(weekendWindow(sun).key, '2026-11-22', 'sans option : inchangé');
   assert.equal(weekendWindow(T('2026-11-29T17:00:00Z'), { sundayFromHour: 20 }).key, '2026-11-22', 'dimanche midi : la précédente');
   assert.deepEqual(resultsMode(cfg, sun), { mode: 'prepare', dueAt: '2026-11-30T13:00:00.000Z' }, 'dimanche 20 h 17 : programmé pour lundi 8 h (13 h UTC)');
@@ -81,9 +82,9 @@ fs.rmSync(root, { recursive: true, force: true });
   assert.deepEqual(resultsMode(cfg, T('2026-12-01T15:00:00Z')), { mode: 'now' }, 'mardi 10 h : filet');
   assert.deepEqual(resultsMode(cfg, T('2026-12-02T15:00:00Z')), { mode: '' }, 'mercredi : hors fenêtre');
   assert.equal(resultsMode(cfg, T('2026-06-01T00:30:00Z')).dueAt, '2026-06-01T12:00:00.000Z', 'heure avancée : lundi 8 h = 12 h UTC');
-  // Réseaux : dimanche soir, Buffer programmé ; Bluesky, Mastodon et Tumblr attendent le lundi.
+  // Réseaux : dimanche soir, Buffer programmé ; Bluesky et Mastodon attendent le lundi. Pas de Tumblr.
   const prep = { mode: 'prepare', dueAt: '2026-11-30T13:00:00.000Z' };
-  assert.deepEqual(['x', 'facebook', 'linkedin', 'bluesky', 'mastodon', 'tumblr'].map((n) => netAction(n, { rm: prep })), ['schedule', 'schedule', 'schedule', 'wait-monday', 'wait-monday', 'wait-monday']);
+  assert.deepEqual(['x', 'facebook', 'linkedin', 'bluesky', 'mastodon'].map((n) => netAction(n, { rm: prep })), ['schedule', 'schedule', 'schedule', 'wait-monday', 'wait-monday']);
   const done = { x: { at: '2026-11-30T01:18:00Z', id: 'b1', dueAt: prep.dueAt } };
   assert.equal(netAction('x', { done, rm: { mode: 'now' } }), 'skip-done', 'lundi : X déjà programmé dimanche, jamais republié');
   assert.equal(netAction('bluesky', { done, rm: { mode: 'now' } }), 'now');
@@ -91,7 +92,7 @@ fs.rmSync(root, { recursive: true, force: true });
   // Garde « déjà publié » et attente des matchs du dimanche.
   const base = { format: 'weekend_results', cfg: { ...cfg, publish: true }, nets: ['x', 'facebook'], now: sun, dry: false, built: { hardDoubt: [] }, key: '2026-11-29', rm: prep };
   assert.equal(decide(base), 'publication réelle autorisée.');
-  assert.match(decide({ ...base, done: { x: { at: 'a' }, facebook: { at: 'b' } } }), /^déjà publié ou programmé pour la fin de semaine du 2026-11-29/);
+  assert.match(decide({ ...base, done: { x: { at: 'a' }, facebook: { at: 'b' } } }), /^déjà publié ou programmé pour la semaine du 2026-11-29/);
   assert.equal(decide({ ...base, done: { x: { at: 'a' }, facebook: { failed: true, attempts: 1 } } }), 'publication réelle autorisée.', 'un réseau en échec : réessai');
   assert.match(decide({ ...base, waiting: [{ team: 'Carabins', time: '19:00' }] }), /pas encore terminé.*Carabins 19:00.*on attend/);
   assert.match(decide({ ...base, rm: { mode: '' }, now: T('2026-11-29T23:00:00Z') }), /^hors de la fenêtre d'envoi/);
