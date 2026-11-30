@@ -1,30 +1,30 @@
 {
-  "updated": "2026-11-30T13:49:16.485Z",
+  "updated": "2026-11-30T15:11:55.570Z",
   "total": 1202,
-  "withImage": 1023,
-  "withCredit": 1023,
-  "cited": 731,
-  "pending": 186,
+  "withImage": 1042,
+  "withCredit": 1042,
+  "cited": 746,
+  "pending": 189,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
   "updatedCount": 2,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "Cinq nouvelles de la semaine",
-      "source": "Quartier Libre",
-      "credit": "Illustration : Mathilde Ségar",
+      "title": "Une rentrée sous le signe du plaisir de vivre",
+      "source": "Le Collectif",
+      "credit": "Photo : Centre Culturel de l’Université de Sherbrooke",
       "cited": true,
-      "method": "figcaption-trailing-fr"
+      "method": "body-tail"
     },
     {
-      "title": "La littérature québécoise : encore intéressante pour les jeunes",
-      "source": "La Pige",
-      "credit": "Photo : Julianne Pilon",
-      "cited": true,
-      "method": "figcaption-paren-kind"
+      "title": "Vos bonnes nouvelles environnementales #39",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
     }
   ]
 }
