@@ -1,12 +1,12 @@
 {
  "_doc": "Politique sociale du Radar (lue par scripts/social/policy.mjs, testée dans tests/social-policy.mjs). Décision de Charles le 9 nov. 2026 : volume réduit 14 jours pour gagner en qualité, au plus une mention de média par jour sur X, aucun abonnement automatique sur X. Dates en jours civils America/Toronto, `until` inclus : après cette date, les plafonds de base (rate-limit.mjs, buffer-pages.json, DAILY_SLOTS) reprennent d'eux-mêmes.",
  "volume": {
-  "_doc": "Volume des publications d'articles UN À UN, permanent (27 nov. 2026, Charles : la une, les revues, les matchs et les résultats les remplacent). Arrêtées sur Facebook, LinkedIn et Threads (plafond 0 dans leur module scripts/social/networks/). Gardées, réduites aux mieux notées, là où le public suit des liens et où chaque publication crédite le média étudiant : Bluesky 3, Mastodon 3, Tumblr 3 (en pause), X 2 (14 h 30 et 17 h 30, entre la revue de 12 h et la une de 19 h 30).",
+  "_doc": "Volume des publications d'articles UN À UN, arrêtées (29 nov. 2026, Charles : la une, les revues, les matchs et les résultats en carrousel les remplacent). Plafond 0 sur Bluesky, Mastodon, Tumblr et X (`perDay: 0` est un vrai zéro ; l'ancien if (!perDay) rouvrait les plafonds de base). Facebook, LinkedIn et Threads étaient déjà arrêtés dans leur module scripts/social/networks/.",
   "active": true,
   "from": "2026-11-27",
   "until": "2099-12-31",
-  "minPerDay": 2,
-  "perDay": { "bluesky": 3, "mastodon": 3, "tumblr": 3, "x": 2 },
+  "minPerDay": 0,
+  "perDay": { "bluesky": 0, "mastodon": 0, "tumblr": 0, "x": 0 },
   "perHour": { "bluesky": 1, "mastodon": 1, "tumblr": 1 },
   "perSourcePerDay": 1,
   "xSlots": ["14:30", "17:30"],
