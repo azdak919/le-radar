@@ -43,14 +43,6 @@ on:
         description: 'Remettre la file au format actuel (formateur partagé, crédits revérifiés ; editPost, même id/heure) au lieu de remplir — canaux selon only'
         type: boolean
         default: false
-      share_now:
-        description: 'Publier tout de suite UN article au hasard (hors file et hors état)'
-        type: boolean
-        default: false
-      share_url:
-        description: 'Avec share_now : URL de l’article précis à publier (même article sur tous les réseaux)'
-        type: string
-        default: ''
       report:
         description: 'Générer aussi le rapport des comptes X'
         type: boolean
@@ -115,8 +107,6 @@ jobs:
           MAX_NEW: ${{ inputs.max_new }}
           MAX_AGE_H: ${{ inputs.max_age_h }}
           SLOT_TIMES: ${{ inputs.slot_times }}
-          SHARE_NOW: ${{ inputs.share_now && 'true' || 'false' }}
-          SHARE_URL: ${{ inputs.share_url }}
           DAILY: ${{ (github.event_name == 'schedule' || inputs.daily) && 'true' || 'false' }}
           EVENING: ${{ github.event.schedule == '7 2 * * *' && 'true' || 'false' }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
@@ -125,7 +115,7 @@ jobs:
         run: node scripts/social/buffer-post.mjs
       - name: Pages Facebook et LinkedIn, Threads si allumé (places libres, heures de pointe)
         id: pages
-        if: ${{ !inputs.reformat && (!inputs.share_now || inputs.share_url != '') && inputs.only != 'x' }}
+        if: ${{ !inputs.reformat && inputs.only != 'x' }}
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_FACEBOOK_CHANNEL_ID: ${{ vars.BUFFER_FACEBOOK_CHANNEL_ID }}
@@ -134,8 +124,6 @@ jobs:
           BUFFER_INSTAGRAM_API_KEY: ${{ secrets.BUFFER_INSTAGRAM_API_KEY }}
           BUFFER_THREADS_CHANNEL_ID: ${{ vars.BUFFER_THREADS_CHANNEL_ID }}
           PAGES_ISSUE_FILE: /tmp/pages-issue.md
-          SHARE_NOW: ${{ inputs.share_now && 'true' || 'false' }}
-          SHARE_URL: ${{ inputs.share_url }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

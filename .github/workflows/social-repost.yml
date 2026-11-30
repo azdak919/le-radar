@@ -39,6 +39,7 @@ env:
 
 jobs:
   repost:
+    if: false # 29 nov. 2026 (Charles) : plus d'articles un à un
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

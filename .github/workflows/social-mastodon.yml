@@ -13,14 +13,6 @@ on:
         description: 'Essai : vérifie l’authentification (aucune publication), aucune publication'
         type: boolean
         default: true
-      share_now:
-        description: 'Publier tout de suite UN article frais (après la mise en service)'
-        type: boolean
-        default: false
-      share_url:
-        description: 'Avec share_now : URL de l’article précis à publier (même article sur tous les réseaux)'
-        type: string
-        default: ''
 
 permissions:
   contents: write
@@ -52,8 +44,6 @@ jobs:
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
           MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE || 'https://piaille.fr' }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || steps.live.outputs.live != 'true' && 'true' || 'false' }}
-          SHARE_NOW: ${{ inputs.share_now && 'true' || 'false' }}
-          SHARE_URL: ${{ inputs.share_url }}
         run: node scripts/social/mastodon-post.mjs
       - name: Commit de l'état (data/mastodon-sent.json seulement)
         if: always()
