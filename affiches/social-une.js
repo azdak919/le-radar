@@ -495,15 +495,33 @@
       c.append(el('span', '', m.circuitText || m.circuit)); card.append(c);
     }
     if (m.kind === 'more') {
-      // « Aussi aujourd'hui » : jours chargés, le reste de la vague en une liste (heure, sport, rencontre), sans logos.
-      card.classList.add('ms-regatta', 'ms-more'); top.lastChild.textContent = m.title || 'Aussi aujourd’hui';
-      card.append(el('h1', 'ms-event', `${m.count}${NB}autre${m.count > 1 ? 's' : ''} match${m.count > 1 ? 's' : ''}`), el('p', 'ms-format', 'Sport étudiant · horaire du jour'));
-      const list = el('div', 'ms-clubs');
-      m.items.forEach((x) => {
-        const row = el('div', 'ms-club ms-line'); const tm = el('div', 'ms-place'); tm.append(el('b', '', x.when || '—')); row.append(tm);
-        const nm = el('div', 'ms-nm'); nm.append(el('b', '', x.text), el('small', '', `${x.emoji ? x.emoji + ' ' : ''}${x.sport}`)); row.append(nm); list.append(row);
-      });
-      if (m.extra) list.append(el('div', 'ms-club more', `et ${m.extra} autre${m.extra > 1 ? 's' : ''} sur le‑radar.ca/sports`));
+      // Listes de matchs : « Aussi aujourd'hui » (jour chargé), « Résultats récents » et « À venir » (jour sans match).
+      // Refait le 30 nov. 2026 (Charles : « mélangeant et illisible ») : la date chevauchait les équipes. Désormais, un
+      // en-tête par jour, l'heure dans une colonne mesurée, une équipe par ligne, le pointage dans sa colonne, et tout
+      // dans le flux (rien en position absolue dans la liste) : un nom long allonge sa ligne, il ne recouvre jamais rien.
+      card.classList.add('ms-regatta', 'ms-more'); top.lastChild.textContent = m.pill || m.title || 'Aussi aujourd’hui';
+      card.append(el('h1', 'ms-event', m.heading || `${m.count}${NB}autre${m.count > 1 ? 's' : ''} match${m.count > 1 ? 's' : ''}`), el('p', 'ms-format', m.sub || 'Horaire du jour'));
+      const res = m.list === 'resultats';
+      const list = el('div', 'ms-list ' + (res ? 'ms-res' : 'ms-sched'));
+      const groups = new Map();
+      m.items.forEach((x) => { const k = x.day || ''; if (!groups.has(k)) groups.set(k, { label: x.dayLabel || '', rows: [] }); groups.get(k).rows.push(x); });
+      for (const g of groups.values()) {
+        // Un seul jour sur une page « Résultats » ou « À venir » : il est déjà le sous-titre, pas d'en-tête en double.
+        const sec = el('section', 'ms-grp'); if (g.label && !(m.list && groups.size === 1)) sec.append(el('h2', 'ms-gday', g.label));
+        for (const x of g.rows) {
+          const row = el('div', 'ms-row'); if (!res) row.append(el('b', 'ms-t', x.time || ''));
+          const body = el('div', 'ms-body');
+          const num = (v) => /^\d+$/.test(String(v));
+          const win = res && num(x.sa) && num(x.sb) && Number(x.sa) !== Number(x.sb) ? (Number(x.sa) > Number(x.sb) ? 'a' : 'b') : '';
+          const tl = (name, score, side, verb) => { const p = el('p', 'ms-tl' + (win && win !== side ? ' lose' : '')); if (verb) p.append(el('span', 'ms-vb', verb + NB)); p.append(el('span', 'ms-tn', name)); if (res && score !== undefined && score !== '') p.append(el('b', 'ms-sc', score)); return p; };
+          body.append(tl(x.a || x.text || '', x.sa, 'a'));
+          if (x.b) body.append(tl(x.b, x.sb, 'b', res ? '' : x.verb));
+          body.append(el('small', 'ms-sp', `${x.emoji ? x.emoji + ' ' : ''}${x.sport || ''}`));
+          row.append(body); sec.append(row);
+        }
+        list.append(sec);
+      }
+      if (m.extra) list.append(el('p', 'ms-extra', `et ${m.extra} autre${m.extra > 1 ? 's' : ''} sur le‑radar.ca/sports`));
       card.append(list);
     }
     if (m.kind === 'regatta-results') {
@@ -542,7 +560,7 @@
     };
     if (m.kind === 'match') card.append(side(m.away, 'away'), el('b', 'ms-vs', 'VS'), side(m.home, 'home'));
     const when = el('div', 'ms-when'); if (m.kind === 'more') when.append(el('span', 'ms-day', m.day)); else when.append(el('b', 'ms-hour' + (m.hour ? '' : ' long'), m.kind === 'regatta-results' ? 'Final' : m.hour || (m.kind === 'regatta' ? 'Toute la journée' : m.dayShort)), el('span', 'ms-day', m.range || m.day)); if (m.where) when.append(el('span', 'ms-where', m.where)); if (m.venue) when.append(el('span', 'ms-venue', m.venue));
-    card.append(when);
+    if (m.kind !== 'more') card.append(when);
     // Pied : mêmes crédits que les autres visuels sociaux (nom complet + mention), en petit ; source des données sportives.
     // Plus de « N de N » sur l'affiche (29 nov. 2026, Charles) : ça créait de la confusion avec la barre d'Instagram,
     // et le total ne restait pas juste si une page était retirée. L'index interne sert encore à l'ordre et à l'espacement Buffer.
@@ -564,22 +582,36 @@
     if (m.kind === 'match' && teamLogos.length === 1) teamLogos[0].remove();
     if (document.fonts && document.fonts.ready) await document.fonts.ready;
     // Noms longs : la police rétrécit jusqu'à tenir sur deux lignes au plus (jamais d'ellipse).
-    const ev = card.querySelector('.ms-event'); if (ev) { let f = 104; while (f > 56 && ev.getBoundingClientRect().bottom > (tiktok ? 700 : 715)) { f -= 4; ev.style.fontSize = f + 'px'; } }
+    // Listes : titre sur une ligne (« Résultats récents », « Prochains matchs », « 9 autres matchs »).
+    const ev = card.querySelector('.ms-event');
+    if (ev && m.kind === 'more') { let f = 96; const one = () => ev.getBoundingClientRect().height <= f * 1.25; while (f > 56 && !one()) { f -= 4; ev.style.fontSize = f + 'px'; } }
+    else if (ev) { let f = 104; while (f > 56 && ev.getBoundingClientRect().bottom > (tiktok ? 700 : 715)) { f -= 4; ev.style.fontSize = f + 'px'; } }
     // Clubs de voile : un nom par ligne, la police rétrécit pour tenir (jamais coupé).
-    // Liste « Aussi aujourd'hui » : équipes avec sigle (« Cougars (Champlain Lennoxville) ») ; la police rétrécit, puis passe à deux lignes.
-    // Une ligne si ça tient à 28 px au moins ; sinon deux lignes coupées après le verbe (« Cheetahs (Vanier) reçoit » / « Géants (Saint‑Jean‑sur‑Richelieu) »),
-    // chaque équipe entière sur sa ligne, police rétrécie au besoin pour la plus longue. Jamais de coupure au milieu d'un nom.
-    card.querySelectorAll('.ms-line .ms-nm b').forEach((b) => {
-      const over = () => b.scrollWidth > b.clientWidth + 1;
-      const f0 = parseFloat(getComputedStyle(b).fontSize); let f = f0;
-      while (f > 28 && over()) { f -= 1; b.style.fontSize = f + 'px'; }
-      if (!over()) return;
-      const parts = b.textContent.match(/^(.*? (?:reçoit|visite)) (.*)$/);
-      if (!parts) { b.style.whiteSpace = 'normal'; b.style.lineHeight = '1.1'; return; }
-      b.textContent = ''; b.append(parts[1], document.createElement('br'), parts[2]); b.style.lineHeight = '1.12';
-      f = f0; b.style.fontSize = f + 'px';
-      while (f > 22 && over()) { f -= 1; b.style.fontSize = f + 'px'; }
-    });
+    // Listes de matchs : mesure réelle. La liste occupe l'espace entre le sous-titre et le pied ; une seule taille de police
+    // pour toute la liste (lisible au téléphone : 30 px au moins pour les équipes), la plus grande qui tient : chaque équipe
+    // sur une ligne, la colonne de l'heure à la largeur de l'heure la plus longue. Si un nom ne tient pas à 30 px, il passe à
+    // la ligne (bloc entier, jamais coupé au tiret) ; la ligne s'allonge, rien ne se chevauche.
+    const ml = card.querySelector('.ms-list');
+    if (ml) {
+      const cb0 = card.getBoundingClientRect().top;
+      const fmt = card.querySelector('.ms-format'), ft0 = card.querySelector('.ms-foot');
+      const top0 = Math.ceil(fmt.getBoundingClientRect().bottom - cb0) + 34;
+      const bottom0 = (tiktok ? 1640 : 1650) - 16;
+      ml.style.top = top0 + 'px'; ml.style.height = (bottom0 - top0) + 'px';
+      const times = [...ml.querySelectorAll('.ms-t')];
+      const lines = [...ml.querySelectorAll('.ms-tl')];
+      const apply = (f) => {
+        ml.style.setProperty('--fs', f + 'px');
+        if (times.length) { ml.style.setProperty('--tw', 'auto'); const w = Math.max(0, ...times.map((t) => { t.style.width = 'max-content'; const r = t.getBoundingClientRect().width; t.style.width = ''; return r; })); ml.style.setProperty('--tw', Math.ceil(w) + 'px'); }
+      };
+      const wide = () => lines.some((p) => p.scrollWidth > p.clientWidth + 1);
+      const tall = () => ml.scrollHeight > ml.clientHeight + 1;
+      let f = 52; apply(f);
+      while (f > 30 && (wide() || tall())) { f -= 1; apply(f); }
+      if (wide()) lines.forEach((p) => { if (p.scrollWidth > p.clientWidth + 1) p.classList.add('wrap'); });
+      while (f > 26 && tall()) { f -= 1; apply(f); }
+      ml.dataset.fs = String(f);
+    }
     // La date suit la liste (lignes sur deux lignes : la liste s'allonge), jamais par-dessus.
     // Vaut aussi pour les régates (28 nov. 2026 : « et 1 autre club » passait sous « Toute la journée »).
     { const sel = '.ms-regatta'; const ls = card.querySelector(sel + ' .ms-clubs'), wh = card.querySelector(sel + ' .ms-when'); const last = ls && ls.lastElementChild;
@@ -587,10 +619,10 @@
     card.querySelectorAll('.ms-club:not(.ms-line) > b, .ms-club:not(.ms-line) .ms-nm b').forEach((b) => { let f = 52; while (f > 30 && b.scrollWidth > b.clientWidth + 1) { f -= 2; b.style.fontSize = f + 'px'; } });
     card.querySelectorAll('.ms-name').forEach((n) => { let f = parseFloat(getComputedStyle(n).fontSize); const lh = () => parseFloat(getComputedStyle(n).lineHeight) || f; while (f > 56 && (n.scrollWidth > n.clientWidth + 1 || n.clientHeight > lh() * 2 + 2)) { f -= 4; n.style.fontSize = f + 'px'; } });
     // Le pied (marque puis crédits) suit le bloc date et lieu, jamais par-dessus.
-    { const wh = card.querySelector('.ms-when'), ft = card.querySelector('.ms-foot'), cb = card.getBoundingClientRect().top;
+    if (m.kind !== 'more') { const wh = card.querySelector('.ms-when'), ft = card.querySelector('.ms-foot'), cb = card.getBoundingClientRect().top;
       const bottom = wh.getBoundingClientRect().bottom - cb, first = ft.firstElementChild.getBoundingClientRect().top - cb;
       if (bottom + 12 > first) { ft.style.top = Math.ceil(bottom + 12) + 'px'; ft.style.bottom = 'auto'; ft.style.height = 'auto'; ft.style.justifyContent = 'flex-start'; } }
-    const overflow = [...card.children].some((c) => c.getBoundingClientRect().bottom > 1920 || c.scrollWidth > c.clientWidth + 2);
+    const overflow = [...card.children].some((c) => c.getBoundingClientRect().bottom > 1920 || c.scrollWidth > c.clientWidth + 2) || !!(ml && ml.scrollHeight > ml.clientHeight + 1);
     return { overflow, shown: 0, sports: 1, sportsDetail: m.kind === 'regatta' ? m.event : m.sport, radio: 0, photo: false, logos: imgs.filter((i) => i.isConnected).length };
   }
   window.renderUne = async function renderUne({ model, format }) {

@@ -138,7 +138,8 @@ assert.equal(pw.length, 4); assert.equal(pw.at(-1).kind, 'more'); assert.equal(p
 assert.ok(pw.slice(0, 3).every((m) => m.uni), 'universitaire d’abord');
 assert.equal(new Set(pw.slice(0, 3).map((m) => m.sport)).size, 3, 'un sport différent avant de répéter');
 const more = L.matchStoryModel(pw.at(-1)).match;
-assert.equal(more.kind, 'more'); assert.equal(more.count, 27); assert.equal(more.items.length, 9); assert.equal(more.extra, 18);
+// 30 nov. 2026 : au plus MORE_MAX (6) lignes par image, le reste en renvoi (une liste de 9 était illisible au téléphone).
+assert.equal(more.kind, 'more'); assert.equal(more.count, 27); assert.equal(more.items.length, L.MORE_MAX); assert.equal(more.extra, 27 - L.MORE_MAX);
 assert.equal(L.matchKey(pw.at(-1)), '2026-11-28:aussi-soir');
 assert.match(L.matchStoryAlt(pw.at(-1)), /Aussi aujourd’hui/);
 
@@ -188,10 +189,10 @@ console.log('match-story dédoublonnage : ok');
   const items = Array.from({ length: 12 }, (_, i) => ({ date: '2026-11-27', kind: 'game', sport: 'Hockey (F)', sportKey: 'hockey', verb: 'reçoit', time: '19:00', teams: [t('Carabins', 'UdeM'), t('Géants' + i, 'Saint-Jean-sur-Richelieu')] }));
   const { match } = L.matchStoryModel({ kind: 'more', date: '2026-11-27', items }, { index: 0, total: 1 });
   assert.match(match.items[0].text, /^Carabins \(UdeM\) reçoit Géants0 \(Saint‑Jean‑sur‑Richelieu\)$/);
-  assert.equal(match.extra, 3);
+  assert.equal(match.extra, 12 - L.MORE_MAX);
   const alt = L.matchStoryAlt({ kind: 'more', date: '2026-11-27', items });
   assert.match(alt, /\(Saint-Jean-sur-Richelieu\)/, 'alt : tirets ordinaires');
-  assert.match(alt, /et 3 autres sur le-radar\.ca\/sports/);
+  assert.match(alt, new RegExp(`et ${12 - L.MORE_MAX} autres sur le-radar\\.ca/sports`));
 }
 console.log('match-story aussi aujourd’hui : ok');
 
