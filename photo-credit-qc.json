@@ -1,37 +1,23 @@
 {
-  "updated": "2026-11-30T07:07:50.914Z",
+  "updated": "2026-11-30T08:11:41.409Z",
   "total": 1214,
-  "withImage": 954,
-  "withCredit": 954,
-  "cited": 669,
-  "pending": 175,
+  "withImage": 955,
+  "withCredit": 955,
+  "cited": 670,
+  "pending": 179,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 9,
-  "fallbackNew": 51,
+  "checked": 50,
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 49,
   "samples": [
-    {
-      "title": "José Mourinho : « The Special One »",
-      "source": "Le Club-École",
-      "credit": "Image tirée du compte X de Fabrizio Romano",
-      "cited": true,
-      "method": "tiree-attribution"
-    },
     {
       "title": "Cinq nouvelles de la semaine",
       "source": "Quartier Libre",
       "credit": "Illustration : Mathilde Ségar",
       "cited": true,
       "method": "figcaption-trailing-fr"
-    },
-    {
-      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
-      "source": "The Plant",
-      "credit": "Image via Pinterest",
-      "cited": true,
-      "method": "via-attribution"
     }
   ]
 }
