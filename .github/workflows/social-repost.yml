@@ -1,4 +1,5 @@
 name: Social — correction de crédit (supprimer et republier)
+# 29 nov. 2026 (Charles) : republication manuelle d'articles seuls désactivée. La une, la revue et les formats ne passent pas par ce workflow.
 
 # Manuel seulement. Supprime les publications des articles listés (Bluesky, files Buffer) et les
 # republie au format normal avec le crédit actuel du flux. Posts X déjà envoyés : listés dans le
