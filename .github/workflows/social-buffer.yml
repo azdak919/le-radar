@@ -1,5 +1,8 @@
 name: Social — Buffer (X @le_radar_ca, Pages Facebook et LinkedIn)
 
+# 29 nov. 2026 (Charles) : plus d'articles un à un. Les entrées share_now / share_url sont fermées.
+# La une, la revue et les formats restent sur leurs propres workflows. Les posts X déjà en file Buffer devront être annulés plus tard.
+
 # Feed.xml → file Buffer (forfait gratuit, 10 posts) → X. Coût : 0 $.
 # Canaux : X, Page Facebook et page LinkedIn « LE-RADAR.ca » (scripts/social/buffer-pages-post.mjs :
 # places libres seulement, heures de pointe de data/social/posting-windows.json, rodage, aucun @).
