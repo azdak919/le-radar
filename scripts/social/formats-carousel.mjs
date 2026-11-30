@@ -11,6 +11,7 @@ import { winnerBlipPaint } from './winner-blip.mjs';
 import { radarCoverHtml, radarCoverCss, antennaMarkSvg, computeCoverContacts, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS } from './formats-carousel-cover.mjs';
 import { tileVisual, winnerPaint, brandColorFor, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL } from './result-tile.mjs';
 import { harvestStudentSportPhotos, matchPhotoForGame } from './student-sport-photos.mjs';
+import { collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER } from './radio-sports-week.mjs';
 
 const require = createRequire(import.meta.url);
 const { buildAcronymMap } = require('../institution-labels-lib.js');
@@ -25,7 +26,7 @@ export const SLOGAN = 'Journaux, radios et sports étudiants du Québec, réunis
 export const KICKER = 'Sport étudiant';
 
 const COPYLEFT = '<span class="cl" aria-label="copyleft">©</span>';
-export { RESULTS_SOURCE, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL, compactSchool };
+export { RESULTS_SOURCE, collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, winnerBlipPaint, tileVisual, winnerPaint, brandColorFor, harvestStudentSportPhotos, matchPhotoForGame, antennaMarkSvg, computeCoverContacts, radarCoverHtml, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, resultTileHtml, resultTilePageCss, tileDate, PHOTO_TILE_VEIL, compactSchool };
 /** @deprecated préférer socialFootHtml / RESULTS_SOURCE : le pied partagé des visuels sociaux. */
 export const CREDITS_SPORT = `<span class="nowrap">${RESULTS_SOURCE}</span><br /><span class="nowrap">Projet indépendant, sans affiliation · Mise en page ${COPYLEFT}\u00A0Azdak CC\u00A0BY\u00A04.0.</span>`;
 
@@ -83,7 +84,14 @@ export function weekendCarouselModel(sportsData, now = Date.now(), cfg = {}) {
       since: win.start,
       until: win.end,
     });
-  return { window: win, ...carouselGames(games), rejected, games, photos };
+  const radio = collectRadioSportsWeek({
+    list: cfg.radioShows,
+    schedules: cfg.radioSchedules,
+    stations: cfg.radioStations,
+    now,
+    sundayFromHour: cfg.prepare?.fromHour ?? null,
+  });
+  return { window: win, ...carouselGames(games), rejected, games, photos, radio };
 }
 
 export function groupGames(list) {
@@ -249,15 +257,25 @@ export function truncateCarousel(pages, max) {
   if (!pages?.length) return [];
   if (pages.length <= max) return pages;
   if (max <= 1) return [pages[0]];
-  if (max === 2) return [pages[0], pages[pages.length - 1]];
-  return [pages[0], ...pages.slice(1, -1).slice(0, max - 2), pages[pages.length - 1]];
+  const last = pages[pages.length - 1];
+  if (max === 2) return [pages[0], last];
+  const radioIdx = pages.findIndex((p) => p && p.kind === 'radio');
+  const hasRadio = radioIdx > 0 && radioIdx < pages.length - 1;
+  if (hasRadio) {
+    const tiles = pages.slice(1, radioIdx);
+    const room = max - 3;
+    if (room <= 0) return [pages[0], pages[radioIdx], last];
+    return [pages[0], ...tiles.slice(0, room), pages[radioIdx], last];
+  }
+  return [pages[0], ...pages.slice(1, -1).slice(0, max - 2), last];
 }
 
 export function planPages(model, sizeKey) {
   const { w, h, budget } = SIZES[sizeKey];
   const { uni, coll, otherCount } = model;
   const content = paginateTilePages(uni, coll);
-  return { w, h, budget, content, total: content.length + 2, uni, coll, otherCount };
+  const radio = model.radio?.shows?.length ? model.radio : null;
+  return { w, h, budget, content, radio, total: content.length + 2 + (radio ? 1 : 0), uni, coll, otherCount };
 }
 
 function tileSides(g) {
@@ -347,6 +365,48 @@ ${socialFootCss({ align: 'start', inset: 64 })}
 `.trim();
 }
 
+export function radioPageCss(w, h) {
+  const compact = h <= 1350;
+  const headH = compact ? 248 : 268;
+  const footH = compact ? 180 : 200;
+  const title = compact ? 36 : 40;
+  return `
+.radio-page .head { height: ${headH}px; padding: 36px 64px 20px; }
+.radio-page .head h1 { font-size: ${title}px; line-height: 1.15; flex-wrap: nowrap; align-items: flex-start; }
+.radio-page .head h1 .ttl { flex: 1 1 0; min-width: 0; }
+.radio-list { position: absolute; top: ${headH}px; left: 0; right: 0; bottom: ${footH}px;
+  padding: 12px 64px 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; box-sizing: border-box; }
+.radio-show { padding: 20px 0; border-bottom: 2px dotted #ccc; flex: 0 0 auto; min-width: 0; }
+.radio-show:last-child { border-bottom: 0; }
+.radio-show h2 { margin: 0; font: 700 34px/1.15 'Source Serif 4', Georgia, serif; letter-spacing: -0.02em; }
+.radio-show .sport { margin: 6px 0 0; font: 600 22px/1.25 Inter, sans-serif; color: #333; }
+.radio-show .st { margin: 8px 0 0; font: 400 24px/1.35 Inter, sans-serif; color: #111; }
+.radio-page .ms-foot { height: ${footH}px; box-sizing: border-box; justify-content: center; padding: 12px 64px 16px; }
+`.trim();
+}
+
+export function radioPageHtml(radio, w, h, { when = '' } = {}) {
+  const items = (radio?.shows || []).map((show) => {
+    const rows = (show.when || []).map((line) => `<p class="st">${esc(line)}</p>`).join('');
+    return `<article class="radio-show">
+      <h2>${esc(show.title)}</h2>
+      <p class="sport">${esc(show.sport || '')}</p>
+      ${rows}
+    </article>`;
+  }).join('');
+  const brand = `<div class="brand"><img src="ICON_SRC" alt="" /><span>LE‑RADAR.ca</span></div>`;
+  const title = radio?.title || RADIO_PAGE_TITLE;
+  return `<div class="page tile-page radio-page" style="width:${w}px;height:${h}px">
+  <header class="head">
+    <div class="row">${brand}<p class="when">${esc(when)}</p></div>
+    <p class="kicker">${esc(RADIO_PAGE_KICKER)}</p>
+    <h1><span class="sport-emo" aria-hidden="true">📻</span><span class="ttl">${esc(title)}</span></h1>
+  </header>
+  <div class="radio-list">${items}</div>
+  ${socialFootHtml({ iconSrc: 'ICON_SRC', dataSource: RESULTS_SOURCE, glide: GLIDE, tone: 'ink' })}
+</div>`;
+}
+
 export function coverHtml(model, w, h) {
   const when = longWeekendLabel(model.window.start, model.window.end);
   return radarCoverHtml(model, w, h, { title: model.title || RESULTS_TITLE, when, glide: GLIDE });
@@ -391,16 +451,24 @@ export function buildPageHtmls(model, sizeKey) {
   const { w, h, content, total } = plan;
   const css = pageCss(w, h);
   const wrap = (inner, extra = '') => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>${css}${extra}</style></head><body>${inner}</body></html>`;
+  const listWhen = (model.window?.start && model.window?.end) ? longWeekendLabel(model.window.start, model.window.end) : '';
+  const radio = plan.radio || (model.radio?.shows?.length ? model.radio : null);
+  const radioWhen = (radio?.week?.start && radio?.week?.end) ? longWeekendLabel(radio.week.start, radio.week.end) : '';
   const pages = [
     { kind: 'cover', html: wrap(coverHtml(model, w, h), radarCoverCss(w, h)) },
-    ...content.map((page, i) => ({
+    ...content.map((page) => ({
       kind: 'list',
       html: wrap(listPageHtml(page, w, h, {
-        when: (model.window?.start && model.window?.end) ? longWeekendLabel(model.window.start, model.window.end) : '',
+        when: listWhen,
         photos: model.photos || [],
       }), resultTilePageCss(w, h)),
       page,
     })),
+    ...(radio ? [{
+      kind: 'radio',
+      html: wrap(radioPageHtml(radio, w, h, { when: radioWhen }), `${resultTilePageCss(w, h)}
+${radioPageCss(w, h)}`),
+    }] : []),
     { kind: 'finale', html: wrap(finaleHtml(model, w, h)) },
   ];
   return { ...plan, pages, sizeKey };

@@ -9,7 +9,11 @@ import {
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
   paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint, compactSchool,
+  collectRadioSportsWeek, RADIO_PAGE_TITLE, radioPageHtml,
 } from '../scripts/social/formats-carousel.mjs';
+import {
+  radioWeekWindow, stationLine, formatTime, formatRange, formatSlots,
+} from '../scripts/social/radio-sports-week.mjs';
 import { PHOTO_TILE_VEIL, photoTileBackground, brandColorFor } from '../scripts/social/result-tile.mjs';
 
 const team = (x, extra = {}) => ({ sector: 'universitaire', division: null, sex: 'M', nickname: 'X', fullName: 'Université de Montréal', results: [], ...x, ...extra });
@@ -364,3 +368,138 @@ assertCoverLayoutClear(layoutCoverClusters(computeCoverContacts(bulky), 1080, 13
 assert.equal(brandColorFor('Université de Sherbrooke').color, '#00A759', 'UdeS : vert fierté officiel');
 assert.equal(brandColorFor("Bishop's University").color, '#582C83', 'Bishop’s : pourpre officiel');
 assert.equal(brandColorFor('University of New Brunswick').color, '#E4002B', 'UNB : rouge Pantone 185, hexa web usuel');
+
+
+// ── Page radio (liste revue + grilles) ──────────────────────────────────────
+const reviewed = JSON.parse(readFileSync(new URL('../data/social/radio-sports-shows.json', import.meta.url), 'utf8'));
+assert.equal(reviewed.shows.length, 6);
+assert.ok(!reviewed.shows.some((s) => /rois de l['’]arène|Free Kick|Au delà du geste|North-South/i.test(s.title)));
+assert.deepEqual(reviewed.shows.find((s) => s.id === 'le-terrain-sportif').stations, ['cism', 'cfak']);
+assert.equal(reviewed.shows.filter((s) => s.kind === 'match').length, 2);
+
+assert.equal(formatTime('10:00'), '10\u00A0h');
+assert.equal(formatTime('10:30'), '10\u00A0h\u00A030');
+assert.equal(formatTime('21:59'), '21\u00A0h\u00A059');
+assert.equal(formatTime('07:00'), '7\u00A0h');
+assert.equal(formatRange('20:00', '21:59'), '20\u00A0h–21\u00A0h\u00A059');
+assert.equal(formatSlots([{ day: 3, start: '10:00', end: '11:00' }, { day: 5, start: '13:30', end: '15:00' }, { day: 4, start: '11:30', end: '12:30' }]),
+  'mercredi 10\u00A0h–11\u00A0h, jeudi 11\u00A0h\u00A030–12\u00A0h\u00A030 et vendredi 13\u00A0h\u00A030–15\u00A0h');
+assert.equal(stationLine({ fullName: 'CFAK 88,3 FM', city: 'Sherbrooke' }), 'CFAK 88,3 FM · Sherbrooke');
+assert.equal(stationLine({ fullName: 'CJLO 1690 AM', city: 'Montréal' }), 'CJLO 1690 AM · Montréal');
+
+const stationsFix = [
+  { id: 'chyz', fullName: 'CHYZ 94,3 FM', city: 'Québec' },
+  { id: 'cism', fullName: 'CISM 89,3 FM', city: 'Montréal' },
+  { id: 'cfak', fullName: 'CFAK 88,3 FM', city: 'Sherbrooke' },
+  { id: 'cjlo', fullName: 'CJLO 1690 AM', city: 'Montréal' },
+];
+const grid = (id, week, slots) => [id, { id, verifiedWeekOf: week, grid: slots }];
+const mondayNight = Date.parse('2026-11-30T08:00:00-05:00');
+assert.deepEqual(radioWeekWindow(mondayNight), { start: '2026-11-30', end: '2026-12-06', key: '2026-11-30' });
+assert.deepEqual(radioWeekWindow(Date.parse('2026-11-29T20:00:00-05:00'), { sundayFromHour: 20 }), { start: '2026-11-30', end: '2026-12-06', key: '2026-11-30' });
+
+const magazineSlots = {
+  stations: Object.fromEntries([
+    grid('chyz', '2026-11-23', [
+      { day: 3, start: '10:00', end: '11:00', title: 'Conduite Antisportive' },
+      { day: 4, start: '11:30', end: '12:30', title: 'Conduite Antisportive' },
+      { day: 5, start: '13:30', end: '15:00', title: 'Conduite Antisportive' },
+      { day: 0, start: '14:45', end: '17:30', title: 'Remparts de Québec' },
+    ]),
+    grid('cism', '2026-11-23', [
+      { day: 1, start: '05:30', end: '07:00', title: 'Le terrain sportif' },
+    ]),
+    grid('cfak', '2026-11-23', [
+      { day: 1, start: '20:00', end: '21:59', title: 'Le terrain sportif' },
+    ]),
+    grid('cjlo', '2026-11-23', [
+      { day: 1, start: '13:00', end: '14:00', title: 'The Tommy John Show' },
+      { day: 4, start: '12:00', end: '13:00', title: 'The Power Hour' },
+      { day: 3, start: '12:00', end: '13:00', title: 'North-South Hockey' },
+    ]),
+  ]),
+};
+
+const weekA = collectRadioSportsWeek({
+  list: reviewed, schedules: magazineSlots, stations: stationsFix, now: mondayNight,
+});
+assert.equal(weekA.week.start, '2026-11-30');
+assert.deepEqual(weekA.shows.map((s) => s.id), [
+  'le-terrain-sportif', 'the-tommy-john-show', 'conduite-antisportive', 'the-power-hour',
+], 'magazines retenus, matchs écartés si la grille n’est pas celle de la semaine couverte, North-South absent de la liste revue');
+const terrain = weekA.shows.find((s) => s.id === 'le-terrain-sportif');
+assert.equal(terrain.appearances.length, 2, 'une émission, deux stations');
+assert.equal(terrain.when.length, 2);
+assert.match(terrain.when[0], /CISM 89,3 FM · Montréal/);
+assert.match(terrain.when[1], /CFAK 88,3 FM · Sherbrooke/);
+assert.match(terrain.when[0], /lundi 5\u00A0h\u00A030–7\u00A0h/);
+assert.match(terrain.when[1], /lundi 20\u00A0h–21\u00A0h\u00A059/);
+assert.equal(weekA.shows.some((s) => s.title === 'Football du Rouge et Or'), false, 'pas de créneau : omis, horaire non inventé');
+assert.equal(weekA.shows.some((s) => /Remparts|North-South|Free Kick|rois de l/i.test(s.title)), false);
+
+const currentMatchGrid = {
+  stations: {
+    ...magazineSlots.stations,
+    chyz: {
+      ...magazineSlots.stations.chyz,
+      verifiedWeekOf: '2026-11-30',
+      grid: [
+        ...magazineSlots.stations.chyz.grid,
+        { day: 6, start: '14:30', end: '18:30', title: 'Football du Rouge et Or' },
+      ],
+    },
+  },
+};
+const weekB = collectRadioSportsWeek({
+  list: reviewed, schedules: currentMatchGrid, stations: stationsFix, now: mondayNight,
+});
+assert.ok(weekB.shows.some((s) => s.id === 'remparts-de-quebec'));
+assert.ok(weekB.shows.some((s) => s.id === 'football-du-rouge-et-or'));
+assert.match(weekB.shows.find((s) => s.id === 'remparts-de-quebec').sport, /Hockey junior majeur/);
+assert.match(weekB.shows.find((s) => s.id === 'football-du-rouge-et-or').when.join(' '), /samedi 14\u00A0h\u00A030–18\u00A0h\u00A030/);
+
+const emptyWeek = collectRadioSportsWeek({
+  list: reviewed,
+  schedules: { stations: { chyz: { verifiedWeekOf: '2026-11-23', grid: [{ day: 1, start: '08:00', end: '10:00', title: 'Lundi Indie' }] } } },
+  stations: stationsFix,
+  now: mondayNight,
+});
+assert.equal(emptyWeek.shows.length, 0);
+
+const radioModel = {
+  window: { start: '2026-11-23', end: '2026-11-29' },
+  uni: [uni[0]],
+  coll: [],
+  otherCount: 0,
+  photos: [],
+  radio: weekA,
+};
+const radioBuilt = buildPageHtmls(radioModel, '3x4');
+const kinds = radioBuilt.pages.map((p) => p.kind);
+assert.deepEqual(kinds, ['cover', 'list', 'radio', 'finale']);
+assert.equal(radioBuilt.total, 4);
+const radioHtml = radioBuilt.pages.find((p) => p.kind === 'radio').html;
+assert.match(radioHtml, /Les émissions sportives de la semaine dans les radios étudiantes/);
+assert.match(radioHtml, /Conduite Antisportive/);
+assert.match(radioHtml, /Le terrain sportif/);
+assert.match(radioHtml, /CISM 89,3 FM · Montréal/);
+assert.match(radioHtml, /CFAK 88,3 FM · Sherbrooke/);
+assert.match(radioHtml, /The Tommy John Show/);
+assert.match(radioHtml, /The Power Hour/);
+assert.match(radioHtml, /Football américain/);
+assert.match(radioHtml, /Actualité sportive/);
+assert.ok(!/\(F\)|\(H\)|\(M\)/.test(radioHtml));
+assert.ok(!/Remparts|Football du Rouge|rois de l|Free Kick|Au delà|North-South|logo.*universit|assets\/logos\/stations/i.test(radioHtml));
+assert.match(radioHtml, /lundi 30 novembre au dimanche 6 décembre 2026/, 'dates de la semaine à venir, pas de la semaine des résultats');
+assert.match(radioHtml, /ms-foot/);
+assert.match(radioHtml, /ICON_SRC/, 'logo du Radar seulement');
+
+const noRadioBuilt = buildPageHtmls({ window: { start: '2026-11-23', end: '2026-11-29' }, uni: [uni[0]], coll: [], otherCount: 0, radio: emptyWeek }, '3x4');
+assert.deepEqual(noRadioBuilt.pages.map((p) => p.kind), ['cover', 'list', 'finale'], 'page omise s’il n’y a aucune émission');
+
+const named = (kind) => ({ kind });
+const longSet = [named('cover'), named('list'), named('list'), named('list'), named('radio'), named('finale')];
+assert.deepEqual(truncateCarousel(longSet, 4).map((p) => p.kind), ['cover', 'list', 'radio', 'finale'], 'troncature : on garde la page radio devant la finale');
+assert.deepEqual(truncateCarousel(['c', '2', '3', '4', '5', 'f'], 4), ['c', '2', '3', 'f'], 'sans page radio, le comportement précédent reste');
+
+console.log('social-formats-carousel radio : ok');

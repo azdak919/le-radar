@@ -10,6 +10,21 @@ const { unpackSportsPayload } = createRequire(import.meta.url)('../sports-payloa
 import { ICON_ASSET, SIZES, buildPageHtmls, weekendCarouselModel, antennaMarkSvg } from './formats-carousel.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+
+function readJsonIfPresent(rel) {
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) return null;
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+function radioCfg(cfg = {}) {
+  const out = { ...cfg };
+  if (!out.radioShows) out.radioShows = readJsonIfPresent('data/social/radio-sports-shows.json');
+  if (!out.radioSchedules) out.radioSchedules = readJsonIfPresent('radio-schedules.json');
+  if (!out.radioStations) out.radioStations = readJsonIfPresent('radios.json');
+  return out;
+}
+
 const FONT = {
   FONT_SERIF_700: 'mobile/app/fonts/source-serif-4-700.woff2',
   FONT_SERIF_600: 'mobile/app/fonts/source-serif-4-600.woff2',
@@ -73,7 +88,7 @@ export async function renderCarousel(sportsData, { now = Date.now(), cfg = {}, o
       }
     } catch {}
   }
-  const model = weekendCarouselModel(data, now, cfg);
+  const model = weekendCarouselModel(data, now, radioCfg(cfg));
   const out = { model, sizes: {} };
   for (const sizeKey of ['3x4', '4x5']) {
     out.sizes[sizeKey] = await renderSize(model, sizeKey, path.join(outDir, sizeKey));

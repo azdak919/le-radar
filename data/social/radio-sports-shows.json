@@ -1,0 +1,58 @@
+{
+  "title": "Les émissions sportives de la semaine dans les radios étudiantes",
+  "reviewedAt": "2026-11-30",
+  "note": "Liste revue par Charles le 30 novembre 2026. Les créneaux de la semaine viennent uniquement de radio-schedules.json ; aucun horaire n’est inventé. Une émission sans plage dans la grille de la semaine est omise. Les diffusions de matchs (kind: match) ne sont retenues que si verifiedWeekOf de la station correspond au lundi de la semaine couverte.",
+  "shows": [
+    {
+      "id": "conduite-antisportive",
+      "title": "Conduite Antisportive",
+      "stations": ["chyz"],
+      "url": "https://chyz.ca/emission/conduite-antisportive/",
+      "sport": "Actualité sportive",
+      "kind": "magazine"
+    },
+    {
+      "id": "le-terrain-sportif",
+      "title": "Le terrain sportif",
+      "stations": ["cism", "cfak"],
+      "url": {
+        "cism": "https://cism893.ca/emissions/le-terrain-sportif",
+        "cfak": "https://www.cfak.ca/balados/soccerlove/"
+      },
+      "sport": "Actualité sportive",
+      "kind": "magazine"
+    },
+    {
+      "id": "the-tommy-john-show",
+      "title": "The Tommy John Show",
+      "stations": ["cjlo"],
+      "url": "https://www.cjlo.com/shows/the-tommy-john-show",
+      "sport": "Actualité sportive",
+      "kind": "magazine"
+    },
+    {
+      "id": "the-power-hour",
+      "title": "The Power Hour",
+      "stations": ["cjlo"],
+      "url": "https://www.cjlo.com/shows/the-power-hour",
+      "sport": "Football américain",
+      "kind": "magazine"
+    },
+    {
+      "id": "remparts-de-quebec",
+      "title": "Remparts de Québec",
+      "stations": ["chyz"],
+      "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/",
+      "sport": "Hockey junior majeur",
+      "kind": "match"
+    },
+    {
+      "id": "football-du-rouge-et-or",
+      "title": "Football du Rouge et Or",
+      "stations": ["chyz"],
+      "url": "https://chyz.ca/emission/football-du-rouge-et-or/",
+      "sport": "Football universitaire",
+      "kind": "match"
+    }
+  ]
+}
