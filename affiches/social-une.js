@@ -604,11 +604,14 @@
         ml.style.setProperty('--fs', f + 'px');
         if (times.length) { ml.style.setProperty('--tw', 'auto'); const w = Math.max(0, ...times.map((t) => { t.style.width = 'max-content'; const r = t.getBoundingClientRect().width; t.style.width = ''; return r; })); ml.style.setProperty('--tw', Math.ceil(w) + 'px'); }
       };
-      const wide = () => lines.some((p) => p.scrollWidth > p.clientWidth + 1);
+      // Le nom (.ms-tn) rétrécit dans sa ligne flexible : on le mesure lui aussi, sinon il passe sous le pointage sans que
+      // la ligne paraisse trop large (30 nov. 2026 : « Cyclones (Lanaudière à L’Assomption) » sur le « 0 »).
+      const over = (p) => p.scrollWidth > p.clientWidth + 1 || [...p.querySelectorAll('.ms-tn')].some((n) => n.scrollWidth > n.clientWidth + 1);
+      const wide = () => lines.some(over);
       const tall = () => ml.scrollHeight > ml.clientHeight + 1;
       let f = 52; apply(f);
       while (f > 30 && (wide() || tall())) { f -= 1; apply(f); }
-      if (wide()) lines.forEach((p) => { if (p.scrollWidth > p.clientWidth + 1) p.classList.add('wrap'); });
+      if (wide()) lines.forEach((p) => { if (over(p)) p.classList.add('wrap'); });
       while (f > 26 && tall()) { f -= 1; apply(f); }
       ml.dataset.fs = String(f);
     }
