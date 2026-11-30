@@ -19,7 +19,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
-import { socialModel, withVenues } from './revue-social-pick.mjs';
+import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
 const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
@@ -94,7 +94,15 @@ async function printLinkedIn(browser, id) {
   const file = join(root, 'data/revue/reviews', `${id}.json`);
   if (!existsSync(file)) { console.log(`   (carrousel LinkedIn sauté : ${file} absent)`); return; }
   // Réseaux seulement : les meilleurs articles (note sociale). La page et les PDF d'impression restent complets.
-  const model = await withVenues(socialModel(JSON.parse(readFileSync(file, 'utf8')), { root }));
+  // Pages sport : jamais un match déjà commencé à la dernière publication prévue (formats.revue), et « Prochains matchs »
+  // complété par les matchs réels de sports-masthead.json quand la fenêtre de la revue (3 jours) en donne moins de 5.
+  const raw = JSON.parse(readFileSync(file, 'utf8'));
+  const { CFG: REVUE_CFG } = await import('../social/revue-post.mjs');
+  const notBefore = latestPostTime(REVUE_CFG.slots, raw.edition?.id);
+  let masthead = null;
+  try { masthead = JSON.parse(readFileSync(join(root, 'sports-masthead.json'), 'utf8')); } catch { /* sans complément */ }
+  const model = await withVenues(socialModel(raw, { root, notBefore, extra: extraSports(masthead, raw.edition?.day) }));
+  console.log(`   sport : matchs annoncés à partir de ${notBefore || '—'} le ${raw.edition?.day}`);
   const html = renderLinkedInCarousel(model);
   const page = await browser.newPage({ viewport: { width: LI_W, height: LI_H } });
   // Servi depuis la même origine que le site local : sinon (about:blank) les polices du site sont refusées.

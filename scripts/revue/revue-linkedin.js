@@ -158,23 +158,25 @@ function dedupeGames(list = []) {
 }
 
 /**
- * Pages sport du carrousel, selon la place laissée par les articles (10 images au plus) :
- *  - 2 pages libres ou plus : « Résultats récents » puis « Prochains matchs », 5 rencontres au plus chacune ;
- *  - 1 page libre : une page « Sport étudiant » (2 résultats et 3 matchs à venir, ou 5 d'une seule liste) ;
- *  - aucune : 3 rencontres au plus sur la page de fin, avec la radio et le lien.
+ * Pages sport du carrousel, selon la place laissée par les articles (10 images au plus) et le nombre de rencontres :
+ *  - une liste d'au moins PAGE_MIN rencontres a sa page (« Résultats récents », « Prochains matchs »), 5 au plus ;
+ *  - une liste plus courte va sur la page de fin, avec la radio et le lien (3 rencontres au plus) : jamais une page
+ *    à moitié vide (30 nov. 2026 : « Prochains matchs » à 2 lignes, les deux tiers de la page vides) ;
+ *  - deux listes courtes qui ne tiennent pas sur la page de fin : une page « Sport étudiant » commune (5 au plus) ;
+ *  - une seule place libre et deux listes longues : la page commune (2 résultats, 3 matchs à venir) ;
+ *  - aucune place libre (8 articles) : 3 rencontres au plus sur la page de fin.
  * Choix : les plus populaires (scripts/revue/revue-social-pick.mjs → pickSports), la voile toujours, hors plafond.
  * Affichage : chronologique (résultats du plus récent au plus ancien, à venir du plus proche au plus lointain).
  * Ce qui n'est pas montré est annoncé (« Et 12 autres sur le‑radar.ca/sports »), jamais retiré en silence.
  */
+const PAGE_MIN = 4;
 function sportsPlan(model = {}, nItems = 0) {
   const res = dedupeGames(model.sports?.results || []), nxt = dedupeGames(model.sports?.next || []);
   const plan = { pages: [], inline: null };
   if (!res.length && !nxt.length) return plan;
   const free = Math.max(0, CAROUSEL_MAX - 2 - nItems);
+  const P = core.LIST_PER_PAGE, I = SPORT_INLINE_MAX;
   const take = (list, n) => { const sail = list.filter(isSail); return [...sail, ...list.filter((g) => !isSail(g)).slice(0, Math.max(0, n))]; };
-  const caps = free >= 2 ? [core.LIST_PER_PAGE, core.LIST_PER_PAGE]
-    : free === 1 ? (res.length && nxt.length ? [2, core.LIST_PER_PAGE - 2] : [core.LIST_PER_PAGE, core.LIST_PER_PAGE])
-      : (res.length && nxt.length ? [1, SPORT_INLINE_MAX - 1] : [SPORT_INLINE_MAX, SPORT_INLINE_MAX]);
   const section = (list, all, n) => {
     const shown = take(all, n);
     return { list, heading: list === 'resultats' ? 'Résultats' : 'À venir', more: all.length - shown.length,
@@ -184,10 +186,25 @@ function sportsPlan(model = {}, nItems = 0) {
     const days = sections.flatMap((x) => x.rows.map((r) => r.date)).filter(Boolean).sort();
     return { title, sub: core.dayRange(days[0], days.at(-1)), sections, more: sections.reduce((n, x) => n + x.more, 0) };
   };
-  const S = [res.length ? section('resultats', res, caps[0]) : null, nxt.length ? section('avenir', nxt, caps[1]) : null].filter(Boolean);
-  if (free >= 2) plan.pages = S.map((x) => block(x.list === 'resultats' ? 'Résultats récents' : 'Prochains matchs', [x]));
-  else if (free === 1) plan.pages = [block(S.length === 1 ? (S[0].list === 'resultats' ? 'Résultats récents' : 'Prochains matchs') : 'Sport étudiant', S)];
-  else plan.inline = block('Sport étudiant', S);
+  const titleOf = (list) => (list === 'resultats' ? 'Résultats récents' : 'Prochains matchs');
+  const R = (n) => (res.length ? [section('resultats', res, n)] : []), N = (n) => (nxt.length ? [section('avenir', nxt, n)] : []);
+  // Sans place libre : la page de fin seulement.
+  if (!free) { plan.inline = block('Sport étudiant', res.length && nxt.length ? [...R(1), ...N(I - 1)] : [...R(I), ...N(I)]); return plan; }
+  const longR = res.length >= PAGE_MIN, longN = nxt.length >= PAGE_MIN;
+  if (longR && longN) {
+    if (free >= 2) plan.pages = [block(titleOf('resultats'), R(P)), block(titleOf('avenir'), N(P))];
+    else plan.pages = [block('Sport étudiant', [...R(2), ...N(P - 2)])];
+  } else if (longR || longN) {
+    // La liste longue a sa page ; la courte (s'il y en a une) va sur la page de fin.
+    plan.pages = [block(titleOf(longR ? 'resultats' : 'avenir'), longR ? R(P) : N(P))];
+    const short = longR ? N(I) : R(I);
+    if (short.length) plan.inline = block('Sport étudiant', short);
+  } else if (res.length + nxt.length <= I) {
+    plan.inline = block('Sport étudiant', [...R(I), ...N(I)]);
+  } else {
+    const r = Math.min(res.length, P - Math.min(nxt.length, 2));
+    plan.pages = [block(res.length && nxt.length ? 'Sport étudiant' : titleOf(res.length ? 'resultats' : 'avenir'), [...R(r), ...N(P - r)])];
+  }
   return plan;
 }
 
@@ -208,7 +225,7 @@ function sportsBlock(blk, { inline = false } = {}) {
     // Un seul jour sur la page (et une seule liste) : il est déjà le sous-titre, pas d'en-tête en double.
     const showDay = two || inline || groups.size > 1;
     // Page de fin (place comptée) : pas de titre de section, l'en-tête du jour le porte (« Résultats · Mardi 24 novembre »).
-    const dayTxt = (day) => (inline && two ? `${x.heading} · ${core.cap(core.frDay(day))}` : core.cap(core.frDay(day)));
+    const dayTxt = (day) => (inline ? `${x.heading} · ${core.cap(core.frDay(day))}` : core.cap(core.frDay(day)));
     const grp = [...groups].map(([day, rows]) => `<div class="li-sp-grp">${showDay && day ? `<h4 class="li-sp-day">${esc(dayTxt(day))}</h4>` : ''}${rows.map((r) => {
       const tl = (name, score, side, verb) => `<p class="li-sp-tl${r.win && r.win !== side ? ' lose' : r.win === side ? ' win' : ''}">${verb ? `<span class="li-sp-vb">${esc(verb)}</span>` : ''}<span class="li-sp-tn">${esc(name)}</span>${res && score !== '' ? `<b class="li-sp-sc">${esc(score)}</b>` : ''}</p>`;
       return `<div class="li-sp-row" data-date="${esc(r.date)}"${r.keep ? ' data-keep="1"' : ''}>${res ? '' : `<b class="li-sp-t">${esc(r.time)}</b>`}<div class="li-sp-body">${tl(r.a, r.sa, 'a')}${r.b ? tl(r.b, r.sb, 'b', r.verb) : ''}<small class="li-sp-sp">${esc([r.sport, r.venue].filter(Boolean).join(' · '))}</small></div></div>`;
@@ -473,4 +490,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, CAROUSEL_MAX, SPORT_INLINE_MAX, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };

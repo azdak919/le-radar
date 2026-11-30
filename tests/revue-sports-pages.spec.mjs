@@ -36,13 +36,29 @@ const LONGS = {
     ],
   },
 };
-// Carrousels réels : 1 article (deux pages sport), 7 articles (une page sport), 8 articles (sport sur la page de fin).
+// Matchs à venir réels des 3 et 4 déc. 2026 (sports-masthead.json du 30 nov., ceux de la story du même matin) :
+// complément de « Prochains matchs » quand la fenêtre de la revue (3 jours) n'en donne que 2.
+const g4 = (date, time, sport, sportKey, a, verb, b) => ({ kind: 'avenir', date, time, sport, sportKey, verb, emoji: '🏀', teams: [a, b] });
+const UPCOMING_3_4_DEC = [
+  g4('2026-12-04', '20:00', 'Hockey (H)', 'hockey', T('Vert & Or', 'UdeS'), 'reçoit', T('Torrents', 'UQO')),
+  g4('2026-12-04', '18:30', 'Basketball (F)', 'basketball', T('Aigles', 'Ahuntsic'), 'visite', T('Nomades', 'Montmorency')),
+  g4('2026-12-04', '18:30', 'Basketball (F)', 'basketball', T('Diablos', 'Trois-Rivières'), 'visite', T('Cavaliers', 'Champlain Saint-Lambert')),
+  g4('2026-12-04', '19:00', 'Basketball (H)', 'basketball', T('Lynx', 'Édouard-Montpetit'), 'reçoit', T('Dynamiques', 'Jean-de-Brébeuf')),
+  g4('2026-12-03', '19:30', 'Basketball (H)', 'basketball', T('Blues', 'Dawson'), 'reçoit', T('Islanders', 'John-Abbott')),
+];
+// Carrousels réels : [nom, revue, options de socialModel, pages sport attendues, rencontres sur la page de fin].
 const CASES = [
-  ['29 nov. soir (82 résultats, 1 match à venir)', rd('2026-11-29-soir'), 2],
-  ['30 nov. matin', rd('2026-11-30-matin'), 2],
-  ['26 nov. soir (7 articles)', rd('2026-11-26-soir'), 1],
-  ['24 nov. soir (8 articles)', rd('2026-11-24-soir'), 0],
-  ['noms longs du 29 nov.', LONGS, 2],
+  // 82 résultats, 1 match à venir (20 h) : page « Résultats récents », le match à venir sur la page de fin…
+  ['29 nov. soir', rd('2026-11-29-soir'), {}, 1, 1],
+  // … sauf qu'il commence avant la dernière publication prévue (21 h 30) : il n'est plus annoncé.
+  ['29 nov. soir, matchs déjà commencés écartés', rd('2026-11-29-soir'), { notBefore: '21:30' }, 1, 0],
+  // 2 résultats et 2 matchs à venir : une page commune pleine plutôt que deux pages vides aux deux tiers.
+  ['30 nov. matin, revue seule', rd('2026-11-30-matin'), {}, 1, 0],
+  // Complément réel : « Prochains matchs » à 5 sur deux jours ; les 2 résultats sur la page de fin, avec radio et lien.
+  ['30 nov. matin, complété', rd('2026-11-30-matin'), { notBefore: '12:30', extra: { next: UPCOMING_3_4_DEC } }, 1, 2],
+  ['26 nov. soir (7 articles)', rd('2026-11-26-soir'), {}, 1, 0],
+  ['24 nov. soir (8 articles)', rd('2026-11-24-soir'), {}, 0, 3],
+  ['noms longs du 29 nov.', LONGS, {}, 2, 0],
 ];
 
 function audit(tiktok) {
@@ -69,7 +85,7 @@ function audit(tiktok) {
     const lists = [...pg.querySelectorAll('.li-sp-list')];
     const sp = (t) => String(t || '').replace(/\u00a0/g, ' ').replace(/\u2011/g, '-');
     out.push({
-      end: pg.classList.contains('li-end'), overlaps, outside, text: sp(pg.innerText),
+      end: pg.classList.contains('li-end'), cta: !!pg.querySelector('.li-cta .li-url'), radio: /Radios étudiantes/.test(pg.innerText), overlaps, outside, text: sp(pg.innerText),
       listOverflow: lists.some((l) => l.scrollHeight > l.clientHeight + 1),
       dropped: lists.reduce((n, l) => n + Number(l.dataset.dropped || 0), 0),
       minTeamPx: Math.min(Infinity, ...[...pg.querySelectorAll('.li-sp-tn')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
@@ -83,10 +99,10 @@ function audit(tiktok) {
 }
 
 for (const tiktok of [false, true]) {
-  for (const [name, raw, sportPages] of CASES) {
+  for (const [name, raw, opts, sportPages, inlineRows] of CASES) {
     test(`revue ${tiktok ? 'TikTok' : '4:5'} : pages sport, ${name}, aucun texte ne se chevauche @ci-critical`, async ({ page }) => {
       const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
-      const model = socialModel(raw, { root: new URL('..', import.meta.url).pathname });
+      const model = socialModel(raw, { root: new URL('..', import.meta.url).pathname, ...opts });
       const html = (tiktok ? L.renderTikTokCarousel : L.renderLinkedInCarousel)(model);
       const nPages = (html.match(/<section class="li-page/g) || []).length;
       expect(nPages, 'carrousel Instagram et Facebook : 10 images au plus').toBeLessThanOrEqual(L.CAROUSEL_MAX);
@@ -119,27 +135,61 @@ for (const tiktok of [false, true]) {
           expect(a.sub, 'sous-titre exact : les jours montrés').toBe(core.dayRange(all[0], all.at(-1)).replace(/\u00a0/g, ' '));
           expect(['Résultats récents', 'Prochains matchs', 'Sport étudiant'].map((t) => `🏟️ ${t}`)).toContain(a.title);
           expect(a.rows, 'au plus 5 rencontres par page').toBeLessThanOrEqual(core.LIST_PER_PAGE);
-        } else expect(a.rows, 'page de fin : 3 rencontres au plus').toBeLessThanOrEqual(L.SPORT_INLINE_MAX);
+          // Jamais une page sport à moitié vide quand d'autres rencontres existent.
+          const shown = a.rows, hidden = /Et \d+ autres? sur le-radar\.ca\/sports/.test(a.text);
+          if (hidden) expect(shown, 'page pleine avant tout renvoi').toBeGreaterThanOrEqual(L.PAGE_MIN);
+          expect(shown, 'page sport : assez de rencontres pour la remplir').toBeGreaterThanOrEqual(Math.min(L.PAGE_MIN, shown + (hidden ? 99 : 0)));
+        } else {
+          expect(a.rows, 'page de fin : 3 rencontres au plus').toBeLessThanOrEqual(L.SPORT_INLINE_MAX);
+          expect(a.rows, 'rencontres sur la page de fin').toBe(inlineRows);
+          // La radio et l'encadré « le-radar.ca/revues » restent sur la page de fin, même avec deux pages sport.
+          expect(a.cta, 'encadré le-radar.ca/revues').toBe(true);
+          expect(a.radio, 'radios étudiantes').toBe(!!(model.radio || []).some((r) => (r.shows || []).length));
+          expect(a.text).toContain('le-radar.ca/revues');
+        }
       }
       if (name.startsWith('noms longs')) expect(pages.map((a) => a.text).join(' ')).toContain('Cavaliers (Champlain Saint-Lambert)');
+      if (name === '30 nov. matin, complété') {
+        const up = pages.find((a) => a.title === '🏟️ Prochains matchs');
+        expect(up.rows, '5 matchs à venir réels').toBe(5);
+        expect(up.sub).toBe('Du 3 au 4 décembre');
+        expect(up.days[0].days).toEqual(['2026-12-03', '2026-12-04']);
+      }
+      if (opts.notBefore === '21:30') expect(pages.map((a) => a.text).join(' ')).not.toContain('Torrents (UQO)');
     });
   }
 }
 
-test('revue : plan des pages sport selon la place laissée par les articles @ci-critical', () => {
+test('revue : plan des pages sport selon la place laissée par les articles @ci-critical', async () => {
   const m = { sports: { results: rd('2026-11-29-soir').sports.results, next: rd('2026-11-29-matin').sports.next } };
   const p1 = L.sportsPlan(m, 1);
   expect(p1.pages.map((x) => x.title)).toEqual(['Résultats récents', 'Prochains matchs']);
   expect(p1.pages[0].sections[0].rows.length).toBe(5);
   expect(p1.pages[0].more, 'le reste est annoncé, jamais retiré en silence').toBeGreaterThan(0);
+  expect(p1.inline, 'radio et lien seuls sur la page de fin').toBe(null);
   const p7 = L.sportsPlan(m, 7);
   expect(p7.pages.map((x) => x.title)).toEqual(['Sport étudiant']);
   expect(p7.pages[0].sections.map((x) => x.rows.length)).toEqual([2, 3]);
   const p8 = L.sportsPlan(m, 8);
   expect(p8.pages).toEqual([]);
   expect(p8.inline.sections.map((x) => x.rows.length)).toEqual([1, 2]);
+  // Liste courte (2 résultats) : sur la page de fin, jamais seule sur une page.
+  const short = L.sportsPlan({ sports: { results: m.sports.results.slice(0, 2), next: m.sports.next } }, 1);
+  expect(short.pages.map((x) => x.title)).toEqual(['Prochains matchs']);
+  expect(short.inline.sections.map((x) => [x.list, x.rows.length])).toEqual([['resultats', 2]]);
   // Même rencontre avec et sans l'heure : une seule ligne ; deux heures différentes : deux matchs.
   const g = { kind: 'avenir', date: '2026-11-27', sport: 'Hockey (F)', verb: 'visite', teams: [{ name: 'Stingers', inst: 'Concordia' }, { name: 'Carabins', inst: 'UdeM' }] };
   const d = L.sportsPlan({ sports: { next: [{ ...g, time: '' }, { ...g, time: '19:00' }, { ...g, time: '21:00' }] } }, 1);
-  expect(d.pages[0].sections[0].rows.map((r) => r.time)).toEqual(['19 h', '21 h']);
+  expect(d.inline.sections[0].rows.map((r) => r.time)).toEqual(['19 h', '21 h']);
+  // Heure limite : la dernière publication prévue du créneau ; le jour même, un match sans heure ou plus tôt n'est pas annoncé.
+  const P = await import('../scripts/revue/revue-social-pick.mjs');
+  expect(P.latestPostTime({ soir: { networks: { facebook: '20:00', instagram: '21:15', threads: '21:30' } } }, 'soir')).toBe('21:30');
+  expect(P.notStarted({ date: '2026-11-29', time: '20:00' }, '2026-11-29', '21:30')).toBe(false);
+  expect(P.notStarted({ date: '2026-11-29', time: '21:45' }, '2026-11-29', '21:30')).toBe(true);
+  expect(P.notStarted({ date: '2026-11-29', time: '' }, '2026-11-29', '21:30')).toBe(false);
+  expect(P.notStarted({ date: '2026-11-30', time: '' }, '2026-11-29', '21:30')).toBe(true);
+  expect(P.notStarted({ date: '2026-11-28', time: '22:00' }, '2026-11-29', '')).toBe(false);
+  const up = P.topUpNext(rd('2026-11-30-matin').sports.next, UPCOMING_3_4_DEC);
+  expect(up.length, 'complété jusqu’à 5, sans doublon (Blues reçoit Islanders déjà dans la revue)').toBe(5);
+  expect(new Set(up.map((x) => x.teams.map((t) => t.name).join('-'))).size).toBe(5);
 });

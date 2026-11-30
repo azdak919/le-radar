@@ -31,7 +31,8 @@ assert.doesNotMatch(html, /<span class="li-brand-sm">LE-RADAR/, 'pas de marque e
   const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', date: '2026-11-26', time: '18:00', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
   const one = { ...model, items: model.items.slice(0, 1) };
   const h1 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [g] } });
-  assert.match(h1, /<h2 class="li-sp-title">🏟️ Prochains matchs<\/h2><p class="li-sp-sub">Jeudi 26 novembre<\/p>/);
+  // Un seul match : sur la page de fin (jamais seul sur une page), l'en-tête du jour dit la liste.
+  assert.match(h1, /<h4 class="li-sp-day">À venir · Jeudi 26 novembre<\/h4>/);
   assert.match(h1, /<b class="li-sp-t">18 h<\/b><div class="li-sp-body"><p class="li-sp-tl"><span class="li-sp-tn">Citadins \(UQAM\)<\/span><\/p><p class="li-sp-tl"><span class="li-sp-vb">visite<\/span><span class="li-sp-tn">Gaiters \(Bishop’s\)<\/span><\/p><small class="li-sp-sp">🏀 Basketball féminin<\/small>/);
   assert.doesNotMatch(h1, /Chez les/);
   assert.match(h1, /Calendrier : RSEQ\./);
