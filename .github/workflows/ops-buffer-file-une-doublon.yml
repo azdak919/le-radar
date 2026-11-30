@@ -1,0 +1,30 @@
+name: Ops — file Buffer (une-doublon Facebook/LinkedIn)
+
+# Branche de travail seulement : lire la file Buffer (X, Facebook, LinkedIn)
+# et retirer la une-doublon du 30 nov. encore programmée sur Facebook et LinkedIn.
+# Jamais BUFFER_INSTAGRAM_API_KEY.
+on:
+  push:
+    branches: [ops/buffer-file-une-doublon-2026-11-30]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  file:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Lire la file et retirer la une-doublon si encore programmée
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          BUFFER_FACEBOOK_CHANNEL_ID: ${{ vars.BUFFER_FACEBOOK_CHANNEL_ID }}
+          BUFFER_LINKEDIN_CHANNEL_ID: ${{ vars.BUFFER_LINKEDIN_CHANNEL_ID }}
+          DELETE_DOUBLON: 'true'
+        run: node scripts/social/buffer-file-une-doublon.mjs
