@@ -3,8 +3,8 @@
 import { torontoDay, torontoHour, torontoWeekday } from './policy.mjs';
 import { montrealInstant } from './une-lib.mjs';
 
-export const RADIO_PAGE_TITLE = 'Les émissions sportives de la semaine dans les radios étudiantes';
-export const RADIO_PAGE_KICKER = 'Radios étudiantes';
+export const RADIO_PAGE_TITLE = 'Sur les ondes des radios étudiantes';
+export const RADIO_PAGE_KICKER = 'Émissions sportives';
 
 const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MON_FIRST = (day) => (Number(day) + 6) % 7;
@@ -178,6 +178,27 @@ function firstSlotKey(appearances) {
     }
   }
   return best;
+}
+
+
+/** URLs officielles encore pertinentes pour l’émission (liste revue). Chaîne unique, ou une URL par station restante. */
+export function officialShowUrls(show) {
+  if (!show) return [];
+  const out = [];
+  const seen = new Set();
+  const add = (raw) => {
+    const u = String(raw || '').trim();
+    if (!/^https:\/\//i.test(u) || seen.has(u)) return;
+    seen.add(u);
+    out.push(u);
+  };
+  if (typeof show.url === 'string') add(show.url);
+  else if (Array.isArray(show.appearances)) {
+    for (const ap of show.appearances) add(ap && ap.url);
+  } else if (show.url && typeof show.url === 'object') {
+    for (const u of Object.values(show.url)) add(u);
+  }
+  return out;
 }
 
 /**

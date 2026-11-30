@@ -1,4 +1,8 @@
 // Mise en page des tuiles du carrousel : aucun texte hors de sa tuile, ligne « contre … » toujours visible.
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { test, expect } from '@playwright/test';
 import { buildPageHtmls } from '../scripts/social/formats-carousel.mjs';
 import { hydrateHtml } from '../scripts/social/formats-carousel-render.mjs';
@@ -114,18 +118,19 @@ test('page radio : titres, stations et heures restent dans le cadre, rien ne se 
     otherCount: 0,
     photos: [],
     radio: {
-      title: 'Les émissions sportives de la semaine dans les radios étudiantes',
+      title: 'Sur les ondes des radios étudiantes',
       week: { start: '2026-11-30', end: '2026-12-06' },
       shows: [
         {
           title: 'Le terrain sportif',
           sport: 'Actualité sportive',
           when: ['CISM 89,3 FM · Montréal — lundi 5\u00A0h\u00A030–7\u00A0h', 'CFAK 88,3 FM · Sherbrooke — lundi 20\u00A0h–21\u00A0h\u00A059'],
+          url: { cism: 'https://cism893.ca/emissions/le-terrain-sportif', cfak: 'https://www.cfak.ca/balados/soccerlove/' },
         },
-        { title: 'The Tommy John Show', sport: 'Actualité sportive', when: ['CJLO 1690 AM · Montréal — lundi 13\u00A0h–14\u00A0h'] },
-        { title: 'Conduite Antisportive', sport: 'Actualité sportive', when: ['CHYZ 94,3 FM · Québec — mercredi 10\u00A0h–11\u00A0h, jeudi 11\u00A0h\u00A030–12\u00A0h\u00A030 et vendredi 13\u00A0h\u00A030–15\u00A0h'] },
-        { title: 'The Power Hour', sport: 'Football américain', when: ['CJLO 1690 AM · Montréal — jeudi 12\u00A0h–13\u00A0h'] },
-        { title: 'Remparts de Québec', sport: 'Hockey junior majeur', when: ['CHYZ 94,3 FM · Québec — dimanche 14\u00A0h\u00A045–17\u00A0h\u00A030'] },
+        { title: 'The Tommy John Show', sport: 'Actualité sportive', when: ['CJLO 1690 AM · Montréal — lundi 13\u00A0h–14\u00A0h'], url: 'https://www.cjlo.com/shows/the-tommy-john-show' },
+        { title: 'Conduite Antisportive', sport: 'Actualité sportive', when: ['CHYZ 94,3 FM · Québec — mercredi 10\u00A0h–11\u00A0h, jeudi 11\u00A0h\u00A030–12\u00A0h\u00A030 et vendredi 13\u00A0h\u00A030–15\u00A0h'], url: 'https://chyz.ca/emission/conduite-antisportive/' },
+        { title: 'The Power Hour', sport: 'Football américain', when: ['CJLO 1690 AM · Montréal — jeudi 12\u00A0h–13\u00A0h'], url: 'https://www.cjlo.com/shows/the-power-hour' },
+        { title: 'Remparts de Québec', sport: 'Hockey junior majeur', when: ['CHYZ 94,3 FM · Québec — dimanche 14\u00A0h\u00A045–17\u00A0h\u00A030'], url: 'https://chyz.ca/emission/hockey-des-remparts-de-quebec/' },
       ],
     },
   };
@@ -206,6 +211,31 @@ test('page radio : titres, stations et heures restent dans le cadre, rien ne se 
       if (footSrc.some((s) => s.includes('Résultats : U SPORTS et RSEQ.'))) {
         issues.push({ kind: 'results-footer-on-radio', footSrc });
       }
+      const qrs = [...document.querySelectorAll('.qr')];
+      if (qrs.length < 5) issues.push({ kind: 'qr-missing', count: qrs.length });
+      for (const qr of qrs) {
+        const r = qr.getBoundingClientRect();
+        if (r.width < 120 || r.height < 120 || Math.abs(r.width - r.height) > 1) {
+          issues.push({ kind: 'qr-size', width: r.width, height: r.height });
+        }
+        if (r.left < -0.75 || r.top < -0.75 || r.right > box.w + 0.75 || r.bottom > box.h + 0.75) {
+          issues.push({ kind: 'qr-overflow', left: r.left, top: r.top, right: r.right, bottom: r.bottom });
+        }
+        const svg = qr.querySelector('svg');
+        const url = svg && svg.getAttribute('data-url');
+        if (!url || !/^https:\/\//.test(url)) issues.push({ kind: 'qr-url', url });
+      }
+      for (const el of document.querySelectorAll('.copy h2, .copy .sport, .copy .st')) {
+        const a = el.getBoundingClientRect();
+        for (const qr of qrs) {
+          const b = qr.getBoundingClientRect();
+          const overlap = a.left < b.right - 0.75 && b.left < a.right - 0.75 && a.top < b.bottom - 0.75 && b.top < a.bottom - 0.75;
+          if (overlap) issues.push({ kind: 'qr-text-overlap', text: (el.textContent || '').trim().slice(0, 80) });
+          if (a.right > b.left - 8 && a.left < b.left && a.top < b.bottom - 0.75 && b.top < a.bottom - 0.75) {
+            issues.push({ kind: 'qr-text-gap', gap: b.left - a.right, text: (el.textContent || '').trim().slice(0, 80) });
+          }
+        }
+      }
       return { issues, showTitles, titles };
     }, size);
     expect(report.issues, `${size.key} : ${JSON.stringify(report.issues)}`).toEqual([]);
@@ -216,5 +246,26 @@ test('page radio : titres, stations et heures restent dans le cadre, rien ne se 
       'The Power Hour',
       'Remparts de Québec',
     ]);
+    const zbar = spawnSync('zbarimg', ['-q', '--raw', '--version'], { encoding: 'utf8' });
+    if (zbar.error && zbar.error.code === 'ENOENT') {
+      test.info().annotations.push({ type: 'note', description: 'zbarimg absent : décodage des QR sauté' });
+    } else {
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'radio-qr-'));
+      const nodes = page.locator('.qr');
+      const n = await nodes.count();
+      const decoded = [];
+      for (let i = 0; i < n; i++) {
+        const expected = await nodes.nth(i).locator('svg').getAttribute('data-url');
+        const file = path.join(dir, `${size.key}-${i}.png`);
+        await nodes.nth(i).screenshot({ path: file });
+        const dec = spawnSync('zbarimg', ['-q', '--raw', file], { encoding: 'utf8' });
+        const got = String(dec.stdout || '').trim();
+        expect(dec.status, `${size.key} QR ${i} (${expected}) : ${dec.stderr || 'zbar'}`).toBe(0);
+        expect(got, `${size.key} QR ${i}`).toBe(expected);
+        decoded.push(got);
+      }
+      expect(decoded).toContain('https://www.cjlo.com/shows/the-tommy-john-show');
+      expect(decoded).toContain('https://chyz.ca/emission/conduite-antisportive/');
+    }
   }
 });

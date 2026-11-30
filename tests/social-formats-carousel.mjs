@@ -9,7 +9,7 @@ import {
   winnerBlipPaint, antennaMarkSvg, computeCoverContacts, tileVisual, matchPhotoForGame,
   harvestStudentSportPhotos, layoutCoverClusters, assertCoverLayoutClear, boxesOverlap, COVER_METRICS, radarCoverHtml,
   paginateTilePages, tileDate, resultTileHtml, resultTilePageCss, winnerPaint, compactSchool,
-  collectRadioSportsWeek, RADIO_PAGE_TITLE, radioPageHtml, carouselPublishAt, RADIO_SCHEDULE_SOURCE, RESULTS_SOURCE,
+  collectRadioSportsWeek, RADIO_PAGE_TITLE, RADIO_PAGE_KICKER, radioPageHtml, carouselPublishAt, officialShowUrls, radioQrSvg, RADIO_SCHEDULE_SOURCE, RESULTS_SOURCE,
 } from '../scripts/social/formats-carousel.mjs';
 import {
   radioWeekWindow, stationLine, formatTime, formatRange, formatSlots,
@@ -543,7 +543,14 @@ const kinds = radioBuilt.pages.map((p) => p.kind);
 assert.deepEqual(kinds, ['cover', 'list', 'radio', 'finale']);
 assert.equal(radioBuilt.total, 4);
 const radioHtml = radioBuilt.pages.find((p) => p.kind === 'radio').html;
-assert.match(radioHtml, /Les émissions sportives de la semaine dans les radios étudiantes/);
+assert.equal(RADIO_PAGE_TITLE, 'Sur les ondes des radios étudiantes');
+assert.equal(RADIO_PAGE_KICKER, 'Émissions sportives');
+assert.match(radioHtml, /Sur les ondes des radios étudiantes/);
+assert.match(radioHtml, /Émissions sportives/);
+assert.ok(!/Radios étudiantes/.test(radioHtml), 'surtitre : pas de répétition de « radios étudiantes »');
+assert.match(radioHtml, /📻<\/span> <span class="ttl">/, 'espace normale entre l’emoji et le titre');
+assert.ok(!/Les émissions sportives de la semaine dans les radios étudiantes/.test(radioHtml));
+
 assert.match(radioHtml, /Conduite Antisportive/);
 assert.match(radioHtml, /Le terrain sportif/);
 assert.ok(!/CISM 89,3 FM · Montréal/.test(radioHtml), 'CISM 5 h 30 omis à 8 h');
@@ -568,6 +575,25 @@ assert.match(coverHtml, /Résultats : U SPORTS et RSEQ\./);
 assert.match(finaleHtml, /Résultats : U SPORTS et RSEQ\./);
 assert.ok(!/Horaires : grilles officielles des stations\./.test(listHtml + coverHtml + finaleHtml));
 assert.match(radioHtml, /ICON_SRC/, 'logo du Radar seulement');
+
+assert.equal(officialShowUrls({ title: 'Sans fiche' }).length, 0);
+assert.deepEqual(officialShowUrls({ url: 'https://www.cjlo.com/shows/the-tommy-john-show' }), ['https://www.cjlo.com/shows/the-tommy-john-show']);
+assert.equal(officialShowUrls({ url: 'ftp://exemple.invalid/x' }).length, 0, 'seulement les URL https de la liste revue');
+const qrTommy = radioQrSvg('https://www.cjlo.com/shows/the-tommy-john-show');
+assert.match(qrTommy, /data-url="https:\/\/www\.cjlo\.com\/shows\/the-tommy-john-show"/);
+assert.match(qrTommy, /fill="#fff"/);
+assert.match(qrTommy, /fill="#000"/);
+assert.equal(radioQrSvg(''), '');
+assert.match(radioHtml, /data-url="https:\/\/www\.cjlo\.com\/shows\/the-tommy-john-show"/);
+assert.match(radioHtml, /data-url="https:\/\/www\.cfak\.ca\/balados\/soccerlove\//);
+assert.ok(!/data-url="https:\/\/cism893\.ca/.test(radioHtml), 'pas de QR CISM si la plage a été écartée');
+assert.match(radioHtml, /class="qr-col"/);
+const noQrHtml = radioPageHtml({
+  title: RADIO_PAGE_TITLE,
+  week: { start: '2026-11-30', end: '2026-12-06' },
+  shows: [{ title: 'Sans fiche', sport: 'Actualité sportive', when: ['CHYZ 94,3 FM · Québec — mercredi 10\u00A0h–11\u00A0h'] }],
+}, 1080, 1440);
+assert.ok(!/class="qr"/.test(noQrHtml) && !/radio-qr/.test(noQrHtml), 'pas de QR sans URL officielle');
 
 const noRadioBuilt = buildPageHtmls({ window: { start: '2026-11-23', end: '2026-11-29' }, uni: [uni[0]], coll: [], otherCount: 0, radio: emptyWeek }, '3x4');
 assert.deepEqual(noRadioBuilt.pages.map((p) => p.kind), ['cover', 'list', 'finale'], 'page omise s’il n’y a aucune émission');
