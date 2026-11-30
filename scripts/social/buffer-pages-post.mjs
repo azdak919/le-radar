@@ -16,9 +16,9 @@ import { pageConfig } from './networks/index.mjs';
 import { loadFrontRanks, scorer, recentPublishedKeys, articleKey, bestFirst, bestSlotsFirst } from './selection.mjs';
 import { planDues, selectForPage, buildPageText, buildThreadsText, threadsLen, isRejection, postMetadata } from './buffer-pages.mjs';
 import { titleKey } from './rate-limit.mjs';
-import { articleSeulRefuse } from './policy.mjs';
 import { withHook } from './ai-hook.mjs';
 import { gateArticleImage } from './ai-image.mjs';
+import { articleSeulRefuse } from './policy.mjs';
 const { jpegNeedsFacebookSanitize, facebookRelayUrl, wikimediaThumbUrl } = createRequire(import.meta.url)('../jpeg-facebook-safe.js');
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
@@ -30,7 +30,6 @@ const args = process.argv.slice(2);
 const dryAll = args.includes('--dry-run') || process.env.DRY_RUN === 'true';
 const refusedSeul = articleSeulRefuse();
 if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
-
 // Clé par réseau : Threads vit sur le compte Buffer d'Instagram (cfg.secret), les Pages sur le compte principal.
 const keyFor = cfg => process.env[cfg.secret || 'BUFFER_API_KEY'] || '';
 let dry = dryAll;

@@ -26,8 +26,9 @@ if (!token) { console.log('MASTODON_TOKEN absent : mode essai.'); dry = true; }
 const refusedSeul = articleSeulRefuse();
 if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
 const volSeul = volumeFor('mastodon');
-if (volSeul && volSeul.perDay === 0 && process.env.SHARE_NOW !== 'true') {
+if (volSeul && volSeul.perDay === 0) {
   console.log('Articles un à un arrêtés sur mastodon (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
 }
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };

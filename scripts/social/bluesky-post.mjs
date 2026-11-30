@@ -29,8 +29,9 @@ if (!password) { console.log('BLUESKY_APP_PASSWORD absent : mode essai.'); dry =
 const refusedSeul = articleSeulRefuse();
 if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
 const volSeul = volumeFor('bluesky');
-if (volSeul && volSeul.perDay === 0 && process.env.SHARE_NOW !== 'true') {
+if (volSeul && volSeul.perDay === 0) {
   console.log('Articles un à un arrêtés sur bluesky (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
 }
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };

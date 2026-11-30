@@ -65,6 +65,11 @@ const queuedSources = queued.map(p => byPost.get(p.id) || items.find(i => inText
 const maxNew = parseInt(process.env.MAX_NEW || '', 10);
 const refusedSeul = articleSeulRefuse();
 if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('x');
+if (volSeul && volSeul.perDay === 0) {
+  console.log('Articles un à un arrêtés sur x (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 // Publication immédiate : n'occupe pas la file. Sinon, X_RESERVE places restent pour La une, La revue et les formats.
 const slots = Math.min(shareNow ? QUEUE_MAX : articlePlaces(queued.length, errored.length), maxNew > 0 ? maxNew : QUEUE_MAX);

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T13:41:37.540Z",
-  "count": 23,
+  "updated": "2026-11-30T13:50:35.277Z",
+  "count": 24,
   "items": [
     {
       "name": "Quartier Libre",
@@ -19,7 +19,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/QuartierLibre.ca",
           "handle": "QuartierLibre.ca",
-          "stats": "Quartier Libre, Montreal. 6,551 followers · 2 talking about this. Magazine indépendant des étudiant(e)s de l'UdeM, émission tous les vendredis à 12 h sur CISM",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -48,7 +48,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/montrealcampus",
           "handle": "montrealcampus",
-          "stats": "Montréal Campus. 6,236 followers. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -70,7 +70,7 @@
           "type": "facebook",
           "url": "https://facebook.com/ledelitfrancais",
           "handle": "ledelitfrancais",
-          "stats": "Le Délit. 4,675 followers. Le seul journal francophone de l'Université McGill. Chaque mardi sur le campus.",
+          "stats": "",
           "label": "Facebook"
         }
       ]
@@ -92,7 +92,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/themcgilldaily",
           "handle": "themcgilldaily",
-          "stats": "The McGill Daily. 7,209 followers. McGill's alternative journalism school since 1911",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -121,7 +121,7 @@
           "type": "facebook",
           "url": "https://facebook.com/thelinknewspaper",
           "handle": "thelinknewspaper",
-          "stats": "The Link. 4,746 followers. The Link is an independent, student-run publication located at H-645 in Concordia’s Hall building",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -157,7 +157,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/zonecampus",
           "handle": "zonecampus",
-          "stats": "Zone Campus. 2,032 followers. Zone Campus, le journal étudiant indépendant de l'UQTR. Retrouvez nos mots au zonecampus.ca.",
+          "stats": "",
           "label": "Facebook"
         }
       ]
@@ -371,6 +371,28 @@
           "handle": "WordPresscom",
           "stats": "",
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "Concordia University’s independent student-run newspaper since 1973.",
+          "label": "X"
         }
       ]
     },

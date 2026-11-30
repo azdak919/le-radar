@@ -9,7 +9,7 @@ import { plan, NETWORKS } from '../scripts/social/rate-limit.mjs';
 import { buildXText, selectDaily, xlen } from '../scripts/social/lib.mjs';
 const T = iso => Date.parse(iso);
 
-// ── volume des articles un à un, permanent depuis le 27 nov. 2026 (Charles) : Bluesky 3, Mastodon 3, Tumblr 3, X 2 ;
+// ── volume des articles un à un, arrêtés (29 nov. 2026, Charles) : plafond 0 sur Bluesky, Mastodon, Tumblr et X.
 // Facebook, LinkedIn et Threads arrêtés dans leur module (plafond 0), donc absents d'ici.
 const OLD = { volume: { ...POLICY.volume, from: '2026-11-09', until: '2026-11-23' } };
 assert.equal(POLICY.volume.from, '2026-11-27'); assert.equal(POLICY.volume.until, '2099-12-31');

@@ -152,6 +152,17 @@ export function seatBySource(items, max = 4) {
   return chosen.sort((a, b) => Date.parse(b?.date || 0) - Date.parse(a?.date || 0));
 }
 
+
+/** Identifiants déjà retenus à la une : usedIds (jamais purgés) et les créneaux encore en mémoire, sauf le créneau courant. */
+export function uneSeenIds(state = {}, currentKey = '') {
+  const out = new Set(Array.isArray(state?.usedIds) ? state.usedIds.filter(Boolean) : []);
+  for (const [k, e] of Object.entries(state || {})) {
+    if (k.startsWith('_') || k === 'usedIds' || k === currentKey || !Array.isArray(e?.ids)) continue;
+    for (const id of e.ids) if (id) out.add(id);
+  }
+  return out;
+}
+
 /**
  * Sélection d'un créneau. `news` = news.json, `state` = data/social/une-state.json.
  * Retourne { items (normalisés), lead, ids, skip?, why, doubts }.
@@ -164,9 +175,10 @@ export function selectUne(news, slot, { now = Date.now(), state = {}, max = 4, m
   if (!Number.isFinite(updated) || (now - updated) / 3600e3 > maxNewsAgeH) doubts.push(`news.json trop ancien ou sans date (${Number.isFinite(updated) ? Math.round((now - updated) / 3600e3) + ' h' : 'inconnu'})`);
   // Infinity : toute la fenêtre admissible (fraîcheur, ménage, sport pro), pas les 9 plus récents de l'affiche.
   const picked = front.selectFrontPage(raw, new Date(now), null, Infinity, 'jour').items;
-  // Anti-doublon 48 h (29 nov. 2026) : jamais un article déjà paru dans une une des 48 dernières heures (créneaux précédents compris).
-  const recent = Object.entries(state || {}).filter(([k, e]) => !k.startsWith('_') && k !== slot.key && Array.isArray(e?.ids) && now - Date.parse(e.at || '') <= 48 * 3600e3);
-  const seen = new Set([...previousKeys(slot).flatMap(k => state[k]?.ids || []), ...recent.flatMap(([, e]) => e.ids)]);
+  // Anti-doublon durable (30 nov. 2026, Charles) : un article déjà paru à la une ne revient plus à la une,
+  // même après 48 h. L'état garde les identifiants dans usedIds (conservés par pruneState au-delà de 21 jours).
+  // Repli : si plus aucun article n'est admissible, skip (pourquoi ci-dessous).
+  const seen = uneSeenIds(state, slot.key);
   let cand = picked.filter(it => { const id = front.articleId(it.link); return id && !seen.has(id) && Date.parse(it.date || 0) <= now; });
   if (slot.id === 'soir') cand = cand.filter(it => ymdOf(it.date) === slot.day);
   const available = cand.length;
