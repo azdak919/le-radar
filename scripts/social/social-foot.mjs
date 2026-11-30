@@ -6,6 +6,7 @@ export const RADAR_WORDMARK = 'LE\u2011RADAR.ca';
 export const RADAR_FULL_NAME = 'Le Réseau Académique de Découverte et d’Agrégation de Ressources';
 export const LAYOUT_CREDIT_LEAD = 'Projet indépendant, sans affiliation. ';
 export const RESULTS_SOURCE = 'Résultats : U SPORTS et RSEQ.';
+export const RADIO_SCHEDULE_SOURCE = 'Horaires : grilles officielles des stations.';
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
