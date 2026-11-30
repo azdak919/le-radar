@@ -3109,15 +3109,6 @@
       "via": "disk",
       "nameKey": "image2.jpg"
     },
-    "ceffda555dece407": {
-      "local": "assets/news-images/ceffda555dece407.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/5_fantome_charles-david.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 119141,
-      "updatedAt": "2026-11-29T19:09:45.760Z",
-      "via": "disk",
-      "nameKey": "5_fantome_charles-david.jpg"
-    },
     "70d779abf4792bc3": {
       "local": "assets/news-images/70d779abf4792bc3.png",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
@@ -3162,9 +3153,18 @@
       "updatedAt": "2026-11-29T21:09:18.991Z",
       "via": "disk",
       "nameKey": "publicationfacebook_snppa2026_1200x630_v1_1.original.jpg"
+    },
+    "65b8163047cd85f0": {
+      "local": "assets/news-images/65b8163047cd85f0.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/Mbappeclassico.jpg",
+      "host": "leclubecole.com",
+      "bytes": 187933,
+      "updatedAt": "2026-11-30T07:06:27.503Z",
+      "via": "disk",
+      "nameKey": "mbappeclassico.jpg"
     }
   },
-  "updatedAt": "2026-11-29T21:09:21.354Z",
+  "updatedAt": "2026-11-30T07:06:29.029Z",
   "count": 327,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -4786,7 +4786,7 @@
     },
     "43b86bec94169bb9": {
       "reason": "failed",
-      "at": "2026-11-29T02:40:30.798Z"
+      "at": "2026-11-30T07:06:28.493Z"
     },
     "9a20e27119031429": {
       "reason": "budget",
@@ -5126,11 +5126,11 @@
     },
     "eb59bcfd3fbdc886": {
       "reason": "failed",
-      "at": "2026-11-29T02:40:31.290Z"
+      "at": "2026-11-30T07:06:29.018Z"
     },
     "6b5378ae44760ce5": {
       "reason": "failed",
-      "at": "2026-11-29T02:40:31.304Z"
+      "at": "2026-11-30T07:06:27.744Z"
     },
     "af3f79ee87a691ca": {
       "reason": "budget",
@@ -5494,7 +5494,7 @@
     },
     "734b502fa8d3538a": {
       "reason": "failed",
-      "at": "2026-11-28T22:18:37.258Z"
+      "at": "2026-11-30T07:06:27.811Z"
     },
     "6dacc4b050f7ad54": {
       "reason": "budget",
@@ -5679,6 +5679,22 @@
     "d485becdac01f72e": {
       "reason": "budget",
       "at": "2026-11-29T21:09:21.352Z"
+    },
+    "489afba2f34844e7": {
+      "reason": "budget",
+      "at": "2026-11-30T07:06:29.022Z"
+    },
+    "3449afc5166db644": {
+      "reason": "budget",
+      "at": "2026-11-30T07:06:29.024Z"
+    },
+    "4e95480ad005cf83": {
+      "reason": "budget",
+      "at": "2026-11-30T07:06:29.026Z"
+    },
+    "ceffda555dece407": {
+      "reason": "budget",
+      "at": "2026-11-30T07:06:29.028Z"
     }
   }
 }
