@@ -1,4 +1,4 @@
-// Anti-doublon 48 h (La une + La revue + articles seuls) et résultats de la fin de semaine préparés le dimanche soir
+// Anti-doublon : La une ne reprend plus un article déjà paru (identifiants durables) ; La revue et les articles seuls restent à 48 h. Résultats de la fin de semaine préparés le dimanche soir
 // pour lundi 8 h (29 nov. 2026). Données fabriquées, heures figées, dossier temporaire : aucun fichier vivant n'est lu.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -49,7 +49,7 @@ fs.writeFileSync(path.join(root, 'data/revue/reviews/2026-11-28-matin.json'), JS
 }
 fs.rmSync(root, { recursive: true, force: true });
 
-// ── La une : jamais un article déjà paru dans une une des 48 dernières heures ──
+// ── La une : un article déjà paru à la une n'y revient plus, même après 48 h (30 nov. 2026, Charles) ──
 {
   const art = (n, iso) => ({ source: 'Quartier Libre', institution: 'Université de Montréal', title: `Article ${n} sur la vie étudiante`, link: `https://quartierlibre.ca/a-${n}/`, author: `Autrice ${n} Tremblay`, date: iso, image: `https://quartierlibre.ca/${n}.jpg` });
   const now = T('2026-11-15T12:45:00Z'); // dimanche 15 nov., 7 h 45
@@ -57,11 +57,21 @@ fs.rmSync(root, { recursive: true, force: true });
   const slot = U.slotFor('matin', now);
   const ids = U.selectUne(news, slot, { now }).ids;
   assert.equal(ids.length, 3);
-  // Une du vendredi 13 au soir (36 h) : hors des deux créneaux précédents, mais dans les 48 h.
+  // Une du vendredi 13 au soir (36 h) : hors des deux créneaux précédents, et hors des 48 h d'autrefois.
   const st = { '2026-11-13:soir': { at: '2026-11-14T00:40:00Z', ids: [ids[1]] } };
-  assert.deepEqual(U.selectUne(news, slot, { now, state: st }).ids, [ids[0], ids[2]], 'une d’avant-hier soir (36 h) : pas reprise');
+  assert.deepEqual(U.selectUne(news, slot, { now, state: st }).ids, [ids[0], ids[2]], 'une d’avant-hier soir : pas reprise');
   const old = { '2026-11-12:soir': { at: '2026-11-13T00:40:00Z', ids: [ids[1]] } };
-  assert.equal(U.selectUne(news, slot, { now, state: old }).ids.length, 3, 'plus de 48 h : permis');
+  assert.deepEqual(U.selectUne(news, slot, { now, state: old }).ids, [ids[0], ids[2]], 'plus de 48 h : toujours exclu');
+  // Identifiant conservé dans usedIds après purge des créneaux (ex. plus de 21 jours).
+  const purged = { usedIds: [ids[1]] };
+  assert.deepEqual(U.selectUne(news, slot, { now, state: purged }).ids, [ids[0], ids[2]], 'usedIds : pas repris');
+  // Repli : plus aucun article admissible → créneau sauté, rien n'est publié.
+  const allSeen = { usedIds: ids };
+  const skipped = U.selectUne(news, slot, { now, state: allSeen });
+  assert.equal(skipped.skip, true, 'aucun admissible : sauté');
+  assert.match(skipped.why, /aucun article nouveau à la une : publication sautée/);
+  assert.deepEqual(skipped.ids, []);
+  assert.equal(skipped.lead, null);
 }
 
 // ── Résultats de la semaine : préparés dimanche soir, programmés dans Buffer pour lundi 8 h ──

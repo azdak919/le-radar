@@ -35,8 +35,11 @@ assert.equal(gate({ now: t, state: { '2026-11-13:matin': { nets: { ...done, x: {
 assert.equal(gate({ now: Date.parse('2026-11-13T17:00:00Z'), state: {} }).due, false, 'midi : hors créneau');
 assert.equal(gate({ now: Date.parse('2026-11-13T17:00:00Z'), state: {}, forced: 'soir' }).due, true, 'manuel');
 assert.equal(U.slotDone({ skipped: true }), true);
-const pr = pruneState({ _doc: 'd', '2026-10-01:matin': {}, '2026-11-12:soir': {} }, Date.parse('2026-11-13T12:00:00Z'));
-assert.deepEqual(Object.keys(pr), ['_doc', '2026-11-12:soir']);
+const pr = pruneState({ _doc: 'd', '2026-10-01:matin': { ids: ['ancien'] }, '2026-11-12:soir': { ids: ['recent'] } }, Date.parse('2026-11-13T12:00:00Z'));
+assert.ok(!('2026-10-01:matin' in pr), 'créneau de plus de 21 jours retiré');
+assert.deepEqual(pr['2026-11-12:soir'].ids, ['recent']);
+assert.deepEqual(new Set(pr.usedIds), new Set(['ancien', 'recent']), 'identifiants conservés après la purge');
+assert.ok(pr._doc && /usedIds/.test(pr._doc));
 
 // ── Signatures : tous les auteurs, sinon le média seul ──
 assert.equal(U.byline({ author: 'Nathan Brisbois et Elora Veyron-Churlet', source: 'Quartier Libre' }), 'Nathan Brisbois et Elora Veyron-Churlet · Quartier Libre');
