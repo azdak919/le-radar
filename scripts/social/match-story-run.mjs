@@ -243,9 +243,11 @@ async function main() {
   // Jour sans match : derniers résultats et prochains matchs, en affiches de liste, dès la première vague (stories et TikTok).
   if (!all.length) {
     const lists = quietDayLists(rd(arg('sports', 'sports-masthead.json')), day, CFG.quiet || {});
-    const shown = lists.slice(0, waveSize(lists.length, capacity));
+    // File Buffer courte : les premières pages de chaque liste d'abord (résultats et à venir), puis l'ordre de lecture.
+    const room = waveSize(lists.length, capacity), pick = new Set([...lists].sort((a, b) => (a.page || 1) - (b.page || 1)).slice(0, room));
+    const shown = lists.filter((x) => pick.has(x));
     plan = waveDue((CFG.waves || WAVES)[0], day, now) || dry || force ? finalizeStoryPlan(shown.map((m) => ({ m, wave: 'matin' }))) : [];
-    if (lists.length) console.log(`Aucun match aujourd’hui : ${lists.map((m) => `${m.title} (${m.items.length})`).join(', ')}.`);
+    if (lists.length) console.log(`Aucun match aujourd’hui : ${lists.map((m) => `${m.title}${m.pages > 1 ? ` ${m.page}/${m.pages}` : ''} (${m.items.length})`).join(', ')}.`);
   }
   const matches = plan.map((x) => x.m || state[x.key]);
   console.log(`Story match du jour ${day} : ${all.length} rencontre(s), ${plan.length} story(s) planifiée(s) — ${plan.map((x) => `[${x.wave}${x.frozen ? ', figée' : ''}] ${!x.m ? state[x.key]?.what || x.key : x.m.kind === 'more' ? `Aussi aujourd’hui (${x.m.items.length})` : label(x.m)}`).join(', ')}.`);
