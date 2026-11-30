@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { POLICY, torontoDay } from './policy.mjs';
 import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant } from './une-lib.mjs';
 import { institutionTag } from './hashtags.mjs';
-import { linkedinCarousel, revueCarousel } from './revue-carousel.mjs';
+import { linkedinCarousel, revueCarousel, tiktokCarousel } from './revue-carousel.mjs';
 import { socialModel } from '../revue/revue-social-pick.mjs';
 import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
@@ -219,7 +219,7 @@ async function sendOne(net, { text, doc, images, model, env, igState, slot, when
     const head = text.split('\n')[0];
     if ((await bs.listPosts(30)).some((p) => p.text.startsWith(head))) return { id: 'deja-present', dedup: true };
     const blobs = [];
-    for (const im of imgs) { const b = await bs.uploadImage(im.url); if (!b) throw new Error('image Bluesky refusée'); blobs.push({ image: b, alt: String(im.alt || '').slice(0, 2000), aspectRatio: { width: 1080, height: 1350 } }); }
+    for (const im of imgs) { const b = await bs.uploadImage(im.url); if (!b) throw new Error('image Bluesky refusée'); blobs.push({ image: b, alt: String(im.alt || '').slice(0, 2000), aspectRatio: { width: 1080, height: net === 'tiktok' ? 1920 : 1350 } }); }
     const p = await bs.post({ $type: 'app.bsky.feed.post', text, createdAt: new Date().toISOString(), langs: ['fr'], facets: facets(text), embed: { $type: 'app.bsky.embed.images', images: blobs } });
     return { id: p.uri, url: p.url };
   }
@@ -286,10 +286,11 @@ async function main() {
   if (!dry && slotDone(entry, nets)) { console.log(`${slot.revueId} : déjà traitée.`); return; }
   const rv = revueFor(slot);
   if (!rv.ok) { console.log(rv.why); if (!dry) delete state[slot.revueId]; return; }
-  const [doc, images] = await Promise.all([linkedinCarousel(`${slot.day}:${slot.id}`), revueCarousel(`${slot.day}:${slot.id}`)]);
+  const key = `${slot.day}:${slot.id}`;
+  const [doc, images, ttImages] = await Promise.all([linkedinCarousel(key), revueCarousel(key), tiktokCarousel(key)]);
   const texts = revueTexts(nets, rv.model);
   for (const [n, v] of Object.entries(texts)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text}`);
-  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'}.`);
+  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'} ; TikTok ${ttImages ? ttImages.length + ' en ligne' : 'absent'}.`);
   if (dry) { console.log('Essai (DRY_RUN) : aucun envoi.'); return; }
   if (CFG.publish !== true) { console.log('Publication désactivée (formats.revue.publish = false).'); return; }
   const igState = rd(IG_STATE, {});
@@ -299,12 +300,12 @@ async function main() {
     if (netDone(e)) continue;
     const t = texts[n];
     if (t.problems.length) { console.log(`::warning::${n} : texte refusé (${t.problems.join(', ')})`); e.attempts = MAX_ATTEMPTS; e.failed = true; e.error = t.problems.join(', '); continue; }
-    if (n === 'linkedin' ? !doc : !images) { console.log(`${n} : carrousel pas encore en ligne, nouvel essai au prochain passage.`); continue; }
+    if (n === 'linkedin' ? !doc : n === 'tiktok' ? !ttImages : !images) { console.log(`${n} : carrousel pas encore en ligne, nouvel essai au prochain passage.`); continue; }
     // Bluesky et Mastodon ne se programment pas : on attend leur heure (passage suivant, toutes les 30 min).
     if (!BUFFER_NETS.has(n) && Date.now() < dueFor(slot, n) - 2 * 60e3) { console.log(`${n} : à ${slot.networks[n]}, publication au premier passage après cette heure.`); continue; }
     try {
       const when = BUFFER_NETS.has(n) ? whenFor(slot, n, Date.now()) : { now: true };
-      const r = await sendOne(n, { text: t.text, doc, images, model: rv.model, env, igState, slot, when });
+      const r = await sendOne(n, { text: t.text, doc, images: n === 'tiktok' ? (ttImages || images) : images, model: rv.model, env, igState, slot, when });
       if (r.skip) { console.log(`${n} : ${r.skip}`); e.attempts = MAX_ATTEMPTS; e.failed = true; e.error = r.skip; continue; }
       Object.assign(e, { at: new Date().toISOString(), id: r.id, failed: false, ...(when.dueAt ? { dueAt: when.dueAt } : {}) });
       console.log(`→ ${n} : ${r.id}${when.dueAt ? ` (programmée pour ${new Date(when.dueAt).toLocaleString('fr-CA', { timeZone: 'America/Toronto' })})` : ' (publiée tout de suite)'}`);

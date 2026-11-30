@@ -27,6 +27,13 @@ const CREDITS = `<span class="li-nowrap">Articles et photos crédités à leurs 
 const creditsLine = (cls = '') => `<p class="li-credits${cls ? ' ' + cls : ''}">${CREDITS}</p>`;
 // Marque des pages intérieures : même logo et même nom en serif que la couverture, en plus petit (jamais en texte simple).
 const BRAND_SM = '<span class="li-brand-sm"><img src="/assets/icon-512.png" alt="" /><span>LE\u2011RADAR.ca</span></span>';
+// « Basketball (F) » → « Basketball féminin » ; (H)/(M) → masculin (29 nov. 2026, Charles). Page publique inchangée.
+function sportLabelFr(label, sportKey = '') {
+  const s = String(label || '').trim();
+  const m = s.match(/^(.*?)\s*\((F|H|M|mixte)\)$/i);
+  if (m) return `${m[1]} ${{ f: 'féminin', h: 'masculin', m: 'masculin', mixte: 'mixte' }[m[2].toLowerCase()]}`;
+  return sportKey === 'sailing' && !/mixte/i.test(s) ? `${s} mixte` : s;
+}
 // « CHYZ 94,3 » → « CHYZ 94,3 FM » ; « CJLO 1690AM » inchangé. Même règle que La une (scripts/social/une-lib.mjs → fmLabel).
 const fmLabel = (name) => { const n = String(name || '').trim(); return /\d{2,3},\d$/.test(n) ? `${n} FM` : n; };
 const REVUES_URL = 'https://le-radar.ca/revues/';
@@ -49,7 +56,8 @@ function articlePage(it, i, total, model) {
 </section>`;
 }
 
-function renderLinkedInCarousel(model = {}) {
+function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
+  const W = 1080, H = tiktok ? 1920 : 1350;
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const lead = items[0] || {};
   const cover = model.image?.url || lead.image || '';
@@ -67,7 +75,7 @@ function renderLinkedInCarousel(model = {}) {
     // « A reçoit B » : A à domicile ; « A visite B » : B à domicile. Toujours « Chez les … », puis la salle si connue.
     const home = t.length === 2 ? (g.verb === 'visite' ? t[1] : t[0]) : null;
     const where = [home ? `Chez les ${home.name}` : '', g.venue || ''].filter(Boolean).join(' · ');
-    return `<span class="li-l1">${esc(`${g.emoji || ''} ${g.sport || ''} · ${vs}`.trim())}</span><span class="li-l2">${esc([g.when, where].filter(Boolean).join(' · '))}</span>`;
+    return `<span class="li-l1">${esc(`${g.emoji || ''} ${sportLabelFr(g.sport, g.sportKey)} · ${vs}`.trim())}</span><span class="li-l2">${esc([g.when, where].filter(Boolean).join(' · '))}</span>`;
   };
   const total = items.length;
   const pages = [
@@ -154,6 +162,26 @@ html, body { background: #111; }
 .li-cta { position: absolute; left: 64px; right: 64px; bottom: 190px; background: var(--ink); color: #fff; border-radius: 18px; padding: 34px 38px; }
 .li-cta p { font: 600 30px/1.35 var(--sans); }
 .li-cta .li-url { margin-top: 10px; font: 700 46px/1.1 var(--serif); color: #f3c1e3; }
+${tiktok ? `
+/* TikTok 9:16 (1080×1920) : zones mesurées le 28 nov. 2026 (Pixel, affiches/social-une.css).
+   Haut y 0–240, bas dès y 1736, colonne d’actions x ≥ 934 de y 1104 à 1736.
+   Photo pleine largeur au-dessus de y 1104 ; texte de la moitié basse : marge droite ~160. */
+.li-top { top: 248px; right: 160px; }
+.li-photo { top: 248px; left: 40px; right: 40px; height: 840px; border-radius: 12px; }
+.li-body { top: 1116px; left: 64px; right: 160px; bottom: 200px; }
+.li-title { font-size: 48px; }
+.li-cover__content { inset: 260px 160px 200px 64px; }
+.li-cover__img { left: 0; right: 0; width: 100%; height: 1104px; object-fit: cover; }
+.li-lead-k { margin-top: 700px; }
+.li-swipe { margin-top: 18px; }
+.li-end__body { top: 260px; right: 160px; bottom: 430px; }
+.li-end .li-h { font-size: 40px; }
+.li-l1 { font-size: 26px; }
+.li-l2 { font-size: 22px; }
+.li-cta { left: 64px; right: 160px; bottom: 220px; padding: 28px 32px; }
+.li-cta .li-url { font-size: 40px; }
+.li-foot { left: 64px; right: 160px; bottom: 36px; }
+` : ''}
 </style></head>
 <body>
 ${pages.join('\n')}
@@ -175,4 +203,5 @@ function carouselAlts(model = {}) {
   ].map((s) => s.replace(/\s+/g, ' ').trim());
 }
 
-module.exports = { renderLinkedInCarousel, carouselAlts, MAX_ARTICLES, W, H, REVUES_URL };
+function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };

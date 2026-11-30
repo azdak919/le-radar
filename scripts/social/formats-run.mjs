@@ -15,6 +15,7 @@ import { createMastodon, idemKey, mastodonInstance } from './channels/mastodon.m
 import { tumblrFromEnv, npfFromText, tumblrEnabled } from './tumblr.mjs';
 import { createXBuffer, AuthError } from './channels/x-buffer.mjs';
 import { postMetadata } from './buffer-pages.mjs';
+import { renderListenCards } from './formats-listen-render.mjs';
 
 const require = createRequire(import.meta.url);
 const { unpackSportsPayload } = require('../sports-payload-lib.js');
@@ -133,6 +134,13 @@ async function main() {
     fs.writeFileSync(path.join(out, `${format}.json`), JSON.stringify({ at: new Date(now).toISOString(), reason, ...built }, null, 1));
     console.log(`\n=== ${format} : ${reason}`);
     for (const [n, v] of Object.entries(built.networks)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text || '(aucun texte)'}`);
+    if (format === 'listen_tonight' && built.model?.shows?.length) {
+      try {
+        const files = await renderListenCards(built.model, path.join(out, format));
+        console.log('Carte radio :', files.map(f => `${f.sizeKey} ${f.w}x${f.h}`).join(', '));
+        summary[summary.length - 1] += '\n\nCarte « À écouter ce soir » : ' + files.map(f => f.sizeKey).join(' et ') + ' (le nom de l’émission est l’élément principal ; ligne de station officielle et heure en dessous).';
+      } catch (e) { console.log(`::warning::carte radio : rendu impossible (${String(e.message).slice(0, 200)}).`); }
+    }
     if (!will) continue;
     const env = { ...process.env, teamAcc, pages: rd('data/social/buffer-pages.json') };
     for (const n of nets) {

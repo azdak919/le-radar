@@ -22,7 +22,7 @@ import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, carouselAlts, W: LI_W, H: LI_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -146,6 +146,54 @@ async function printLinkedIn(browser, id) {
   }
   writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files }, null, 1) + '\n');
   console.log(`   carrousel-1..${n}.jpg carrousel.json`);
+  await page.close();
+  await printTikTok(browser, id, model);
+}
+
+
+/**
+ * Carrousel TikTok 9:16 (1080×1920) dans les zones sûres mesurées (28 nov. 2026).
+ * Fichiers : revues/<id>/tiktok-<n>.jpg et tiktok.json, lus par revue-post.
+ */
+async function printTikTok(browser, id, model) {
+  const html = renderTikTokCarousel(model);
+  const page = await browser.newPage({ viewport: { width: TT_W, height: TT_H } });
+  const at = `http://127.0.0.1:${PORT}/revues/${id}/__tiktok.html`;
+  await page.route(at, (route) => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: html }));
+  await page.route(/\.(jpe?g|png|webp|avif)(\?.*)?$/i, async (route) => {
+    try {
+      const res = await route.fetch();
+      const buf = await res.body();
+      let out = buf;
+      try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', `${TT_W}x${TT_H}>`, '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+      await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
+    } catch { await route.continue(); }
+  });
+  await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
+    for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
+    for (const im of document.querySelectorAll('.li-cover__img')) if (!im.naturalWidth) im.remove();
+    for (const body of document.querySelectorAll('.li-end__body')) {
+      for (let guard = 0; body.scrollHeight > body.clientHeight + 1 && guard < 30; guard++) {
+        const lists = [...body.querySelectorAll('.li-list')].sort((a, b) => b.children.length - a.children.length);
+        const drop = (x) => [...x.children].reverse().find((li) => !li.dataset.keep);
+        const l = lists.find((x) => x.children.length > 1 && drop(x));
+        if (l) drop(l).remove(); else { const last = lists.find((x) => drop(x)); if (!last) break; last.previousElementSibling?.remove(); last.remove(); }
+      }
+    }
+  });
+  const outDir = join(root, 'revues', id);
+  for (const f of readdirSync(outDir)) if (/^tiktok-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
+  const alts = carouselAlts(model), shots = page.locator('.li-page'), n = await shots.count(), files = [];
+  for (let i = 0; i < n; i++) {
+    const f = `tiktok-${i + 1}.jpg`;
+    await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
+    files.push({ file: f, alt: alts[i] || '' });
+  }
+  writeFileSync(join(outDir, 'tiktok.json'), JSON.stringify({ id, width: TT_W, height: TT_H, pages: files }, null, 1) + '\n');
+  console.log(`   tiktok-1..${n}.jpg tiktok.json`);
   await page.close();
 }
 
