@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-01T19:38:46.468Z",
+  "updated": "2026-12-01T20:08:49.840Z",
   "total": 1235,
   "withPhoto": 1121,
   "withStock": 119,
   "withCampusBank": 106,
   "fullyCovered": 1216,
   "leadReadyPhotos": 1201,
-  "pageScraped": 7,
-  "photosRecovered": 7,
+  "pageScraped": 8,
+  "photosRecovered": 8,
   "imagesCleared": 0,
-  "stockSearches": 3,
+  "stockSearches": 5,
   "stockFound": 17,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -25,6 +31,12 @@
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
       "image": null
+    },
+    {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
