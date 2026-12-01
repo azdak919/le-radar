@@ -1,79 +1,72 @@
 {
-  "updatedAt": "2026-12-01T19:07:22.606Z",
+  "updatedAt": "2026-12-01T20:06:50.908Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Émission (presque) sérieuse",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://chyz.ca/emission/emission-presque-serieuse/"
-      },
+      "current": null,
       "next": {
         "title": "Chéri.e, j’arrive!",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "17:30",
         "url": "https://chyz.ca/emission/cheri-e-jarrive/"
       },
       "track": "",
-      "showTitle": "Émission (presque) sérieuse",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-01T19:06:44.406Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "À la bonne heure",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/a-la-bonne-heure"
-      },
-      "next": {
-        "title": "London café",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:30",
-        "url": "https://cism893.ca/emissions/london-cafe"
-      },
-      "track": "",
-      "showTitle": "À la bonne heure",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T19:06:46.384Z"
+      "checkedAt": "2026-12-01T20:06:21.841Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "London café",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "16:30",
+        "url": "https://cism893.ca/emissions/london-cafe"
+      },
+      "next": {
+        "title": "les pénibles",
+        "source": "schedule",
+        "start": "16:30",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/les-penibles"
+      },
+      "track": "",
+      "showTitle": "London café",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-01T20:06:23.270Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Voice of Korea",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
-      },
-      "next": {
         "title": "Montreal Sessions",
         "source": "api-live",
         "start": "15:00",
         "end": "17:00"
       },
+      "next": {
+        "title": "Off The Hour: Local Journalism Stories",
+        "source": "api-live",
+        "start": "17:00",
+        "end": "18:00"
+      },
       "track": "",
-      "showTitle": "Voice of Korea",
+      "showTitle": "Montreal Sessions",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T19:06:49.103Z"
+      "checkedAt": "2026-12-01T20:06:26.023Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Something for the Mood",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/something-for-the-mood"
-      },
-      "next": {
         "title": "Sonic Lit: A SpokenWeb Radio Show",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/sonic-lit-a-spokenweb-radio-show"
       },
+      "next": {
+        "title": "Bikini Brrroadcast",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
+      },
       "track": "",
-      "showTitle": "Something for the Mood",
+      "showTitle": "Sonic Lit: A SpokenWeb Radio Show",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T19:07:01.062Z"
+      "checkedAt": "2026-12-01T20:06:28.288Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,34 +122,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T19:07:02.157Z"
+      "checkedAt": "2026-12-01T20:06:29.720Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Onde de CHOQ",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "14:45",
-        "slug": "onde-de-choq"
-      },
-      "next": {
         "title": "Palmarès CHOQ.ca",
         "source": "api-live",
         "start": "15:00",
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Jonny Boyle — Snake In The Grass",
-      "showTitle": "Onde de CHOQ",
+      "next": {
+        "title": "Passion Psy",
+        "source": "api-live",
+        "start": "16:00",
+        "end": "17:30",
+        "slug": "passion-psy"
+      },
+      "track": "Taxi Girls — Secret Handshake",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T19:07:22.255Z"
+      "checkedAt": "2026-12-01T20:06:50.557Z"
     }
   }
 }
