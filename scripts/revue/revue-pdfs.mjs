@@ -67,6 +67,14 @@ async function printEdition(browser, id) {
     await Promise.all(imgs.map((i) => (i.complete && i.naturalWidth) ? null : new Promise((r) => {
       i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }); setTimeout(r, 15000);
     })));
+    // Jamais agrandie au-delà de sa résolution utile (≈ 150 ppp : 96 px CSS par pouce) : la photo de une du
+    // 30 nov. 2026 (605 px de large à la source) était étirée sur 17 cm en Tabloïd, floue.
+    for (const im of document.querySelectorAll('.revue img')) {
+      if (!im.naturalWidth || im.closest('.revue-flag, .revue-colophon')) continue;
+      // Variable lue par revue.css (min() avec la largeur prévue) : un max-width en % sur une vignette dont le cadre
+      // prend la largeur de l'image se résolvait à zéro et la vignette disparaissait.
+      im.style.setProperty('--res-max', `${Math.round(im.naturalWidth * 96 / 150)}px`);
+    }
     let n = 0;
     for (const f of document.querySelectorAll('figure')) {
       const im = f.querySelector('img');
@@ -78,83 +86,91 @@ async function printEdition(browser, id) {
   });
   if (dropped) console.log(`   ${dropped} figure(s) sans image retirée(s) de l'impression`);
   await page.emulateMedia({ media: 'print' });
-  // Calibrage : si une version resserrée (revue.css, html.revue-fit-1 / -2) tient sur moins de pages, on la garde.
-  // Sans lui, quelques lignes de météo débordaient seules sur une dernière page (revue du soir du 30 nov. 2026).
+  // ── Calibrage ──────────────────────────────────────────────────────────────────────────────────────────────
+  // Plusieurs versions par format, notées sur le PDF lui-même (rendu en gris à 30 ppp) ; on garde la meilleure.
+  // Note = pages + 6 × vide au bas des colonnes avant la dernière page + 0,3 × vide de la dernière page : un trou en
+  // milieu de journal coûte plus cher qu'une page de plus.
+  // Essais : resserrement (html.revue-fit-1..3 : météo, interlignes, sudoku ; jamais les photos), ordre des rubriques
+  // après la revue de presse (impression seulement), puis suites d'articles et de la une gardées si la note baisse.
+  // Historique : 30 nov. 2026, demi-pages vides, colonnes arrêtées au milieu, rubriques commencées en bas de colonne.
+  const COLS = { 'lettre.pdf': 2, 'a4.pdf': 2, 'legal.pdf': 3, 'tabloid.pdf': 4, 'a3.pdf': 4 };
   const pagesOf = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
   const setFit = (n) => page.evaluate((k) => { const c = document.documentElement.classList; c.remove('revue-fit-1', 'revue-fit-2', 'revue-fit-3', 'revue-fit-air-1', 'revue-fit-air-2'); if (k === 3) c.add('revue-fit-2'); if (k) c.add(`revue-fit-${k}`); }, n);
-  // Remplissage de la dernière page : hauteur imprimée (dernière rangée de pixels non blancs au-dessus du pied de page)
-  // rapportée à la hauteur utile, sur un rendu en gris à 20 ppp (pdftoppm). Compter les lignes de texte trompait :
-  // une grille de jeux compte beaucoup de lignes courtes pour peu de hauteur.
-  const pageFills = (buf) => {
+  /** Vide au bas de chaque colonne, par page (0 = pleine, 1 = vide). */
+  const columnVoids = (buf, k) => {
     const f = join(outDir, '.fill-probe.pdf');
     writeFileSync(f, buf);
     try {
       const out = [];
       for (let n = 1; n <= pagesOf(buf); n++) {
-        const pgm = execFileSync('pdftoppm', ['-r', '20', '-gray', '-f', String(n), '-l', String(n), f], { maxBuffer: 16 << 20 });
+        const pgm = execFileSync('pdftoppm', ['-r', '30', '-gray', '-f', String(n), '-l', String(n), f], { maxBuffer: 16 << 20 });
         const head = pgm.toString('latin1', 0, 40).match(/^P5\s+(\d+)\s+(\d+)\s+(\d+)\s/);
-        if (!head) { out.push(1); continue; }
+        if (!head) { out.push(Array(k).fill(0)); continue; }
         const [w, h] = [Number(head[1]), Number(head[2])], off = head[0].length;
-        const top = Math.round(h * 0.05), foot = Math.round(h * 0.92);
-        let last = top;
-        for (let y = top; y < foot; y++) for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) { last = y; break; }
-        // Une page « pleine » : au moins une colonne descend jusqu'en bas ; on mesure aussi le plus grand trou
-        // vertical (rangées blanches consécutives), pour refuser une page coupée en deux (Légal p. 1, 30 nov. 2026).
-        let gap = 0, run = 0;
-        // Rangée « vide » : moins de 2 % de pixels foncés (les filets entre colonnes la traversent sans la remplir).
-        for (let y = top; y <= last; y++) { let dark = 0; for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) dark++; run = dark < w * 0.02 ? run + 1 : 0; gap = Math.max(gap, run); }
-        out.push({ fill: (last - top) / (foot - top), gap: gap / (foot - top) });
+        const top = Math.round(h * 0.05), foot = Math.round(h * 0.9), left = Math.round(w * 0.06), cw = (w * 0.88) / k;
+        const cols = [];
+        for (let c = 0; c < k; c++) {
+          const x0 = Math.round(left + c * cw + 3), x1 = Math.round(left + (c + 1) * cw - 3);
+          let last = top;
+          for (let y = top; y < foot; y++) { let dark = 0; for (let x = x0; x < x1; x++) if (pgm[off + y * w + x] < 180) dark++; if (dark > (x1 - x0) * 0.03) last = y; }
+          cols.push((foot - last) / (foot - top));
+        }
+        out.push(cols);
       }
       return out;
-    } catch { return []; } finally { rmSync(f, { force: true }); }
+    } finally { rmSync(f, { force: true }); }
   };
-  const lastPageFill = (buf) => { const p = pageFills(buf); return p.length ? p.at(-1).fill : 1; };
-  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.).
-  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85));
+  const scoreOf = (buf, k) => {
+    const v = columnVoids(buf, k), n = v.length;
+    const mid = v.slice(0, -1).flat().reduce((t, x) => t + Math.max(0, x - 0.04), 0) / k;
+    const last = v.length ? v.at(-1).reduce((t, x) => t + x, 0) / k : 0;
+    return { score: n + 6 * mid + 0.3 * last, pages: n, mid, last };
+  };
+  // Ordres des rubriques après la revue de presse (l'ours ferme toujours la dernière colonne).
+  const ORDERS = [['radio', 'sport', 'jeux', 'meteo'], ['sport', 'radio', 'jeux', 'meteo'], ['radio', 'jeux', 'sport', 'meteo'], ['jeux', 'radio', 'sport', 'meteo'], ['radio', 'sport', 'meteo', 'jeux']];
+  const setOrder = (order) => page.evaluate((o) => {
+    const cols = document.querySelector('.revue-cols'); if (!cols) return;
+    const pick = { radio: '#radio', sport: '#sport', jeux: '.revue-jeux', meteo: '.revue-meteo' };
+    const colo = cols.querySelector('.revue-colophon');
+    for (const key of o) { const el = cols.querySelector(`:scope > ${pick[key]}`); if (el) cols.insertBefore(el, colo); }
+  }, order);
+  const SUITES = '.revue-cols .revue-item:has(> .revue-item__suite)';
+  const setSuites = (on) => page.evaluate(([sel, ids]) => { [...document.querySelectorAll(sel)].forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, [SUITES, on]);
+  const setUne = (on) => page.evaluate((v) => document.documentElement.classList.toggle('une-suite-on', v), on);
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
     const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
-    await setFit(0);
-    let best = await page.pdf(opts), fit = 0;
-    for (const k of [1, 2, 3]) {
-      if (pagesOf(best) <= 1) break;
-      await setFit(k);
-      const buf = await page.pdf(opts);
-      if (pagesOf(buf) < pagesOf(best) && layoutOk(buf)) { best = buf; fit = k; break; }
-    }
-    // Dernière page remplie à moins de la moitié sans pouvoir la supprimer : version plus aérée (photos, texte) si elle
-    // garde le même nombre de pages, pour répartir le contenu au lieu de laisser une fin de journal presque vide.
-    if (!fit && pagesOf(best) > 1 && lastPageFill(best) < 0.5) {
-      for (const k of [2, 1]) {
-        await setFit(`air-${k}`);
-        const buf = await page.pdf(opts);
-        if (pagesOf(buf) === pagesOf(best) && lastPageFill(buf) > lastPageFill(best) && layoutOk(buf)) { best = buf; fit = `air-${k}`; break; }
+    const k = COLS[fmt.file] || 2;
+    const render = async () => { const buf = await page.pdf(opts); return { buf, ...scoreOf(buf, k) }; };
+    let best = null, choice = null;
+    for (const order of ORDERS) {
+      await setOrder(order);
+      for (const fit of [0, 1, 2, 3]) {
+        await setFit(fit);
+        const r = await render();
+        if (!best || r.score < best.score - 1e-6) { best = r; choice = { order, fit }; }
       }
     }
-    // Suite des articles (texte original, 450 caractères au plus) : on en dévoile le plus possible, dans l'ordre des
-    // articles, tant que le nombre de pages ne change pas et que la mise en page reste pleine et sans trou.
-    const nSuite = await page.evaluate(() => document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)').length);
-    let shown = 0;
-    if (nSuite) {
-      const keepFit = fit;
-      await setFit(keepFit || 0);
-      // Article par article, en partant de la fin (près des vides) : on garde chaque suite qui ne coûte ni page ni
-      // trou ; allonger un article de la page 1 pouvait renvoyer toute la revue de presse en page 2.
-      const set = (on) => page.evaluate((ids) => { const list = [...document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)')]; list.forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, on);
-      const on = [];
-      for (let i = nSuite - 1; i >= 0; i--) {
-        await set([...on, i]);
-        const buf = await page.pdf(opts);
-        if (pagesOf(buf) === pagesOf(best) && layoutOk(buf)) { on.push(i); best = buf; }
-      }
-      shown = on.length;
-      await set([]);
+    await setOrder(choice.order); await setFit(choice.fit);
+    // Suites d'articles, en partant de la fin (près des vides), puis suite de la une : gardées si la note baisse.
+    const nSuite = await page.evaluate((sel) => document.querySelectorAll(sel).length, SUITES);
+    const on = [];
+    for (let i = nSuite - 1; i >= 0; i--) {
+      await setSuites([...on, i]);
+      const r = await render();
+      if (r.score < best.score - 1e-6) { on.push(i); best = r; }
     }
-    if (shown) console.log(`   ${fmt.file} : suite de ${shown} article(s) sur ${nSuite}`);
-    await setFit(0);
-    if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
-    writeFileSync(dest, best);
-    if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
+    await setSuites(on);
+    let une = false;
+    if (await page.evaluate(() => !!document.querySelector('.revue-une__suite'))) {
+      await setUne(true);
+      const r = await render();
+      if (r.score < best.score - 1e-6) { best = r; une = true; } else await setUne(false);
+    }
+    console.log(`   ${fmt.file} : ${best.pages} p., ordre ${choice.order.join('>')}, resserrement ${choice.fit}, suites ${on.length}/${nSuite}${une ? ', suite de la une' : ''} · vide en colonnes ${Math.round(best.mid * 100)} %, dernière page ${Math.round(best.last * 100)} %`);
+    if (best.mid > 0.15) console.log(`::warning::${id} ${fmt.file} : colonnes arrêtées avant le bas (${Math.round(best.mid * 100)} % de page cumulés)`);
+    await setSuites([]); await setUne(false); await setFit(0); await setOrder(ORDERS[0]);
+    writeFileSync(dest, best.buf);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);

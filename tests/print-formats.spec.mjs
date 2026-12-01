@@ -123,7 +123,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
           if (h.matches('#presse > h2 + h3.revue-theme')) continue;
           if (!/avoid/.test(getComputedStyle(h).breakAfter)) headings.push(label(h));
         }
-        for (const c of document.querySelectorAll('.article, .revue-item, figure, .print-promo, .revue-results li, .revue-next li')) {
+        // Un article de la revue peut couler d'une colonne à l'autre (comme dans un journal) ; son en-tête, non.
+        for (const c of document.querySelectorAll('.article, .revue-item__title, .revue-item__byline, figure, .print-promo, .revue-results li, .revue-next li')) {
           if (!vis(c)) continue;
           if (!/avoid/.test(getComputedStyle(c).breakInside)) cards.push(label(c));
         }
@@ -146,7 +147,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
       if (process.env.PRINT_OUT) { fs.mkdirSync(process.env.PRINT_OUT, { recursive: true }); fs.writeFileSync(path.join(process.env.PRINT_OUT, `${name}-${format}.pdf`.replace(/[^\w.-]+/g, '-')), pdf); } // exemples à relire
       if (!hasPdftotext) { if (process.env.CI) throw new Error('pdftotext requis en CI (poppler-utils)'); return; } // local sans poppler : contrôles PDF sautés
       const pages = pdfPages(pdf);
-      const footer = /^\s*LE\s*\S?RADAR\.ca\s+Page \d+ \/ \d+\s*$/;
+      // Pied de page : mot-symbole et « Page x / y » ; pour les revues, une 2e ligne de crédit (mise en page, droits des médias).
+      const footer = /^\s*(LE\s*\S?RADAR\.ca\s*(Page \d+ \/ \d+)?|Mise en page .*Azdak.*?(Page \d+ \/ \d+)?|Page \d+ \/ \d+)\s*$/;
       const bodies = pages.map((t) => t.split('\n').map((l) => l.trimEnd()).filter((l) => l.trim() && !footer.test(l)));
       bodies.forEach((lines, i) => expect(lines.length, `page ${i + 1}/${pages.length} blanche ou presque`).toBeGreaterThan(2));
       // Un intertitre n'est jamais la dernière ligne d'une page (sauf la dernière page).
@@ -155,7 +157,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
         const last = squeeze(lines.at(-1));
         expect([...heads].some((h) => h && (h === last || (last.length > 6 && h.startsWith(last)))), `page ${i + 1} se termine par un intertitre orphelin : ${lines.at(-1).trim()}`).toBe(false);
       });
-      expect(pages.every((t) => t.split('\n').some((l) => footer.test(l))), 'pied de page (logo + LE-RADAR.ca, page x / y) sur chaque feuille').toBe(true);
+      expect(pages.every((t) => /LE\s*\S?RADAR\.ca/.test(t) && /Page \d+ \/ \d+/.test(t)), 'pied de page (logo + LE-RADAR.ca, page x / y) sur chaque feuille').toBe(true);
+      if (name.startsWith('revue')) expect(pages.every((t) => /Mise en page .*Azdak.*médias respectifs/.test(t.replace(/\s+/g, ' '))), 'crédit (mise en page, droits des médias) sur chaque feuille').toBe(true);
       const all = squeeze(pdfPages(pdf, '-raw').join('\n'));
       for (const t of pg.titles || []) expect(all.includes(squeeze(t)), `titre perdu à l’impression : ${t}`).toBe(true);
       if (pg.onePageFrom) expect(pages.length, 'fiche d’article sur une seule feuille').toBe(1);
@@ -175,7 +178,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
         const uneShown = await page.evaluate(() => [...document.querySelectorAll('.revue-cols .revue-item[data-une]')].filter((el) => getComputedStyle(el).display !== 'none').length);
         expect(uneShown, 'article de une répété dans la revue de presse').toBe(0);
         // La revue de presse commence en page 1, sous la une (pas de demi-page vide).
-        expect(/revuedepresse/i.test(pages[0].replace(/\s+/g, '')), 'revue de presse renvoyée en page 2').toBe(true);
+        const first = await page.evaluate(() => { const t = [...document.querySelectorAll('.revue-cols .revue-item:not([data-une]) .revue-item__title')].find((e) => e.offsetParent !== null); return t ? t.textContent.trim().slice(0, 20) : ''; });
+        expect(squeeze(pdfPages(pdf, '-raw')[0]).includes(squeeze(first)), `revue de presse renvoyée en page 2 (premier article : ${first})`).toBe(true);
         // Les deux grilles de solution restent ensemble (même feuille).
         const sol = await page.evaluate(() => getComputedStyle(document.querySelector('.revue-solutions__flip') || document.body).breakInside);
         expect(sol, 'grilles de solution insécables').toBe('avoid');

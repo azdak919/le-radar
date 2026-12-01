@@ -254,16 +254,24 @@ function sportsPage(blk, { tiktok = false } = {}) {
  */
 function fitPhotos() {
   let n = 0;
-  for (const im of document.querySelectorAll('.li-photo > img:not(.li-photo__bg)')) {
+  for (const im of document.querySelectorAll('.li-photo > img:not(.li-photo__bg), .li-cover > img.li-cover__img')) {
     const box = im.parentElement.getBoundingClientRect();
     if (!im.naturalWidth || !box.width || !box.height) continue;
     const r = (im.naturalWidth / im.naturalHeight) / (box.width / box.height);
-    if (r < 1.25 && r > 0.8) continue;
+    // Recadrer pour remplir le cadre agrandirait l'image de plus de 1,5 fois : floue (605 px étirés sur 1 080, une du
+    // 30 nov. 2026). Image entière sur fond flouté, comme pour un rapport trop différent du cadre.
+    const upscale = Math.max(box.width / im.naturalWidth, box.height / im.naturalHeight);
+    if (r < 1.25 && r > 0.8 && upscale <= 1.5) continue;
     const bg = im.cloneNode(false);
     bg.className = 'li-photo__bg';
     bg.removeAttribute('style');
     im.before(bg);
     im.classList.add('li-photo--contain');
+    // Taille réelle plafonnée à 1,5× sa résolution, centrée (le flou remplit le reste du cadre).
+    const k = Math.min(box.width / im.naturalWidth, box.height / im.naturalHeight, 1.5);
+    const w = Math.round(im.naturalWidth * k), h = Math.round(im.naturalHeight * k);
+    Object.assign(im.style, { position: 'absolute', width: `${w}px`, height: `${h}px`, left: `${Math.round((box.width - w) / 2)}px`, top: `${Math.round((box.height - h) / 2)}px`, inset: 'auto', objectFit: 'contain' });
+    im.style.left = `${Math.round((box.width - w) / 2)}px`; im.style.top = `${Math.round((box.height - h) / 2)}px`;
     n++;
   }
   return n;
@@ -390,6 +398,8 @@ html, body { background: #111; }
 .li-photo { position: absolute; top: 100px; left: 64px; right: 64px; height: 640px; border-radius: 18px; overflow: hidden; background: #ddd; }
 .li-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .li-photo img.li-photo--contain { position: relative; object-fit: contain; object-position: center !important; }
+.li-cover img.li-photo--contain { object-fit: contain; z-index: 0; }
+.li-cover img.li-photo__bg { position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px); filter: blur(22px) brightness(.55); object-fit: cover; z-index: 0; }
 .li-photo img.li-photo__bg { position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px); filter: blur(22px) brightness(.8); object-fit: cover; }
 .li-body { position: absolute; top: 776px; left: 64px; right: 64px; bottom: 150px; display: flex; flex-direction: column; }
 .li-article--noimg .li-body { top: 150px; }

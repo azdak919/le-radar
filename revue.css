@@ -497,7 +497,16 @@ html[data-wide-preview] .seo-wire.revue-wire,
  * Texte à empattements justifié avec césure française, aucun intertitre seul en bas de colonne ou de page, aucun
  * élément d'interface. La feuille commune (style-chrome.css) fixe le pied de page (logo, LE-RADAR.ca, page x / y).
  * Vérifié par tests/print-formats.spec.mjs. */
-@page revue { margin: 11mm 12mm 14mm; }
+/* Pied des revues : logo et mot-symbole, puis le crédit (même mention que les images La une et les carrousels :
+ * copyleft, Azdak, CC BY 4.0 pour la mise en page ; articles et photos à leurs médias). Le symbole copyleft est
+ * dessiné en SVG (le caractère U+1F12F manque à beaucoup de polices et sortait en carré). */
+@page revue {
+  margin: 11mm 12mm 16mm;
+  @bottom-left {
+    content: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgZmlsbD0ibm9uZSI+PGRlZnM+PHJhZGlhbEdyYWRpZW50IGlkPSJiZyIgY3g9IjUwJSIgY3k9IjM2JSIgcj0iODQlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTExMTEzIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBBIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIzMiIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDAgMTQwKSBzY2FsZSgyNCkiPjxwYXRoIGZpbGw9IiM5OUFBQjUiIGQ9Ik0xMC43NDYgMjEuNTIxYzEuNjY4IDAgNy40MyA0LjM0NSA3LjQyNyA5LjcwMS4wMDMgNS4zNTgtMTQuODUzIDUuMzU4LTE0Ljg1NC0uMDAxLjAwMS01LjM1NiA1Ljc1OS05LjcgNy40MjctOS43eiIvPjxwYXRoIGZpbGw9IiNDQ0Q2REQiIGQ9Ik04LjU0MSAyNS4xODJjOC44MzkgOC44NCAxNy4zMzcgNS4xNjMgMjAuMDMzIDIuNDY5IDIuNjk1LTIuNjk2LS4xNTgtOS45MTYtNi4zNzEtMTYuMTI5QzE1Ljk4OCA1LjMwOCA4Ljc2NyAyLjQ1NSA2LjA3MiA1LjE1IDMuMzc3IDcuODQ1LS4yOTkgMTYuMzQzIDguNTQxIDI1LjE4MnoiLz48cGF0aCBmaWxsPSIjNjY3NTdGIiBkPSJNMTIuNDQzIDIxLjI3OGM2LjIxNCA2LjIxNCAxMy40MzQgOS4wNjYgMTYuMTMgNi4zNzIgMi42OTUtMi42OTYtLjE1OC05LjkxNi02LjM3MS0xNi4xMjlDMTUuOTg4IDUuMzA4IDguNzY3IDIuNDU1IDYuMDcyIDUuMTVjLTIuNjk1IDIuNjk1LjE1OCA5LjkxNiA2LjM3MSAxNi4xMjh6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIyLjIwMiAxMS41MjFjLjQ0My40NDQuNDQzIDEuMTYzIDAgMS42MDdsLTcuMjMzIDcuMjMxYy0uNDQ0LjQ0NC0xLjE2My40NDQtMS42MDcgMC0uNDQ0LS40NDMtLjQ0NC0xLjE2MyAwLTEuNjA3bDcuMjMyLTcuMjMxYy40NDUtLjQ0NCAxLjE2My0uNDQ0IDEuNjA4IDB6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIzLjgwOSA5LjkxNWMuODg3Ljg4Ny44ODcgMi4zMjcgMCAzLjIxNC0uODg4Ljg4OC0yLjMyNy44ODgtMy4yMTUgMC0uODg3LS44ODctLjg4Ny0yLjMyNyAwLTMuMjE0Ljg4Ny0uODg5IDIuMzI3LS44ODkgMy4yMTUgMHoiLz48cGF0aCBmaWxsPSIjRkZBQzMzIiBkPSJNMjguMjg3IDEzLjA3OGwtLjA1MS0uMDAxYy0uNTUyLS4wMjctLjk3Ni0uNDk3LS45NDktMS4wNDguMDAxLS4wMTYuMDYzLTIuMTU3LTEuNTgtMy44LTEuNjM4LTEuNjM3LTMuNzcyLTEuNTc5LTMuODAxLTEuNTgtLjU1LjAzMy0xLjAyMS0uMzk4LTEuMDQ5LS45NDgtLjAyNy0uNTUyLjM5Ny0xLjAyMi45NDktMS4wNDkuMTIyLS4wMTIgMy4wMjgtLjEyMyA1LjMxNCAyLjE2MyAyLjI4NyAyLjI4OCAyLjE3IDUuMTkxIDIuMTY0IDUuMzE0LS4wMjYuNTMzLS40NjguOTQ5LS45OTcuOTQ5eiIvPjxwYXRoIGZpbGw9IiNGRkFDMzMiIGQ9Ik0zMS44NDYgMTIuNTIyYy0uMTA5IDAtLjIyMS0uMDE5LS4zMy0uMDU3LS41MjEtLjE4My0uNzk2LS43NTMtLjYxMy0xLjI3NC4wMzQtLjEwNy44OTMtMi44NzYtMi4xOTUtNS45NjMtMy4xMjYtMy4xMjctNi4xMjYtMi40MTQtNi4yNTItMi4zODItLjUyOS4xMzctMS4wNzctLjE4NC0xLjIxNi0uNzE1LS4xNC0uNTMxLjE3Mi0xLjA3NC43MDEtMS4yMTcuMTctLjA0NiA0LjIwNS0xLjA3NyA4LjE4MSAyLjkwMSA0LjAxNiA0LjAxNCAyLjcyNiA3Ljg3NiAyLjY2OCA4LjAzOS0uMTQ0LjQxLS41MzEuNjY4LS45NDQuNjY4eiIvPjxwYXRoIGZpbGw9IiM2Njc1N0YiIGQ9Ik0xMC45MTQgMzIuNTIxYy0yLjkgMC01LjU0My0uNjU4LTcuNTY2LTEuNzM3LS4wMDguMTQ2LS4wMjkuMjktLjAyOS40MzguMDAxIDUuMzU5IDE0Ljg1NyA1LjM1OSAxNC44NTQuMDAxIDAtLjA5LS4wMTUtLjE3Ny0uMDE4LS4yNjYtMS45NzcuOTc2LTQuNDk2IDEuNTY0LTcuMjQxIDEuNTY0eiIvPjwvZz48L3N2Zz4=") "\00a0LE\2011RADAR.ca\A Mise en page " url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4JyBoZWlnaHQ9JzgnIHZpZXdCb3g9JzAgMCAxMCAxMCc+PGNpcmNsZSBjeD0nNScgY3k9JzUnIHI9JzQuMycgZmlsbD0nbm9uZScgc3Ryb2tlPScjNTU1JyBzdHJva2Utd2lkdGg9JzAuOScvPjxwYXRoIGQ9J00zLjcgMy4zIEEyLjI1IDIuMjUgMCAxIDEgMy43IDYuNycgZmlsbD0nbm9uZScgc3Ryb2tlPScjNTU1JyBzdHJva2Utd2lkdGg9JzAuOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PC9zdmc+") "\00a0 Azdak, CC\00a0 BY\00a0 4.0 · Articles et photos ©\00a0 leurs médias respectifs";
+    white-space: pre; font: 600 6.6pt/1.45 "Inter", system-ui, sans-serif; color: #555; vertical-align: middle;
+  }
+}
 @media print {
   body:has(.revue-wire .revue) { page: revue; }
   /* Rien de l'interface du site : mât, fil d'Ariane, titre h1 (remplacé par la manchette), sommaire, liens « Lire… », pied. */
@@ -608,9 +617,6 @@ html[data-wide-preview] .seo-wire.revue-wire,
     break-after: avoid; break-inside: avoid;
   }
   .revue-wire #presse > h2 { column-span: all; margin-bottom: 6pt !important; }
-  /* Première rubrique : juste sous « Revue de presse », jamais orpheline en bas de colonne. Sans ce relâchement, Chrome
-   * traitait titre + premier article comme un seul bloc et renvoyait toute la revue de presse en page 2 (Légal, 30 nov. 2026). */
-  .revue-wire #presse > h2 + h3.revue-theme { break-after: auto; }
   .revue-wire .revue-section > h3.revue-theme, .revue-wire .revue-section > h3.revue-sub, .revue-wire .revue-section > h3.revue-station {
     font: 700 7pt/1.2 var(--sans) !important; letter-spacing: .14em; text-transform: uppercase; color: var(--accent) !important;
     border-top: .75pt solid #000; padding-top: 2pt !important; margin: 8pt 0 0 !important; break-after: avoid; break-inside: avoid;
@@ -833,8 +839,6 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-2 .revue-wire .revue-sudoku { max-width: 3.9cm !important; }
   html.revue-fit-2 .revue-wire .revue-mots td { font-size: 6.6pt !important; height: 1.02em !important; }
   html.revue-fit-2 .revue-wire .revue .revue-mots__list { font-size: 6.3pt !important; }
-  html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr), html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) .revue-qr__svg { width: 9mm !important; height: auto; }
-  html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) .revue-qr__svg { height: 9mm !important; }
 }
 @media print and (min-width: 9in) {
   html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 10.5cm !important; }
@@ -869,15 +873,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-air-1 .revue-wire .revue-sudoku, html.revue-fit-air-2 .revue-wire .revue-sudoku { max-width: min(100%, 6.4cm); }
 }
 
-/* Calibrage niveau 3 (avec le niveau 2) : une et vignettes nettement plus petites, résumés en 9 pt. */
-@media print {
-  html.revue-fit-3 .revue-wire .revue-cover img { max-height: 5.4cm !important; }
-  html.revue-fit-3 .revue-wire .revue .revue-item__fig img { max-height: 2cm !important; max-width: 2.6cm !important; }
-  html.revue-fit-3 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { font-size: 9pt !important; }
-}
+/* Calibrage niveau 3 (avec le niveau 2), grands formats : une un peu moins haute. Jamais les vignettes ni le texte. */
 @media print and (min-width: 9in) {
   html.revue-fit-3 .revue-wire .revue-cover img { max-height: 8cm !important; }
-  html.revue-fit-3 .revue-wire .revue .revue-item__fig--big img { max-height: 3cm !important; }
 }
 
 /* Suite de l'article (texte original, 450 caractères au plus) : masquée partout, dévoilée à l'impression article par
@@ -889,26 +887,16 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-item.suite-on > .revue-item__suite p { font: italic 400 8.6pt/1.38 var(--serif) !important; color: #222 !important; margin: 0 !important; text-align: justify; hyphens: auto; }
 }
 
-/* Photo de une : remplit sa case (toute la largeur de la colonne, toute la hauteur laissée par la colonne de droite),
- * recadrée au besoin (cadrage haut, 15 % : les têtes étaient coupées en bandeau), au moins 5 cm. La réduire n'économisait rien :
- * la colonne de droite fixe la hauteur du bloc, on créait du vide autour de la photo (revue de la semaine du 28 nov.). */
-@media print {
-  .revue-wire .revue-top:has(.revue-cover:not([data-stock])) { grid-template-rows: auto minmax(0, 1fr) auto !important; }
-  .revue-wire .revue-top .revue-cover:not([data-stock]) { display: flex !important; flex-direction: column; align-self: stretch; min-height: 0; }
-  .revue-wire .revue-top .revue-cover:not([data-stock]) img { flex: 1 1 auto; width: 100% !important; height: 0 !important; min-height: 5cm; max-height: 16cm !important; object-fit: cover !important; object-position: center 15% !important; }
-  .revue-wire .revue-top .revue-cover:not([data-stock]) figcaption { flex: none; }
-  .revue-wire .revue-top:has(.revue-cover:not([data-stock])) .revue-une__text { align-self: start; }
-  html:is(.revue-fit-1, .revue-fit-2, .revue-fit-3) .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 4cm; max-height: 16cm !important; }
-}
-
 /* Grandes photos d'article : toute la largeur de la colonne (16:9, recadrées au besoin, centre un peu vers le haut),
  * au lieu d'une vignette centrée qui laissait du blanc de chaque côté (revue de la semaine du 28 nov. 2026). Calibrage
  * serré : plus aplaties (2:1, puis 5:2) plutôt que plus étroites. */
 @media print {
-  .revue-wire .revue .revue-item--photo > .revue-item__fig--big { width: 100% !important; max-width: 100% !important; }
+  /* Tous formats (la règle n'existait qu'à partir du Légal) : en Lettre et A4, l'article restait en grille et la photo
+   * prenait 100 % d'une case taillée sur elle-même, soit 5 à 7 px (vignettes disparues, 1er déc. 2026). */
+  .revue-wire .revue .revue-item--photo:has(> .revue-item__fig--big) { display: block !important; }
+  .revue-wire .revue .revue-item--photo > .revue-item__fig--big { float: none !important; width: 100% !important; max-width: 100% !important; margin: 1pt 0 3pt !important; }
   .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { width: 100% !important; max-width: 100% !important; height: auto !important; max-height: none !important; aspect-ratio: 16 / 9; object-fit: cover !important; object-position: center 30% !important; }
   html:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { aspect-ratio: 2 / 1; max-height: none !important; }
-  html.revue-fit-3 .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { aspect-ratio: 5 / 2; max-height: none !important; }
 }
 
 /* Sudoku carré et à la largeur de sa colonne : la largeur de la case est 1/9 de la largeur du module (unités cqw) ;
@@ -920,4 +908,70 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-3 .revue-wire .revue .revue-jeu--sudoku { --sdk: .55; }
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku { width: calc(var(--sdk) * 100cqw) !important; max-width: none !important; height: auto !important; aspect-ratio: auto !important; margin-inline: auto; table-layout: fixed; }
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku td { width: calc(var(--sdk) * 100cqw / 9); height: calc(var(--sdk) * 100cqw / 9); padding: 0 !important; font-size: calc(var(--sdk) * 100cqw / 9 * .5) !important; line-height: 1 !important; }
+}
+
+/* ── Qualité visuelle d'abord (1er déc. 2026) : une page de plus plutôt que des photos timbres-poste ou recadrées. ── */
+@media print {
+  /* Vignettes lisibles ; le calibrage n'y touche plus. */
+  .revue-wire .revue .revue-item__fig { max-width: 46%; }
+  .revue-wire .revue .revue-item__fig img { max-width: min(4.4cm, var(--res-max, 4.4cm)) !important; max-height: 3.4cm !important; }
+  /* Plafond de résolution (--res-max, posé par revue-pdfs.mjs : ≈ 150 ppp) sur les photos pleine largeur et la une. */
+  .revue-wire .revue .revue-item--photo > .revue-item__fig--big img, .revue-wire .revue .revue-item__fig.is-strip img { max-width: min(100%, var(--res-max, 100%)) !important; margin-inline: auto; }
+  /* Articles : le texte coule d'une colonne à l'autre comme dans un journal ; l'en-tête (photo, média, titre,
+   * signature) reste groupé, au moins 3 lignes de chaque côté d'une coupure. Plus de colonne à moitié vide parce que
+   * l'article suivant ne tenait pas entier. */
+  .revue-wire .revue .revue-cols .revue-item:not([data-une]) { break-inside: auto !important; }
+  .revue-wire .revue .revue-item :is(.revue-item__fig--big, .revue-item__media, .revue-item__title, .revue-item__byline) { break-inside: avoid; break-after: avoid; }
+  .revue-wire .revue .revue-item p { orphans: 3; widows: 3; }
+  /* Débuts de section : titre, intro et premier élément ensemble (radio et météo restaient seuls en bas de colonne). */
+  .revue-wire .revue #radio .seo-section__lead { break-after: avoid; break-inside: avoid; }
+  .revue-wire .revue #radio .seo-section__lead + .revue-station + .revue-shows { break-before: avoid; }
+  .revue-wire .revue .revue-meteo > h2 { break-after: avoid; }
+  .revue-wire .revue .revue-meteo__grid, .revue-wire .revue .revue-meteo__table:first-child { break-before: avoid; }
+  .revue-wire .revue .revue-meteo__table thead { break-after: avoid; }
+  .revue-wire .revue .revue-meteo__table tbody tr:nth-child(-n+3) { break-before: avoid; }
+  /* Photo de une entière (jamais recadrée : elle porte souvent un titre incrusté), à sa résolution utile au plus
+   * (plafond posé par revue-pdfs.mjs), centrée ; la suite du texte de une comble la place sous elle. */
+  .revue-wire .revue-top .revue-cover:not([data-stock]) img { width: auto !important; max-width: min(100%, var(--res-max, 100%)) !important; height: auto !important; object-fit: contain !important; margin-inline: auto; }
+  .revue-wire .revue-une__suite { display: none; }
+  html.une-suite-on .revue-wire .revue-une__suite { display: inline; font-style: italic; }
+}
+.revue-une__suite { display: none; }
+
+/* Calibrage niveau 3, grands formats : l'encadré « En bref » (redit la radio et le sport détaillés plus loin) cède sa
+ * place plutôt que de laisser l'ours seul sur une dernière page (revue de la semaine du 28 nov. 2026, Tabloïd). */
+@media print and (min-height: 300mm) {
+  html.revue-fit-3 .revue-wire .revue-encadre { display: none !important; }
+}
+
+/* « Revue de presse » pleine largeur (column-span) : Chrome ne le garde pas avec la suite ; il restait seul en bas de
+ * la p. 1 quand le premier article ne tenait plus (revue de la semaine du 28 nov. 2026). Le filet sous la une ouvre
+ * déjà la revue de presse, et chaque rubrique a son titre, gardé avec son article. */
+@media print {
+  .revue-wire #presse > h2 { display: none !important; }
+  .revue-wire .revue-top { border-bottom-width: 2.25pt !important; }
+}
+
+/* Calibrage 2-3 en Lettre et A4 : les grandes photos redeviennent des vignettes à droite (4,4 cm au plus, comme les
+ * autres), plutôt que de laisser trois lignes de l'ours seules sur une 6e page (revue de la semaine du 28 nov. 2026). */
+@media print and (max-width: 9in) and (max-height: 300mm) {
+  html:is(.revue-fit-2, .revue-fit-3) .revue-wire .revue .revue-item--photo:has(> .revue-item__fig--big) { display: flow-root !important; }
+  html:is(.revue-fit-2, .revue-fit-3) .revue-wire .revue .revue-item--photo > .revue-item__fig--big { float: right !important; width: min-content !important; max-width: 46% !important; margin: 1.5pt 0 2pt 5pt !important; }
+  html:is(.revue-fit-2, .revue-fit-3) .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { width: auto !important; max-width: min(4.4cm, var(--res-max, 4.4cm)) !important; max-height: 3.4cm !important; aspect-ratio: auto !important; object-fit: contain !important; }
+}
+
+/* Grands formats (colonnes de 6 cm) : toutes les photos d'article au-dessus du texte, sur la largeur de la colonne ;
+ * une vignette flottante y écrasait le titre en une syllabe par ligne (« l'insé / curité », Légal, 30 nov. 2026). */
+@media print and (min-height: 300mm) {
+  .revue-wire .revue .revue-item--photo { display: block !important; }
+  .revue-wire .revue .revue-item--photo > .revue-item__fig { float: none !important; width: 100% !important; max-width: 100% !important; margin: 1pt 0 3pt !important; }
+  .revue-wire .revue .revue-item--photo > .revue-item__fig img { width: 100% !important; max-width: min(100%, var(--res-max, 100%)) !important; height: auto !important; max-height: none !important; aspect-ratio: 16 / 9; object-fit: cover !important; object-position: center 25% !important; margin-inline: auto; }
+  .revue-wire .revue .revue-item--photo > .revue-item__fig.is-strip img { aspect-ratio: auto; object-fit: contain !important; }
+}
+
+/* Toute photo reste avec le titre de son article (une photo du McGill Daily restait seule en bas de colonne, Légal) ;
+ * la météo garde son titre avec le premier tableau (6 lignes) : Chrome ignore les sauts entre lignes de tableau. */
+@media print {
+  .revue-wire .revue .revue-item__fig { break-after: avoid !important; break-inside: avoid; }
+  .revue-wire .revue .revue-meteo__grid > .revue-meteo__table:first-child { break-inside: avoid !important; }
 }
