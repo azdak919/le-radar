@@ -27,7 +27,7 @@ const summary = (s) => { console.log(s); if (process.env.GITHUB_STEP_SUMMARY) fs
 
 export const MAX_ITEMS = 20;
 export const MAX_PER_SOURCE = 3;
-export const MAX_RESULTS = 24;
+export const MAX_RESULTS = 16;
 const OPEN_FROM = '07:45';
 
 /** Jour de la semaine (0 = dimanche) d'une date AAAA-MM-JJ. */
