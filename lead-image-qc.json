@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-01T09:45:38.582Z",
+  "updated": "2026-12-01T11:09:59.864Z",
   "total": 1216,
-  "withPhoto": 1092,
+  "withPhoto": 1093,
   "withStock": 120,
-  "withCampusBank": 107,
-  "fullyCovered": 1188,
-  "leadReadyPhotos": 1167,
-  "pageScraped": 6,
-  "photosRecovered": 6,
+  "withCampusBank": 105,
+  "fullyCovered": 1189,
+  "leadReadyPhotos": 1170,
+  "pageScraped": 7,
+  "photosRecovered": 7,
   "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 23,
-  "campusBankFound": 20,
+  "stockSearches": 7,
+  "stockFound": 19,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -21,16 +27,10 @@
       "image": null
     },
     {
-      "title": "25 ans de cinéma… et de souvenirs!",
-      "link": "https://montrealcampus.ca/2026/11/05/25-ans-de-cinema-et-de-souvenirs/",
+      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
       "reason": "no-stock-match",
-      "image": "https://montrealcampus.ca/wp-content/uploads/2026/09/Uber-One-for-Students-RIDES-WEB-728x80-CA-FR.jpg"
-    },
-    {
-      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
-      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
     },
     {
       "title": "Blackface at McGill",
@@ -39,28 +39,16 @@
       "image": null
     },
     {
+      "title": "Pour Halloween, ce sont les pesticides qui font peur",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/pour-halloween-ce-sont-les-pesticides-qui-font-peur",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Seven Montreal police officers fired due to alleged racist and discriminatory acts",
-      "link": "https://thelinknewspaper.ca/article/16533",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_1102_spvm_4031_900_600_90.jpg"
-    },
-    {
-      "title": "FASA opens anti-austerity week with town hall and general assembly",
-      "link": "https://thelinknewspaper.ca/article/16534",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_5754_690_1035_90.jpg"
-    },
-    {
-      "title": "What went wrong with the McGill Law controversy",
-      "link": "https://thelinknewspaper.ca/article/16578",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_OPS_McGill_Law_Isobel_Budding_900_1305.png"
     }
   ]
 }
