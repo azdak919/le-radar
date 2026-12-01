@@ -554,7 +554,7 @@ assert.match(html, /revue-flag__ears">[\s\S]*Revue de presse <em class="revue-fl
   const titles = m.items.map(x => x.title).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
   if (g1.words) for (const w of g1.words.words) assert.ok(titles.includes(w), `mot caché tiré de l’édition : ${w}`);
   const body = R.articleBody(m);
-  assert.match(body, /revue-colophon[\s\S]*revue-jeux[\s\S]*Sudoku[\s\S]*revue-solutions/, 'ours à la fin des colonnes d’articles, puis jeux et solutions à l’envers en pied');
+  assert.match(body, /revue-jeux[\s\S]*Sudoku[\s\S]*revue-solutions[\s\S]*revue-colophon/, 'jeux en modules d’une colonne, solutions sous les jeux, l’ours ferme la dernière colonne');
 }
 {
   // Stations : nom en couleur d'établissement, fréquence et ville d'après radios.json ; sans fréquence, le nom seul.
