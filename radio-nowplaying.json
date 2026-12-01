@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:06:53.798Z",
+  "updatedAt": "2026-12-01T12:06:59.004Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:26.113Z"
+      "checkedAt": "2026-12-01T12:06:31.596Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Raconte ton quartier",
-        "source": "schedule",
-        "start": "06:00",
-        "end": "07:00",
-        "url": "https://cism893.ca/emissions/raconte-ton-quartier"
-      },
-      "next": {
         "title": "450DB",
         "source": "schedule",
         "start": "07:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/450db"
       },
+      "next": {
+        "title": "La collation",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
+      },
       "track": "",
-      "showTitle": "Raconte ton quartier",
+      "showTitle": "450DB",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:27.182Z"
+      "checkedAt": "2026-12-01T12:06:32.698Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "The Beat Power Hour",
-        "source": "api-live",
-        "start": "05:00",
-        "end": "07:00"
-      },
-      "next": {
         "title": "Tuesday Morning After Pt1",
         "source": "api-live",
         "start": "07:00",
         "end": "08:00"
       },
-      "track": "",
-      "showTitle": "The Beat Power Hour",
+      "next": {
+        "title": "Tuesday Morning After Pt2",
+        "source": "api-live",
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "track": "Airtime - offline",
+      "showTitle": "Tuesday Morning After Pt1",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:29.623Z"
+      "checkedAt": "2026-12-01T12:06:35.150Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,45 +101,39 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:31.728Z"
+      "checkedAt": "2026-12-01T12:06:37.959Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:32.629Z"
+      "checkedAt": "2026-12-01T12:06:38.895Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Les rois de l'arène",
-        "source": "api-live",
-        "start": "05:00",
-        "end": "07:00",
-        "slug": "les-rois-de-larene"
-      },
+      "current": null,
       "next": {
         "title": "L'UQAM en info",
         "source": "api-live",
@@ -147,15 +141,15 @@
         "end": "13:30",
         "slug": "uqam-en-info"
       },
-      "track": "GAYANCE — hellooooo???? feat. Magi Merlin & funkywhat",
-      "showTitle": "Les rois de l'arène",
+      "track": "Nicole Sabouné — Ana",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T11:06:53.447Z"
+      "checkedAt": "2026-12-01T12:06:58.653Z"
     }
   }
 }
