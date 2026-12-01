@@ -890,12 +890,12 @@ html[data-wide-preview] .seo-wire.revue-wire,
 }
 
 /* Photo de une : remplit sa case (toute la largeur de la colonne, toute la hauteur laissée par la colonne de droite),
- * recadrée au besoin (centre, un peu vers le haut pour les visages), au moins 5 cm. La réduire n'économisait rien :
+ * recadrée au besoin (cadrage haut, 15 % : les têtes étaient coupées en bandeau), au moins 5 cm. La réduire n'économisait rien :
  * la colonne de droite fixe la hauteur du bloc, on créait du vide autour de la photo (revue de la semaine du 28 nov.). */
 @media print {
   .revue-wire .revue-top:has(.revue-cover:not([data-stock])) { grid-template-rows: auto minmax(0, 1fr) auto !important; }
   .revue-wire .revue-top .revue-cover:not([data-stock]) { display: flex !important; flex-direction: column; align-self: stretch; min-height: 0; }
-  .revue-wire .revue-top .revue-cover:not([data-stock]) img { flex: 1 1 auto; width: 100% !important; height: 0 !important; min-height: 5cm; max-height: 16cm !important; object-fit: cover !important; object-position: center 30% !important; }
+  .revue-wire .revue-top .revue-cover:not([data-stock]) img { flex: 1 1 auto; width: 100% !important; height: 0 !important; min-height: 5cm; max-height: 16cm !important; object-fit: cover !important; object-position: center 15% !important; }
   .revue-wire .revue-top .revue-cover:not([data-stock]) figcaption { flex: none; }
   .revue-wire .revue-top:has(.revue-cover:not([data-stock])) .revue-une__text { align-self: start; }
   html:is(.revue-fit-1, .revue-fit-2, .revue-fit-3) .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 4cm; max-height: 16cm !important; }
