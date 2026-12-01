@@ -958,3 +958,155 @@ test('météo campus : Worker en panne → cache d’il y a une heure affiché',
   await expect(ribbon.locator('.masthead-weather__city.is-active .masthead-weather__temp').first())
     .toContainText('25');
 });
+
+function weatherWithDaily(entries = weather) {
+  return entries.map((entry) => ({
+    ...entry,
+    daily: entry.daily || {
+      weather_code: [entry.current.weather_code, 1],
+      temperature_2m_max: [Math.round(entry.current.temperature_2m) + 3, Math.round(entry.current.temperature_2m) + 1],
+      temperature_2m_min: [Math.round(entry.current.temperature_2m) - 6, Math.round(entry.current.temperature_2m) - 4],
+    },
+  }));
+}
+
+async function mockWeatherDaily(page, entries = weatherWithDaily()) {
+  await page.route('https://le-radar-weather.azdak.workers.dev/v1/forecast**', (route) => route.fulfill({
+    contentType: 'application/json',
+    headers: { 'access-control-allow-origin': '*' },
+    body: JSON.stringify(entries),
+  }));
+}
+
+test('téléphone : l’ancre MTL/QC garde max/min, la régionale cède @ci-critical', async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await mockWeatherDaily(page);
+
+  const probeBoard = (expectedAnchor, longName) => page.evaluate(({ expectedAnchor, longName }) => {
+    if (longName) {
+      const secondary = [...document.querySelectorAll('.masthead-weather__city.is-active')]
+        .find((el) => el.dataset.weatherCity !== 'montreal' && el.dataset.weatherCity !== 'quebec');
+      const full = secondary?.querySelector('.masthead-weather__name-full');
+      if (full) full.textContent = longName;
+      if (typeof measureWeatherNameOverflows === 'function') measureWeatherNameOverflows();
+    }
+    const board = document.querySelector('#masthead-weather .masthead-weather__board');
+    const boardR = board.getBoundingClientRect();
+    const cities = [...document.querySelectorAll('#masthead-weather .masthead-weather__city.is-active')];
+    const layoutOf = (el) => {
+      const r = el.getBoundingClientRect();
+      const extra = el.querySelector('.masthead-weather__extra');
+      const extraCs = extra ? getComputedStyle(extra) : null;
+      const extraVisible = !!(el.classList.contains('has-room') && extra && extraCs.display !== 'none');
+      const todayEl = extra?.querySelector('.masthead-weather__today');
+      const todayR = todayEl?.getBoundingClientRect();
+      const extraFits = !extraVisible || (
+        extra.scrollWidth <= extra.clientWidth + 1
+        && todayR
+        && todayR.right <= r.right + 1
+        && todayR.left >= r.left - 1
+      );
+      const parts = [...el.querySelectorAll(
+        '.masthead-weather__icon, .masthead-weather__name, .masthead-weather__temp, .masthead-weather__extra',
+      )].filter((node) => getComputedStyle(node).display !== 'none')
+        .map((node) => node.getBoundingClientRect());
+      let partOverlap = false;
+      for (let i = 0; i < parts.length; i += 1) {
+        for (let j = i + 1; j < parts.length; j += 1) {
+          const a = parts[i];
+          const b = parts[j];
+          if (Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1
+            && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1) {
+            partOverlap = true;
+          }
+        }
+      }
+      const name = el.querySelector('.masthead-weather__name-text');
+      const viewport = el.querySelector('.masthead-weather__name');
+      const nameOk = !name || !viewport
+        || name.scrollWidth <= viewport.clientWidth + 2
+        || el.classList.contains('is-overflowing');
+      return {
+        id: el.dataset.weatherCity,
+        hasRoom: el.classList.contains('has-room'),
+        mode: el.dataset.weatherExtra || 'off',
+        extraVisible,
+        extraFits,
+        extraText: extraVisible ? (extra.innerText || '').replace(/\s+/g, ' ').trim() : '',
+        overflowBoard: r.right > boardR.right + 1.5
+          || r.left < boardR.left - 1.5
+          || r.bottom > boardR.bottom + 1.5,
+        partOverlap,
+        nameOk,
+        box: { left: r.left, right: r.right, top: r.top, bottom: r.bottom },
+      };
+    };
+    const rows = cities.map(layoutOf);
+    const cardsOverlap = rows.length >= 2 && (() => {
+      const a = rows[0].box;
+      const b = rows[1].box;
+      return Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1
+        && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1;
+    })();
+    return { rows, cardsOverlap, expectedAnchor };
+  }, { expectedAnchor, longName });
+
+  const assertPair = async (width, expectedAnchor, longName = null) => {
+    const probe = await probeBoard(expectedAnchor, longName);
+    const anchor = probe.rows[0];
+    expect(anchor, `${width} px : une ancre visible`).toBeTruthy();
+    expect(anchor.id, `${width} px : ancre ${expectedAnchor}`).toBe(expectedAnchor);
+    expect(anchor.hasRoom, `${width} px ${expectedAnchor} : .has-room`).toBe(true);
+    expect(anchor.extraVisible, `${width} px ${expectedAnchor} : Max/Min visible`).toBe(true);
+    expect(anchor.extraFits, `${width} px ${expectedAnchor} : Max/Min entier dans la puce`).toBe(true);
+    expect(anchor.mode, `${width} px ${expectedAnchor} : mode today`).toBe('today');
+    expect(anchor.extraText, `${width} px ${expectedAnchor}`).toMatch(/max /i);
+    expect(anchor.extraText, `${width} px ${expectedAnchor}`).toMatch(/min /i);
+    expect(anchor.partOverlap, `${width} px ${expectedAnchor} : pas de chevauchement interne`).toBe(false);
+    expect(anchor.overflowBoard, `${width} px ${expectedAnchor} : dans le bandeau`).toBe(false);
+    expect(anchor.nameOk, `${width} px ${expectedAnchor} : nom lisible`).toBe(true);
+    const secondary = probe.rows[1];
+    expect(secondary, `${width} px : une régionale à droite`).toBeTruthy();
+    expect(['montreal', 'quebec']).not.toContain(secondary.id);
+    expect(secondary.partOverlap, `${width} px régionale : pas de chevauchement interne`).toBe(false);
+    expect(secondary.overflowBoard, `${width} px régionale : dans le bandeau`).toBe(false);
+    expect(secondary.nameOk, `${width} px régionale : nom lisible ou en défilement`).toBe(true);
+    expect(probe.cardsOverlap, `${width} px : les deux puces ne se chevauchent pas`).toBe(false);
+  };
+
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    if (width === 390) {
+      await page.goto('/', { waitUntil: 'domcontentloaded' });
+    } else {
+      await page.waitForTimeout(200);
+    }
+    const ribbon = page.locator('#masthead-weather');
+    await expect(ribbon).toHaveClass(/masthead-weather--docked/, { timeout: 15_000 });
+    await expect(ribbon.locator('.masthead-weather__city.is-active').first()).toBeVisible();
+    await expect.poll(async () => page.evaluate(() => (
+      document.querySelector('#masthead-weather .masthead-weather__city.is-active')?.dataset.weatherCity || ''
+    ))).toBe('montreal');
+
+    await assertPair(width, 'montreal');
+    await assertPair(width, 'montreal', 'Rivière-du-Loup');
+    await assertPair(width, 'montreal', 'Saint-Jean-sur-Richelieu');
+
+    await page.evaluate(() => {
+      rotateOneMastheadWeatherCard(0);
+      if (typeof measureWeatherNameOverflows === 'function') measureWeatherNameOverflows();
+    });
+    await expect.poll(async () => page.evaluate(() => (
+      document.querySelector('#masthead-weather .masthead-weather__city.is-active')?.dataset.weatherCity || ''
+    ))).toBe('quebec');
+    await assertPair(width, 'quebec');
+    await assertPair(width, 'quebec', 'Trois-Rivières');
+
+    // Revenir à Montréal pour le prochain format, sans laisser l'index décaler.
+    await page.evaluate(() => {
+      rotateOneMastheadWeatherCard(0);
+      if (typeof measureWeatherNameOverflows === 'function') measureWeatherNameOverflows();
+    });
+  }
+});

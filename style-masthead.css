@@ -1251,6 +1251,32 @@ html[data-wide-preview="e"] .masthead-weather__city.has-room .masthead-weather__
   min-width: 0;
 }
 /*
+ * Téléphone (dock ≤599.98 px) : l’ancre MTL/QC s’élargit au contenu pour
+ * garder Max/Min entier. Plancher secondaire abaissé (56 px) pour que
+ * 320 px tienne ancre + régionale sans chevauchement. min-width: auto
+ * empêche la compression de la colonne ; la régionale cède son Max/Min.
+ */
+@media (max-width: 599.98px) {
+  .masthead-weather--docked .masthead-weather__board[data-weather-count="2"] {
+    --weather-grid: minmax(120px, max-content) minmax(56px, 1fr);
+  }
+  .masthead-weather--docked .masthead-weather__board[data-weather-count="3"] {
+    --weather-grid: minmax(120px, max-content) repeat(2, minmax(56px, 1fr));
+  }
+  /* Annule le min-width: 0 générique : sinon la colonne max-content
+     se fait comprimer et le Max/Min est rogné. */
+  .masthead-weather--docked .masthead-weather__city.is-active[data-weather-city="montreal"].has-room,
+  .masthead-weather--docked .masthead-weather__city.is-active[data-weather-city="quebec"].has-room {
+    min-width: auto;
+  }
+  .masthead-weather--docked .masthead-weather__city.is-active[data-weather-city="montreal"].has-room .masthead-weather__extra,
+  .masthead-weather--docked .masthead-weather__city.is-active[data-weather-city="quebec"].has-room .masthead-weather__extra {
+    flex: 0 0 auto;
+    min-width: max-content;
+    overflow: visible;
+  }
+}
+/*
  * ≤1023.98 px : météo hors .masthead (#masthead-weather-dock) — tablette 768/900
  * comme mobile 390/430. Les styles « photo mât » ne matchent plus → rejouer
  * le verre ardoise + --weather-tone (parité bureau photo et puces sports).

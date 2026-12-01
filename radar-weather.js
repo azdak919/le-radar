@@ -201,18 +201,20 @@ function weatherChipSlack(el, textW) {
   return el.clientWidth - pad - iconW - namePad - textW - tempW - tempMargin - gap * 3;
 }
 
-/** MTL et QC sont en colonne max-content (≥1440) : le max/min les élargit.
- *  Entre 1280 et 1439 les colonnes sont à parts égales et le fit retire une
- *  ville si la puce grossit — là, le max/min ne s’affiche que s’il reste du vide. */
-function weatherPrimaryGrowsForToday(el) {
-  if (mastheadWeatherDocked || !isWideDesktopComfort()) return false;
-  const id = el.dataset.weatherCity;
-  if (id !== 'montreal' && id !== 'quebec') return false;
-  return !!el.closest('.masthead-weather__board')?.hasAttribute('data-weather-dual-primary');
-}
-
 /** Téléphone : max/min seulement pour MTL/QC (pas la place pour « Demain »). */
 const WEATHER_PHONE_MQ = window.matchMedia('(max-width: 599.98px)');
+
+/** MTL et QC sont en colonne max-content (≥1440) : le max/min les élargit.
+ *  Entre 1280 et 1439 les colonnes sont à parts égales et le fit retire une
+ *  ville si la puce grossit — là, le max/min ne s’affiche que s’il reste du vide.
+ *  Au téléphone (dock, ≤599.98 px) l’ancre s’élargit aussi : la régionale cède. */
+function weatherPrimaryGrowsForToday(el) {
+  const id = el.dataset.weatherCity;
+  if (id !== 'montreal' && id !== 'quebec') return false;
+  if (mastheadWeatherDocked && WEATHER_PHONE_MQ.matches) return true;
+  if (mastheadWeatherDocked || !isWideDesktopComfort()) return false;
+  return !!el.closest('.masthead-weather__board')?.hasAttribute('data-weather-dual-primary');
+}
 
 /**
  * Décision du 22 nov. 2026 : Montréal et Québec affichent toujours leurs
@@ -247,6 +249,10 @@ function commitWeatherExtra(el, extra, mode, before, need = null) {
   // MTL/QC : la puce peut grandir (le fit du bandeau retire une ville régionale).
   const forced = weatherPrimaryForcedMode(el) === mode;
   if (!clipped && (!grew || primaryToday || forced)) return;
+  // Téléphone : l’ancre forcée en « today » ne redescend jamais à « off »,
+  // même si la mesure voit un clip le temps que la colonne au contenu s’élargisse.
+  // C’est la ville régionale qui cède son supplément.
+  if (mode === 'today' && weatherPrimaryForcedMode(el) === 'today') return;
   commitWeatherExtra(el, extra, mode === 'both' ? 'today' : 'off', before, need);
 }
 
@@ -1519,7 +1525,14 @@ const weatherChipRO = typeof ResizeObserver === 'function'
   : null;
 
 function measureWeatherNameOverflows() {
-  MASTHEAD_WEATHER?.querySelectorAll('.masthead-weather__city.is-active').forEach((el) => {
+  const nodes = [...(MASTHEAD_WEATHER?.querySelectorAll('.masthead-weather__city.is-active') || [])];
+  // Ancre MTL/QC d’abord : elle prend le max/min, les régionales s’ajustent au reliquat.
+  nodes.sort((a, b) => {
+    const ap = MASTHEAD_WEATHER_PRIMARY_IDS.has(a.dataset.weatherCity) ? 0 : 1;
+    const bp = MASTHEAD_WEATHER_PRIMARY_IDS.has(b.dataset.weatherCity) ? 0 : 1;
+    return ap - bp;
+  });
+  nodes.forEach((el) => {
     if (weatherChipRO && !weatherChipWidths.has(el)) {
       weatherChipWidths.set(el, el.clientWidth);
       weatherChipRO.observe(el);
