@@ -171,6 +171,9 @@ for (const [name, pg] of Object.entries(PAGES)) {
         });
         expect(gap, 'texte de la une sous la photo (pas à côté)').toBeGreaterThanOrEqual(-2);
         expect(gap, 'trou entre la photo de une et son texte (px)').toBeLessThanOrEqual(16);
+        // L'article de une n'est pas répété dans la revue de presse (revue de la semaine du 28 nov. 2026).
+        const uneShown = await page.evaluate(() => [...document.querySelectorAll('.revue-cols .revue-item[data-une]')].filter((el) => getComputedStyle(el).display !== 'none').length);
+        expect(uneShown, 'article de une répété dans la revue de presse').toBe(0);
         // La revue de presse commence en page 1, sous la une (pas de demi-page vide).
         expect(/revuedepresse/i.test(pages[0].replace(/\s+/g, '')), 'revue de presse renvoyée en page 2').toBe(true);
         // Les deux grilles de solution restent ensemble (même feuille).
