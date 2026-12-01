@@ -204,6 +204,7 @@ async function printLinkedIn(browser, id) {
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
     // Image d'article introuvable : la page passe en mise en page sans photo plutôt qu'un cadre vide.
     for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
+    for (const im of document.querySelectorAll('.li-cover__img')) if (!im.naturalWidth) im.remove();
     // Page finale : tant que sport et radio débordent au-dessus de l'encadré du lien, retirer la dernière ligne de la
     // liste la plus longue (jamais sous une ligne par liste) ; une liste vidée emporte son titre.
     for (const body of document.querySelectorAll('.li-end__body')) {
@@ -216,7 +217,6 @@ async function printLinkedIn(browser, id) {
       }
     }
   });
-  console.log('   vignettes couverture (4:5)', await page.evaluate(dropBrokenCoverCards));
   console.log('   photos entières (4:5)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });

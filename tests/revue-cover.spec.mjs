@@ -65,14 +65,30 @@ function audit(tiktok) {
     n: page.dataset.thumbs, overlaps, outside, cards: cards.length, cardBad,
     titles, bg, h1: page.querySelector('h1')?.textContent || '',
     sources: [...page.querySelectorAll('.li-som-src')].map((el) => el.textContent.trim()),
+    colors: [...page.querySelectorAll('.li-som-src')].map((el) => getComputedStyle(el).color),
     mid: cards.length ? (Math.min(...cards.map((c) => c.l)) + Math.max(...cards.map((c) => c.r))) / 2 : null,
   };
 }
 
-for (const tiktok of [false, true]) {
-  const label = tiktok ? 'TikTok 9:16' : '4:5';
-  const render = tiktok ? L.renderTikTokCarousel : L.renderLinkedInCarousel;
-  test(`revue ${label} : couverture sommaire, zones sûres, 1 à 4 photos @ci-critical`, async ({ page }) => {
+test('revue 4:5 : couverture magazine, photo pleine @ci-critical', async ({ page }) => {
+  const html = L.renderLinkedInCarousel(soir);
+  let body = html;
+  await page.route((u) => !u.href.startsWith('http://127.0.0.1'), (rt) => rt.abort());
+  await page.route(/\.(jpe?g|webp|avif)(\?.*)?$/i, (rt) => rt.abort());
+  await page.route('**/revues/__test/couverture.html', (rt) => rt.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body }));
+  await page.setViewportSize({ width: 1080, height: 1350 });
+  await page.goto('/revues/__test/couverture.html', { waitUntil: 'load' });
+  const cover = page.locator('.li-cover').first();
+  await expect(cover.locator('.li-cover__img')).toHaveCount(1);
+  await expect(cover.locator('.li-cover__shade')).toHaveCount(1);
+  await expect(cover.locator('.li-lead')).toHaveCount(1);
+  await expect(cover.locator('.li-sommaire, .li-strip')).toHaveCount(0);
+});
+
+{
+  const tiktok = true;
+  const render = L.renderTikTokCarousel;
+  test('revue TikTok 9:16 : couverture sommaire, zones sûres, 1 à 4 photos @ci-critical', async ({ page }) => {
     const cases = [
       ['édition réelle', soir],
       ['4 photos', synth(6)],
@@ -115,6 +131,8 @@ for (const tiktok of [false, true]) {
         expect(a.sources[0], name).toBe('Le Collectif');
         expect(a.sources[1], name).toBe('The McGill Daily');
         expect(new Set(a.sources).size, name).toBeGreaterThan(1);
+        expect(a.colors[0], name).not.toBe(a.colors[1]);
+        expect(a.colors[0], name).not.toBe('rgb(228, 164, 204)');
       }
       for (const t of a.titles) expect(t.lines, name).toBeLessThanOrEqual(2.15);
       if (a.mid != null) expect(Math.abs(a.mid - 540), `${name} : bande centrée`).toBeLessThan(tiktok ? 80 : 48);

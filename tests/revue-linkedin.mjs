@@ -211,16 +211,16 @@ for (const [i, p] of articlePages.entries()) {
 }
 console.log('revue-linkedin (genre et TikTok 9:16) : ok');
 
-// Couverture Option 4 — sommaire sombre, bande de vignettes (4:5 et TikTok). La diapositive 1 ne reprend plus
-// la photo pleine de l’article en tête : au plus 4 photos distinctes, jamais un logo ni une image de banque.
+// Couverture TikTok : sommaire sombre. Le 4:5 reste la photo pleine de l’article en tête.
 {
-  const { coverPhotos, coverHighlights } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  const { coverPhotos, coverHighlights, mediaInk } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
   const long = 'Un titre beaucoup trop long pour deux lignes de couverture, qui doit être coupé proprement sans déborder du cadre ni recouvrir le décompte. '.repeat(4);
   const art = (i, image, extra = {}) => ({ title: i === 0 ? long : `Titre ${i}`, source: `Média ${i}`, image, ...extra });
   const edition = { emoji: '🌙', label: 'La revue du soir', day: '2026-11-30' };
   const photosOf = (html) => [...html.matchAll(/<figure class="li-card"><img src="([^"]+)"/g)].map((m) => m[1]);
   const coverOf = (html) => html.split(/<section class="li-page/).slice(1)[0];
-  for (const render of [renderLinkedInCarousel, renderTikTokCarousel]) {
+  const render = renderTikTokCarousel;
+  {
     const full = render({ edition, totalItems: 9, items: [art(0, 'https://img/a.jpg'), art(1, 'https://img/a.jpg'), art(2, 'https://img/b.jpg'), art(3, 'https://img/logo.png'), art(4, 'https://img/c.jpg', { imageStock: true }), art(5, 'https://img/d.jpg'), art(6, 'https://img/e.jpg')] });
     const cover = coverOf(full);
     assert.match(cover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/, 'titre d’édition, pas le titre de l’article');
@@ -237,7 +237,7 @@ console.log('revue-linkedin (genre et TikTok 9:16) : ok');
     assert.equal(new Set(srcs).size, srcs.length);
     assert.match(cover, /data-n="2"/);
     assert.match(full, /rgba\(255,255,255,\.12\)/, 'filet entre les lignes du sommaire');
-    const medias = [...cover.matchAll(/class="li-som-src">([^<]*)</g)].map((m) => m[1]);
+    const medias = [...cover.matchAll(/class="li-som-src"[^>]*>([^<]*)</g)].map((m) => m[1]);
     assert.deepEqual(medias, ['Média 0', 'Média 1', 'Média 2', 'Média 3'], 'un média distinct avant d’en reprendre un');
     assert.doesNotMatch(cover, /https:\/\/img\/logo\.png|https:\/\/img\/c\.jpg/);
     const one = coverOf(render({ edition, items: [art(0, 'https://img/seul.jpg')] }));
@@ -276,18 +276,27 @@ console.log('revue-linkedin (genre et TikTok 9:16) : ok');
   assert.match(tt, /\.li-tt-cover \.li-foot \{[^}]*bottom: 220px/, 'pied au-dessus de y 1736');
   const feed = renderLinkedInCarousel(model);
   const feedCover = coverOf(feed);
-  assert.match(feedCover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/);
-  const feedMedias = [...feedCover.matchAll(/class="li-som-src">([^<]*)</g)].map((m) => m[1]);
-  assert.equal(new Set(feedMedias).size, feedMedias.length, 'sommaire : pas le même média quatre fois s’il y en a d’autres');
-  assert.doesNotMatch(feed, /li-cover__img|li-cover__shade/);
+  assert.match(feedCover, /class="li-cover__img"/, '4:5 : photo pleine');
+  assert.match(feedCover, /li-cover__shade/, '4:5 : voile de la couverture magazine');
+  assert.match(feedCover, /À la une/);
+  assert.match(feedCover, /<h1 class="li-lead">/);
+  assert.doesNotMatch(feedCover, /li-sommaire|li-strip|li-tt-cover|Glissez/, '4:5 : pas le sommaire TikTok');
   const soir = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
   const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
   const picked = socialModel(soir, { root: new URL('..', import.meta.url).pathname });
-  const soirCover = coverOf(renderLinkedInCarousel(picked));
-  const soirMedias = [...soirCover.matchAll(/class="li-som-src">([^<]*)</g)].map((m) => m[1]);
-  assert.deepEqual(soirMedias, ['Le Collectif', 'The McGill Daily', 'Le Collectif', 'Le Collectif']);
+  const soirCover = coverOf(renderTikTokCarousel(picked));
+  const soirMedias = [...soirCover.matchAll(/class="li-som-src" style="color:([^"]+)">([^<]*)</g)].map((m) => ({ color: m[1], name: m[2] }));
+  assert.deepEqual(soirMedias.map((x) => x.name), ['Le Collectif', 'The McGill Daily', 'Le Collectif', 'Le Collectif']);
+  assert.notEqual(soirMedias[0].color, soirMedias[1].color, 'Collectif et McGill Daily : couleurs distinctes');
   assert.match(soirCover, /data-n="4"/);
+  const IC = createRequire(import.meta.url)('../scripts/institution-color-lib.js');
+  const rgb = (c) => c.match(/\d+/g).map(Number);
+  const bg = [12, 13, 16];
+  for (const it of [{ institution: 'UdeS', source: 'Le Collectif' }, { institution: 'McGill', source: 'The McGill Daily' }]) {
+    const ink = mediaInk(it);
+    assert.ok(IC.ratio(rgb(ink), bg) >= 4.5, `${it.source} : contraste sur #0c0d10 (${ink})`);
+  }
   const alts = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js').carouselAlts(model);
-  assert.match(alts[0], /^Couverture : La revue du soir du Radar, mercredi 25 novembre 2026\. Au sommaire :/);
+  assert.match(alts[0], /^Couverture : La revue du soir du Radar, mercredi 25 novembre 2026\. À la une :/);
 }
 console.log('revue-linkedin (couverture sommaire) : ok');
