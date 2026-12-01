@@ -198,10 +198,6 @@ const tt = renderTikTokCarousel(model);
 assert.match(tt, new RegExp(`size: ${TT_W}px ${TT_H}px`), 'pages TikTok 9:16 1080 × 1920');
 assert.equal(TT_W, 1080); assert.equal(TT_H, 1920);
 assert.match(tt, /colonne d’actions x ≥ 934/);
-assert.match(tt, /li-tt-cover/, 'couverture typographique, fond clair');
-assert.doesNotMatch(tt, /<div class="li-cover__shade">/, 'pas de photo plein cadre assombrie');
-assert.match(tt, /li-photo-full/, 'photo pleine largeur au-dessus de y 1104');
-assert.match(tt, /li-cover-text/, 'titre sous la photo');
 assert.match(tt, /bottom: 220px/, 'pied hors de la zone basse y ≥ 1736');
 const ttPages = tt.split(/<section class="li-page/).slice(1);
 assert.ok(ttPages.length >= 3);
@@ -211,5 +207,68 @@ for (const [i, p] of articlePages.entries()) {
   if (hasImg) assert.match(p, /li-credit/, `crédit photo sur la page d’article ${i + 1}`);
   assert.match(p, /li-credits/, `crédits de pied sur la page d’article ${i + 1}`);
   assert.doesNotMatch(p, /li-credits--cover/);
+  assert.doesNotMatch(p, /li-sommaire/, `page d’article ${i + 1} : pas le sommaire de couverture`);
 }
 console.log('revue-linkedin (genre et TikTok 9:16) : ok');
+
+// Couverture Option 4 — sommaire sombre, bande de vignettes (4:5 et TikTok). La diapositive 1 ne reprend plus
+// la photo pleine de l’article en tête : au plus 4 photos distinctes, jamais un logo ni une image de banque.
+{
+  const { coverPhotos } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  const long = 'Un titre beaucoup trop long pour deux lignes de couverture, qui doit être coupé proprement sans déborder du cadre ni recouvrir le décompte. '.repeat(4);
+  const art = (i, image, extra = {}) => ({ title: i === 0 ? long : `Titre ${i}`, source: `Média ${i}`, image, ...extra });
+  const edition = { emoji: '🌙', label: 'La revue du soir', day: '2026-11-30' };
+  const photosOf = (html) => [...html.matchAll(/<figure class="li-card"><img src="([^"]+)"/g)].map((m) => m[1]);
+  const coverOf = (html) => html.split(/<section class="li-page/).slice(1)[0];
+  for (const render of [renderLinkedInCarousel, renderTikTokCarousel]) {
+    const full = render({ edition, totalItems: 9, items: [art(0, 'https://img/a.jpg'), art(1, 'https://img/a.jpg'), art(2, 'https://img/b.jpg'), art(3, 'https://img/logo.png'), art(4, 'https://img/c.jpg', { imageStock: true }), art(5, 'https://img/d.jpg'), art(6, 'https://img/e.jpg')] });
+    const cover = coverOf(full);
+    assert.match(cover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/, 'titre d’édition, pas le titre de l’article');
+    assert.doesNotMatch(cover, /li-lead|li-cover__img|li-cover__shade|À la une/, 'plus de photo pleine ni de manchette d’article');
+    assert.match(cover, /li-cover/, 'couverture sommaire');
+    assert.match(full, /background-color: #0c0d10/);
+    assert.match(full, /-webkit-line-clamp: 2/, 'titre coupé à deux lignes');
+    assert.match(cover, /class="li-sommaire"/);
+    assert.match(cover, /Glissez\u00A0→/);
+    assert.match(cover, /7 articles choisis parmi les 9 de la revue/);
+    assert.match(cover, /Média 0/);
+    const srcs = photosOf(cover);
+    assert.deepEqual(srcs, ['https://img/a.jpg', 'https://img/b.jpg', 'https://img/d.jpg', 'https://img/e.jpg'], '4 photos distinctes, sans doublon, logo ni banque');
+    assert.equal(new Set(srcs).size, srcs.length);
+    assert.match(cover, /data-n="4"/);
+    assert.doesNotMatch(cover, /https:\/\/img\/logo\.png|https:\/\/img\/c\.jpg/);
+    const one = coverOf(render({ edition, items: [art(0, 'https://img/seul.jpg')] }));
+    assert.match(one, /data-n="1"/);
+    assert.equal(photosOf(one).length, 1);
+    assert.match(one, /1 article des médias étudiants/);
+    const chosen = coverOf(render({ edition, totalItems: 9, items: [art(0, 'https://img/seul.jpg')] }));
+    assert.match(chosen, /1 article choisi parmi les 9 de la revue/);
+    const two = coverOf(render({ edition, items: [art(0, 'https://img/p.jpg'), art(1, 'https://img/q.jpg'), art(2, '')] }));
+    assert.match(two, /data-n="2"/);
+    assert.equal(photosOf(two).length, 2);
+    const none = coverOf(render({ edition, items: [art(0, ''), art(1, 'https://cdn/logo-media.png', { imageStock: false })] }));
+    assert.match(none, /data-n="0"/);
+    assert.equal(photosOf(none).length, 0, 'sans photo d’article : pas de carte vide');
+    assert.match(none, /class="li-sommaire"/);
+    const three = coverOf(render({ edition, items: [art(0, 'https://img/1.jpg'), art(1, 'https://img/2.jpg'), art(2, 'https://img/3.jpg')] }));
+    assert.match(three, /data-n="3"/);
+  }
+  assert.deepEqual(coverPhotos([
+    { image: 'https://img/a.jpg?w=10' }, { image: 'https://img/a.jpg?w=20' }, { image: 'https://x/favicon.ico' }, { image: '', imageStock: false }, { image: 'https://img/b.jpg', imageStock: true },
+  ]), ['https://img/a.jpg?w=10']);
+  const slide2 = ttPages.find((p) => p.includes('li-article'));
+  assert.match(slide2, /li-photo/, 'diapositive 2 : la photo d’article reste sur la page d’article');
+  assert.doesNotMatch(ttPages[0], /li-photo-full|li-cover__img/, 'diapositive 1 TikTok : plus la photo pleine');
+  assert.match(tt, /\.li-tt-cover \.li-brand \{[^}]*top: 256px/, 'marque sous la zone haute y 0–240');
+  assert.match(tt, /\.li-tt-cover \.li-cover-lower \{[^}]*right: 216px/, 'sommaire à gauche de la colonne d’actions (x < 934)');
+  assert.match(tt, /\.li-tt-cover \.li-foot \{[^}]*bottom: 220px/, 'pied au-dessus de y 1736');
+  const feed = renderLinkedInCarousel(model);
+  const feedCover = coverOf(feed);
+  assert.match(feedCover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/);
+  assert.match(feedCover, /data-n="4"/);
+  assert.equal(photosOf(feedCover).length, 4);
+  assert.doesNotMatch(feed, /li-cover__img|li-cover__shade/);
+  const alts = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js').carouselAlts(model);
+  assert.match(alts[0], /^Couverture : La revue du soir du Radar, mercredi 25 novembre 2026\. Au sommaire :/);
+}
+console.log('revue-linkedin (couverture sommaire) : ok');

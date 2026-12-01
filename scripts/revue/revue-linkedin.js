@@ -4,8 +4,9 @@
  * engageant pour une Page (recherche du 25 nov. 2026). Construit à partir de
  * data/revue/reviews/<id>.json, imprimé par scripts/revue/revue-pdfs.mjs → revue/<id>/linkedin.pdf.
  *
- * Pages : couverture (édition, date, article en tête) · une page par article (jusqu'à MAX_ARTICLES)
- * · page finale (sport étudiant, radios, lien vers la revue). Polices et logo du site.
+ * Pages : couverture (sommaire sombre, bande de vignettes — la photo de une n’occupe plus le cadre)
+ * · une page par article (jusqu'à MAX_ARTICLES) · page finale (sport étudiant, radios, lien vers la revue).
+ * Polices et logo du site.
  */
 'use strict';
 
@@ -54,26 +55,69 @@ function articlePage(it, i, total, model) {
 }
 
 
-function photoCredit(text) {
-  return text ? `<span class="li-credit">${esc(text)}</span>` : '';
+// Photo d’article utilisable dans la bande de vignettes : vraie photo, pas une image de banque, pas un logo de média.
+const COVER_LOGO = /(?:^|[\/_-])(?:logo|favicon|site-?icon|apple-touch-icon|placeholder)[^\/]*$|\/banner\.png$|(?:^|[\/_-])default[._-]/i;
+const photoKey = (url) => String(url || '').trim().split(/[?#]/)[0];
+function coverPhotos(items = []) {
+  const seen = new Set(), out = [];
+  for (const it of items) {
+    const raw = String(it?.image || '').trim();
+    const url = photoKey(raw);
+    if (!url || it.imageStock || COVER_LOGO.test(url) || seen.has(url)) continue;
+    seen.add(url);
+    out.push(raw);
+    if (out.length === 4) break;
+  }
+  return out;
 }
-
-function tiktokCoverPage(model, lead, cover, total) {
-  const credit = model.image?.credit || lead.credit || '';
-  const swipe = model.totalItems > total
-    ? `${total} articles choisis parmi les ${model.totalItems} de la revue`
-    : `${total} article${total > 1 ? 's' : ''} des médias étudiants du Québec`;
-  return `<section class="li-page li-cover li-tt-cover">
-  <header class="li-top">${BRAND_SM}</header>
-  ${cover ? `<div class="li-photo li-photo-full"><img src="${esc(cover)}" alt="" style="object-position:center 30%" />${photoCredit(credit)}</div>` : ''}
-  <div class="li-cover-text">
-    <p class="li-kicker">${esc(model.edition?.emoji || '')} ${esc(model.edition?.label || 'La revue')}</p>
+// Même phrase que l’ancienne couverture : le décompte de l’édition, puis « Glissez → » sur sa ligne.
+function editionCountLine(model, total) {
+  const n = `${total} article${total > 1 ? 's' : ''}`;
+  return model.totalItems > total
+    ? `${n} choisi${total > 1 ? 's' : ''} parmi les ${model.totalItems} de la revue`
+    : `${n} des médias étudiants du Québec`;
+}
+/**
+ * Couverture unique (4:5 et TikTok 9:16) : fond sombre, titre d’édition (pas le titre de l’article en tête),
+ * bande d’au plus 4 photos distinctes, sommaire. La diapositive 2 garde seule la photo pleine de l’article en tête.
+ */
+function sommaireCover(model, items, { tiktok = false } = {}) {
+  const photos = coverPhotos(items);
+  const lines = (items || []).filter((it) => it && (it.title || it.source)).slice(0, 4);
+  const title = [model.edition?.emoji, model.edition?.label || 'La revue'].filter(Boolean).join(' ');
+  const cards = photos.map((url) => `<figure class="li-card"><img src="${esc(url)}" alt="" /></figure>`).join('');
+  const rows = lines.map((it) => `<li><span class="li-som-src">${esc(it.source || it.theme || it.institution || '')}</span><span class="li-som-title">${esc(clip(it.title || '', 200))}</span></li>`).join('');
+  return `<section class="li-page li-cover${tiktok ? ' li-tt-cover' : ''}" data-thumbs="${photos.length}">
+  <div class="li-cover-col">
+    <div class="li-brand"><img src="/assets/icon-512.png" alt="" /><span>LE\u2011RADAR.ca</span></div>
+    <h1 class="li-edition">${esc(title)}</h1>
     <p class="li-date">${esc(frDate(model.edition?.day))}</p>
-    ${lead.title ? `<p class="li-lead-k">À la une · ${esc(lead.source || '')}</p><h1 class="li-lead">${esc(clip(lead.title, 120))}</h1>` : ''}
-    <p class="li-swipe">${swipe} · glissez →</p>
+    <div class="li-strip" data-n="${photos.length}">${cards}</div>
+    <div class="li-cover-lower">
+      <ol class="li-sommaire">${rows}</ol>
+      <div class="li-cover-tail">
+        <p class="li-swipe">${esc(editionCountLine(model, items.length))}</p>
+        <p class="li-go">Glissez\u00A0→</p>
+      </div>
+    </div>
   </div>
   <footer class="li-foot">${creditsLine()}</footer>
 </section>`;
+}
+
+/** Vignette dont l’image n’a pas chargé : retirée, et la bande se rééquilibre (1, 2 ou 3 cartes). */
+function dropBrokenCoverCards() {
+  for (const im of document.querySelectorAll('.li-card img')) if (!im.naturalWidth) im.closest('.li-card')?.remove();
+  let n = 0;
+  for (const strip of document.querySelectorAll('.li-strip')) {
+    const cards = strip.querySelectorAll('.li-card');
+    strip.dataset.n = String(cards.length);
+    const page = strip.closest('.li-cover');
+    if (page) page.dataset.thumbs = String(cards.length);
+    if (!cards.length) strip.remove();
+    n += cards.length;
+  }
+  return n;
 }
 
 function tiktokArticlePage(it, model) {
@@ -312,32 +356,17 @@ function fitSportsLists() {
 function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
   const W = 1080, H = tiktok ? 1920 : 1350;
   const items = (model.items || []).slice(0, MAX_ARTICLES);
-  const lead = items[0] || {};
-  const cover = model.image?.url || lead.image || '';
   // Ordre déjà décidé par scripts/revue/revue-social-pick.mjs (popularité) ; disposition : sportsPlan (pages sport).
   const plan = sportsPlan(model, items.length);
   const shows = (model.radio || []).flatMap((r) => (r.shows || []).slice(0, 1).map((s) => ({ station: r.station, ...s }))).slice(0, 4);
   const total = items.length;
   const pages = tiktok ? [
-    tiktokCoverPage(model, lead, cover, total),
+    sommaireCover(model, items, { tiktok: true }),
     ...items.map((it) => tiktokArticlePage(it, model)),
     ...plan.pages.map((blk) => sportsPage(blk, { tiktok: true })),
     tiktokFinalePage(plan, shows),
   ] : [
-
-    `<section class="li-page li-cover">
-  ${cover ? `<img class="li-cover__img" src="${esc(cover)}" alt="" />` : ''}
-  <div class="li-cover__shade"></div>
-  <div class="li-cover__content">
-    <div class="li-brand"><img src="/assets/icon-512.png" alt="" /><span>LE\u2011RADAR.ca</span></div>
-    <p class="li-edition">${esc(model.edition?.emoji || '')} ${esc(model.edition?.label || 'La revue')}</p>
-    <p class="li-date">${esc(frDate(model.edition?.day))}</p>
-    ${lead.title ? `<p class="li-lead-k">À la une · ${esc(lead.source || '')}</p><h1 class="li-lead">${esc(clip(lead.title, 120))}</h1>` : ''}
-    <p class="li-swipe">${model.totalItems > total ? `${total} articles choisis parmi les ${model.totalItems} de la revue` : `${total} article${total > 1 ? 's' : ''} des médias étudiants du Québec`} · glissez →</p>
-  </div>
-  ${model.image?.credit ? `<span class="li-credit li-credit--cover">${esc(model.image.credit)}</span>` : ''}
-  ${creditsLine('li-credits--cover')}
-</section>`,
+    sommaireCover(model, items),
     ...items.map((it, i) => articlePage(it, i, total, model)),
     ...plan.pages.map((blk) => sportsPage(blk)),
     `<section class="li-page li-end">
@@ -369,23 +398,44 @@ html, body { background: #111; }
 .li-brand-sm img { width: 44px; height: 44px; border-radius: 10px; }
 .li-foot { position: absolute; left: 64px; right: 64px; bottom: 36px; font: 600 24px/1.3 var(--sans); color: #666; border-top: 3px solid var(--ink); padding-top: 16px; }
 .li-credits, .li-datasrc { margin-top: 8px; font: 400 17px/1.35 var(--sans); color: #777; }
-.li-credits--cover { position: absolute; left: 64px; right: 300px; bottom: 26px; margin: 0; color: rgba(255,255,255,.75); z-index: 2; }
 .li-cl { display: inline-block; transform: scaleX(-1); }
 .li-nowrap { white-space: nowrap; }
 .li-credit { position: absolute; right: 16px; bottom: 12px; font: 400 18px/1.2 var(--sans); color: #fff; background: rgba(0,0,0,.55); padding: 4px 10px; border-radius: 6px; }
-/* Couverture */
-.li-cover { background: #111; color: #fff; }
-.li-cover__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.li-cover__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.1) 35%, rgba(0,0,0,.85) 72%); }
-.li-cover__content { position: absolute; inset: 64px 64px 120px; display: flex; flex-direction: column; }
-.li-brand { display: flex; align-items: center; gap: 22px; font: 700 66px/1 var(--serif); }
-.li-brand img { width: 92px; height: 92px; border-radius: 20px; }
-.li-edition { margin-top: 40px; font: 700 58px/1.1 var(--serif); }
-.li-date { margin-top: 10px; font: 600 34px/1.2 var(--sans); color: #ddd; }
-.li-lead-k { margin-top: auto; font: 700 28px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #f3c1e3; }
-.li-lead { margin-top: 18px; font: 700 64px/1.08 var(--serif); }
-.li-swipe { margin-top: 30px; font: 600 30px/1.3 var(--sans); color: #eee; }
-.li-credit--cover { bottom: 24px; right: 24px; }
+/* Couverture — sommaire sombre, bande de vignettes (4:5). Le 9:16 reprend les mêmes pièces, calées sur les zones sûres. */
+.li-cover { background-color: #0c0d10; background-image: radial-gradient(120% 68% at 50% 36%, #16181e 0%, #0e0f12 46%, #0c0d10 78%); color: #fff; }
+.li-cover-col { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 48px 64px 132px; min-width: 0; }
+.li-cover .li-brand { display: flex; align-items: center; gap: 16px; font: 700 46px/1 var(--serif); color: #fff; letter-spacing: -0.02em; }
+.li-cover .li-brand img { width: 68px; height: 68px; border-radius: 16px; }
+.li-cover .li-edition { margin: 20px 0 0; font: 700 58px/1.05 var(--serif); color: #fff; letter-spacing: -0.02em; white-space: nowrap; }
+.li-cover .li-date { margin: 8px 0 0; font: 600 28px/1.25 var(--sans); color: rgba(255,255,255,.72); white-space: nowrap; }
+.li-strip { margin-top: 28px; height: 300px; display: flex; align-items: center; justify-content: center; }
+.li-strip[data-n="0"] { display: none; }
+.li-card { flex: none; width: 220px; height: 148px; margin-left: -28px; border-radius: 16px; overflow: hidden; border: 2px solid rgba(255,255,255,.86); box-shadow: 0 16px 32px rgba(0,0,0,.55); background: #1a1c22; position: relative; }
+.li-card:first-child { margin-left: 0; }
+.li-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+.li-strip[data-n="4"] .li-card:nth-child(1) { transform: rotate(-6deg) translateY(12px); z-index: 1; }
+.li-strip[data-n="4"] .li-card:nth-child(2) { transform: rotate(-2deg) translateY(-8px); z-index: 2; }
+.li-strip[data-n="4"] .li-card:nth-child(3) { transform: rotate(2deg) translateY(-8px); z-index: 3; }
+.li-strip[data-n="4"] .li-card:nth-child(4) { transform: rotate(6deg) translateY(12px); z-index: 4; }
+.li-strip[data-n="3"] .li-card { width: 260px; height: 174px; margin-left: -40px; }
+.li-strip[data-n="3"] .li-card:nth-child(1) { transform: rotate(-5deg) translateY(8px); z-index: 1; }
+.li-strip[data-n="3"] .li-card:nth-child(2) { transform: rotate(0deg) translateY(-10px); z-index: 3; }
+.li-strip[data-n="3"] .li-card:nth-child(3) { transform: rotate(5deg) translateY(8px); z-index: 2; }
+.li-strip[data-n="2"] .li-card { width: 320px; height: 210px; margin-left: -48px; }
+.li-strip[data-n="2"] .li-card:nth-child(1) { transform: rotate(-4deg); z-index: 1; }
+.li-strip[data-n="2"] .li-card:nth-child(2) { transform: rotate(4deg); z-index: 2; }
+.li-strip[data-n="1"] .li-card { width: 460px; height: 248px; margin-left: 0; transform: rotate(-2.5deg); }
+.li-strip .li-card:first-child { margin-left: 0; }
+.li-cover-lower { margin-top: 26px; display: flex; flex-direction: column; min-width: 0; }
+.li-sommaire { list-style: none; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.li-sommaire li { display: grid; grid-template-columns: 188px minmax(0, 1fr); column-gap: 16px; align-items: start; min-width: 0; }
+.li-som-src { font: 700 15px/1.25 var(--sans); letter-spacing: .05em; text-transform: uppercase; color: #e4a4cc; padding-top: 4px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.li-som-title { font: 700 30px/1.16 var(--serif); color: #fff; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.li-cover-tail { margin-top: 20px; display: flex; flex-direction: column; gap: 4px; }
+.li-cover .li-swipe { margin: 0; font: 600 26px/1.3 var(--sans); color: rgba(255,255,255,.88); }
+.li-cover .li-go { margin: 0; font: 700 28px/1.2 var(--sans); color: #fff; }
+.li-cover .li-foot { left: 64px; right: 64px; bottom: 32px; border-top: 0; padding-top: 0; font: 400 17px/1.35 var(--sans); color: rgba(255,255,255,.62); }
+.li-cover .li-credits { margin-top: 0; color: rgba(255,255,255,.62); }
 /* Articles */
 .li-photo { position: absolute; top: 100px; left: 64px; right: 64px; height: 640px; border-radius: 18px; overflow: hidden; background: #ddd; }
 .li-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -442,20 +492,14 @@ html, body { background: #111; }
 ${tiktok ? `
 /* TikTok 9:16 (1080×1920) : zones mesurées le 28 nov. 2026 (Pixel, affiches/social-une.css).
    Haut y 0–240, bas dès y 1736, colonne d’actions x ≥ 934 de y 1104 à 1736.
-   Maquette approuvée : fond clair, photo pleine largeur au-dessus de y 1104, titre dessous.
-   Tout le texte, crédits compris, reste entre y 240 et 1736 ; à partir de y 1104, x < 934. */
+   Pages d’article : fond clair, photo pleine largeur au-dessus de y 1104, titre dessous.
+   Couverture : sommaire sombre. Tout son texte, crédits compris, reste entre y 240 et 1736 ;
+   à partir de y 1104, x < 934. */
 .li-page { background: #faf8f4; color: #111; }
-.li-cover, .li-tt-cover { background: #faf8f4; color: #111; }
 .li-top { top: 288px; left: 56px; right: 56px; }
 .li-brand-sm { font-size: 36px; gap: 14px; }
 .li-brand-sm img { width: 56px; height: 56px; border-radius: 10px; }
 .li-photo, .li-photo-full { top: 360px; left: 56px; right: 56px; height: 728px; border-radius: 18px; }
-.li-tt-cover .li-photo-full { top: 348px; height: 736px; }
-.li-cover-text { position: absolute; top: 1100px; left: 56px; right: 216px; }
-.li-date { margin-top: 8px; font: 600 32px/1.3 var(--sans); color: var(--ink); }
-.li-lead-k { margin-top: 14px; font: 700 24px/1.2 var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
-.li-lead { margin-top: 8px; font: 700 64px/1.08 var(--serif); color: var(--ink); }
-.li-swipe { margin-top: 18px; font: 600 28px/1.3 var(--sans); color: var(--ink); }
 .li-body { top: 1110px; left: 56px; right: 216px; bottom: 260px; }
 .li-title { margin-top: 10px; font-size: 56px; line-height: 1.12; }
 .li-byline { margin-top: 14px; font-size: 28px; }
@@ -478,6 +522,28 @@ ${tiktok ? `
 .li-foot { left: 56px; right: 216px; bottom: 220px; border-top: 0; padding-top: 0; font: 400 18px/1.35 var(--sans); color: #555; font-weight: 400; }
 .li-credits, .li-datasrc { margin-top: 0; font: 400 18px/1.35 var(--sans); color: #555; }
 .li-credit { font: 600 18px/1 var(--sans); }
+/* Couverture TikTok : même sommaire, calé dans les zones sûres (texte x < 934 dès y 1104, pied au-dessus de y 1736). */
+.li-tt-cover { background-color: #0c0d10; background-image: radial-gradient(120% 68% at 50% 36%, #16181e 0%, #0e0f12 46%, #0c0d10 78%); color: #fff; }
+.li-tt-cover .li-cover-col { display: block; padding: 0; }
+.li-tt-cover .li-brand { position: absolute; top: 256px; left: 56px; right: 56px; font-size: 42px; gap: 14px; }
+.li-tt-cover .li-brand img { width: 60px; height: 60px; border-radius: 14px; }
+.li-tt-cover .li-edition { position: absolute; top: 340px; left: 56px; right: 56px; margin: 0; font-size: 60px; }
+.li-tt-cover .li-date { position: absolute; top: 418px; left: 56px; right: 56px; margin: 0; font-size: 30px; color: rgba(255,255,255,.72); }
+.li-tt-cover .li-strip { position: absolute; top: 500px; left: 24px; right: 24px; height: 380px; margin: 0; }
+.li-tt-cover .li-card { width: 236px; height: 164px; margin-left: -30px; }
+.li-tt-cover .li-strip[data-n="3"] .li-card { width: 276px; height: 186px; margin-left: -38px; }
+.li-tt-cover .li-strip[data-n="2"] .li-card { width: 360px; height: 236px; margin-left: -52px; }
+.li-tt-cover .li-strip[data-n="1"] .li-card { width: 600px; height: 340px; margin-left: 0; }
+.li-tt-cover .li-card:first-child { margin-left: 0; }
+.li-tt-cover .li-cover-lower { position: absolute; top: 920px; left: 56px; right: 216px; bottom: 300px; margin: 0; justify-content: space-between; overflow: hidden; }
+.li-tt-cover .li-sommaire { gap: 16px; }
+.li-tt-cover .li-sommaire li { grid-template-columns: 172px minmax(0, 1fr); column-gap: 14px; }
+.li-tt-cover .li-som-title { font-size: 28px; }
+.li-tt-cover .li-cover-tail { margin-top: 0; }
+.li-tt-cover .li-swipe { font-size: 26px; color: rgba(255,255,255,.88); }
+.li-tt-cover .li-go { font-size: 28px; color: #fff; }
+.li-tt-cover .li-foot { left: 56px; right: 216px; bottom: 220px; color: rgba(255,255,255,.62); font: 400 18px/1.35 var(--sans); }
+.li-tt-cover .li-credits { color: rgba(255,255,255,.62); font: 400 18px/1.35 var(--sans); }
 ` : ''}
 </style></head>
 <body>
@@ -492,10 +558,10 @@ ${pages.join('\n')}
 function carouselAlts(model = {}) {
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const ed = `${model.edition?.label || 'La revue'} du Radar, ${frDate(model.edition?.day)}`;
-  const lead = items[0];
+  const heads = items.slice(0, 4).map((it) => it.title).filter(Boolean);
   const plan = sportsPlan(model, items.length), shows = (model.radio || []).some((r) => (r.shows || []).length);
   return [
-    `Couverture : ${ed}.${lead?.title ? ` À la une : ${lead.title} (${lead.source || ''}).` : ''} ${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec.`,
+    `Couverture : ${ed}.${heads.length ? ` Au sommaire : ${heads.join(' ; ')}.` : ''} ${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec.`,
     ...items.map((it, i) => `Article ${i + 1} sur ${items.length} : ${it.title}. ${authorsOf(it) ? `Par ${authorsOf(it)}, ` : ''}${it.source || ''}.${it.resume || it.excerpt ? ' ' + clip(it.resume || it.excerpt, 230) : ''}`),
     ...plan.pages.map((blk) => `${blk.title}${blk.sub ? `, ${blk.sub.replace(/^./, (c) => c.toLowerCase())}` : ''} : ${sportsAlt(blk)}`),
     `Et aussi : ${plan.inline ? `sport étudiant (${sportsAlt(plan.inline)})${shows ? ' et ' : ''}` : ''}${shows ? 'radios étudiantes' : ''}${plan.inline || shows ? '. ' : ''}Toutes les revues sur ${REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, '')}.`,
@@ -513,4 +579,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
