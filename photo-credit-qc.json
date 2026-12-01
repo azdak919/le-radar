@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-01T11:11:38.040Z",
+  "updated": "2026-12-01T11:21:17.422Z",
   "total": 1216,
-  "withImage": 1086,
-  "withCredit": 1086,
-  "cited": 785,
+  "withImage": 1096,
+  "withCredit": 1096,
+  "cited": 795,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "« Je peux découvrir des talents » : la Convention DJAM fait briller les danseurs du Saguenay",
+      "source": "La Pige",
+      "credit": "Photo : Merlin Restoux–Pinglot",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
