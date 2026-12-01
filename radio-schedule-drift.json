@@ -1,13 +1,17 @@
 {
-  "checkedAt": "2026-11-30T04:09:03.947Z",
+  "checkedAt": "2026-12-01T11:43:39.080Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 6,
-    "drift": [],
+    "stable": 4,
+    "drift": [
+      "cism"
+    ],
     "overhaul": [],
-    "unreachable": []
+    "unreachable": [
+      "cjlo"
+    ]
   },
   "stations": [
     {
@@ -23,17 +27,23 @@
     {
       "id": "cism",
       "published": 108,
-      "fresh": 108,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 110,
+      "added": [
+        "dim 15:00–16:00 La Grapevine",
+        "dim 16:00–17:00 Le grand repos",
+        "dim 17:00–19:00 Symbiose"
+      ],
+      "removed": [
+        "dim 15:00–19:00 Le 21e GAMIQ en direct sur les ondes!"
+      ],
+      "changed": 4,
+      "ratio": 0.037,
+      "status": "drift"
     },
     {
       "id": "ckut",
-      "published": 101,
-      "fresh": 101,
+      "published": 100,
+      "fresh": 100,
       "added": [],
       "removed": [],
       "changed": 0,
@@ -43,12 +53,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 121,
+      "fresh": 0,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "stable"
+      "status": "unreachable"
     },
     {
       "id": "cfak",
@@ -62,8 +72,8 @@
     },
     {
       "id": "choq",
-      "published": 25,
-      "fresh": 25,
+      "published": 29,
+      "fresh": 29,
       "added": [],
       "removed": [],
       "changed": 0,
