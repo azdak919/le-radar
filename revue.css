@@ -217,7 +217,7 @@
 /* Éléments du journal imprimé seulement : manchette, une typographique, encadré, colophon.
  * Météo, jeux et solutions sont visibles à l'écran (ci-dessous). Les enveloppes de mise en
  * page restent transparentes à l'écran. @media print inchangé plus bas. */
-.revue-flag, .revue-une, .revue-une__text, .revue-encadre, .revue-colophon, .revue-top__qr { display: none; }
+.revue-flag, .revue-une, .revue-une__text, .revue-encadre, .revue-colophon, .revue-top__qr, .revue-item__qr, .revue-section__qr { display: none; }
 .revue-top, .revue-top__main, .revue-top__side, .revue-cols { display: contents; }
 
 /* ══════════ ÉCRAN : colonne de lecture centrée, images bornées, météo et jeux lisibles ══════════
@@ -517,7 +517,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
 
   /* ── Manchette ── */
   .revue-wire .revue-flag { display: block !important; margin: 0 0 9pt; break-inside: avoid; break-after: avoid; }
-  /* Code QR : à droite, sous la ligne « Publiée à … · météo », au-dessus de « Dans cette édition ». */
+  /* Code QR : à droite du titre de une, aligné sur le bas de la signature (le titre lui laisse sa place). */
   .revue-wire .revue .revue-flag__qr { display: none !important; }
   .revue-wire .revue-top__qr {
     display: block !important;
@@ -530,6 +530,12 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue-top__qrcode { display: block; width: 18mm; height: 18mm; margin-inline: auto; }
   .revue-wire .revue-top__qr span { display: block; font: 600 5pt/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; margin-top: .5pt; }
   .revue-wire .revue-top__qr::after { content: none !important; }
+  /* QR d'article (fiche du Radar) et de rubrique (sports, grilles radio) : petits, à droite, sous la vignette s'il y en a une. */
+  .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) { display: block !important; float: right; clear: right; width: 11mm; margin: 2pt 0 2pt 5pt !important; color: #333 !important; text-decoration: none !important; text-align: center; break-inside: avoid; }
+  .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) .revue-qr__svg { display: block; width: 11mm; height: 11mm; }
+  .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) span { display: block; font: 600 4.6pt/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; margin-top: .5pt; }
+  .revue-wire .revue :is(.revue-item__qr, .revue-section__qr)::after { content: none !important; }
+  .revue-wire .revue .revue-item { display: flow-root !important; }
   .revue-wire .revue-flag p { margin: 0; border: 0 !important; padding: 0; background: none !important; }
   .revue-wire .revue-flag__ears { display: flex !important; justify-content: space-between; font: 600 6.5pt/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: #333; }
   .revue-wire .revue-flag__etudiante { font-style: normal; font-weight: 800; color: var(--accent); letter-spacing: .2em; }
@@ -562,6 +568,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
   /* Texte de la une sous la photo (pas de trou sous la photo quand la colonne de droite est longue, 30 nov. 2026). */
   .revue-wire .revue-top:has(.revue-cover) .revue-top__side { border-left: .5pt solid #8a8a8a; padding-left: 3.25mm; margin-left: -3.25mm; }
   .revue-wire .revue-top:has(.revue-cover) .revue-une__text { align-self: start; margin: 0 !important; padding: 5pt 0 0; }
+  /* QR dans la ligne du titre (même case « une »), en bas à droite ; le titre s'arrête avant lui. */
+  .revue-wire .revue-top:has(.revue-cover) .revue-top__qr { grid-area: une; justify-self: end; align-self: end; margin: 0 0 6pt !important; }
+  .revue-wire .revue-top:has(.revue-cover):has(.revue-top__qr) .revue-une { padding-right: 24mm; }
   .revue-wire .revue-une { display: block !important; break-inside: avoid; break-after: avoid; }
   .revue-wire .revue-une p { margin: 0; }
   .revue-wire .revue-une__kicker { font: 700 7pt/1.2 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
@@ -599,6 +608,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
     break-after: avoid; break-inside: avoid;
   }
   .revue-wire #presse > h2 { column-span: all; margin-bottom: 6pt !important; }
+  /* Première rubrique : juste sous « Revue de presse », jamais orpheline en bas de colonne. Sans ce relâchement, Chrome
+   * traitait titre + premier article comme un seul bloc et renvoyait toute la revue de presse en page 2 (Légal, 30 nov. 2026). */
+  .revue-wire #presse > h2 + h3.revue-theme { break-after: auto; }
   .revue-wire .revue-section > h3.revue-theme, .revue-wire .revue-section > h3.revue-sub, .revue-wire .revue-section > h3.revue-station {
     font: 700 7pt/1.2 var(--sans) !important; letter-spacing: .14em; text-transform: uppercase; color: var(--accent) !important;
     border-top: .75pt solid #000; padding-top: 2pt !important; margin: 8pt 0 0 !important; break-after: avoid; break-inside: avoid;
@@ -653,9 +665,13 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue-score { font-weight: 600; }
   .revue-wire .revue .revue-empty { font: 400 7.5pt/1.35 var(--serif) !important; color: #333 !important; margin: 2pt 0 !important; }
 
-  /* Sources et mention de transparence (une phrase discrète, en pied) */
-  .revue-wire .revue-sources > h2 { font-size: 7pt !important; border-top-width: 1pt !important; }
-  .revue-wire .revue .revue-sources p { font: 400 6.8pt/1.35 var(--sans) !important; color: #333 !important; margin: 0 0 3pt !important; text-align: left; }
+  /* Sources et méthode : encadré de fin d'édition, juste avant l'ours, sur toute la largeur et jamais coupé ;
+   * trois courtes rubriques (Médias cités, Résumés, Données) côte à côte. */
+  .revue-wire .revue .revue-sources { column-span: all; break-inside: avoid; break-before: auto; display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 5mm; margin: 10pt 0 0 !important; }
+  .revue-wire .revue-sources > h2 { grid-column: 1 / -1; font-size: 7pt !important; border-top-width: 1pt !important; }
+  .revue-wire .revue .revue-sources p { font: 400 6.8pt/1.35 var(--sans) !important; color: #333 !important; margin: 0 0 3pt !important; text-align: left; hyphens: manual !important; }
+  .revue-wire .revue .revue-sources p b { font-weight: 700; color: #000; }
+  .revue-wire .revue .revue-sources .revue-nav { display: none !important; }
   /* La phrase sur l'IA vit dans le colophon à l'impression. */
   .revue-wire .revue .revue-disclosure { display: none !important; }
 
@@ -695,7 +711,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-item--photo:has(> .revue-item__fig--big) { display: block !important; }
   .revue-wire .revue .revue-item--photo > .revue-item__fig--big { float: none; width: auto; max-width: none; margin: 1pt 0 3pt !important; }
   .revue-wire .revue .revue-item__fig--big img { max-width: 100% !important; margin: 0 auto; }
-  .revue-wire .revue .revue-item__fig--big img { max-height: 4cm !important; }
+  /* 3,5 cm : à 4 cm, en Légal, le premier article avec photo ne tenait plus sous la une et toute la revue de presse
+   * passait en page 2 (moitié de page 1 vide, revue du soir du 30 nov. 2026). */
+  .revue-wire .revue .revue-item__fig--big img { max-height: 3.5cm !important; }
   .revue-wire .revue-top .revue-cover { display: flex !important; flex-direction: column; justify-content: flex-start; }
   .revue-wire .revue-cover img { max-height: 9.5cm !important; }
   .revue-wire .revue-sudoku { max-width: 6.2cm; }
@@ -712,6 +730,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue-flag__logo { width: 50pt !important; height: 50pt !important; }
   .revue-wire .revue-flag__name { font-size: 62pt; }
   .revue-wire .revue-top__qr, .revue-wire .revue-top__qrcode { width: 22mm; }
+  .revue-wire .revue-top:has(.revue-cover):has(.revue-top__qr) .revue-une { padding-right: 28mm; }
   .revue-wire .revue-top__qrcode { height: 22mm; }
   .revue-wire .revue-flag__devise { font-size: 10pt; }
   .revue-wire .revue-flag__folio { font-size: 8.5pt; }
@@ -744,7 +763,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
 
   .revue-wire details.revue-solutions-box > summary { display: none !important; }
   .revue-wire .revue .revue-solutions,
-  .revue-wire details.revue-solutions-box .revue-solutions { display: block !important; margin: 6pt 0 0; padding-top: 3pt; border-top: .5pt solid #000; break-inside: avoid; break-before: avoid; }
+  .revue-wire details.revue-solutions-box .revue-solutions { display: block !important; margin: 6pt 0 0; padding-top: 3pt; border-top: .5pt solid #000; break-inside: avoid; }
 
   /* Noms longs (Kangiqsualujjuaq) : césure possible, pour ne pas déborder d'une colonne étroite (Lettre, A4). */
   .revue-wire .revue-meteo__table { width: 100%; border-collapse: collapse; table-layout: auto; font: 400 6.2pt/1.15 var(--sans) !important; margin: 0 0 3pt; }
