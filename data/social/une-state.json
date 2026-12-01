@@ -2619,9 +2619,9 @@
    },
    "x": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "error": "Buffer API 429: [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgra",
-    "lastTry": "2026-12-01T01:36:27.810Z"
+    "lastTry": "2026-12-01T02:36:47.779Z"
    },
    "threads": {
     "at": "2026-12-01T00:22:26.218Z",
@@ -2630,9 +2630,9 @@
    },
    "facebook-story": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "error": "Buffer API 429: [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgra",
-    "lastTry": "2026-12-01T01:36:27.970Z"
+    "lastTry": "2026-12-01T02:36:47.836Z"
    },
    "instagram-story": {
     "at": "2026-12-01T00:22:44.505Z",
