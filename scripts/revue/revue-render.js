@@ -129,6 +129,29 @@ function itemPhoto(x) {
 function itemFig(src, credit, rank, big = false) {
   return `            <figure class="revue-item__fig${big ? ' revue-item__fig--big' : ''}" data-photo="${rank}"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" />${credit ? `<figcaption>${esc(credit)}</figcaption>` : ''}</figure>`;
 }
+/**
+ * Suite de l'article pour combler un vide à l'impression : phrases du texte original pas encore montrées (résumé,
+ * chapô ou extrait), au plus SUITE_MAX caractères, coupées à la fin d'une phrase. Masquée par défaut ; le calibrage
+ * de revue-pdfs.mjs la dévoile article par article, seulement si le nombre de pages ne change pas.
+ */
+const SUITE_MAX = 450, SUITE_MIN = 120;
+const bareText = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+function suiteOf(x) {
+  const body = String(x.body || '').replace(/\s+/g, ' ').trim();
+  if (!body) return '';
+  const shown = bareText(`${x.title} ${x.resume || ''} ${x.excerpt || ''}`);
+  const sentences = body.split(/(?<=[.!?…])\s+(?=[«"“A-ZÀ-ÖØ-Þ0-9])/u).map((t) => t.trim()).filter(Boolean);
+  const fresh = sentences.filter((t) => { const b = bareText(t); return b.length > 12 && !shown.includes(b.slice(0, Math.min(b.length, 80))); });
+  let out = '', cut = false;
+  for (const t of fresh) {
+    if ((out ? out.length + 1 : 0) + t.length <= SUITE_MAX) { out = out ? `${out} ${t}` : t; continue; }
+    if (!out) { out = t.slice(0, SUITE_MAX).replace(/\s+\S*$/, '').replace(/[,;:\s]+$/, ''); }
+    cut = true;
+    break;
+  }
+  if (out.length < SUITE_MIN) return '';
+  return cut || fresh.join(' ').length > out.length ? `${out} …` : out;
+}
 function itemHtml(x, leadId = '', photo = null) {
   const lang = x.lang === 'en' ? ' lang="en"' : '';
   const when = `${frShort(mtlParts(x.date).ymd)} · ${frClock(x.date)}`;
@@ -144,6 +167,7 @@ function itemHtml(x, leadId = '', photo = null) {
     `            <h4 class="revue-item__title"><a href="${esc(x.link)}"${EXT}${lang}>${x.sport ? emo(esc(x.sport)) : ''}${esc(x.title)}</a></h4>`,
     `            <p class="revue-item__byline">${authors ? `Par <span class="notranslate" translate="no">${esc(authors)}</span> · ` : ''}<time datetime="${esc(isoMtl(x.date))}">${esc(when)}</time></p>`,
     text ? `            ${text}` : '',
+    (() => { const t = x.id === leadId ? '' : suiteOf(x); return t ? `            <blockquote class="revue-item__suite" data-texte="suite"${lang} cite="${esc(x.link)}" aria-hidden="true"><p>« ${esc(t)} »</p></blockquote>` : ''; })(),
     `            <p class="revue-item__more"><a href="${esc(x.link)}"${EXT}>Lire l’article sur <span class="notranslate" translate="no">${esc(x.source)}</span> <span aria-hidden="true">↗</span></a></p>`,
     '          </li>',
   ].filter(Boolean).join('\n');
@@ -245,15 +269,15 @@ function aiModelName(id) {
   return m ? `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]} ${m[3].toUpperCase()}` : seg;
 }
 /** Méthode en trois rubriques (Médias cités, Résumés, Données) : section « Sources et méthode » à l'écran, ours imprimé. */
-function methodLines(model) {
+function methodLines(model, { short = false } = {}) {
   const media = [...new Set(model.items.map((x) => x.source))].sort((a, b) => a.localeCompare(b, 'fr'));
   const ai = String(model.generator || '').startsWith('ia:');
   if (!media.length) return [['Cette édition', 'Aucun nouvel article des médias étudiants pour cette période : elle reprend les grilles des radios étudiantes et le calendrier du sport étudiant. Photo de couverture : photo libre de campus (Wikimedia Commons).']];
   return [
-    ['Médias cités', `<span class="notranslate" translate="no">${esc(media.join(', '))}</span>. Titres originaux, dans leur langue ; chaque article appartient à son média et à ses auteurs.`],
-    ai ? ['Résumés', `Une phrase par article, rédigée par une IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}) à partir du titre et de l’extrait. Un résumé qui avance un chiffre, un nom ou une date absents de l’article est remplacé par un court extrait.`]
+    ['Médias cités', `<span class="notranslate" translate="no">${esc(media.join(', '))}</span>.${short ? '' : ' Titres originaux, dans leur langue ; chaque article appartient à son média et à ses auteurs.'}`],
+    ai ? ['Résumés', short ? `IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}), à partir du titre et de l’extrait ; un résumé qui avance un fait absent de l’article est remplacé par un extrait.` : `Une phrase par article, rédigée par une IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}) à partir du titre et de l’extrait. Un résumé qui avance un chiffre, un nom ou une date absents de l’article est remplacé par un court extrait.`]
       : ['Extraits', 'Un court extrait de chaque article, sans résumé rédigé par IA.'],
-    ['Données', 'Liens, auteurs, grilles de radio et résultats sportifs viennent des données du Radar et sont vérifiés avant publication.'],
+    ['Données', short ? 'liens, auteurs, grilles de radio et résultats sportifs du Radar, vérifiés avant publication.' : 'Liens, auteurs, grilles de radio et résultats sportifs viennent des données du Radar et sont vérifiés avant publication.'],
   ];
 }
 /** « Sources et méthode » à l'écran ; à l'impression, ces lignes sont dans l'ours (colophonHtml). */
@@ -331,7 +355,7 @@ function encadreHtml(model) {
     '        <aside class="revue-encadre" aria-hidden="true">',
     '          <p class="revue-encadre__head">En bref</p>',
     sport.length ? `          <p class="revue-encadre__sub">${res.length ? 'Sport étudiant : résultats' : 'Sport étudiant : prochains matchs'}</p>\n          <ul>\n${sport.join('\n')}\n          </ul>` : '',
-    shows.length ? `          <p class="revue-encadre__sub">À l’antenne, ${esc(frShort(model.edition.day))}</p>\n          <ul>\n${shows.map((s) => `            <li><b>${esc(hhmm(s.start))}</b> <span class="notranslate${stationStyle(s.stationId, s.station) ? ' revue-inst-c' : ''}" translate="no"${stationStyle(s.stationId, s.station)}>${esc(s.station)}</span> · ${esc(s.title)}</li>`).join('\n')}\n          </ul>` : '',
+    shows.length ? `          <p class="revue-encadre__sub">À l’antenne, ${esc(frShort(model.edition.day))}</p>\n          <ul>\n${shows.map((s) => `            <li><b>${esc(hhmm(s.start))}</b> ${esc(s.title)} · <b class="revue-encadre__station notranslate${stationStyle(s.stationId, s.station) ? ' revue-inst-c' : ''}" translate="no"${stationStyle(s.stationId, s.station)}>${esc(s.station)}</b></li>`).join('\n')}\n          </ul>` : '',
     '          <p class="revue-encadre__more">Tous les résultats et les grilles, plus loin dans cette édition.</p>',
     '        </aside>',
   ].filter(Boolean).join('\n');
@@ -478,16 +502,15 @@ function jeuxHtml(model) {
 function colophonHtml(model) {
   const url = String(model.url || '');
   const shortUrl = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  // Une seule phrase d'identité (revue automatique, indépendance, droits, retrait) : elle était répétée trois fois.
   return [
     '        <aside class="revue-colophon" aria-hidden="true">',
     '          <p class="revue-colophon__brand"><img class="revue-colophon__logo" src="../../assets/icon.svg" width="28" height="28" alt="" /><span class="notranslate" translate="no">LE-RADAR.ca</span></p>',
     `          <p class="revue-colophon__devise">${esc(BRAND_SIGNATURE)}</p>`,
-    `          <p class="revue-colophon__text">${esc(SITE_T.fr.unofficial)}</p>`,
-    ...methodLines(model).map(([k, v]) => `          <p class="revue-colophon__line"><b>${esc(k)}</b> ${v}</p>`),
-    `          <p class="revue-colophon__line"><b>Nous joindre</b> ${esc(CONTACT_MAIL)}</p>`,
-    `          <p class="revue-colophon__line"><b>Code libre</b> licence GNU AGPLv3 · ${REPO}</p>`,
-    url ? `          <p class="revue-colophon__line revue-colophon__online"><b>En ligne</b> <a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a> · toutes les revues : <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>` : '',
-    `          <p class="revue-colophon__ia">${DISCLOSURE}</p>`,
+    '          <p class="revue-colophon__text">Revue préparée automatiquement par Le Radar, projet indépendant et non officiel, sans affiliation aux médias ni aux établissements recensés. Chaque texte, titre et photo appartient à son média et à ses auteurs ; tout média peut demander la modification ou le retrait de son flux.</p>',
+    ...methodLines(model, { short: true }).map(([k, v]) => `          <p class="revue-colophon__line"><b>${esc(k)}</b> ${v}</p>`),
+    `          <p class="revue-colophon__line"><b>Contact</b> ${esc(CONTACT_MAIL)} · <b>Code libre</b> GNU AGPLv3, ${REPO}</p>`,
+    url ? `          <p class="revue-colophon__line revue-colophon__online"><b>En ligne</b> <a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a> · <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>` : '',
     '          <p class="revue-colophon__credit">Conçu avec ♡ par Azdak en 2026</p>',
     '        </aside>',
   ].filter(Boolean).join('\n');
@@ -813,7 +836,7 @@ function robotsWithNewsSitemap(text, enabled) {
   return lines.join('\n') + '\n';
 }
 
-module.exports = {
+module.exports = { suiteOf,
   SITE, PUBLISHER, NEWS_SITEMAP, CONFIG_PATH, INDEX_PATH, REVIEWS_DIR,
   frDayYear, frShort, frClock, isoMtl, rfc822, groupByTheme,
   articleBody, reviewJsonLd, renderReviewPage, renderIndexPage, legacyRedirectPage, SITE, newsSitemap, sitemapEntries,

@@ -879,3 +879,45 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-3 .revue-wire .revue-cover img { max-height: 8cm !important; }
   html.revue-fit-3 .revue-wire .revue .revue-item__fig--big img { max-height: 3cm !important; }
 }
+
+/* Suite de l'article (texte original, 450 caractères au plus) : masquée partout, dévoilée à l'impression article par
+ * article par le calibrage de revue-pdfs.mjs (.suite-on), seulement si elle ne coûte aucune page. */
+.revue-item__suite { display: none; }
+@media print {
+  .revue-wire .revue .revue-item__suite { display: none !important; }
+  .revue-wire .revue .revue-item.suite-on > .revue-item__suite { display: block !important; margin: 2pt 0 0 !important; padding: 0 !important; border: 0 !important; }
+  .revue-wire .revue .revue-item.suite-on > .revue-item__suite p { font: italic 400 8.6pt/1.38 var(--serif) !important; color: #222 !important; margin: 0 !important; text-align: justify; hyphens: auto; }
+}
+
+/* Photo de une : remplit sa case (toute la largeur de la colonne, toute la hauteur laissée par la colonne de droite),
+ * recadrée au besoin (cadrage haut, 15 % : les têtes étaient coupées en bandeau), au moins 5 cm. La réduire n'économisait rien :
+ * la colonne de droite fixe la hauteur du bloc, on créait du vide autour de la photo (revue de la semaine du 28 nov.). */
+@media print {
+  .revue-wire .revue-top:has(.revue-cover:not([data-stock])) { grid-template-rows: auto minmax(0, 1fr) auto !important; }
+  .revue-wire .revue-top .revue-cover:not([data-stock]) { display: flex !important; flex-direction: column; align-self: stretch; min-height: 0; }
+  .revue-wire .revue-top .revue-cover:not([data-stock]) img { flex: 1 1 auto; width: 100% !important; height: 0 !important; min-height: 5cm; max-height: 16cm !important; object-fit: cover !important; object-position: center 15% !important; }
+  .revue-wire .revue-top .revue-cover:not([data-stock]) figcaption { flex: none; }
+  .revue-wire .revue-top:has(.revue-cover:not([data-stock])) .revue-une__text { align-self: start; }
+  html:is(.revue-fit-1, .revue-fit-2, .revue-fit-3) .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 4cm; max-height: 16cm !important; }
+}
+
+/* Grandes photos d'article : toute la largeur de la colonne (16:9, recadrées au besoin, centre un peu vers le haut),
+ * au lieu d'une vignette centrée qui laissait du blanc de chaque côté (revue de la semaine du 28 nov. 2026). Calibrage
+ * serré : plus aplaties (2:1, puis 5:2) plutôt que plus étroites. */
+@media print {
+  .revue-wire .revue .revue-item--photo > .revue-item__fig--big { width: 100% !important; max-width: 100% !important; }
+  .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { width: 100% !important; max-width: 100% !important; height: auto !important; max-height: none !important; aspect-ratio: 16 / 9; object-fit: cover !important; object-position: center 30% !important; }
+  html:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { aspect-ratio: 2 / 1; max-height: none !important; }
+  html.revue-fit-3 .revue-wire .revue .revue-item--photo > .revue-item__fig--big img { aspect-ratio: 5 / 2; max-height: none !important; }
+}
+
+/* Sudoku carré et à la largeur de sa colonne : la largeur de la case est 1/9 de la largeur du module (unités cqw) ;
+ * aspect-ratio est ignoré sur un tableau, d'où des cases plus hautes que larges (28 nov. 2026). Calibrage : plus petit. */
+@media print {
+  .revue-wire .revue .revue-jeu--sudoku { container-type: inline-size; --sdk: 1; }
+  html.revue-fit-1 .revue-wire .revue .revue-jeu--sudoku { --sdk: .8; }
+  html.revue-fit-2 .revue-wire .revue .revue-jeu--sudoku { --sdk: .65; }
+  html.revue-fit-3 .revue-wire .revue .revue-jeu--sudoku { --sdk: .55; }
+  .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku { width: calc(var(--sdk) * 100cqw) !important; max-width: none !important; height: auto !important; aspect-ratio: auto !important; margin-inline: auto; table-layout: fixed; }
+  .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku td { width: calc(var(--sdk) * 100cqw / 9); height: calc(var(--sdk) * 100cqw / 9); padding: 0 !important; font-size: calc(var(--sdk) * 100cqw / 9 * .5) !important; line-height: 1 !important; }
+}
