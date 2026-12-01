@@ -568,8 +568,12 @@ function articleBody(model) {
       : '      <nav class="revue-toc" aria-label="Sommaire"><a href="#presse">📰 Revue de presse</a><a href="#radio">📻 Radio étudiante</a><a href="#sport">🏟️ Sport étudiant</a><a href="#meteo">☀️ Météo</a><a href="#jeux">🧩 Jeux</a><a href="#sources">Sources</a></nav>',
     '      <div class="revue-cols">',
     // Sans article : pas de section presse vide ; le sport (matchs à venir d'abord) puis la radio ouvrent l'édition.
-    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), colophonHtml(model), games.jeux, meteoHtml(model), sourcesHtml(model),
+    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), 
+    // Jeux et météo en modules d'une colonne, dans le flux des articles ; l'ours ferme la dernière colonne. Des blocs
+    // pleine largeur s'empilaient mal et laissaient des pages presque vides (revue de la semaine du 28 nov. 2026).
+    games.jeux, meteoHtml(model), colophonHtml(model),
     '      </div>',
+    sourcesHtml(model),
     `      <p class="revue-disclosure">${DISCLOSURE}</p>`,
     '      </article>',
   ].filter(Boolean).join('\n');

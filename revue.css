@@ -672,7 +672,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
 
   /* Ours : une colonne, dans le flux des articles (fin de la dernière colonne), filet épais en tête, petit caractère,
    * aligné à gauche ; jamais coupé. Réunit éditeur, méthode, sources, contact et adresse en ligne. */
-  .revue-wire .revue .revue-colophon { display: block !important; column-span: none; break-inside: avoid; break-before: auto; margin: 10pt 0 0; padding: 4pt 0 3pt; border-top: 2pt solid #000; border-bottom: .75pt solid #000; font: 400 6.3pt/1.35 var(--sans) !important; color: #222 !important; text-align: left; }
+  .revue-wire .revue .revue-colophon { display: block !important; column-span: none; break-inside: auto; break-before: auto; margin: 10pt 0 0; padding: 4pt 0 3pt; border-top: 2pt solid #000; border-bottom: .75pt solid #000; font: 400 6.3pt/1.35 var(--sans) !important; color: #222 !important; text-align: left; }
   .revue-wire .revue .revue-colophon p { margin: 0 0 2.5pt; text-align: left; hyphens: manual; font: 400 6.3pt/1.35 var(--sans) !important; color: #222 !important; }
   .revue-wire .revue p.revue-colophon__brand { display: flex !important; align-items: center; gap: 3pt; font: 700 10pt/1 var(--serif) !important; color: #000 !important; margin: 0 0 1pt !important; break-after: avoid; }
   .revue-wire .revue .revue-colophon__logo { width: 11pt !important; height: 11pt !important; max-height: none !important; }
@@ -801,8 +801,11 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-jeux :is(section.revue-solutions) { margin: 0 !important; padding: 0 !important; border-top: 0 !important; }
   .revue-wire .revue .revue-jeux .revue-solutions__flip { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 4pt; }
   .revue-wire .revue .revue-jeux table.revue-mots--sol, .revue-wire .revue .revue-jeux table.revue-sudoku--sol { width: 100% !important; max-width: none; flex: none; }
-  .revue-wire .revue .revue-jeux .revue-mots--sol td { font-size: 5pt !important; height: 1.15em; }
-  .revue-wire .revue .revue-jeux .revue-sudoku--sol td { font-size: 5.6pt !important; }
+  /* Petites (cases d'environ 2 mm) : la colonne des solutions ne doit pas être plus haute que les jeux eux-mêmes,
+   * sinon tout le bloc passe à la page suivante (revue de la semaine du 28 nov. 2026). */
+  .revue-wire .revue .revue-jeux .revue-mots--sol td { font-size: 4.4pt !important; line-height: 1 !important; height: 2mm; padding: 0 !important; }
+  .revue-wire .revue .revue-jeux .revue-sudoku--sol td { font-size: 4.8pt !important; line-height: 1 !important; height: 2.3mm; padding: 0 !important; }
+  .revue-wire .revue .revue-jeux table.revue-mots--sol, .revue-wire .revue .revue-jeux table.revue-sudoku--sol { max-width: 3.4cm; margin-inline: auto; }
 }
 
 /* Lettre et A4 : jeux et météo un peu plus serrés, pour que les jeux tiennent sous la météo au lieu d'occuper seuls
@@ -827,6 +830,11 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-2 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { line-height: 1.3 !important; }
   html.revue-fit-2 .revue-wire .revue .revue-item { padding: 1.5pt 0 3pt !important; }
   html.revue-fit-2 .revue-wire .revue-une__text { line-height: 1.3 !important; }
+  html.revue-fit-2 .revue-wire .revue-sudoku { max-width: 3.9cm !important; }
+  html.revue-fit-2 .revue-wire .revue-mots td { font-size: 6.6pt !important; height: 1.02em !important; }
+  html.revue-fit-2 .revue-wire .revue .revue-mots__list { font-size: 6.3pt !important; }
+  html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr), html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) .revue-qr__svg { width: 9mm !important; height: auto; }
+  html.revue-fit-2 .revue-wire .revue :is(.revue-item__qr, .revue-section__qr) .revue-qr__svg { height: 9mm !important; }
 }
 @media print and (min-width: 9in) {
   html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 10.5cm !important; }
@@ -834,4 +842,40 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-2 .revue-wire .revue-meteo__grid { columns: 4 !important; }
   html.revue-fit-2 .revue-wire .revue-cover img { max-height: 9cm !important; }
   html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 3.6cm !important; }
+}
+
+/* Jeux et météo en modules d'une colonne (dans .revue-cols) : chaque jeu insécable dans sa colonne, la météo répartie
+ * d'une colonne à l'autre ligne par ligne, solutions en petit sous les jeux ; plus de bloc pleine largeur. */
+@media print {
+  .revue-wire .revue .revue-jeux, .revue-wire .revue .revue-meteo { column-span: none !important; display: block !important; margin: 10pt 0 0 !important; padding-top: 0 !important; border-top: 0 !important; }
+  .revue-wire .revue .revue-jeux > :is(section.revue-solutions, details.revue-solutions-box) { padding: 3pt 0 0 !important; border-left: 0 !important; border-top: .5pt solid #999 !important; margin-top: 4pt !important; break-inside: avoid; }
+  /* À l'endroit : une rotation à 180° dans un multicolonne était dessinée au mauvais endroit par Chrome et chevauchait
+   * le texte voisin (revue de la semaine du 28 nov. 2026, Lettre p. 4, Tabloïd p. 2). */
+  .revue-wire .revue .revue-jeux .revue-solutions__flip { transform: none !important; flex-direction: row; flex-wrap: wrap; align-items: flex-start; justify-content: space-around; gap: 2pt 4mm; }
+  .revue-wire .revue .revue-jeux .revue-solutions__title { order: -1; flex: 0 0 100%; text-align: left !important; }
+  .revue-wire .revue .revue-jeux table.revue-mots--sol, .revue-wire .revue .revue-jeux table.revue-sudoku--sol { width: 46% !important; max-width: 3.6cm; margin: 0; }
+  .revue-wire .revue .revue-jeu { break-inside: avoid; }
+  .revue-wire .revue-mots:not(.revue-mots--sol) { width: 100% !important; max-width: 100% !important; table-layout: fixed; }
+  .revue-wire .revue-sudoku { max-width: min(100%, 5.2cm); }
+  .revue-wire .revue-meteo__grid { display: block !important; columns: 1 !important; }
+  .revue-wire .revue-meteo__table { break-inside: auto; }
+}
+
+/* Calibrage « aéré » (revue-pdfs.mjs, seulement s'il garde le même nombre de pages et remplit mieux la dernière). */
+@media print {
+  html.revue-fit-air-1 .revue-wire .revue .revue-item__fig img, html.revue-fit-air-2 .revue-wire .revue .revue-item__fig img { max-height: 3.2cm !important; max-width: 4cm !important; }
+  html.revue-fit-air-2 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { font-size: 9.6pt !important; line-height: 1.45 !important; }
+  html.revue-fit-air-2 .revue-wire .revue .revue-item { padding: 4pt 0 6pt !important; }
+  html.revue-fit-air-1 .revue-wire .revue-sudoku, html.revue-fit-air-2 .revue-wire .revue-sudoku { max-width: min(100%, 6.4cm); }
+}
+
+/* Calibrage niveau 3 (avec le niveau 2) : une et vignettes nettement plus petites, résumés en 9 pt. */
+@media print {
+  html.revue-fit-3 .revue-wire .revue-cover img { max-height: 5.4cm !important; }
+  html.revue-fit-3 .revue-wire .revue .revue-item__fig img { max-height: 2cm !important; max-width: 2.6cm !important; }
+  html.revue-fit-3 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { font-size: 9pt !important; }
+}
+@media print and (min-width: 9in) {
+  html.revue-fit-3 .revue-wire .revue-cover img { max-height: 8cm !important; }
+  html.revue-fit-3 .revue-wire .revue .revue-item__fig--big img { max-height: 3cm !important; }
 }
