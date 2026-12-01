@@ -22,7 +22,7 @@ import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, dropBrokenCoverCards, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -265,7 +265,6 @@ async function printTikTok(browser, id, model) {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
     for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
-    for (const im of document.querySelectorAll('.li-cover__img')) if (!im.naturalWidth) im.remove();
     for (const body of document.querySelectorAll('.li-end__body')) {
       for (let guard = 0; body.scrollHeight > body.clientHeight + 1 && guard < 30; guard++) {
         const lists = [...body.querySelectorAll('.li-list')].sort((a, b) => b.children.length - a.children.length);
@@ -275,6 +274,7 @@ async function printTikTok(browser, id, model) {
       }
     }
   });
+  console.log('   vignettes couverture (TikTok)', await page.evaluate(dropBrokenCoverCards));
   console.log('   photos entières (TikTok)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   for (const f of readdirSync(outDir)) if (/^tiktok-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
