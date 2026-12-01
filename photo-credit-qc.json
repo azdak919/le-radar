@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-01T05:09:52.225Z",
-  "total": 1214,
-  "withImage": 1085,
-  "withCredit": 1085,
-  "cited": 784,
+  "updated": "2026-12-01T06:09:43.237Z",
+  "total": 1215,
+  "withImage": 1086,
+  "withCredit": 1086,
+  "cited": 785,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Iranian diaspora theatre takes the stage at Concordia",
+      "source": "The Link",
+      "credit": "Photo: Amira Naas",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }

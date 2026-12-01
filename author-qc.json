@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-01T05:07:09.301Z",
-  "total": 1214,
-  "withAuthor": 1214,
-  "mismatches": 60,
+  "updated": "2026-12-01T06:07:05.363Z",
+  "total": 1215,
+  "withAuthor": 1215,
+  "mismatches": 61,
   "ok": true,
   "samples": [
+    {
+      "title": "Iranian diaspora theatre takes the stage at Concordia",
+      "link": "https://thelinknewspaper.ca/article/16608",
+      "source": "The Link",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "Amira Naas",
+      "reason": "page-byline"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
@@ -156,15 +164,7 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
-    },
-    {
-      "title": "On avance quand même",
-      "link": "https://quartierlibre.ca/on-avance-quand-meme-la-peur",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 60
+  "fixed": 61
 }
