@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-01T08:08:39.177Z",
-  "total": 1215,
-  "withAuthor": 1215,
-  "mismatches": 57,
+  "updated": "2026-12-01T09:41:48.687Z",
+  "total": 1216,
+  "withAuthor": 1216,
+  "mismatches": 62,
   "ok": true,
   "samples": [
+    {
+      "title": "Who Has Health? Reading Vita: Life in a Zone of Social Abandonment",
+      "link": "https://theplantnews.com/2026/12/01/who-has-health-reading-vita-life-in-a-zone-of-social-abandonment-2/",
+      "source": "The Plant",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "Martin Kaloshi",
+      "reason": "page-byline"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
@@ -12,14 +20,6 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
-      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Sonia Berman et Justin Friedberg",
-      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
-      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Embracing Uncertainty",
@@ -166,5 +166,5 @@
       "reason": "no-author-source"
     }
   ],
-  "fixed": 57
+  "fixed": 62
 }
