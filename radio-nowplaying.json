@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:06:55.870Z",
+  "updatedAt": "2026-12-01T08:06:52.783Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:14.358Z"
+      "checkedAt": "2026-12-01T08:06:10.923Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:27.772Z"
+      "checkedAt": "2026-12-01T08:06:24.174Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Pirate et Libres",
-        "source": "api-live",
-        "start": "02:00",
-        "end": "03:00"
-      },
-      "next": {
         "title": "Attik / Show For Children",
         "source": "api-live",
         "start": "03:00",
         "end": "05:00"
       },
+      "next": {
+        "title": "The Beat Power Hour",
+        "source": "api-live",
+        "start": "05:00",
+        "end": "07:00"
+      },
       "track": "",
-      "showTitle": "Pirate et Libres",
+      "showTitle": "Attik / Show For Children",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:30.529Z"
+      "checkedAt": "2026-12-01T08:06:26.779Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:34.034Z"
+      "checkedAt": "2026-12-01T08:06:30.455Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:35.047Z"
+      "checkedAt": "2026-12-01T08:06:31.535Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Miserere Luminis — Aux bras des vagues & des vomissures",
+      "track": "VERDUN — Les Noces du Néant",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -149,7 +149,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T07:06:55.520Z"
+      "checkedAt": "2026-12-01T08:06:52.432Z"
     }
   }
 }
