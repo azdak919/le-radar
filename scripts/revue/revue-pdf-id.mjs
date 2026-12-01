@@ -10,14 +10,14 @@ export function listEditionDirs(base) {
   const dir = join(base, 'revues');
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((name) => {
-    if (!/^\d{4}-\d{2}-\d{2}-(matin|soir)$/.test(name)) return false;
+    if (!/^\d{4}-\d{2}-\d{2}-(matin|soir|semaine)$/.test(name)) return false;
     return existsSync(join(dir, name, 'index.html'));
   });
 }
 
 export function resolveEditionId(raw, base) {
   const id = String(raw || '').trim();
-  if (/^\d{4}-\d{2}-\d{2}-(matin|soir)$/.test(id)) return id;
+  if (/^\d{4}-\d{2}-\d{2}-(matin|soir|semaine)$/.test(id)) return id;
   if (id === 'matin' || id === 'soir') {
     const indexPath = join(base, 'data/revue/index.json');
     if (existsSync(indexPath)) {
