@@ -1,30 +1,36 @@
 {
-  "updated": "2026-12-01T19:17:47.372Z",
+  "updated": "2026-12-01T19:38:46.468Z",
   "total": 1235,
-  "withPhoto": 1114,
-  "withStock": 121,
-  "withCampusBank": 107,
-  "fullyCovered": 1211,
-  "leadReadyPhotos": 1196,
-  "pageScraped": 1,
-  "photosRecovered": 1,
+  "withPhoto": 1121,
+  "withStock": 119,
+  "withCampusBank": 106,
+  "fullyCovered": 1216,
+  "leadReadyPhotos": 1201,
+  "pageScraped": 7,
+  "photosRecovered": 7,
   "imagesCleared": 0,
-  "stockSearches": 2,
-  "stockFound": 15,
+  "stockSearches": 3,
+  "stockFound": 17,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
+      "image": null
+    },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Campagne de sensibilisation : Aiguise tes réflexes en soirée",
-      "link": "https://lapige.atmjonquiere.com/2026/11/16/campagne-de-sensibilisation-aiguise-tes-reflexes-en-soiree/?utm_source=rss&utm_medium=rss&utm_campaign=campagne-de-sensibilisation-aiguise-tes-reflexes-en-soiree",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }
