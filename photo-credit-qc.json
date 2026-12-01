@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-01T16:19:31.603Z",
-  "total": 1230,
-  "withImage": 1110,
-  "withCredit": 1110,
-  "cited": 806,
+  "updated": "2026-12-01T16:39:50.622Z",
+  "total": 1231,
+  "withImage": 1111,
+  "withCredit": 1111,
+  "cited": 807,
   "pending": 193,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Récents développements dans la guerre en Ukraine",
+      "source": "Le Collectif",
+      "credit": "Photo : Diego Herrera Carcedo/Anadolu via Getty Images",
+      "cited": true,
+      "method": "json-ld"
+    }
+  ]
 }
