@@ -1,37 +1,23 @@
 {
-  "updated": "2026-12-01T13:21:46.266Z",
-  "total": 1225,
-  "withImage": 1105,
-  "withCredit": 1105,
-  "cited": 802,
+  "updated": "2026-12-01T13:39:29.349Z",
+  "total": 1226,
+  "withImage": 1106,
+  "withCredit": 1106,
+  "cited": 803,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 3,
-  "fallbackNew": 57,
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "Dylan Larkin s’amène à Montréal",
+      "title": "Intelligence artificielle et sport, pas toujours un mariage parfait",
       "source": "Le Collectif",
-      "credit": "Photo : Page Instagram De Dylan Larkin",
+      "credit": "Photo : James Fearn/Getty Images for LTA",
       "cited": true,
-      "method": "body-tail"
-    },
-    {
-      "title": "L’heure est au bilan pour les Roses de Montréal",
-      "source": "Le Collectif",
-      "credit": "Photo : Florida International University Athletics",
-      "cited": true,
-      "method": "body-tail"
-    },
-    {
-      "title": "La saga Jensen Huang et Nvidia",
-      "source": "Le Collectif",
-      "credit": "Photo : Nvidia",
-      "cited": true,
-      "method": "body-tail"
+      "method": "json-ld"
     }
   ]
 }
