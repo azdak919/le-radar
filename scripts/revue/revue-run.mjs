@@ -96,7 +96,7 @@ export function gate({ now = Date.now(), cfg = loadConfig(), index = [], state =
 async function imageLength(url) {
   try { const r = await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(8000) }); return r.ok ? Number(r.headers.get('content-length') || 0) : 0; } catch { return 0; }
 }
-const indexEntry = m => ({
+export const indexEntry = m => ({
   id: m.id, edition: m.edition.id, day: m.edition.day, path: m.path, url: m.url, headline: m.headline, description: m.description,
   datePublished: m.datePublished, dateModified: m.dateModified, periodEnd: new Date(m.period.end).toISOString(),
   articleIds: m.articleIds, sportKeys: m.sportKeys, counts: { articles: m.items.length, results: m.sports.results.length, next: m.sports.next.length, radio: m.radio.reduce((n, s) => n + s.shows.length, 0) },
@@ -153,7 +153,7 @@ export async function generate(editionId, now, io) {
   if (!items.length && cfg.skipWithoutArticles && !(cfg.publishWithoutArticles !== false && filler)) return { status: 'sautée', why: `aucun nouvel article entre ${tz(period.start)} et ${tz(period.end)} : édition sautée` };
   const ai = !items.length || cfg.ai?.enabled === false ? null : await aiReview(items, { env, fetchImpl: io.fetchImpl || fetch, batchSize: cfg.ai?.batchSize, maxCalls: cfg.ai?.maxCallsPerRun, edition: edition.id });
   for (const l of ai?.log || []) console.log(l);
-  const prevEntry = index.filter(r => r.id !== edition.key && Date.parse(r.datePublished) < now).sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))[0];
+  const prevEntry = index.filter(r => r.edition !== L.WEEK.id && r.id !== edition.key && Date.parse(r.datePublished) < now).sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))[0];
   let model = L.buildModel({ edition, period, items, sports, radio, now, ai, published: reviews[edition.key]?.datePublished || null, previous: prevEntry ? { id: prevEntry.id, path: prevEntry.path, headline: prevEntry.headline } : null });
   let problems = L.validateReview(model, data);
   // Un texte d'IA refusé au contrôle final : on retombe sur le gabarit pour TOUTE la revue plutôt que de publier un doute.

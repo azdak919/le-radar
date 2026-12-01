@@ -285,7 +285,7 @@ const hhmm = (t) => String(t || '').replace(/^0/, '').replace(':00', '\u00a0h').
  */
 function flagHtml(model) {
   const pub = model.datePublished;
-  const ed = model.edition.id === 'soir' ? 'La revue du soir' : 'La revue du matin';
+  const ed = model.edition.label || (model.edition.id === 'soir' ? 'La revue du soir' : 'La revue du matin');
   return [
     '      <header class="revue-flag" aria-hidden="true">',
     '        <p class="revue-flag__ears"><span>Revue de presse <em class="revue-flag__etudiante">étudiante</em></span><span>Gratuit · le-radar.ca/revue</span></p>',
@@ -640,7 +640,8 @@ function renderReviewPage(model, { robots = 'index,follow,max-image-preview:larg
 }
 /** Ordre de publication : la plus récente d'abord (le soir avant le matin d'un même jour). */
 const byPublishedDesc = (a, b) => (Date.parse(b.datePublished || 0) - Date.parse(a.datePublished || 0)) || ((b.edition === 'soir' ? 1 : 0) - (a.edition === 'soir' ? 1 : 0));
-const editionLabel = (r) => `${r.edition === 'soir' ? '🌙' : '☀️'} ${r.edition === 'soir' ? 'La revue du soir' : 'La revue du matin'}`;
+const EDITION_LABELS = { matin: '☀️ La revue du matin', soir: '🌙 La revue du soir', semaine: '🗞️ La revue de la semaine' };
+const editionLabel = (r) => EDITION_LABELS[r.edition] || EDITION_LABELS.matin;
 const leadText = (r) => String(r.lead || '').replace(/[.]+$/, '');
 const torontoTime = (iso) => { const d = new Date(iso); if (!Number.isFinite(d.getTime())) return ''; const p = Object.fromEntries(new Intl.DateTimeFormat('fr-CA', { timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d).map((x) => [x.type, x.value])); return `${Number(p.hour)} h ${p.minute}`; };
 /** Page de redirection d'une ancienne adresse /revue/… vers /revues/… (canonique + refresh + JS, non indexée). */
@@ -685,7 +686,7 @@ function renderIndexPage(index = []) {
     lang: 'fr', path: path_, altPath: path_, title, description, h1: 'Les revues du Radar', eyebrow: 'Revue de presse étudiante',
     crumbs: [{ label: 'Accueil', href: '../' }, { label: 'Revues' }],
     bodyHtml: [
-      '      <p class="seo-lead">Deux fois par jour, La revue du matin et La revue du soir rassemblent les articles des médias étudiants du Québec, les émissions des radios étudiantes et les résultats du sport étudiant.</p>',
+      '      <p class="seo-lead">Deux fois par jour, La revue du matin et La revue du soir rassemblent les articles des médias étudiants du Québec, les émissions des radios étudiantes et les résultats du sport étudiant. Le samedi matin, La revue de la semaine reprend le meilleur des sept derniers jours.</p>',
       featured,
       `      <p class="revue-more"><a href="${SITE}/revues/feed.xml">Flux RSS des revues</a></p>`,
       rows.length ? `      <section class="seo-section revue-section"><h2>Archives</h2>\n      <ul class="revue-archive">\n${rows.join('\n')}\n      </ul>\n      </section>` : '',
