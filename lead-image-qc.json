@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-01T16:38:12.484Z",
-  "total": 1231,
-  "withPhoto": 1118,
+  "updated": "2026-12-01T17:09:07.271Z",
+  "total": 1233,
+  "withPhoto": 1122,
   "withStock": 119,
-  "withCampusBank": 106,
-  "fullyCovered": 1213,
-  "leadReadyPhotos": 1199,
-  "pageScraped": 7,
-  "photosRecovered": 7,
+  "withCampusBank": 105,
+  "fullyCovered": 1217,
+  "leadReadyPhotos": 1203,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 0,
-  "stockSearches": 3,
+  "stockSearches": 7,
   "stockFound": 17,
-  "campusBankFound": 14,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -19,6 +19,18 @@
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
+      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
+      "reason": "no-stock-match",
+      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
+    },
+    {
+      "title": "Belonging is not something we have to earn",
+      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -31,6 +43,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletin 12h La Pige radio",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-10h30-la-pige-10h30",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }

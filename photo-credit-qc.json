@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-01T16:39:50.622Z",
-  "total": 1231,
-  "withImage": 1111,
-  "withCredit": 1111,
-  "cited": 807,
+  "updated": "2026-12-01T17:11:03.987Z",
+  "total": 1233,
+  "withImage": 1113,
+  "withCredit": 1113,
+  "cited": 809,
   "pending": 193,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Récents développements dans la guerre en Ukraine",
+      "title": "Objectivity in journalism upholds the status quo",
+      "source": "The Link",
+      "credit": "Illustration: Annabelle Olumese",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Résultats du référendum en Suisse",
       "source": "Le Collectif",
-      "credit": "Photo : Diego Herrera Carcedo/Anadolu via Getty Images",
+      "credit": "Photo : Muhammet Ikbal Arslan/Anadolu via Getty Images",
       "cited": true,
       "method": "json-ld"
     }

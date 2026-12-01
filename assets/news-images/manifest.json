@@ -2359,15 +2359,6 @@
       "via": "disk",
       "nameKey": "auclair_3.jpg"
     },
-    "04e763212c1bbe8f": {
-      "local": "assets/news-images/04e763212c1bbe8f.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-9.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 214407,
-      "updatedAt": "2026-11-27T17:08:45.734Z",
-      "via": "disk",
-      "nameKey": "image-9.jpg"
-    },
     "b68f228ae6b1ce1d": {
       "local": "assets/news-images/b68f228ae6b1ce1d.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-18.jpeg",
@@ -3245,10 +3236,30 @@
       "updatedAt": "2026-12-01T16:38:46.942Z",
       "via": "origin",
       "nameKey": "societe_recents-developpements-dans-la-guerre-en-ukraine_getty-images.jpg"
+    },
+    "ac4b82c7edb330eb": {
+      "local": "assets/news-images/ac4b82c7edb330eb.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_Resultats-du-referendum-en-Suisse_Getty-Images.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 70179,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T17:09:39.874Z",
+      "via": "origin",
+      "nameKey": "societe_resultats-du-referendum-en-suisse_getty-images.jpg"
+    },
+    "5eef1249bfd82a14": {
+      "local": "assets/news-images/5eef1249bfd82a14.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Journalism_objectivity_Annabelle_Olumese_900_600.png",
+      "host": "thelinknewspaper.ca",
+      "bytes": 79154,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T17:09:48.443Z",
+      "via": "resize-proxy",
+      "nameKey": "06_ops_journalism_objectivity_annabelle_olumese_900_600.png"
     }
   },
-  "updatedAt": "2026-12-01T16:38:46.948Z",
-  "count": 335,
+  "updatedAt": "2026-12-01T17:09:48.461Z",
+  "count": 336,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5601,7 +5612,7 @@
     },
     "ea6cda724eb8cda8": {
       "reason": "failed",
-      "at": "2026-11-30T16:39:49.032Z"
+      "at": "2026-12-01T17:09:40.120Z"
     },
     "01ce395aa755dc41": {
       "reason": "budget",
@@ -5633,7 +5644,7 @@
     },
     "a32c9befae8ae981": {
       "reason": "failed",
-      "at": "2026-11-30T17:09:18.838Z"
+      "at": "2026-12-01T17:09:40.161Z"
     },
     "ecbc2610f49fe8c9": {
       "reason": "budget",
@@ -6163,10 +6174,6 @@
       "reason": "budget",
       "at": "2026-11-30T16:40:49.216Z"
     },
-    "4ef22302b0e186e7": {
-      "reason": "budget",
-      "at": "2026-11-30T16:40:49.217Z"
-    },
     "64f0b2bf37877484": {
       "reason": "budget",
       "at": "2026-11-30T16:40:49.219Z"
@@ -6374,6 +6381,14 @@
     "1effe24d0017bea7": {
       "reason": "budget",
       "at": "2026-12-01T16:38:46.947Z"
+    },
+    "f4cf5dccf794e9b9": {
+      "reason": "budget",
+      "at": "2026-12-01T17:09:48.452Z"
+    },
+    "04e763212c1bbe8f": {
+      "reason": "budget",
+      "at": "2026-12-01T17:09:48.458Z"
     }
   }
 }
