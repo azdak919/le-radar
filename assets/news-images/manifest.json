@@ -1,26 +1,6 @@
 {
   "version": 1,
   "files": {
-    "73e9bd368639e19d": {
-      "local": "assets/news-images/73e9bd368639e19d.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/image-1.jpeg",
-      "host": "montrealcampus.ca",
-      "bytes": 201450,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:46.439Z",
-      "via": "origin",
-      "nameKey": "image-1.jpeg"
-    },
-    "f7584d1cfb2321f6": {
-      "local": "assets/news-images/f7584d1cfb2321f6.jpg",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/IMG_2603.jpeg",
-      "host": "www.mcgilldaily.com",
-      "bytes": 188684,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:46.275Z",
-      "via": "origin",
-      "nameKey": "img_2603.jpeg"
-    },
     "a3eda5d80c1a96ab": {
       "local": "assets/news-images/a3eda5d80c1a96ab.png",
       "remote": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-09-a-20.57.42.png",
@@ -3224,9 +3204,29 @@
       "updatedAt": "2026-12-01T13:38:33.678Z",
       "via": "origin",
       "nameKey": "sport-intelligence_artificielle_et_sport_pas_toujours_un_mariage_parfait-credit-james-fearn-–-getty-images.jpg"
+    },
+    "db774519881e1612": {
+      "local": "assets/news-images/db774519881e1612.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_2863.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 277897,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T14:09:19.865Z",
+      "via": "origin",
+      "nameKey": "img_2863.jpeg"
+    },
+    "4bdba3f495bcd9fe": {
+      "local": "assets/news-images/4bdba3f495bcd9fe.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_5543.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 159319,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T14:09:21.471Z",
+      "via": "resize-proxy",
+      "nameKey": "img_5543.jpeg"
     }
   },
-  "updatedAt": "2026-12-01T13:38:33.684Z",
+  "updatedAt": "2026-12-01T14:09:21.481Z",
   "count": 333,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6341,6 +6341,14 @@
     "b8e67c7644c993df": {
       "reason": "budget",
       "at": "2026-12-01T13:20:34.939Z"
+    },
+    "73e9bd368639e19d": {
+      "reason": "budget",
+      "at": "2026-12-01T14:09:21.477Z"
+    },
+    "f7584d1cfb2321f6": {
+      "reason": "budget",
+      "at": "2026-12-01T14:09:21.479Z"
     }
   }
 }

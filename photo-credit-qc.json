@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-01T13:39:29.349Z",
-  "total": 1226,
-  "withImage": 1106,
-  "withCredit": 1106,
-  "cited": 803,
-  "pending": 192,
+  "updated": "2026-12-01T14:10:45.985Z",
+  "total": 1228,
+  "withImage": 1108,
+  "withCredit": 1108,
+  "cited": 805,
+  "pending": 190,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Intelligence artificielle et sport, pas toujours un mariage parfait",
-      "source": "Le Collectif",
-      "credit": "Photo : James Fearn/Getty Images for LTA",
+      "title": "La 35e édition de la Guignolée des médias : les bénévoles au rendez-vous le 3 décembre",
+      "source": "La Pige",
+      "credit": "Photo : Alexandre Girard",
       "cited": true,
-      "method": "json-ld"
+      "method": "body-line"
+    },
+    {
+      "title": "Maltraitance animale : un sujet qui fait parler",
+      "source": "La Pige",
+      "credit": "Photo : Charline Lachance",
+      "cited": true,
+      "method": "body-line"
     }
   ]
 }
