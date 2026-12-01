@@ -58,15 +58,45 @@ function articlePage(it, i, total, model) {
 // Photo d’article utilisable dans la bande de vignettes : vraie photo, pas une image de banque, pas un logo de média.
 const COVER_LOGO = /(?:^|[\/_-])(?:logo|favicon|site-?icon|apple-touch-icon|placeholder)[^\/]*$|\/banner\.png$|(?:^|[\/_-])default[._-]/i;
 const photoKey = (url) => String(url || '').trim().split(/[?#]/)[0];
+const mediaKey = (it) => String(it?.source || it?.theme || it?.institution || '').trim();
+/**
+ * Jusqu’à 4 articles de couverture. Un média à la fois, dans l’ordre de rang :
+ * le premier de chaque média avant le deuxième du même média. À l’intérieur d’un média, l’ordre reçu
+ * (le rang du carrousel) est conservé.
+ */
+function coverHighlights(items = [], max = 4) {
+  const groups = [];
+  const by = new Map();
+  for (const it of items || []) {
+    if (!it || (!it.title && !it.source)) continue;
+    const key = mediaKey(it);
+    if (!by.has(key)) { const g = []; by.set(key, g); groups.push(g); }
+    by.get(key).push(it);
+  }
+  const out = [];
+  while (out.length < max && groups.some((g) => g.length)) {
+    for (const g of groups) {
+      if (!g.length || out.length >= max) continue;
+      out.push(g.shift());
+    }
+  }
+  return out;
+}
+function coverPhotoUrl(it) {
+  const raw = String(it?.image || '').trim();
+  const url = photoKey(raw);
+  if (!url || it?.imageStock || COVER_LOGO.test(url)) return '';
+  return raw;
+}
+/** Vignettes de la couverture : les photos des articles du sommaire, mêmes ordre et diversité, sans doublon. */
 function coverPhotos(items = []) {
   const seen = new Set(), out = [];
-  for (const it of items) {
-    const raw = String(it?.image || '').trim();
+  for (const it of coverHighlights(items)) {
+    const raw = coverPhotoUrl(it);
     const url = photoKey(raw);
-    if (!url || it.imageStock || COVER_LOGO.test(url) || seen.has(url)) continue;
+    if (!raw || seen.has(url)) continue;
     seen.add(url);
     out.push(raw);
-    if (out.length === 4) break;
   }
   return out;
 }
@@ -82,8 +112,8 @@ function editionCountLine(model, total) {
  * bande d’au plus 4 photos distinctes, sommaire. La diapositive 2 garde seule la photo pleine de l’article en tête.
  */
 function sommaireCover(model, items, { tiktok = false } = {}) {
+  const lines = coverHighlights(items);
   const photos = coverPhotos(items);
-  const lines = (items || []).filter((it) => it && (it.title || it.source)).slice(0, 4);
   const title = [model.edition?.emoji, model.edition?.label || 'La revue'].filter(Boolean).join(' ');
   const cards = photos.map((url) => `<figure class="li-card"><img src="${esc(url)}" alt="" /></figure>`).join('');
   const rows = lines.map((it) => `<li><span class="li-som-src">${esc(it.source || it.theme || it.institution || '')}</span><span class="li-som-title">${esc(clip(it.title || '', 200))}</span></li>`).join('');
@@ -403,35 +433,37 @@ html, body { background: #111; }
 .li-credit { position: absolute; right: 16px; bottom: 12px; font: 400 18px/1.2 var(--sans); color: #fff; background: rgba(0,0,0,.55); padding: 4px 10px; border-radius: 6px; }
 /* Couverture — sommaire sombre, bande de vignettes (4:5). Le 9:16 reprend les mêmes pièces, calées sur les zones sûres. */
 .li-cover { background-color: #0c0d10; background-image: radial-gradient(120% 68% at 50% 36%, #16181e 0%, #0e0f12 46%, #0c0d10 78%); color: #fff; }
-.li-cover-col { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 48px 64px 132px; min-width: 0; }
+.li-cover-col { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-start; padding: 40px 64px 112px; min-width: 0; }
 .li-cover .li-brand { display: flex; align-items: center; gap: 16px; font: 700 46px/1 var(--serif); color: #fff; letter-spacing: -0.02em; }
 .li-cover .li-brand img { width: 68px; height: 68px; border-radius: 16px; }
-.li-cover .li-edition { margin: 20px 0 0; font: 700 58px/1.05 var(--serif); color: #fff; letter-spacing: -0.02em; white-space: nowrap; }
+.li-cover .li-edition { margin: 16px 0 0; font: 700 58px/1.05 var(--serif); color: #fff; letter-spacing: -0.02em; white-space: nowrap; }
 .li-cover .li-date { margin: 8px 0 0; font: 600 28px/1.25 var(--sans); color: rgba(255,255,255,.72); white-space: nowrap; }
-.li-strip { margin-top: 28px; height: 300px; display: flex; align-items: center; justify-content: center; }
+/* Cartes 3:4. Le bandeau prend l’espace libre au-dessus du sommaire, collé au décompte et au pied. */
+.li-strip { margin-top: auto; height: 500px; display: flex; align-items: center; justify-content: center; }
 .li-strip[data-n="0"] { display: none; }
-.li-card { flex: none; width: 220px; height: 148px; margin-left: -28px; border-radius: 16px; overflow: hidden; border: 2px solid rgba(255,255,255,.86); box-shadow: 0 16px 32px rgba(0,0,0,.55); background: #1a1c22; position: relative; }
+.li-card { flex: none; width: 248px; height: 330px; margin-left: -46px; border-radius: 18px; overflow: hidden; border: 2px solid rgba(255,255,255,.88); box-shadow: 0 18px 36px rgba(0,0,0,.55); background: #1a1c22; position: relative; }
 .li-card:first-child { margin-left: 0; }
 .li-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
-.li-strip[data-n="4"] .li-card:nth-child(1) { transform: rotate(-6deg) translateY(12px); z-index: 1; }
-.li-strip[data-n="4"] .li-card:nth-child(2) { transform: rotate(-2deg) translateY(-8px); z-index: 2; }
-.li-strip[data-n="4"] .li-card:nth-child(3) { transform: rotate(2deg) translateY(-8px); z-index: 3; }
-.li-strip[data-n="4"] .li-card:nth-child(4) { transform: rotate(6deg) translateY(12px); z-index: 4; }
-.li-strip[data-n="3"] .li-card { width: 260px; height: 174px; margin-left: -40px; }
-.li-strip[data-n="3"] .li-card:nth-child(1) { transform: rotate(-5deg) translateY(8px); z-index: 1; }
-.li-strip[data-n="3"] .li-card:nth-child(2) { transform: rotate(0deg) translateY(-10px); z-index: 3; }
-.li-strip[data-n="3"] .li-card:nth-child(3) { transform: rotate(5deg) translateY(8px); z-index: 2; }
-.li-strip[data-n="2"] .li-card { width: 320px; height: 210px; margin-left: -48px; }
-.li-strip[data-n="2"] .li-card:nth-child(1) { transform: rotate(-4deg); z-index: 1; }
-.li-strip[data-n="2"] .li-card:nth-child(2) { transform: rotate(4deg); z-index: 2; }
-.li-strip[data-n="1"] .li-card { width: 460px; height: 248px; margin-left: 0; transform: rotate(-2.5deg); }
+.li-strip[data-n="4"] .li-card:nth-child(1) { transform: rotate(-6.5deg) translateY(14px); z-index: 1; }
+.li-strip[data-n="4"] .li-card:nth-child(2) { transform: rotate(-2deg) translateY(-10px); z-index: 2; }
+.li-strip[data-n="4"] .li-card:nth-child(3) { transform: rotate(2deg) translateY(-10px); z-index: 3; }
+.li-strip[data-n="4"] .li-card:nth-child(4) { transform: rotate(6.5deg) translateY(14px); z-index: 4; }
+.li-strip[data-n="3"] .li-card { width: 280px; height: 373px; margin-left: -52px; }
+.li-strip[data-n="3"] .li-card:nth-child(1) { transform: rotate(-5.5deg) translateY(10px); z-index: 1; }
+.li-strip[data-n="3"] .li-card:nth-child(2) { transform: rotate(0deg) translateY(-12px); z-index: 3; }
+.li-strip[data-n="3"] .li-card:nth-child(3) { transform: rotate(5.5deg) translateY(10px); z-index: 2; }
+.li-strip[data-n="2"] .li-card { width: 310px; height: 413px; margin-left: -64px; }
+.li-strip[data-n="2"] .li-card:nth-child(1) { transform: rotate(-4.5deg); z-index: 1; }
+.li-strip[data-n="2"] .li-card:nth-child(2) { transform: rotate(4.5deg); z-index: 2; }
+.li-strip[data-n="1"] .li-card { width: 400px; height: 470px; margin-left: 0; transform: rotate(-2.5deg); }
 .li-strip .li-card:first-child { margin-left: 0; }
-.li-cover-lower { margin-top: 26px; display: flex; flex-direction: column; min-width: 0; }
-.li-sommaire { list-style: none; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.li-sommaire li { display: grid; grid-template-columns: 188px minmax(0, 1fr); column-gap: 16px; align-items: start; min-width: 0; }
+.li-cover-lower { margin-top: 18px; display: flex; flex-direction: column; min-width: 0; }
+.li-sommaire { list-style: none; display: flex; flex-direction: column; gap: 0; min-width: 0; }
+.li-sommaire li { display: grid; grid-template-columns: 188px minmax(0, 1fr); column-gap: 16px; align-items: start; min-width: 0; padding: 8px 0; }
+.li-sommaire li + li { border-top: 1px solid rgba(255,255,255,.12); }
 .li-som-src { font: 700 15px/1.25 var(--sans); letter-spacing: .05em; text-transform: uppercase; color: #e4a4cc; padding-top: 4px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .li-som-title { font: 700 30px/1.16 var(--serif); color: #fff; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
-.li-cover-tail { margin-top: 20px; display: flex; flex-direction: column; gap: 4px; }
+.li-cover-tail { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; }
 .li-cover .li-swipe { margin: 0; font: 600 26px/1.3 var(--sans); color: rgba(255,255,255,.88); }
 .li-cover .li-go { margin: 0; font: 700 28px/1.2 var(--sans); color: #fff; }
 .li-cover .li-foot { left: 64px; right: 64px; bottom: 32px; border-top: 0; padding-top: 0; font: 400 17px/1.35 var(--sans); color: rgba(255,255,255,.62); }
@@ -529,17 +561,17 @@ ${tiktok ? `
 .li-tt-cover .li-brand img { width: 60px; height: 60px; border-radius: 14px; }
 .li-tt-cover .li-edition { position: absolute; top: 340px; left: 56px; right: 56px; margin: 0; font-size: 60px; }
 .li-tt-cover .li-date { position: absolute; top: 418px; left: 56px; right: 56px; margin: 0; font-size: 30px; color: rgba(255,255,255,.72); }
-.li-tt-cover .li-strip { position: absolute; top: 500px; left: 24px; right: 24px; height: 380px; margin: 0; }
-.li-tt-cover .li-card { width: 236px; height: 164px; margin-left: -30px; }
-.li-tt-cover .li-strip[data-n="3"] .li-card { width: 276px; height: 186px; margin-left: -38px; }
-.li-tt-cover .li-strip[data-n="2"] .li-card { width: 360px; height: 236px; margin-left: -52px; }
-.li-tt-cover .li-strip[data-n="1"] .li-card { width: 600px; height: 340px; margin-left: 0; }
+.li-tt-cover .li-strip { position: absolute; top: 468px; left: 16px; right: 16px; height: 560px; margin: 0; align-items: flex-end; }
+.li-tt-cover .li-card { width: 262px; height: 350px; margin-left: -50px; }
+.li-tt-cover .li-strip[data-n="3"] .li-card { width: 300px; height: 400px; margin-left: -58px; }
+.li-tt-cover .li-strip[data-n="2"] .li-card { width: 340px; height: 453px; margin-left: -64px; }
+.li-tt-cover .li-strip[data-n="1"] .li-card { width: 500px; height: 520px; margin-left: 0; }
 .li-tt-cover .li-card:first-child { margin-left: 0; }
-.li-tt-cover .li-cover-lower { position: absolute; top: 920px; left: 56px; right: 216px; bottom: 300px; margin: 0; justify-content: space-between; overflow: hidden; }
-.li-tt-cover .li-sommaire { gap: 16px; }
-.li-tt-cover .li-sommaire li { grid-template-columns: 172px minmax(0, 1fr); column-gap: 14px; }
+.li-tt-cover .li-cover-lower { position: absolute; top: auto; left: 56px; right: 216px; bottom: 292px; margin: 0; justify-content: flex-start; overflow: visible; }
+.li-tt-cover .li-sommaire { gap: 0; }
+.li-tt-cover .li-sommaire li { grid-template-columns: 172px minmax(0, 1fr); column-gap: 14px; padding: 7px 0; }
 .li-tt-cover .li-som-title { font-size: 28px; }
-.li-tt-cover .li-cover-tail { margin-top: 0; }
+.li-tt-cover .li-cover-tail { margin-top: 12px; }
 .li-tt-cover .li-swipe { font-size: 26px; color: rgba(255,255,255,.88); }
 .li-tt-cover .li-go { font-size: 28px; color: #fff; }
 .li-tt-cover .li-foot { left: 56px; right: 216px; bottom: 220px; color: rgba(255,255,255,.62); font: 400 18px/1.35 var(--sans); }
@@ -558,7 +590,7 @@ ${pages.join('\n')}
 function carouselAlts(model = {}) {
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const ed = `${model.edition?.label || 'La revue'} du Radar, ${frDate(model.edition?.day)}`;
-  const heads = items.slice(0, 4).map((it) => it.title).filter(Boolean);
+  const heads = coverHighlights(items).map((it) => it.title).filter(Boolean);
   const plan = sportsPlan(model, items.length), shows = (model.radio || []).some((r) => (r.shows || []).length);
   return [
     `Couverture : ${ed}.${heads.length ? ` Au sommaire : ${heads.join(' ; ')}.` : ''} ${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec.`,
@@ -579,4 +611,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, coverHighlights, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };

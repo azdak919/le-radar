@@ -7,6 +7,8 @@ import { createRequire } from 'node:module';
 // (haut y 0–240 libre, bas dès y 1736, colonne d’actions x ≥ 934 de y 1104 à 1736).
 const L = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
 const raw = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
+const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
+const soir = socialModel(raw, { root: new URL('..', import.meta.url).pathname });
 
 const long = 'Titre volontairement très long pour vérifier que le sommaire coupe à deux lignes sans déborder sur le média voisin ni sur la ligne suivante. ';
 function synth(n, { dup = false, stock = false, logo = false } = {}) {
@@ -62,6 +64,7 @@ function audit(tiktok) {
   return {
     n: page.dataset.thumbs, overlaps, outside, cards: cards.length, cardBad,
     titles, bg, h1: page.querySelector('h1')?.textContent || '',
+    sources: [...page.querySelectorAll('.li-som-src')].map((el) => el.textContent.trim()),
     mid: cards.length ? (Math.min(...cards.map((c) => c.l)) + Math.max(...cards.map((c) => c.r))) / 2 : null,
   };
 }
@@ -71,7 +74,7 @@ for (const tiktok of [false, true]) {
   const render = tiktok ? L.renderTikTokCarousel : L.renderLinkedInCarousel;
   test(`revue ${label} : couverture sommaire, zones sûres, 1 à 4 photos @ci-critical`, async ({ page }) => {
     const cases = [
-      ['édition réelle', raw],
+      ['édition réelle', soir],
       ['4 photos', synth(6)],
       ['3 photos', synth(3)],
       ['2 photos', synth(2)],
@@ -86,7 +89,11 @@ for (const tiktok of [false, true]) {
     await page.setViewportSize({ width: 1080, height: tiktok ? 1920 : 1350 });
     for (const [name, model] of cases) {
       const n = String(L.coverPhotos((model.items || []).slice(0, L.MAX_ARTICLES)).length);
-      if (name === 'édition réelle' || name === '4 photos') expect(n, name).toBe('4');
+      if (name === 'édition réelle') {
+        expect(n, name).toBe('4');
+        expect(new Set((model.items || []).map((it) => it.source)).size, name).toBeGreaterThan(1);
+      }
+      if (name === '4 photos') expect(n, name).toBe('4');
       if (name === '3 photos') expect(n, name).toBe('3');
       if (name === '2 photos') expect(n, name).toBe('2');
       if (name === '1 photo') expect(n, name).toBe('1');
@@ -104,6 +111,11 @@ for (const tiktok of [false, true]) {
       expect(a.bg, name).toBe('rgb(12, 13, 16)');
       expect(a.h1, name).toMatch(/La revue du (soir|matin)/);
       expect(a.h1, name).not.toMatch(/Titre volontairement/);
+      if (name === 'édition réelle') {
+        expect(a.sources[0], name).toBe('Le Collectif');
+        expect(a.sources[1], name).toBe('The McGill Daily');
+        expect(new Set(a.sources).size, name).toBeGreaterThan(1);
+      }
       for (const t of a.titles) expect(t.lines, name).toBeLessThanOrEqual(2.15);
       if (a.mid != null) expect(Math.abs(a.mid - 540), `${name} : bande centrée`).toBeLessThan(tiktok ? 80 : 48);
     }
