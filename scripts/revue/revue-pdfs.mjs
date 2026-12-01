@@ -78,9 +78,63 @@ async function printEdition(browser, id) {
   });
   if (dropped) console.log(`   ${dropped} figure(s) sans image retirée(s) de l'impression`);
   await page.emulateMedia({ media: 'print' });
+  // Calibrage : si une version resserrée (revue.css, html.revue-fit-1 / -2) tient sur moins de pages, on la garde.
+  // Sans lui, quelques lignes de météo débordaient seules sur une dernière page (revue du soir du 30 nov. 2026).
+  const pagesOf = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+  const setFit = (n) => page.evaluate((k) => { const c = document.documentElement.classList; c.remove('revue-fit-1', 'revue-fit-2', 'revue-fit-3', 'revue-fit-air-1', 'revue-fit-air-2'); if (k === 3) c.add('revue-fit-2'); if (k) c.add(`revue-fit-${k}`); }, n);
+  // Remplissage de la dernière page : hauteur imprimée (dernière rangée de pixels non blancs au-dessus du pied de page)
+  // rapportée à la hauteur utile, sur un rendu en gris à 20 ppp (pdftoppm). Compter les lignes de texte trompait :
+  // une grille de jeux compte beaucoup de lignes courtes pour peu de hauteur.
+  const pageFills = (buf) => {
+    const f = join(outDir, '.fill-probe.pdf');
+    writeFileSync(f, buf);
+    try {
+      const out = [];
+      for (let n = 1; n <= pagesOf(buf); n++) {
+        const pgm = execFileSync('pdftoppm', ['-r', '20', '-gray', '-f', String(n), '-l', String(n), f], { maxBuffer: 16 << 20 });
+        const head = pgm.toString('latin1', 0, 40).match(/^P5\s+(\d+)\s+(\d+)\s+(\d+)\s/);
+        if (!head) { out.push(1); continue; }
+        const [w, h] = [Number(head[1]), Number(head[2])], off = head[0].length;
+        const top = Math.round(h * 0.05), foot = Math.round(h * 0.92);
+        let last = top;
+        for (let y = top; y < foot; y++) for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) { last = y; break; }
+        // Une page « pleine » : au moins une colonne descend jusqu'en bas ; on mesure aussi le plus grand trou
+        // vertical (rangées blanches consécutives), pour refuser une page coupée en deux (Légal p. 1, 30 nov. 2026).
+        let gap = 0, run = 0;
+        // Rangée « vide » : moins de 2 % de pixels foncés (les filets entre colonnes la traversent sans la remplir).
+        for (let y = top; y <= last; y++) { let dark = 0; for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) dark++; run = dark < w * 0.02 ? run + 1 : 0; gap = Math.max(gap, run); }
+        out.push({ fill: (last - top) / (foot - top), gap: gap / (foot - top) });
+      }
+      return out;
+    } catch { return []; } finally { rmSync(f, { force: true }); }
+  };
+  const lastPageFill = (buf) => { const p = pageFills(buf); return p.length ? p.at(-1).fill : 1; };
+  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.).
+  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85));
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
-    await page.pdf({ path: dest, format: fmt.format, printBackground: false, preferCSSPageSize: true });
+    const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
+    await setFit(0);
+    let best = await page.pdf(opts), fit = 0;
+    for (const k of [1, 2, 3]) {
+      if (pagesOf(best) <= 1) break;
+      await setFit(k);
+      const buf = await page.pdf(opts);
+      if (pagesOf(buf) < pagesOf(best) && layoutOk(buf)) { best = buf; fit = k; break; }
+    }
+    // Dernière page remplie à moins de la moitié sans pouvoir la supprimer : version plus aérée (photos, texte) si elle
+    // garde le même nombre de pages, pour répartir le contenu au lieu de laisser une fin de journal presque vide.
+    if (!fit && pagesOf(best) > 1 && lastPageFill(best) < 0.5) {
+      for (const k of [2, 1]) {
+        await setFit(`air-${k}`);
+        const buf = await page.pdf(opts);
+        if (pagesOf(buf) === pagesOf(best) && lastPageFill(buf) > lastPageFill(best) && layoutOk(buf)) { best = buf; fit = `air-${k}`; break; }
+      }
+    }
+    await setFit(0);
+    if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
+    writeFileSync(dest, best);
+    if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);

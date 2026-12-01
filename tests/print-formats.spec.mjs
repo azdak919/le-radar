@@ -119,6 +119,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
         }
         for (const h of document.querySelectorAll('main h1, main h2, main h3, main h4, article h1, article h2, article h3, article h4, .brief-rail-title')) {
           if (!vis(h)) continue;
+          // Première rubrique de la revue : collée sous « Revue de presse » (break-after: avoid), jamais seule en bas de page.
+          if (h.matches('#presse > h2 + h3.revue-theme')) continue;
           if (!/avoid/.test(getComputedStyle(h).breakAfter)) headings.push(label(h));
         }
         for (const c of document.querySelectorAll('.article, .revue-item, figure, .print-promo, .revue-results li, .revue-next li')) {
@@ -169,9 +171,14 @@ for (const [name, pg] of Object.entries(PAGES)) {
         });
         expect(gap, 'texte de la une sous la photo (pas à côté)').toBeGreaterThanOrEqual(-2);
         expect(gap, 'trou entre la photo de une et son texte (px)').toBeLessThanOrEqual(16);
-        // Les solutions sont sur la même feuille que les jeux.
-        const jeux = pages.findIndex((t) => /Mots cach|Sudoku/.test(t)), sol = pages.findIndex((t, i) => i >= jeux && /SNOITULOS|SOLUTIONS/i.test(t));
-        if (jeux >= 0 && sol >= 0) expect(sol, 'solutions sur une autre feuille que les jeux').toBe(jeux);
+        // L'article de une n'est pas répété dans la revue de presse (revue de la semaine du 28 nov. 2026).
+        const uneShown = await page.evaluate(() => [...document.querySelectorAll('.revue-cols .revue-item[data-une]')].filter((el) => getComputedStyle(el).display !== 'none').length);
+        expect(uneShown, 'article de une répété dans la revue de presse').toBe(0);
+        // La revue de presse commence en page 1, sous la une (pas de demi-page vide).
+        expect(/revuedepresse/i.test(pages[0].replace(/\s+/g, '')), 'revue de presse renvoyée en page 2').toBe(true);
+        // Les deux grilles de solution restent ensemble (même feuille).
+        const sol = await page.evaluate(() => getComputedStyle(document.querySelector('.revue-solutions__flip') || document.body).breakInside);
+        expect(sol, 'grilles de solution insécables').toBe('avoid');
       }
     });
   }

@@ -499,7 +499,8 @@ assert.match(html, /<header class="revue-flag" aria-hidden="true">[\s\S]*assets\
 assert.match(html, /revue-flag__ears">[\s\S]*Revue de presse <em class="revue-flag__etudiante">étudiante<\/em>/, 'manchette : accent typographique sur « étudiante »');
 {
   const colo = (html.match(/<aside class="revue-colophon"[\s\S]*?<\/aside>/) || [''])[0];
-  assert.ok(colo, 'colophon imprimé en fin d’édition');
+  assert.ok(colo, 'ours imprimé');
+  for (const t of ['Médias cités', 'Données']) assert.ok(colo.includes(t), `ours : ${t} (méthode réunie dans l’ours)`);
   assert.equal((html.match(/class="revue-colophon"/g) || []).length, 1, 'colophon une seule fois, pas répété');
   for (const t of ['Le Réseau Académique de Découverte et d’Agrégation de Ressources', 'indépendant et non officiel', 'azdak-qc@proton.me', 'GNU AGPLv3', 'le-radar.ca/revues', 'Conçu avec ♡ par Azdak en 2026', 'Revue préparée automatiquement'])
     assert.ok(colo.replace(/'/g, '’').includes(t.replace(/'/g, '’')), `colophon : ${t}`);
@@ -553,7 +554,7 @@ assert.match(html, /revue-flag__ears">[\s\S]*Revue de presse <em class="revue-fl
   const titles = m.items.map(x => x.title).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
   if (g1.words) for (const w of g1.words.words) assert.ok(titles.includes(w), `mot caché tiré de l’édition : ${w}`);
   const body = R.articleBody(m);
-  assert.match(body, /revue-jeux[\s\S]*Sudoku[\s\S]*revue-solutions[\s\S]*revue-colophon/, 'jeux, solutions à l’envers en pied, puis colophon');
+  assert.match(body, /revue-jeux[\s\S]*Sudoku[\s\S]*revue-solutions[\s\S]*revue-colophon/, 'jeux en modules d’une colonne, solutions sous les jeux, l’ours ferme la dernière colonne');
 }
 {
   // Stations : nom en couleur d'établissement, fréquence et ville d'après radios.json ; sans fréquence, le nom seul.

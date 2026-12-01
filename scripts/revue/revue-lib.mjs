@@ -389,6 +389,9 @@ export function titleNames(title, lang = 'fr') {
   }
   return out;
 }
+// Méta-discours et banalités (revue du soir du 30 nov. 2026 : « Cet article explore… », « Il s'agit de repenser… »,
+// « …est un problème important qui nécessite une attention particulière ») : on préfère alors le chapô de la source.
+const META = /\b(?:cet|l['’])\s*article\b|\b(?:explore|aborde|met(?:tent)? en lumière|se penche(?:nt)? sur)\b|\bil s['’]agit\b|\bil est temps de\b|\b(?:est|sont) un (?:problème|enjeu) (?:important|majeur)\b|\bnécessite(?:nt)? une attention\b|\btout en (?:encourageant|soulignant)\b/i;
 const FILLER = /cherche(?:nt|r)? à comprendre|mieux comprendre|souhaite(?:nt)? ainsi|vise(?:nt)? à (?:recueillir|comprendre)|tient(?:nent)? le plus à cœur|quel(?:le)?s?\s+(?:est|sont|était|étaient)|on peut se demander|force est de|il (?:est|serait) (?:important|essentiel|intéressant)|cela (?:montre|illustre|rappelle)\b/i;
 
 /**
@@ -400,6 +403,7 @@ export function itemReject(resume, x) {
   if (!h) return 'aucun résumé';
   if (!/[.!?…]$/.test(h)) return 'sans point final';
   if (/\?/.test(h) || FILLER.test(h)) return /\?/.test(h) ? 'question' : 'remplissage';
+  if (META.test(h)) return 'méta-discours ou banalité';
   const why = textReject(h, itemSource(x), { min: RESUME_MIN_CHARS, max: RESUME_MAX_CHARS });
   if (why) return why;
   const low = norm(h);

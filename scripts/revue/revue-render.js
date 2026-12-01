@@ -139,6 +139,7 @@ function itemHtml(x, leadId = '', photo = null) {
   return [
     `          <li class="revue-item${photo ? ' revue-item--photo' : ''}" id="a-${esc(x.id)}"${x.id === leadId ? ' data-une="1"' : ''}>`,
     photo ? itemFig(photo.src, String(x.credit || '').trim(), photo.rank, photo.big) : '',
+    `            ${smallQr(articleQrUrl(x.link), 'revue-item__qr', 'Lire')}`,
     `            <p class="revue-item__media">${mediaName(x.source, x.institution)}${x.institution ? ` · <span class="revue-item__inst">${esc(instShort(x.institution))}</span>` : ''}</p>`,
     `            <h4 class="revue-item__title"><a href="${esc(x.link)}"${EXT}${lang}>${x.sport ? emo(esc(x.sport)) : ''}${esc(x.title)}</a></h4>`,
     `            <p class="revue-item__byline">${authors ? `Par <span class="notranslate" translate="no">${esc(authors)}</span> · ` : ''}<time datetime="${esc(isoMtl(x.date))}">${esc(when)}</time></p>`,
@@ -175,12 +176,13 @@ function presseHtml(model) {
 }
 function radioHtml(model) {
   const rows = model.radio || [];
-  const window = model.edition.id === 'soir' ? 'en soirée' : 'pendant la journée';
+  const window = model.edition.id === 'soir' ? 'de la soirée du' : 'de la journée du';
   return [
     '      <section class="seo-section revue-section" id="radio" aria-labelledby="radio-titre">',
     `        <h2 id="radio-titre">${emo('📻')}À l’écoute sur les radios étudiantes</h2>`,
+    `        ${smallQr(`${SITE}/horaires/`, 'revue-section__qr', 'Grilles')}`,
     rows.length
-      ? `        <p class="seo-section__lead">Émissions originales prévues ${window} le ${esc(frDayYear(model.edition.day))}, selon les grilles publiées par les stations (heure de Montréal).</p>`
+      ? `        <p class="seo-section__lead">Émissions originales ${window} ${esc(frDayYear(model.edition.day))}, selon les grilles des stations.</p>`
       : `        <p class="seo-section__lead">Aucune émission originale n’est inscrite aux grilles des radios étudiantes pour cette période. <a href="${SITE}/horaires/">Voir toutes les grilles</a>.</p>`,
     ...rows.map((st) => [
       `        <h3 class="revue-station"><a href="${esc(st.page)}" class="notranslate${stationStyle(st.id, st.station) ? ' revue-inst-c' : ''}" translate="no"${stationStyle(st.id, st.station)}>${esc(stationLabel(st.id, st.station).name)}</a>${stationLabel(st.id, st.station).city ? ` <span class="revue-station__city">· ${esc(stationLabel(st.id, st.station).city)}</span>` : ''}</h3>`,
@@ -218,6 +220,7 @@ function sportHtml(model) {
   const out = [
     '      <section class="seo-section revue-section" id="sport" aria-labelledby="sport-titre">',
     `        <h2 id="sport-titre">${emo('🏟️')}Sport étudiant</h2>`,
+    `        ${smallQr(`${SITE}/sports/`, 'revue-section__qr', 'Sports')}`,
   ];
   out.push('        <h3 class="revue-sub">Résultats</h3>');
   if (!results.length) out.push(`        <p class="revue-empty">Aucun nouveau résultat sportif étudiant pour cette période.${refreshed}</p>`);
@@ -235,19 +238,33 @@ function sportHtml(model) {
     : `        <p class="revue-more"><a href="${SITE}/sports/">Tableau complet du sport étudiant</a></p>`, '      </section>');
   return out.join('\n');
 }
-function sourcesHtml(model) {
+/** « @cf/meta/llama-3.3-70b-instruct-fp8-fast » → « Llama 3.3 70B » (lisible sur papier) ; identifiant inconnu → tel quel. */
+function aiModelName(id) {
+  const seg = String(id || '').split('/').pop();
+  const m = seg.match(/^([a-z]+)-(\d+(?:\.\d+)?)-(\d+b)\b/i);
+  return m ? `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]} ${m[3].toUpperCase()}` : seg;
+}
+/** Méthode en trois rubriques (Médias cités, Résumés, Données) : section « Sources et méthode » à l'écran, ours imprimé. */
+function methodLines(model) {
   const media = [...new Set(model.items.map((x) => x.source))].sort((a, b) => a.localeCompare(b, 'fr'));
   const ai = String(model.generator || '').startsWith('ia:');
+  if (!media.length) return [['Cette édition', 'Aucun nouvel article des médias étudiants pour cette période : elle reprend les grilles des radios étudiantes et le calendrier du sport étudiant. Photo de couverture : photo libre de campus (Wikimedia Commons).']];
+  return [
+    ['Médias cités', `<span class="notranslate" translate="no">${esc(media.join(', '))}</span>. Titres originaux, dans leur langue ; chaque article appartient à son média et à ses auteurs.`],
+    ai ? ['Résumés', `Une phrase par article, rédigée par une IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}) à partir du titre et de l’extrait. Un résumé qui avance un chiffre, un nom ou une date absents de l’article est remplacé par un court extrait.`]
+      : ['Extraits', 'Un court extrait de chaque article, sans résumé rédigé par IA.'],
+    ['Données', 'Liens, auteurs, grilles de radio et résultats sportifs viennent des données du Radar et sont vérifiés avant publication.'],
+  ];
+}
+/** « Sources et méthode » à l'écran ; à l'impression, ces lignes sont dans l'ours (colophonHtml). */
+function sourcesHtml(model) {
   return [
     '      <section class="seo-section revue-section revue-sources" id="sources" aria-labelledby="sources-titre">',
     '        <h2 id="sources-titre">Sources et méthode</h2>',
-    media.length
-      ? `        <p>Médias cités : <span class="notranslate" translate="no">${esc(media.join(', '))}</span>. Chaque article appartient à son média et à ses auteurs ; les titres sont ceux des articles originaux, dans leur langue.</p>`
-      : `        <p>Aucun nouvel article des médias étudiants pour cette période : cette édition reprend les grilles des radios étudiantes et le calendrier du sport étudiant. La photo de couverture est une photo libre de campus (Wikimedia Commons).</p>`,
-    !media.length ? '' : `        <p>${ai ? `Les résumés d’une phrase sont rédigés par une IA ouverte (${esc(String(model.generator).slice(3))}, Cloudflare Workers AI) à partir du titre et de l’extrait de chaque article, puis vérifiés automatiquement : un résumé qui contient un chiffre, un nom ou une date absents de la source est remplacé par un court extrait de l’article.` : 'Cette édition reprend un court extrait de chaque article, sans résumé rédigé par IA.'} Les liens, les auteurs, les grilles de radio et les résultats sportifs viennent directement des données du Radar et sont contrôlés avant publication.</p>`,
+    ...methodLines(model).map(([k, v]) => `        <p><b>${esc(k)}.</b> ${v}</p>`),
     `        <p class="revue-nav">${model.previous ? `<a href="${esc(SITE + '/' + model.previous.path)}" rel="prev">← ${esc(model.previous.headline)}</a> · ` : ''}<a href="${SITE}/revues/">Toutes les revues</a> · <a href="${SITE}/revues/feed.xml">Flux RSS des revues</a></p>`,
     '      </section>',
-  ].filter(Boolean).join('\n');
+  ].join('\n');
 }
 /** « Photo : Jane Doe · Le Délit, « Titre » » ; le média n'est pas répété si le crédit le nomme déjà. */
 function coverCaption(img) {
@@ -329,6 +346,21 @@ function qrSvg(text) {
 function qrLinkHtml(model, cls = 'revue-top__qr', svgClass = 'revue-top__qrcode') {
   if (!model.url) return '';
   return `        <a class="${cls}" href="${esc(model.url)}" tabindex="-1">${qrSvg(model.url).replace('revue-colophon__qr', svgClass)}<span>Lire en ligne</span></a>`;
+}
+/** Fiche permanente du Radar (/article/<id>/) si elle existe : adresse courte, QR peu dense ; sinon le lien du média. */
+let FICHES = null;
+function articleQrUrl(link) {
+  try {
+    if (!FICHES) FICHES = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/article-pages.json'), 'utf8')).articles || {};
+    const { articleId } = require('../../mobile/app/js/core.js');
+    const id = articleId(link);
+    if (FICHES[id]) return `${SITE}/article/${id}/`;
+  } catch { /* store absent : lien du média */ }
+  return link;
+}
+/** Petit QR imprimé (article ou rubrique) ; masqué à l'écran (revue.css). */
+function smallQr(url, cls, label) {
+  return `<a class="${cls}" href="${esc(url)}" tabindex="-1" aria-hidden="true">${qrSvg(url).replace('revue-colophon__qr', 'revue-qr__svg')}${label ? `<span>${esc(label)}</span>` : ''}</a>`;
 }
 function pdfDownloadName(id, file) {
   const stem = String(file).replace(/\.pdf$/i, '');
@@ -423,7 +455,6 @@ function jeuxHtml(model) {
     '          </div>',
   ].join('\n'));
   if (!parts.length) return { jeux: '', solutions: '' };
-  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, '        </section>'].join('\n');
   const solutions = [
     '        <section class="revue-solutions" aria-hidden="true">',
     '          <div class="revue-solutions__flip">',
@@ -433,9 +464,17 @@ function jeuxHtml(model) {
     '          </div>',
     '        </section>',
   ].filter(Boolean).join('\n');
-  return { jeux, solutions };
+  // Solutions dans le bloc Jeux : petite 3e colonne à l'envers à l'impression (seules en page 4, elles laissaient
+  // une page presque vide, 30 nov. 2026) ; à l'écran, revue-web.js les replie dans « Solutions ».
+  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, solutions, '        </section>'].join('\n');
+
+  return { jeux, solutions: '' };
 }
 
+/**
+ * Ours (imprimé seulement) : l'encadré d'une colonne où un journal réunit éditeur, méthode, sources et contact, en petit
+ * caractère, à la fin des colonnes d'articles (là où il reste souvent un creux), plutôt que deux blocs pleine largeur.
+ */
 function colophonHtml(model) {
   const url = String(model.url || '');
   const shortUrl = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
@@ -444,9 +483,10 @@ function colophonHtml(model) {
     '          <p class="revue-colophon__brand"><img class="revue-colophon__logo" src="../../assets/icon.svg" width="28" height="28" alt="" /><span class="notranslate" translate="no">LE-RADAR.ca</span></p>',
     `          <p class="revue-colophon__devise">${esc(BRAND_SIGNATURE)}</p>`,
     `          <p class="revue-colophon__text">${esc(SITE_T.fr.unofficial)}</p>`,
+    ...methodLines(model).map(([k, v]) => `          <p class="revue-colophon__line"><b>${esc(k)}</b> ${v}</p>`),
     `          <p class="revue-colophon__line"><b>Nous joindre</b> ${esc(CONTACT_MAIL)}</p>`,
     `          <p class="revue-colophon__line"><b>Code libre</b> licence GNU AGPLv3 · ${REPO}</p>`,
-    url ? `          <div class="revue-colophon__online"><p><b>Cette édition en ligne</b><br /><a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a><br />Toutes les revues : <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p></div>` : `          <p class="revue-colophon__line"><b>En ligne</b> <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>`,
+    url ? `          <p class="revue-colophon__line revue-colophon__online"><b>En ligne</b> <a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a> · toutes les revues : <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>` : '',
     `          <p class="revue-colophon__ia">${DISCLOSURE}</p>`,
     '          <p class="revue-colophon__credit">Conçu avec ♡ par Azdak en 2026</p>',
     '        </aside>',
@@ -513,11 +553,12 @@ function articleBody(model) {
     '      <div class="revue-top">',
     '      <div class="revue-top__main">',
     uneHead(lead),
+    // QR à droite du titre de une (imprimé seulement) : occupe le vide à côté du titre plutôt que le haut de la colonne de droite.
+    qrLinkHtml(model),
     img ? `      <figure class="revue-cover"${img.stock ? ' data-stock="1"' : ''}><img src="${esc(img.url)}" alt="${esc(img.title)}" loading="eager" decoding="async" /><figcaption>${esc(coverCaption(img))}</figcaption></figure>` : '',
     uneText(lead),
     '      </div>',
     '      <div class="revue-top__side">',
-    qrLinkHtml(model),
     `      <p class="seo-lead revue-lede">${esc(model.intro)}</p>`,
     encadreHtml(model),
     '      </div>',
@@ -527,8 +568,12 @@ function articleBody(model) {
       : '      <nav class="revue-toc" aria-label="Sommaire"><a href="#presse">📰 Revue de presse</a><a href="#radio">📻 Radio étudiante</a><a href="#sport">🏟️ Sport étudiant</a><a href="#meteo">☀️ Météo</a><a href="#jeux">🧩 Jeux</a><a href="#sources">Sources</a></nav>',
     '      <div class="revue-cols">',
     // Sans article : pas de section presse vide ; le sport (matchs à venir d'abord) puis la radio ouvrent l'édition.
-    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), sourcesHtml(model), meteoHtml(model), games.jeux, games.solutions, colophonHtml(model),
+    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), 
+    // Jeux et météo en modules d'une colonne, dans le flux des articles ; l'ours ferme la dernière colonne. Des blocs
+    // pleine largeur s'empilaient mal et laissaient des pages presque vides (revue de la semaine du 28 nov. 2026).
+    games.jeux, meteoHtml(model), colophonHtml(model),
     '      </div>',
+    sourcesHtml(model),
     `      <p class="revue-disclosure">${DISCLOSURE}</p>`,
     '      </article>',
   ].filter(Boolean).join('\n');
