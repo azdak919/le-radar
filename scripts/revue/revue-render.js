@@ -244,23 +244,27 @@ function aiModelName(id) {
   const m = seg.match(/^([a-z]+)-(\d+(?:\.\d+)?)-(\d+b)\b/i);
   return m ? `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]} ${m[3].toUpperCase()}` : seg;
 }
-/** Encadré de méthode, en fin d'édition (avant l'ours) : trois phrases courtes, chacune avec son intitulé. */
-function sourcesHtml(model) {
+/** Méthode en trois rubriques (Médias cités, Résumés, Données) : section « Sources et méthode » à l'écran, ours imprimé. */
+function methodLines(model) {
   const media = [...new Set(model.items.map((x) => x.source))].sort((a, b) => a.localeCompare(b, 'fr'));
   const ai = String(model.generator || '').startsWith('ia:');
+  if (!media.length) return [['Cette édition', 'Aucun nouvel article des médias étudiants pour cette période : elle reprend les grilles des radios étudiantes et le calendrier du sport étudiant. Photo de couverture : photo libre de campus (Wikimedia Commons).']];
+  return [
+    ['Médias cités', `<span class="notranslate" translate="no">${esc(media.join(', '))}</span>. Titres originaux, dans leur langue ; chaque article appartient à son média et à ses auteurs.`],
+    ai ? ['Résumés', `Une phrase par article, rédigée par une IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}) à partir du titre et de l’extrait. Un résumé qui avance un chiffre, un nom ou une date absents de l’article est remplacé par un court extrait.`]
+      : ['Extraits', 'Un court extrait de chaque article, sans résumé rédigé par IA.'],
+    ['Données', 'Liens, auteurs, grilles de radio et résultats sportifs viennent des données du Radar et sont vérifiés avant publication.'],
+  ];
+}
+/** « Sources et méthode » à l'écran ; à l'impression, ces lignes sont dans l'ours (colophonHtml). */
+function sourcesHtml(model) {
   return [
     '      <section class="seo-section revue-section revue-sources" id="sources" aria-labelledby="sources-titre">',
     '        <h2 id="sources-titre">Sources et méthode</h2>',
-    media.length
-      ? `        <p><b>Médias cités.</b> <span class="notranslate" translate="no">${esc(media.join(', '))}</span>. Titres originaux, dans leur langue ; chaque article appartient à son média et à ses auteurs.</p>`
-      : `        <p><b>Cette édition.</b> Aucun nouvel article des médias étudiants pour cette période : elle reprend les grilles des radios étudiantes et le calendrier du sport étudiant. Photo de couverture : photo libre de campus (Wikimedia Commons).</p>`,
-    !media.length ? '' : (ai
-      ? `        <p><b>Résumés.</b> Une phrase par article, rédigée par une IA ouverte (${esc(aiModelName(String(model.generator).slice(3)))}) à partir du titre et de l’extrait. Un résumé qui avance un chiffre, un nom ou une date absents de l’article est remplacé par un court extrait.</p>`
-      : '        <p><b>Extraits.</b> Un court extrait de chaque article, sans résumé rédigé par IA.</p>'),
-    '        <p><b>Données.</b> Liens, auteurs, grilles de radio et résultats sportifs viennent des données du Radar et sont vérifiés avant publication.</p>',
+    ...methodLines(model).map(([k, v]) => `        <p><b>${esc(k)}.</b> ${v}</p>`),
     `        <p class="revue-nav">${model.previous ? `<a href="${esc(SITE + '/' + model.previous.path)}" rel="prev">← ${esc(model.previous.headline)}</a> · ` : ''}<a href="${SITE}/revues/">Toutes les revues</a> · <a href="${SITE}/revues/feed.xml">Flux RSS des revues</a></p>`,
     '      </section>',
-  ].filter(Boolean).join('\n');
+  ].join('\n');
 }
 /** « Photo : Jane Doe · Le Délit, « Titre » » ; le média n'est pas répété si le crédit le nomme déjà. */
 function coverCaption(img) {
@@ -464,6 +468,10 @@ function jeuxHtml(model) {
   return { jeux, solutions };
 }
 
+/**
+ * Ours (imprimé seulement) : l'encadré d'une colonne où un journal réunit éditeur, méthode, sources et contact, en petit
+ * caractère, à la fin des colonnes d'articles (là où il reste souvent un creux), plutôt que deux blocs pleine largeur.
+ */
 function colophonHtml(model) {
   const url = String(model.url || '');
   const shortUrl = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
@@ -472,9 +480,10 @@ function colophonHtml(model) {
     '          <p class="revue-colophon__brand"><img class="revue-colophon__logo" src="../../assets/icon.svg" width="28" height="28" alt="" /><span class="notranslate" translate="no">LE-RADAR.ca</span></p>',
     `          <p class="revue-colophon__devise">${esc(BRAND_SIGNATURE)}</p>`,
     `          <p class="revue-colophon__text">${esc(SITE_T.fr.unofficial)}</p>`,
+    ...methodLines(model).map(([k, v]) => `          <p class="revue-colophon__line"><b>${esc(k)}</b> ${v}</p>`),
     `          <p class="revue-colophon__line"><b>Nous joindre</b> ${esc(CONTACT_MAIL)}</p>`,
     `          <p class="revue-colophon__line"><b>Code libre</b> licence GNU AGPLv3 · ${REPO}</p>`,
-    url ? `          <div class="revue-colophon__online"><p><b>Cette édition en ligne</b><br /><a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a><br />Toutes les revues : <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p></div>` : `          <p class="revue-colophon__line"><b>En ligne</b> <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>`,
+    url ? `          <p class="revue-colophon__line revue-colophon__online"><b>En ligne</b> <a href="${esc(url)}" tabindex="-1">${esc(shortUrl)}</a> · toutes les revues : <a href="${SITE}/revues/" tabindex="-1">le-radar.ca/revues</a></p>` : '',
     `          <p class="revue-colophon__ia">${DISCLOSURE}</p>`,
     '          <p class="revue-colophon__credit">Conçu avec ♡ par Azdak en 2026</p>',
     '        </aside>',
@@ -556,7 +565,7 @@ function articleBody(model) {
       : '      <nav class="revue-toc" aria-label="Sommaire"><a href="#presse">📰 Revue de presse</a><a href="#radio">📻 Radio étudiante</a><a href="#sport">🏟️ Sport étudiant</a><a href="#meteo">☀️ Météo</a><a href="#jeux">🧩 Jeux</a><a href="#sources">Sources</a></nav>',
     '      <div class="revue-cols">',
     // Sans article : pas de section presse vide ; le sport (matchs à venir d'abord) puis la radio ouvrent l'édition.
-    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), meteoHtml(model), games.jeux, games.solutions, sourcesHtml(model), colophonHtml(model),
+    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), colophonHtml(model), meteoHtml(model), games.jeux, games.solutions, sourcesHtml(model),
     '      </div>',
     `      <p class="revue-disclosure">${DISCLOSURE}</p>`,
     '      </article>',
