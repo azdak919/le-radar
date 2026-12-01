@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:07:08.598Z",
+  "updatedAt": "2026-12-01T04:07:02.296Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:06:26.829Z"
+      "checkedAt": "2026-12-01T04:06:35.138Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "L'alter ego (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/lalter-ego"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "02:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "L'alter ego (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:06:39.907Z"
+      "checkedAt": "2026-12-01T04:06:48.187Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Drastic Plastic",
-        "source": "api-live",
-        "start": "22:00",
-        "end": "23:00"
-      },
-      "next": {
         "title": "27th Hr.",
         "source": "api-live",
         "start": "23:00",
         "end": "00:00"
       },
+      "next": {
+        "title": "Harmony Express",
+        "source": "api-live",
+        "start": "00:00",
+        "end": "02:00"
+      },
       "track": "",
-      "showTitle": "Drastic Plastic",
+      "showTitle": "27th Hr.",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:06:44.091Z"
+      "checkedAt": "2026-12-01T04:06:51.297Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Past Tense",
-        "source": "schedule",
-        "start": "22:00",
-        "end": "23:00",
-        "url": "http://www.cjlo.com/shows/past-tense"
-      },
-      "next": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule",
         "start": "23:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
+      "next": {
+        "title": "CJLO Late Night",
+        "source": "schedule",
+        "start": "00:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+      },
       "track": "",
-      "showTitle": "Past Tense",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:06:47.923Z"
+      "checkedAt": "2026-12-01T04:06:53.982Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:06:48.924Z"
+      "checkedAt": "2026-12-01T04:06:55.020Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "07:00",
         "url": "https://www.choq.ca/balados/les-rois-de-larene"
       },
-      "track": "Bloc Pub 21 juillet.mp3",
+      "track": "GAYANCE — Kind Silence feat. funkywhat",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -144,7 +144,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T03:07:08.247Z"
+      "checkedAt": "2026-12-01T04:07:01.946Z"
     }
   }
 }
