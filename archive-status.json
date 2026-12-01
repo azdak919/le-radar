@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:29:25.013Z",
+  "updated": "2026-12-01T06:22:12.852Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7307,14 +7307,36 @@
       "via": "save-page-now",
       "source": "The Link",
       "snapshot": "https://web.archive.org/web/20261130142905/https://thelinknewspaper.ca/article/16587"
+    },
+    "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio": {
+      "at": "2026-10-20T01:00:07.000Z",
+      "via": "existant",
+      "source": "La Pige"
+    },
+    "https://lapige.atmjonquiere.com/2026/10/19/challenger-banque-nationale-place-a-la-competition": {
+      "at": "2026-11-02T11:39:40.000Z",
+      "via": "existant",
+      "source": "La Pige"
+    },
+    "https://quartierlibre.ca/le-cimetiere-de-mon-enfance/": {
+      "at": "2026-12-01T06:20:53.734Z",
+      "via": "save-page-now",
+      "source": "Quartier Libre",
+      "snapshot": "https://web.archive.org/web/20261201062038/https://quartierlibre.ca/le-cimetiere-de-mon-enfance/"
+    },
+    "https://lecollectif.ca/culture/bon-matin-chuck-et-bonne-nuit-chuck-un-coup-de-coeur-a-rattraper/": {
+      "at": "2026-12-01T06:22:12.852Z",
+      "via": "save-page-now",
+      "source": "Le Collectif",
+      "snapshot": "https://web.archive.org/web/20261201062155/https://lecollectif.ca/culture/bon-matin-chuck-et-bonne-nuit-chuck-un-coup-de-coeur-a-rattraper/"
     }
   },
   "stats": {
-    "total": 1281,
+    "total": 1285,
     "lastRun": {
-      "saved": 5,
-      "skipped": 7,
-      "failed": 8,
+      "saved": 2,
+      "skipped": 2,
+      "failed": 16,
       "stoppedEarly": false
     }
   },
