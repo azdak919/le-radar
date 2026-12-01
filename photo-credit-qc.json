@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-01T01:09:24.727Z",
-  "total": 1213,
-  "withImage": 1084,
-  "withCredit": 1084,
+  "updated": "2026-12-01T02:12:15.721Z",
+  "total": 1215,
+  "withImage": 1086,
+  "withCredit": 1086,
   "cited": 784,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 2,
+  "citedNew": 0,
+  "fallbackNew": 60,
   "samples": [
     {
-      "title": "Palmeiras est le champion de la Copa Libertadores",
-      "source": "Le Club-École",
-      "credit": "Image tirée du compte Instagram officiel de l’équipe du Palmeiras",
-      "cited": true,
-      "method": "tiree-attribution"
+      "title": "L’ascension d’une légende : Un film incroyablement inspirant.",
+      "source": "Impact Campus",
+      "credit": "Photo : Impact Campus",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Le référendum de la CADEUL : première hausse de la cotisation depuis 2014",
+      "source": "Impact Campus",
+      "credit": "Photo : Impact Campus",
+      "cited": false,
+      "method": null
     }
   ]
 }

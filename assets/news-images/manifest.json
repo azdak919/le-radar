@@ -21,16 +21,6 @@
       "via": "resize-proxy",
       "nameKey": "image.png"
     },
-    "dcef36c354de03f1": {
-      "local": "assets/news-images/dcef36c354de03f1.webp",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/IMG_4858-scaled.jpg",
-      "host": "www.mcgilldaily.com",
-      "bytes": 280204,
-      "contentType": "image/webp",
-      "updatedAt": "2026-11-12T16:08:51.524Z",
-      "via": "photon-resize",
-      "nameKey": "img_4858.jpg"
-    },
     "22501656d0d05eeb": {
       "local": "assets/news-images/22501656d0d05eeb.jpg",
       "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/amuse_photo_2_1024.png",
@@ -3185,10 +3175,30 @@
       "updatedAt": "2026-12-01T01:08:23.207Z",
       "via": "origin",
       "nameKey": "img_7135.jpeg"
+    },
+    "c5b60f5cad108a25": {
+      "local": "assets/news-images/c5b60f5cad108a25.png",
+      "remote": "https://cdn.impactcampus.ca/wp-content/uploads/2026/11/30201412/Capture-decran-le-2026-11-30-a-20.13.54.png",
+      "host": "cdn.impactcampus.ca",
+      "bytes": 238307,
+      "contentType": "image/png",
+      "updatedAt": "2026-12-01T02:10:58.192Z",
+      "via": "origin",
+      "nameKey": "capture-decran-le-2026-11-30-a-20.13.54.png"
+    },
+    "616d3d932a9ccaee": {
+      "local": "assets/news-images/616d3d932a9ccaee.jpg",
+      "remote": "https://cdn.impactcampus.ca/wp-content/uploads/2026/11/30204511/Capture-decran-le-2026-11-30-a-20.13.54-copie-2.png",
+      "host": "cdn.impactcampus.ca",
+      "bytes": 212423,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T02:10:58.651Z",
+      "via": "resize-proxy",
+      "nameKey": "capture-decran-le-2026-11-30-a-20.13.54-copie-2.png"
     }
   },
-  "updatedAt": "2026-12-01T01:08:23.216Z",
-  "count": 329,
+  "updatedAt": "2026-12-01T02:10:58.658Z",
+  "count": 330,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6230,6 +6240,10 @@
     "b694ecf7bf8202cb": {
       "reason": "budget",
       "at": "2026-12-01T01:08:23.214Z"
+    },
+    "dcef36c354de03f1": {
+      "reason": "budget",
+      "at": "2026-12-01T02:10:58.656Z"
     }
   }
 }
