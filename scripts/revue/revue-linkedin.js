@@ -248,6 +248,27 @@ function sportsPage(blk, { tiktok = false } = {}) {
 }
 
 /**
+ * Photo d'article dont le rapport s'écarte de plus de 25 % du cadre (16:9 dans un cadre presque carré) : image entière
+ * (contain) sur un fond flouté de la même image, plutôt qu'un recadrage qui coupe un titre incrusté (« BON MATI / CHUC »,
+ * revue du soir du 30 nov. 2026). Appelée par page.evaluate (scripts/revue/revue-pdfs.mjs), images déjà chargées.
+ */
+function fitPhotos() {
+  let n = 0;
+  for (const im of document.querySelectorAll('.li-photo > img:not(.li-photo__bg)')) {
+    const box = im.parentElement.getBoundingClientRect();
+    if (!im.naturalWidth || !box.width || !box.height) continue;
+    const r = (im.naturalWidth / im.naturalHeight) / (box.width / box.height);
+    if (r < 1.25 && r > 0.8) continue;
+    const bg = im.cloneNode(false);
+    bg.className = 'li-photo__bg';
+    bg.removeAttribute('style');
+    im.before(bg);
+    im.classList.add('li-photo--contain');
+    n++;
+  }
+  return n;
+}
+/**
  * Ajustement au rendu (page.evaluate, scripts/revue/revue-pdfs.mjs) : une seule taille de police par liste, la plus grande
  * qui tient, jamais sous 26 px (équipes sur une ligne, colonne d'heure à la largeur de la plus longue). Un nom trop long à la taille minimale
  * passe à la ligne d'un bloc (jamais coupé au tiret). En dernier recours seulement, les rencontres les plus éloignées sont
@@ -368,6 +389,8 @@ html, body { background: #111; }
 /* Articles */
 .li-photo { position: absolute; top: 100px; left: 64px; right: 64px; height: 640px; border-radius: 18px; overflow: hidden; background: #ddd; }
 .li-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.li-photo img.li-photo--contain { position: relative; object-fit: contain; object-position: center !important; }
+.li-photo img.li-photo__bg { position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px); filter: blur(22px) brightness(.8); object-fit: cover; }
 .li-body { position: absolute; top: 776px; left: 64px; right: 64px; bottom: 150px; display: flex; flex-direction: column; }
 .li-article--noimg .li-body { top: 150px; }
 .li-kicker { font: 700 26px/1.2 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
@@ -490,4 +513,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
