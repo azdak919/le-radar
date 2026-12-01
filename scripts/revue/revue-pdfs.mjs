@@ -131,6 +131,26 @@ async function printEdition(browser, id) {
         if (pagesOf(buf) === pagesOf(best) && lastPageFill(buf) > lastPageFill(best) && layoutOk(buf)) { best = buf; fit = `air-${k}`; break; }
       }
     }
+    // Suite des articles (texte original, 450 caractères au plus) : on en dévoile le plus possible, dans l'ordre des
+    // articles, tant que le nombre de pages ne change pas et que la mise en page reste pleine et sans trou.
+    const nSuite = await page.evaluate(() => document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)').length);
+    let shown = 0;
+    if (nSuite) {
+      const keepFit = fit;
+      await setFit(keepFit || 0);
+      // Article par article, en partant de la fin (près des vides) : on garde chaque suite qui ne coûte ni page ni
+      // trou ; allonger un article de la page 1 pouvait renvoyer toute la revue de presse en page 2.
+      const set = (on) => page.evaluate((ids) => { const list = [...document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)')]; list.forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, on);
+      const on = [];
+      for (let i = nSuite - 1; i >= 0; i--) {
+        await set([...on, i]);
+        const buf = await page.pdf(opts);
+        if (pagesOf(buf) === pagesOf(best) && layoutOk(buf)) { on.push(i); best = buf; }
+      }
+      shown = on.length;
+      await set([]);
+    }
+    if (shown) console.log(`   ${fmt.file} : suite de ${shown} article(s) sur ${nSuite}`);
     await setFit(0);
     if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
     writeFileSync(dest, best);
