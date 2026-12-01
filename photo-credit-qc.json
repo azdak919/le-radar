@@ -1,23 +1,51 @@
 {
-  "updated": "2026-12-01T11:21:17.422Z",
-  "total": 1216,
-  "withImage": 1096,
-  "withCredit": 1096,
-  "cited": 795,
+  "updated": "2026-12-01T13:12:25.637Z",
+  "total": 1222,
+  "withImage": 1102,
+  "withCredit": 1102,
+  "cited": 799,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 5,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "« Je peux découvrir des talents » : la Convention DJAM fait briller les danseurs du Saguenay",
-      "source": "La Pige",
-      "credit": "Photo : Merlin Restoux–Pinglot",
+      "title": "Un scrutin qui divise la Nouvelle-Zélande",
+      "source": "Le Collectif",
+      "credit": "Photo : Daniel Torok",
       "cited": true,
-      "method": "body-line"
+      "method": "json-ld"
+    },
+    {
+      "title": "Candidats annoncés pour l’élection présidentielle française de 2027",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Le Myanmar accusé de génocide",
+      "source": "Le Collectif",
+      "credit": "Photo : Wikimedia Commons",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Interdiction d’animaux dans les logements locatifs : est-ce abusif?",
+      "source": "Le Collectif",
+      "credit": "Photo : Unsplash",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Prévisions pour l’hiver selon un organisme spécialisé en climatologie",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
     }
   ]
 }

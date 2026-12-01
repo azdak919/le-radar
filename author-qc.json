@@ -1,10 +1,34 @@
 {
-  "updated": "2026-12-01T11:18:09.716Z",
-  "total": 1216,
-  "withAuthor": 1216,
-  "mismatches": 61,
+  "updated": "2026-12-01T13:09:11.673Z",
+  "total": 1222,
+  "withAuthor": 1222,
+  "mismatches": 62,
   "ok": true,
   "samples": [
+    {
+      "title": "Un scrutin qui divise la Nouvelle-Zélande",
+      "link": "https://lecollectif.ca/societe/un-scrutin-qui-divise-la-nouvelle-zelande/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Interdiction d’animaux dans les logements locatifs : est-ce abusif?",
+      "link": "https://lecollectif.ca/societe/interdiction-danimaux-dans-les-logements-locatifs-est-ce-abusif/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Noémie Guillemette",
+      "reason": "page-byline"
+    },
+    {
+      "title": "Vos bonnes nouvelles environnementales #44",
+      "link": "https://lecollectif.ca/environnement/vos-bonnes-nouvelles-environnementales-44/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Sarah Gendreau Simoneau",
+      "reason": "page-byline"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
@@ -134,37 +158,13 @@
       "reason": "no-author-source"
     },
     {
-      "title": "Vote YES for The Concordian’s fee levy increase",
-      "link": "https://theconcordian.com/2026/11/vote-yes-the-concordian-fee-levy",
-      "source": "The Concordian",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "The Existential Horror of AI",
-      "link": "https://theplantnews.com/2026/11/05/the-existential-horror-of-ai",
-      "source": "The Plant",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "On avance quand même",
-      "link": "https://quartierlibre.ca/on-avance-quand-meme-la-peur",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Why is it important to vote?",
-      "link": "https://theplantnews.com/2026/11/03/quebec-2026-election-guide",
-      "source": "The Plant",
+      "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
+      "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
+      "source": "The McGill Daily",
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     }
   ],
-  "fixed": 61
+  "fixed": 62
 }
