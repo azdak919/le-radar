@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-01T17:07:55.951Z",
-  "total": 1233,
-  "withAuthor": 1233,
-  "mismatches": 62,
+  "updated": "2026-12-01T17:37:22.935Z",
+  "total": 1234,
+  "withAuthor": 1234,
+  "mismatches": 64,
   "ok": true,
   "samples": [
     {
-      "title": "Objectivity in journalism upholds the status quo",
-      "link": "https://thelinknewspaper.ca/article/16609",
+      "title": "Trans women shouldn’t be banned from women’s sports",
+      "link": "https://thelinknewspaper.ca/article/16610",
       "source": "The Link",
       "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Rahul Balasundaram",
+      "canonicalAuthor": "Cléo Clamen",
       "reason": "page-byline"
     },
     {
@@ -30,11 +30,27 @@
       "reason": "no-author-source"
     },
     {
+      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
+      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy et Shivantika Shegar",
+      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
+      "reason": "page-byline-overrides-rss"
+    },
+    {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
       "source": "Quartier Libre",
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Embracing Uncertainty",
+      "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     },
     {
@@ -148,23 +164,7 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
-      "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Vote YES for The Concordian’s fee levy increase",
-      "link": "https://theconcordian.com/2026/11/vote-yes-the-concordian-fee-levy",
-      "source": "The Concordian",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 62
+  "fixed": 64
 }

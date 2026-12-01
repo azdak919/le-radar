@@ -1,30 +1,23 @@
 {
-  "updated": "2026-12-01T17:11:03.987Z",
-  "total": 1233,
-  "withImage": 1113,
-  "withCredit": 1113,
-  "cited": 809,
+  "updated": "2026-12-01T17:40:37.047Z",
+  "total": 1234,
+  "withImage": 1114,
+  "withCredit": 1114,
+  "cited": 810,
   "pending": 193,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "Objectivity in journalism upholds the status quo",
+      "title": "Trans women shouldn’t be banned from women’s sports",
       "source": "The Link",
-      "credit": "Illustration: Annabelle Olumese",
+      "credit": "Illustration: William Hould",
       "cited": true,
       "method": "figcaption-trailing"
-    },
-    {
-      "title": "Résultats du référendum en Suisse",
-      "source": "Le Collectif",
-      "credit": "Photo : Muhammet Ikbal Arslan/Anadolu via Getty Images",
-      "cited": true,
-      "method": "json-ld"
     }
   ]
 }
