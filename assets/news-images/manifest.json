@@ -1027,15 +1027,6 @@
       "via": "disk",
       "nameKey": "angine_de_poitrine_in_may_2026_at_the_great_escape_50.jpg"
     },
-    "6350b8ada586f53d": {
-      "local": "assets/news-images/6350b8ada586f53d.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_5754_690_1035_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 221931,
-      "updatedAt": "2026-11-17T10:04:13.482Z",
-      "via": "disk",
-      "nameKey": "nst26_concordia_5754.jpg"
-    },
     "c14a4773dda7bfda": {
       "local": "assets/news-images/c14a4773dda7bfda.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Rex-Orange-County-Dream-Fatigue.png",
@@ -3234,9 +3225,19 @@
       "updatedAt": "2026-12-01T14:39:04.171Z",
       "via": "origin",
       "nameKey": "sans-titre.jpg"
+    },
+    "15eff3d3eea9b1c8": {
+      "local": "assets/news-images/15eff3d3eea9b1c8.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-14.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 227311,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T15:09:26.397Z",
+      "via": "origin",
+      "nameKey": "image-14.jpg"
     }
   },
-  "updatedAt": "2026-12-01T14:39:04.181Z",
+  "updatedAt": "2026-12-01T15:09:26.406Z",
   "count": 334,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6359,6 +6360,10 @@
     "f7584d1cfb2321f6": {
       "reason": "budget",
       "at": "2026-12-01T14:09:21.479Z"
+    },
+    "6350b8ada586f53d": {
+      "reason": "budget",
+      "at": "2026-12-01T15:09:26.404Z"
     }
   }
 }
