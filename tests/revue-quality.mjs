@@ -40,6 +40,17 @@ const asfa = { title: 'ASFA asks students what issues matter most to them', lang
 assert.ok(extraFacts(asfa.body, asfa.title).includes('106'));
 assert.match(L.itemReject('L’ASFA cherche à comprendre leurs préoccupations. Elle souhaite mieux comprendre les besoins de ses membres.', asfa), /remplissage|aucun fait/);
 assert.equal(L.itemReject('L’ASFA a reçu 106 réponses à son sondage en date du 3 novembre. Les étudiants y parlent de leur vie à Concordia.', asfa), null);
+// Méta-discours et banalités (revue du soir du 30 nov. 2026) : le chapô de la source passe devant.
+{
+  const r = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
+  const byTitle = (t) => r.items.find((x) => x.title.startsWith(t));
+  for (const t of ['Sélection de cadeaux', 'S’unir pour contrer']) {
+    const x = byTitle(t);
+    assert.ok(x, `article du 30 nov. : ${t}`);
+    assert.match(String(L.itemReject(x.resume, x)), /méta-discours|banalité/, `résumé creux refusé : ${t}`);
+  }
+  assert.equal(L.itemReject(byTitle('Plasmattaque').resume, byTitle('Plasmattaque')), null, 'un bon résumé reste accepté');
+}
 
 // 11 = 11e, Fine Arts = Beaux-Arts, Tehran = Téhéran. Un chiffre inventé reste rejeté.
 // On n’exige pas que tous les chiffres du chapô soient recopiés.

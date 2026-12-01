@@ -176,13 +176,13 @@ function presseHtml(model) {
 }
 function radioHtml(model) {
   const rows = model.radio || [];
-  const window = model.edition.id === 'soir' ? 'en soirée' : 'pendant la journée';
+  const window = model.edition.id === 'soir' ? 'de la soirée du' : 'de la journée du';
   return [
     '      <section class="seo-section revue-section" id="radio" aria-labelledby="radio-titre">',
     `        <h2 id="radio-titre">${emo('📻')}À l’écoute sur les radios étudiantes</h2>`,
     `        ${smallQr(`${SITE}/horaires/`, 'revue-section__qr', 'Grilles')}`,
     rows.length
-      ? `        <p class="seo-section__lead">Émissions originales prévues ${window} le ${esc(frDayYear(model.edition.day))}, selon les grilles publiées par les stations (heure de Montréal).</p>`
+      ? `        <p class="seo-section__lead">Émissions originales ${window} ${esc(frDayYear(model.edition.day))}, selon les grilles des stations.</p>`
       : `        <p class="seo-section__lead">Aucune émission originale n’est inscrite aux grilles des radios étudiantes pour cette période. <a href="${SITE}/horaires/">Voir toutes les grilles</a>.</p>`,
     ...rows.map((st) => [
       `        <h3 class="revue-station"><a href="${esc(st.page)}" class="notranslate${stationStyle(st.id, st.station) ? ' revue-inst-c' : ''}" translate="no"${stationStyle(st.id, st.station)}>${esc(stationLabel(st.id, st.station).name)}</a>${stationLabel(st.id, st.station).city ? ` <span class="revue-station__city">· ${esc(stationLabel(st.id, st.station).city)}</span>` : ''}</h3>`,
@@ -455,7 +455,6 @@ function jeuxHtml(model) {
     '          </div>',
   ].join('\n'));
   if (!parts.length) return { jeux: '', solutions: '' };
-  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, '        </section>'].join('\n');
   const solutions = [
     '        <section class="revue-solutions" aria-hidden="true">',
     '          <div class="revue-solutions__flip">',
@@ -465,7 +464,11 @@ function jeuxHtml(model) {
     '          </div>',
     '        </section>',
   ].filter(Boolean).join('\n');
-  return { jeux, solutions };
+  // Solutions dans le bloc Jeux : petite 3e colonne à l'envers à l'impression (seules en page 4, elles laissaient
+  // une page presque vide, 30 nov. 2026) ; à l'écran, revue-web.js les replie dans « Solutions ».
+  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, solutions, '        </section>'].join('\n');
+
+  return { jeux, solutions: '' };
 }
 
 /**
@@ -565,7 +568,7 @@ function articleBody(model) {
       : '      <nav class="revue-toc" aria-label="Sommaire"><a href="#presse">📰 Revue de presse</a><a href="#radio">📻 Radio étudiante</a><a href="#sport">🏟️ Sport étudiant</a><a href="#meteo">☀️ Météo</a><a href="#jeux">🧩 Jeux</a><a href="#sources">Sources</a></nav>',
     '      <div class="revue-cols">',
     // Sans article : pas de section presse vide ; le sport (matchs à venir d'abord) puis la radio ouvrent l'édition.
-    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), colophonHtml(model), meteoHtml(model), games.jeux, games.solutions, sourcesHtml(model),
+    ...(quiet ? (quietSportFirst ? [sportHtml(model), radioHtml(model)] : [radioHtml(model), sportHtml(model)]) : [presseHtml(model), radioHtml(model), sportHtml(model)]), colophonHtml(model), games.jeux, meteoHtml(model), sourcesHtml(model),
     '      </div>',
     `      <p class="revue-disclosure">${DISCLOSURE}</p>`,
     '      </article>',

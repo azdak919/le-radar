@@ -655,10 +655,12 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-station { break-after: avoid; break-inside: avoid; }
   .revue-wire .revue .revue-next time { min-width: 3.6em; font-weight: 700; }
   .revue-wire .revue :is(.revue-item__byline, .revue-shows, .revue-next, .revue-une__byline) time { white-space: nowrap; }
-  /* Grilles de radio en agate : les émissions d'une station se suivent sur une ligne, séparées par des points médians. */
-  .revue-wire .revue .revue-shows li { display: inline !important; padding: 0 !important; border: 0 !important; }
-  .revue-wire .revue .revue-shows li + li::before { content: " · "; color: #777; font-weight: 700; }
-  .revue-wire .revue .revue-shows time { display: inline !important; min-width: 0 !important; font-weight: 700; }
+  /* Grilles de radio : une émission par ligne, l'heure dans une colonne fixe (en ligne, les émissions se suivaient
+   * avec des points médians et devenaient illisibles dès 4 émissions, revue de la semaine du 28 nov. 2026). */
+  .revue-wire .revue .revue-shows li { display: grid !important; grid-template-columns: minmax(6.6em, max-content) minmax(0, 1fr); column-gap: 4pt; padding: .8pt 0 !important; border: 0 !important; }
+  .revue-wire .revue .revue-shows time { display: block !important; min-width: 0 !important; font-weight: 700; white-space: nowrap; }
+  .revue-wire .revue .revue-shows .revue-show { overflow-wrap: anywhere; }
+  .revue-wire .revue #radio .seo-section__lead { text-align: left !important; hyphens: manual !important; }
   .revue-wire .revue :is(.revue-results, .revue-next) .revue-league { display: inline !important; margin-left: 2pt; }
   .revue-wire .revue :is(.revue-sport, .revue-day) { font: 700 7.6pt/1.25 var(--serif) !important; margin: 5pt 0 0 !important; break-after: avoid; break-inside: avoid; }
   .revue-wire .revue-level, .revue-wire .revue-league { font-size: 6.5pt !important; color: #444 !important; }
@@ -745,7 +747,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue-meteo__table tr { break-inside: avoid; }
   .revue-wire .revue-meteo__table + .revue-meteo__table, .revue-wire .revue-meteo__north > .revue-meteo__table { margin-top: 5pt; }
   /* Jeux : peuvent commencer en bas de page (évitait 40 % de page vide en Lettre, 25 nov. 2026) ; chaque jeu reste entier. */
-  .revue-wire .revue .revue-jeux { column-span: all; break-before: auto; break-inside: auto; margin-top: 6pt !important; display: grid !important; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); column-gap: 8mm; align-items: start; }
+  .revue-wire .revue .revue-jeux { column-span: all; break-before: auto; break-inside: auto; margin-top: 6pt !important; display: grid !important; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr) minmax(0, 0.55fr); column-gap: 6mm; align-items: start; }
   .revue-wire .revue-jeux > h2 { grid-column: 1 / -1; }
   .revue-wire .revue-mots { width: auto !important; max-width: 9.5cm; }
 
@@ -791,4 +793,45 @@ html[data-wide-preview] .seo-wire.revue-wire,
 @media print {
   .revue-wire .revue-une__title a, .revue-wire .revue-colophon a { color: inherit !important; text-decoration: none !important; }
   .revue-wire .revue-une__title a::after, .revue-wire .revue-colophon a::after, .revue-wire .revue-item__title a::after { content: none !important; }
+}
+
+/* Solutions : 3e colonne du bloc Jeux, en petit et à l'envers, filet à gauche (plus de page presque vide pour elles seules). */
+@media print {
+  .revue-wire .revue .revue-jeux > :is(section.revue-solutions, details.revue-solutions-box) { grid-column: 3; grid-row: 2 / span 2; align-self: start; margin: 0 !important; padding: 0 0 0 3mm !important; border-top: 0 !important; border-left: .5pt solid #999; column-span: none; }
+  .revue-wire .revue .revue-jeux :is(section.revue-solutions) { margin: 0 !important; padding: 0 !important; border-top: 0 !important; }
+  .revue-wire .revue .revue-jeux .revue-solutions__flip { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 4pt; }
+  .revue-wire .revue .revue-jeux table.revue-mots--sol, .revue-wire .revue .revue-jeux table.revue-sudoku--sol { width: 100% !important; max-width: none; flex: none; }
+  .revue-wire .revue .revue-jeux .revue-mots--sol td { font-size: 5pt !important; height: 1.15em; }
+  .revue-wire .revue .revue-jeux .revue-sudoku--sol td { font-size: 5.6pt !important; }
+}
+
+/* Lettre et A4 : jeux et météo un peu plus serrés, pour que les jeux tiennent sous la météo au lieu d'occuper seuls
+ * une dernière page (revue du soir du 30 nov. 2026 : p. 3 vide au tiers, p. 4 aux deux tiers). */
+@media print and (max-width: 9in) and (max-height: 300mm) {
+  .revue-wire .revue-sudoku { max-width: 4.4cm; }
+  .revue-wire .revue-mots td { font-size: 7.2pt !important; height: 1.12em; }
+  .revue-wire .revue .revue-mots__list { font-size: 6.8pt !important; line-height: 1.35 !important; }
+  .revue-wire .revue-meteo__table th, .revue-wire .revue-meteo__table td { padding-top: .5pt; padding-bottom: .6pt; line-height: 1.12; }
+  .revue-wire .revue-meteo__table thead th { padding-bottom: 1.2pt; vertical-align: bottom; }
+  .revue-wire .revue .revue-meteo { margin: 6pt 0 4pt !important; }
+}
+
+/* Calibrage (scripts/revue/revue-pdfs.mjs) : appliqué seulement s'il fait gagner une page. Niveau 1 : photo de une,
+ * grandes photos et météo un peu plus petites. Niveau 2 : en plus, interlignage des résumés et marges des articles. */
+@media print {
+  html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 6.4cm !important; }
+  html.revue-fit-1 .revue-wire .revue .revue-item__fig--big img, html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 2.8cm !important; }
+  html.revue-fit-1 .revue-wire .revue-meteo__table, html.revue-fit-2 .revue-wire .revue-meteo__table { font-size: 5.7pt !important; }
+  html.revue-fit-1 .revue-wire .revue-meteo__table :is(th, td), html.revue-fit-2 .revue-wire .revue-meteo__table :is(th, td) { padding-top: .5pt !important; padding-bottom: .6pt !important; line-height: 1.12; }
+  html.revue-fit-1 .revue-wire .revue-meteo__table thead th, html.revue-fit-2 .revue-wire .revue-meteo__table thead th { padding-bottom: 1.2pt !important; vertical-align: bottom; }
+  html.revue-fit-2 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { line-height: 1.3 !important; }
+  html.revue-fit-2 .revue-wire .revue .revue-item { padding: 1.5pt 0 3pt !important; }
+  html.revue-fit-2 .revue-wire .revue-une__text { line-height: 1.3 !important; }
+}
+@media print and (min-width: 9in) {
+  html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 10.5cm !important; }
+  html.revue-fit-1 .revue-wire .revue .revue-item__fig--big img, html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 4.2cm !important; }
+  html.revue-fit-2 .revue-wire .revue-meteo__grid { columns: 4 !important; }
+  html.revue-fit-2 .revue-wire .revue-cover img { max-height: 9cm !important; }
+  html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 3.6cm !important; }
 }

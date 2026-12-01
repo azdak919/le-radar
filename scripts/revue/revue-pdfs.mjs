@@ -78,9 +78,24 @@ async function printEdition(browser, id) {
   });
   if (dropped) console.log(`   ${dropped} figure(s) sans image retirée(s) de l'impression`);
   await page.emulateMedia({ media: 'print' });
+  // Calibrage : si une version resserrée (revue.css, html.revue-fit-1 / -2) tient sur moins de pages, on la garde.
+  // Sans lui, quelques lignes de météo débordaient seules sur une dernière page (revue du soir du 30 nov. 2026).
+  const pagesOf = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+  const setFit = (n) => page.evaluate((k) => { const c = document.documentElement.classList; c.remove('revue-fit-1', 'revue-fit-2'); if (k) c.add(`revue-fit-${k}`); }, n);
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
-    await page.pdf({ path: dest, format: fmt.format, printBackground: false, preferCSSPageSize: true });
+    const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
+    await setFit(0);
+    let best = await page.pdf(opts), fit = 0;
+    for (const k of [1, 2]) {
+      if (pagesOf(best) <= 1) break;
+      await setFit(k);
+      const buf = await page.pdf(opts);
+      if (pagesOf(buf) < pagesOf(best)) { best = buf; fit = k; break; }
+    }
+    await setFit(0);
+    writeFileSync(dest, best);
+    if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);
