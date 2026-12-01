@@ -1,30 +1,37 @@
 {
-  "updated": "2026-12-01T21:39:36.089Z",
-  "total": 1240,
-  "withImage": 1097,
-  "withCredit": 1097,
-  "cited": 788,
+  "updated": "2026-12-01T22:09:40.184Z",
+  "total": 1244,
+  "withImage": 1110,
+  "withCredit": 1110,
+  "cited": 801,
   "pending": 198,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 3,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Flu shot no longer free in Quebec – what does this mean for students?",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
+      "title": "Where do we draw the line between personal choice and anti-feminist propaganda?",
+      "source": "The Concordian",
+      "credit": "Illustration: Zelda Dover",
+      "cited": true,
+      "method": "figcaption-illustration"
     },
     {
-      "title": "Could Bishop’s join Quebec’s growing student movement?",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
+      "title": "The muscle of creativity",
+      "source": "The Concordian",
+      "credit": "Illustration: Zelda Dover",
+      "cited": true,
+      "method": "figcaption-illustration"
+    },
+    {
+      "title": "L’ERD franchit une première étape vers sa reconstruction",
+      "source": "La Pige",
+      "credit": "Photo : Zachary Rivard",
+      "cited": true,
+      "method": "body-line"
     }
   ]
 }
