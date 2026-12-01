@@ -80,7 +80,8 @@ function frDayYear(ymd) { const { y, m, d, wd } = ymdParts(ymd); return `${DAYS[
 /** « lun. 16 nov. ». */
 function frShort(ymd) { const { m, d, wd } = ymdParts(ymd); return `${D3[wd]} ${d === 1 ? '1er' : d} ${M3[m - 1]}`; }
 /** « 19 h 15 ». */
-function frClock(ts) { const p = mtlParts(ts); return `${p.hh} h${p.mm ? ' ' + String(p.mm).padStart(2, '0') : ''}`; }
+/** « 12 h 34 » avec espaces insécables : l'heure ne se coupe jamais en fin de ligne (PDF du 30 nov. 2026). */
+function frClock(ts) { const p = mtlParts(ts); return `${p.hh}\u00a0h${p.mm ? '\u00a0' + String(p.mm).padStart(2, '0') : ''}`; }
 /** ISO 8601 avec le décalage de Montréal (« 2026-11-16T19:15:00-05:00 ») : Google News et schema.org. */
 function isoMtl(ts) { const p = mtlParts(ts); return `${p.ymd}T${String(p.hh).padStart(2, '0')}:${String(p.mm).padStart(2, '0')}:00${p.off}`; }
 /** « le lundi 16 novembre 2026 à 19 h 15 (heure de Montréal) » (pied de page). */
@@ -208,7 +209,7 @@ function sportHtml(model) {
     for (const { d, r } of shown) { if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(r); }
     for (const [d, list] of byDay) {
       o.push(`        <h4 class="revue-day">${esc(cap(frDayYear(d)))}</h4>`, '        <ul class="revue-next">');
-      for (const r of list) o.push(`          <li>${r.time ? `<time>${esc(r.time.replace(/^0/, '').replace(':00', ' h').replace(':', ' h '))}</time> ` : ''}<span class="revue-sportname">${emo(esc(r.emoji))}${esc(r.sport)}</span> · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
+      for (const r of list) o.push(`          <li>${r.time ? `<time>${esc(hhmm(r.time))}</time> ` : ''}<span class="revue-sportname">${emo(esc(r.emoji))}${esc(r.sport)}</span> · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
       o.push('        </ul>');
     }
     return o;
@@ -260,7 +261,7 @@ function coverCaption(img) {
 const DISCLOSURE = 'Revue préparée automatiquement par Le Radar à partir des sources citées ; chaque texte, titre et photo appartient à son média et à ses auteurs.';
 /** Article à la une : le plus récent de la fenêtre (premier de la liste plate, classée par date). */
 function leadOf(model) { return (model.items || [])[0] || null; }
-const hhmm = (t) => String(t || '').replace(/^0/, '').replace(':00', ' h').replace(':', ' h ');
+const hhmm = (t) => String(t || '').replace(/^0/, '').replace(':00', '\u00a0h').replace(':', '\u00a0h\u00a0');
 /**
  * Manchette imprimée (cachée à l'écran, où le mât du site et le titre h1 font ce travail) : logo du Radar à gauche du
  * mot-symbole, puis la ligne de folio (édition, date, heure de publication). Vide de tout lien et de tout contrôle.
@@ -417,7 +418,7 @@ function jeuxHtml(model) {
   if (g.sudoku) parts.push([
     '          <div class="revue-jeu revue-jeu--sudoku">',
     '            <h4 class="revue-jeu__title">Sudoku</h4>',
-    '            <p class="revue-jeu__rule">Chaque ligne, colonne et carré de 3 × 3 contient les chiffres de 1 à 9.</p>',
+    '            <p class="revue-jeu__rule">Chaque ligne, colonne et carré de 3 × 3 contient les chiffres de 1 à\u00a09.</p>',
     `            ${sudokuTable(g.sudoku.puzzle, 'revue-sudoku')}`,
     '          </div>',
   ].join('\n'));

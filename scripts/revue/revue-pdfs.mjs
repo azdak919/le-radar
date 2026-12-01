@@ -22,7 +22,7 @@ import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -70,7 +70,9 @@ async function printEdition(browser, id) {
     let n = 0;
     for (const f of document.querySelectorAll('figure')) {
       const im = f.querySelector('img');
-      if (im && !im.naturalWidth) { f.remove(); n++; }
+      if (im && !im.naturalWidth) { f.remove(); n++; continue; }
+      // Photo en bande (plus de 2,2 fois plus large que haute) : imprimée sur toute la colonne (revue.css, .is-strip).
+      if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight > 2.2) f.classList.add('is-strip');
     }
     return n;
   });
@@ -141,6 +143,7 @@ async function printLinkedIn(browser, id) {
       }
     }
   });
+  console.log('   photos entières (4:5)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });
   const dest = join(outDir, 'linkedin.pdf');
@@ -198,6 +201,7 @@ async function printTikTok(browser, id, model) {
       }
     }
   });
+  console.log('   photos entières (TikTok)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   for (const f of readdirSync(outDir)) if (/^tiktok-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
   const alts = carouselAlts(model), shots = page.locator('.li-page'), n = await shots.count(), files = [];
