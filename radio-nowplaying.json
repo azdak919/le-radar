@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-01T14:06:48.889Z",
+  "updatedAt": "2026-12-01T15:07:05.559Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Mardi Groovy",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/mardi-champ-gauche-playlist-du-matin/"
-      },
-      "next": {
         "title": "L'art des Histoires",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "10:00",
         "end": "11:30",
         "url": "https://chyz.ca/emission/lart-des-histoires/"
       },
+      "next": {
+        "title": "Émission (presque) sérieuse",
+        "source": "schedule-live",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/emission-presque-serieuse/"
+      },
       "track": "",
-      "showTitle": "Mardi Groovy",
+      "showTitle": "L'art des Histoires",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:19.856Z"
+      "checkedAt": "2026-12-01T15:06:34.275Z"
     },
     "cism": {
       "id": "cism",
@@ -55,7 +55,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:21.115Z"
+      "checkedAt": "2026-12-01T15:06:35.651Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:23.891Z"
+      "checkedAt": "2026-12-01T15:06:39.236Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "At The Movies",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/at-the-movies"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Mirror Journal",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/mirror-journal"
+      },
       "track": "",
-      "showTitle": "At The Movies",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:27.636Z"
+      "checkedAt": "2026-12-01T15:06:42.944Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:28.841Z"
+      "checkedAt": "2026-12-01T15:06:43.927Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "13:30",
         "slug": "uqam-en-info"
       },
-      "track": "Celina Silva — Natural Blonde",
+      "track": "Vanille — Carte du ciel",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -150,7 +150,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-01T14:06:48.538Z"
+      "checkedAt": "2026-12-01T15:07:05.208Z"
     }
   }
 }
