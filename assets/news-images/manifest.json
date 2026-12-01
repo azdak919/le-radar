@@ -2883,15 +2883,6 @@
       "via": "disk",
       "nameKey": "campus_femme-en-science-udes_source-udes.jpg"
     },
-    "70d779abf4792bc3": {
-      "local": "assets/news-images/70d779abf4792bc3.png",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
-      "host": "quartierlibre.ca",
-      "bytes": 247221,
-      "updatedAt": "2026-11-29T21:09:18.945Z",
-      "via": "disk",
-      "nameKey": "5infos_ql-e1769792962990.png"
-    },
     "65b8163047cd85f0": {
       "local": "assets/news-images/65b8163047cd85f0.jpg",
       "remote": "https://leclubecole.com/wp-content/uploads/2026/11/Mbappeclassico.jpg",
@@ -3224,10 +3215,29 @@
       "updatedAt": "2026-12-01T14:09:21.471Z",
       "via": "resize-proxy",
       "nameKey": "img_5543.jpeg"
+    },
+    "95d1c982cd32b09e": {
+      "local": "assets/news-images/95d1c982cd32b09e.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990.png",
+      "host": "quartierlibre.ca",
+      "bytes": 101545,
+      "updatedAt": "2026-12-01T14:39:03.987Z",
+      "via": "disk",
+      "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "f6e3fc98d1343ea2": {
+      "local": "assets/news-images/f6e3fc98d1343ea2.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Sans-titre.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 58382,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T14:39:04.171Z",
+      "via": "origin",
+      "nameKey": "sans-titre.jpg"
     }
   },
-  "updatedAt": "2026-12-01T14:09:21.481Z",
-  "count": 333,
+  "updatedAt": "2026-12-01T14:39:04.181Z",
+  "count": 334,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
