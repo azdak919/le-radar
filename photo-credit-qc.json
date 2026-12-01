@@ -1,51 +1,37 @@
 {
-  "updated": "2026-12-01T13:12:25.637Z",
-  "total": 1222,
-  "withImage": 1102,
-  "withCredit": 1102,
-  "cited": 799,
+  "updated": "2026-12-01T13:21:46.266Z",
+  "total": 1225,
+  "withImage": 1105,
+  "withCredit": 1105,
+  "cited": 802,
   "pending": 192,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 5,
+  "updatedCount": 3,
   "citedNew": 3,
   "fallbackNew": 57,
   "samples": [
     {
-      "title": "Un scrutin qui divise la Nouvelle-Zélande",
+      "title": "Dylan Larkin s’amène à Montréal",
       "source": "Le Collectif",
-      "credit": "Photo : Daniel Torok",
-      "cited": true,
-      "method": "json-ld"
-    },
-    {
-      "title": "Candidats annoncés pour l’élection présidentielle française de 2027",
-      "source": "Le Collectif",
-      "credit": "Photo : Le Collectif",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Le Myanmar accusé de génocide",
-      "source": "Le Collectif",
-      "credit": "Photo : Wikimedia Commons",
+      "credit": "Photo : Page Instagram De Dylan Larkin",
       "cited": true,
       "method": "body-tail"
     },
     {
-      "title": "Interdiction d’animaux dans les logements locatifs : est-ce abusif?",
+      "title": "L’heure est au bilan pour les Roses de Montréal",
       "source": "Le Collectif",
-      "credit": "Photo : Unsplash",
+      "credit": "Photo : Florida International University Athletics",
       "cited": true,
       "method": "body-tail"
     },
     {
-      "title": "Prévisions pour l’hiver selon un organisme spécialisé en climatologie",
+      "title": "La saga Jensen Huang et Nvidia",
       "source": "Le Collectif",
-      "credit": "Photo : Le Collectif",
-      "cited": false,
-      "method": null
+      "credit": "Photo : Nvidia",
+      "cited": true,
+      "method": "body-tail"
     }
   ]
 }

@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-01T13:09:11.673Z",
-  "total": 1222,
-  "withAuthor": 1222,
+  "updated": "2026-12-01T13:18:20.585Z",
+  "total": 1225,
+  "withAuthor": 1225,
   "mismatches": 62,
   "ok": true,
   "samples": [
+    {
+      "title": "La saga Jensen Huang et Nvidia",
+      "link": "https://lecollectif.ca/societe/la-saga-jensen-huang-et-nvidia/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
     {
       "title": "Un scrutin qui divise la Nouvelle-Zélande",
       "link": "https://lecollectif.ca/societe/un-scrutin-qui-divise-la-nouvelle-zelande/",
@@ -12,22 +20,6 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Interdiction d’animaux dans les logements locatifs : est-ce abusif?",
-      "link": "https://lecollectif.ca/societe/interdiction-danimaux-dans-les-logements-locatifs-est-ce-abusif/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Noémie Guillemette",
-      "reason": "page-byline"
-    },
-    {
-      "title": "Vos bonnes nouvelles environnementales #44",
-      "link": "https://lecollectif.ca/environnement/vos-bonnes-nouvelles-environnementales-44/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Sarah Gendreau Simoneau",
-      "reason": "page-byline"
     },
     {
       "title": "Cinq nouvelles de la semaine",
@@ -161,6 +153,14 @@
       "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
       "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
       "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Vote YES for The Concordian’s fee levy increase",
+      "link": "https://theconcordian.com/2026/11/vote-yes-the-concordian-fee-levy",
+      "source": "The Concordian",
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"

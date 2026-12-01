@@ -1,16 +1,6 @@
 {
   "version": 1,
   "files": {
-    "8121083d53a94ddf": {
-      "local": "assets/news-images/8121083d53a94ddf.jpg",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/Greta-Kline-by-Matthew-James-Wilson-2016.png",
-      "host": "www.mcgilldaily.com",
-      "bytes": 93001,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:49.563Z",
-      "via": "resize-proxy",
-      "nameKey": "greta-kline-by-matthew-james-wilson-2016.png"
-    },
     "73e9bd368639e19d": {
       "local": "assets/news-images/73e9bd368639e19d.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/image-1.jpeg",
@@ -2198,16 +2188,6 @@
       "via": "resize-proxy",
       "nameKey": "screenshot-2026-11-23-at-10.47.53-pm.png"
     },
-    "b8e67c7644c993df": {
-      "local": "assets/news-images/b8e67c7644c993df.png",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2021/10/image0-2.png",
-      "host": "www.mcgilldaily.com",
-      "bytes": 215213,
-      "contentType": "image/png",
-      "updatedAt": "2026-11-25T19:11:58.579Z",
-      "via": "origin",
-      "nameKey": "image0-2.png"
-    },
     "8d2eb3032a5e73f6": {
       "local": "assets/news-images/8d2eb3032a5e73f6.jpg",
       "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0429-1-scaled.jpg",
@@ -3204,10 +3184,40 @@
       "updatedAt": "2026-12-01T13:11:04.365Z",
       "via": "photon-resize",
       "nameKey": "societe-1_previsions-pour-lhiver-2027-entretient-avec-un-organisme-expert-en-climatologie_pixabay.jpg"
+    },
+    "bd504cc3b4eaecd8": {
+      "local": "assets/news-images/bd504cc3b4eaecd8.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS_DylanLarkinSamemeAMontreal_SourcePageInstagramDeDylanLarkin-edited.png",
+      "host": "lecollectif.ca",
+      "bytes": 49260,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T13:20:21.789Z",
+      "via": "resize-proxy",
+      "nameKey": "sports_dylanlarkinsamemeamontreal_sourcepageinstagramdedylanlarkin-edited.png"
+    },
+    "355b71f31edf5db8": {
+      "local": "assets/news-images/355b71f31edf5db8.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS_LheureEstAuBilanPourLesRosesDeMontreal_Source-Florida-International-University-Athletics.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 87751,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T13:20:27.500Z",
+      "via": "resize-proxy",
+      "nameKey": "sports_lheureestaubilanpourlesrosesdemontreal_source-florida-international-university-athletics.jpg"
+    },
+    "b7329c3bc2d5439a": {
+      "local": "assets/news-images/b7329c3bc2d5439a.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_LaSagaJensenHuang_SourceNvidia.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 191694,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-01T13:20:34.929Z",
+      "via": "resize-proxy",
+      "nameKey": "societe_lasagajensenhuang_sourcenvidia.jpg"
     }
   },
-  "updatedAt": "2026-12-01T13:11:04.394Z",
-  "count": 331,
+  "updatedAt": "2026-12-01T13:20:34.943Z",
+  "count": 332,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6313,6 +6323,14 @@
     "765fbf0210797099": {
       "reason": "budget",
       "at": "2026-12-01T13:11:04.393Z"
+    },
+    "8121083d53a94ddf": {
+      "reason": "budget",
+      "at": "2026-12-01T13:20:34.936Z"
+    },
+    "b8e67c7644c993df": {
+      "reason": "budget",
+      "at": "2026-12-01T13:20:34.939Z"
     }
   }
 }
