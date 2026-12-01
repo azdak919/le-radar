@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-01T00:02:39.264Z",
-  "total": 1212,
-  "withPhoto": 1089,
-  "withStock": 119,
-  "withCampusBank": 106,
-  "fullyCovered": 1184,
-  "leadReadyPhotos": 1167,
+  "updated": "2026-12-01T01:07:58.884Z",
+  "total": 1213,
+  "withPhoto": 1091,
+  "withStock": 118,
+  "withCampusBank": 105,
+  "fullyCovered": 1185,
+  "leadReadyPhotos": 1168,
   "pageScraped": 7,
   "photosRecovered": 7,
   "imagesCleared": 0,
   "stockSearches": 4,
-  "stockFound": 19,
+  "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
@@ -24,6 +24,12 @@
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
+      "image": null
+    },
+    {
+      "title": "CSU byelections fee levy campaign: Art Matters",
+      "link": "https://theconcordian.com/2026/11/csu-byelections-art-matters",
+      "reason": "no-stock-match",
       "image": null
     },
     {
