@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:07:38.768Z",
+  "updatedAt": "2026-12-02T11:07:19.885Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:06:36.387Z"
+      "checkedAt": "2026-12-02T11:06:26.786Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le Séismix",
-        "source": "schedule",
-        "start": "04:00",
-        "end": "06:00",
-        "url": "https://cism893.ca/emissions/le-seismix"
-      },
-      "next": {
         "title": "Club classique",
         "source": "schedule",
         "start": "06:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/club-classique"
       },
+      "next": {
+        "title": "La collation",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
+      },
       "track": "",
-      "showTitle": "Le Séismix",
+      "showTitle": "Club classique",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:06:49.619Z"
+      "checkedAt": "2026-12-02T11:06:40.309Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,35 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:06:52.509Z"
+      "checkedAt": "2026-12-02T11:06:43.102Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO Late Night",
-        "source": "schedule",
-        "start": "00:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
-      },
-      "next": {
         "title": "Morning Electro-shock",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/morning-electro-shock"
       },
+      "next": {
+        "title": "CJLO's Alternative Mega Mix",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+      },
       "track": "",
-      "showTitle": "CJLO Late Night",
+      "showTitle": "Morning Electro-shock",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:07:16.426Z"
+      "checkedAt": "2026-12-02T11:06:57.494Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +129,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:07:17.934Z"
+      "checkedAt": "2026-12-02T11:06:58.539Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +142,7 @@
         "end": "11:00",
         "slug": "shoggoth"
       },
-      "track": "Cola — Polished Knives",
+      "track": "Joël Martel — Il me reste quelque chose comme deux points sur mon permis",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -149,7 +150,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T10:07:38.418Z"
+      "checkedAt": "2026-12-02T11:07:19.534Z"
     }
   }
 }
