@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:07:47.043Z",
+  "updatedAt": "2026-12-02T04:06:52.935Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:06:54.586Z"
+      "checkedAt": "2026-12-02T04:06:15.176Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "Les sentinelles de l'art (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/les-sentinelles-de-lart"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "02:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "Les sentinelles de l'art (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:07:08.911Z"
+      "checkedAt": "2026-12-02T04:06:28.251Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Montreal Sound Ark",
-        "source": "api-live",
-        "start": "21:00",
-        "end": "23:00"
-      },
-      "next": {
         "title": "Easy Sonic Living/Zoe's Hour/Dreams And Tales/Internet Lunch Forever",
         "source": "api-live",
         "start": "23:00",
         "end": "00:00"
       },
-      "track": "",
-      "showTitle": "Montreal Sound Ark",
+      "next": {
+        "title": "Space Plane",
+        "source": "api-live",
+        "start": "00:00",
+        "end": "02:00"
+      },
+      "track": "Easy Sonic Living/Zoe",
+      "showTitle": "Easy Sonic Living/Zoe's Hour/Dreams And Tales/Internet Lunch Forever",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:07:11.479Z"
+      "checkedAt": "2026-12-02T04:06:30.776Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "23:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
-      },
-      "next": {
         "title": "Turn Off The Lights",
         "source": "schedule-live",
         "start": "23:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/turn-off-the-lights"
       },
+      "next": {
+        "title": "CJLO Late Night",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+      },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "Turn Off The Lights",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:07:25.339Z"
+      "checkedAt": "2026-12-02T04:06:31.925Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:07:26.424Z"
+      "checkedAt": "2026-12-02T04:06:32.876Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/shoggoth"
       },
-      "track": "PAR.SEK — LES SCARABEES",
+      "track": "Johnny Ola — R2",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -144,7 +144,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T03:07:46.692Z"
+      "checkedAt": "2026-12-02T04:06:52.585Z"
     }
   }
 }
