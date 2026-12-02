@@ -71,6 +71,8 @@ jobs:
         run: npm ci
       - name: Regenerate sports pages
         run: node scripts/generate-seo.js --update --sports-only
+      - name: ffmpeg (test de la vidéo muette)
+        run: command -v ffmpeg >/dev/null 2>&1 || sudo apt-get install -y -qq ffmpeg
       - name: Static and data checks
         run: npm run check
       - name: Revue du matin et du soir (unitaires)

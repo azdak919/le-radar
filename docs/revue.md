@@ -194,6 +194,27 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
 
 Désactiver : repasser `"publish": false`. Les pages déjà publiées restent ; `sitemap-news.xml` se vide (48 h).
 
+## Vidéo muette (X, Bluesky, Mastodon)
+
+À chaque édition, `scripts/revue/revue-pdfs.mjs` écrit aussi `revues/<id>/revue.mp4` et `revue-video.json` : carré 1080×1080, H.264 High (`avc1`), `yuv420p`, `+faststart`, 30 im/s, **sans piste audio**, en principe 1 à 2 Mo. Couverture 2,2 s, jusqu'à 6 articles 2,4 s, carton final 2,4 s. La barre du haut a un segment par diapositive ; le segment actif se remplit pendant la diapositive.
+
+La marque (icône `/assets/icon-512.png` + `LE-RADAR.ca`) est sur chaque diapositive : plus grande sur la couverture, en tête des articles et du carton. Instagram, TikTok, LinkedIn et Facebook gardent leurs carrousels (4:5 ou 9:16).
+
+Publication (`scripts/social/revue-post.mjs`, flux « Social — La revue ») :
+
+| Réseau | Envoi | Repli |
+| --- | --- | --- |
+| X (Buffer) | `assets: [{ video: { url } }]` — l'URL doit être publique, HTTPS, directe et **encore là à l'heure de publication** (`https://le-radar.ca/revues/<id>/revue.mp4`). Buffer ne reçoit pas le fichier. Pas de `thumbnailUrl` (l'API le refuse). | 4 images du carrousel si l'URL n'est pas encore servie après l'heure, ou si `createPost` échoue. Avant l'heure, on réessaie au passage suivant. |
+| Bluesky | `com.atproto.server.getServiceAuth` (`aud` `did:web:video.bsky.app`, `lxm` `app.bsky.video.uploadVideo`), puis `POST https://video.bsky.app/xrpc/app.bsky.video.uploadVideo`, attente de `JOB_STATE_COMPLETED`, embed `app.bsky.embed.video` avec `aspectRatio: { width: 1080, height: 1080 }`. Les octets viennent du fichier du dépôt. | 4 images si le téléversement ou l'encodage est refusé. |
+| Mastodon | `POST /api/v2/media` (vidéo), puis `GET /api/v1/media/:id` jusqu'à ce que `url` soit rempli (traitement asynchrone, ~1 min au plus). | 4 images si le média reste en traitement ou est refusé. |
+
+`ffmpeg` est installé dans le flux « Revue — matin et soir » (les images Ubuntu récentes l'ont déjà). Sans ffmpeg, ou si l'encodage échoue, la revue est quand même publiée et les trois réseaux restent sur les images. Rien de tout cela ne dépend d'un agent externe.
+
+```bash
+node tests/revue-video.mjs
+npx playwright test tests/revue-video.spec.mjs --project=main
+```
+
 ## Commandes utiles
 
 ```bash

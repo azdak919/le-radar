@@ -1,7 +1,11 @@
 name: Social — La revue (carrousel)
 
 # « La revue » sur les réseaux, publication DISTINCTE de La une (scripts/social/revue-post.mjs, data/social/policy.json formats.revue) :
-# carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en photos ailleurs. Une heure par réseau (Montréal),
+# carrousel de la revue du créneau — PDF document sur LinkedIn, pages 4:5 en photos ailleurs.
+# X, Bluesky et Mastodon : vidéo muette 1080×1080 (revues/<id>/revue.mp4) si elle est en ligne,
+# sinon les 4 premières images du carrousel. Instagram, TikTok, LinkedIn et Facebook ne changent pas.
+# Buffer (X) télécharge l'URL publique au moment de publier ; elle doit rester servie par le-radar.ca.
+# Une heure par réseau (Montréal),
 # dans data/social/policy.json formats.revue.slots : matin Facebook 12 h, X 12 h, Mastodon 12 h, LinkedIn 12 h 30 (semaine) ;
 # soir Facebook 20 h, TikTok 20 h 30 (éteint), Bluesky 21 h, Instagram 21 h 15 (montée du compte), Threads 21 h 30.
 # Les crons GitHub partent souvent en retard : le script passe TÔT (dès qu'une revue sort, puis toutes les 30 min dans la
