@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:07:00.339Z",
+  "updatedAt": "2026-12-02T03:07:47.043Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:21.456Z"
+      "checkedAt": "2026-12-02T03:06:54.586Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:34.579Z"
+      "checkedAt": "2026-12-02T03:07:08.911Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,62 +74,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:37.689Z"
+      "checkedAt": "2026-12-02T03:07:11.479Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "NSIDE!",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/nside"
-      },
-      "next": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
         "start": "22:00",
         "end": "23:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
-      "track": "",
-      "showTitle": "NSIDE!",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:38.558Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Dichotomie 88.3",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/dichotomie-883"
-      },
       "next": {
-        "title": "Les nuits CFAK",
+        "title": "Turn Off The Lights",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "start": "23:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/turn-off-the-lights"
       },
       "track": "",
-      "showTitle": "Dichotomie 88.3",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:40.057Z"
+      "checkedAt": "2026-12-02T03:07:25.339Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": null,
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
+      "track": "",
+      "showTitle": "",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-02T03:07:26.424Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +135,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/shoggoth"
       },
-      "track": "Sophia Stel — Molly In The Club",
+      "track": "PAR.SEK — LES SCARABEES",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -151,7 +144,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T02:06:59.989Z"
+      "checkedAt": "2026-12-02T03:07:46.692Z"
     }
   }
 }
