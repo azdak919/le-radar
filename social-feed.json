@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-02T01:10:44.550Z",
-  "count": 20,
+  "updated": "2026-12-02T01:19:07.698Z",
+  "count": 25,
   "items": [
+    {
+      "name": "Quartier Libre",
+      "institution": "Université de Montréal",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/quartierlibre.ca/",
+          "handle": "@quartierlibre.ca",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/QuartierLibre.ca",
+          "handle": "QuartierLibre.ca",
+          "stats": "Quartier Libre, Montreal. 6,550 followers · 1 talking about this. Magazine indépendant des étudiant(e)s de l'UdeM, émission tous les vendredis à 12 h sur CISM",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/quartierlibre",
+          "handle": "@quartierlibre",
+          "stats": "",
+          "label": "X"
+        }
+      ]
+    },
     {
       "name": "Montréal Campus",
       "institution": "UQAM",
@@ -19,7 +48,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/montrealcampus",
           "handle": "montrealcampus",
-          "stats": "",
+          "stats": "Montréal Campus. 6,236 followers. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
           "label": "Facebook"
         },
         {
@@ -41,7 +70,7 @@
           "type": "facebook",
           "url": "https://facebook.com/ledelitfrancais",
           "handle": "ledelitfrancais",
-          "stats": "",
+          "stats": "Le Délit. 4,675 followers. Le seul journal francophone de l'Université McGill. Chaque mardi sur le campus.",
           "label": "Facebook"
         }
       ]
@@ -63,7 +92,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/themcgilldaily",
           "handle": "themcgilldaily",
-          "stats": "",
+          "stats": "The McGill Daily. 7,209 followers. McGill's alternative journalism school since 1911",
           "label": "Facebook"
         },
         {
@@ -92,7 +121,7 @@
           "type": "facebook",
           "url": "https://facebook.com/thelinknewspaper",
           "handle": "thelinknewspaper",
-          "stats": "",
+          "stats": "The Link. 4,746 followers. The Link is an independent, student-run publication located at H-645 in Concordia’s Hall building",
           "label": "Facebook"
         },
         {
@@ -112,6 +141,28 @@
       ]
     },
     {
+      "name": "Zone Campus",
+      "institution": "Université du Québec à Trois-Rivières",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/zonecampus/",
+          "handle": "@zonecampus",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/zonecampus",
+          "handle": "zonecampus",
+          "stats": "Zone Campus. 2,032 followers. Zone Campus, le journal étudiant indépendant de l'UQTR. Retrouvez nos mots au zonecampus.ca.",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
       "name": "L'Exemplaire",
       "institution": "Université Laval",
       "type": "universite",
@@ -121,7 +172,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/lexemplaire",
           "handle": "lexemplaire",
-          "stats": "",
+          "stats": "L'Exemplaire. 848 followers. Le média-école des étudiants en journalisme de l'Université Laval.",
           "label": "Facebook"
         },
         {
@@ -130,6 +181,28 @@
           "handle": "@lexemplaire",
           "stats": "Le média-école des étudiant.e.s en journalisme de l'Université Laval, Québec.",
           "label": "X"
+        }
+      ]
+    },
+    {
+      "name": "Le Collectif",
+      "institution": "Université de Sherbrooke",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/jlecollectif/",
+          "handle": "@jlecollectif",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/journallecollectif",
+          "handle": "journallecollectif",
+          "stats": "",
+          "label": "Facebook"
         }
       ]
     },
@@ -150,8 +223,30 @@
           "type": "facebook",
           "url": "https://www.facebook.com/WordPresscom",
           "handle": "WordPresscom",
+          "stats": "WordPress.com. 746,415 followers · 296 talking about this. WordPress.com is the best place \nfor your personal blog or business site.",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "La Pige",
+      "institution": "Cégep de Jonquière (ATM – journalisme)",
+      "type": "cegep",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/2008",
+          "handle": "2008",
           "stats": "",
           "label": "Facebook"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/@atmlapige",
+          "handle": "@atmlapige",
+          "stats": "",
+          "label": "YouTube"
         }
       ]
     },
@@ -346,6 +441,42 @@
       ]
     },
     {
+      "name": "Le Club-École",
+      "institution": "UQAM",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/leclubecole/",
+          "handle": "@leclubecole",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/leclubecole",
+          "handle": "leclubecole",
+          "stats": "",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://x.com/LeClubEcole",
+          "handle": "@LeClubEcole",
+          "stats": "",
+          "label": "X"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UCThDl9bMNdsi0FkgRfAxU7g",
+          "handle": "@UCThDl9bMNdsi0FkgRfAxU7g",
+          "stats": "",
+          "label": "YouTube"
+        }
+      ]
+    },
+    {
       "name": "CHYZ 94,3",
       "institution": "Université Laval",
       "type": "universite",
@@ -437,20 +568,6 @@
           "handle": "cjlo1690am",
           "stats": "",
           "label": "Facebook"
-        },
-        {
-          "type": "x",
-          "url": "https://twitter.com/CJLO1690AM",
-          "handle": "@CJLO1690AM",
-          "stats": "We're your friendly campus-community radio station at @concordia. 📻 1690 on the AM dial 💻 https://t.co/t4p6fA8m2k",
-          "label": "X"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/user/CJLO1690",
-          "handle": "@CJLO1690",
-          "stats": "",
-          "label": "YouTube"
         }
       ]
     },

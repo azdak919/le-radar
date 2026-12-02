@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-02T01:09:39.280Z",
+  "updated": "2026-12-02T01:17:40.831Z",
   "total": 1244,
-  "withImage": 1108,
-  "withCredit": 1108,
-  "cited": 799,
+  "withImage": 1115,
+  "withCredit": 1115,
+  "cited": 806,
   "pending": 198,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Le cimetière de mon enfance",
+      "source": "Quartier Libre",
+      "credit": "Photo : Rawpixel",
+      "cited": true,
+      "method": "figcaption-copyright"
+    }
+  ]
 }
