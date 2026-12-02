@@ -1009,24 +1009,6 @@
       "via": "disk",
       "nameKey": "capture-decran-le-2026-11-09-a-20.22.08.png"
     },
-    "538d74dde9131954": {
-      "local": "assets/news-images/538d74dde9131954.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/legal-information-clinic.jpg",
-      "host": "theconcordian.com",
-      "bytes": 20858,
-      "updatedAt": "2026-11-17T10:04:13.482Z",
-      "via": "disk",
-      "nameKey": "legal-information-clinic.jpg"
-    },
-    "0a167e94fcbf5431": {
-      "local": "assets/news-images/0a167e94fcbf5431.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Angine_de_Poitrine_in_May_2026_at_the_Great_Escape_50.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 116852,
-      "updatedAt": "2026-11-17T10:04:13.482Z",
-      "via": "disk",
-      "nameKey": "angine_de_poitrine_in_may_2026_at_the_great_escape_50.jpg"
-    },
     "c14a4773dda7bfda": {
       "local": "assets/news-images/c14a4773dda7bfda.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Rex-Orange-County-Dream-Fatigue.png",
@@ -1364,16 +1346,6 @@
       "updatedAt": "2026-11-20T19:41:20.231Z",
       "via": "origin",
       "nameKey": "rr26_1111_mg_7495.jpg"
-    },
-    "7929864c56244142": {
-      "local": "assets/news-images/7929864c56244142.jpg",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/IMG_4302.png",
-      "host": "www.mcgilldaily.com",
-      "bytes": 138405,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T21:38:22.329Z",
-      "via": "resize-proxy",
-      "nameKey": "img_4302.png"
     },
     "873a3f556402d7f6": {
       "local": "assets/news-images/873a3f556402d7f6.jpg",
@@ -3288,10 +3260,20 @@
       "updatedAt": "2026-12-02T10:11:23.409Z",
       "via": "resize-proxy",
       "nameKey": "4.jpg"
+    },
+    "5450f1f398e801c6": {
+      "local": "assets/news-images/5450f1f398e801c6.webp",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_2415.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 251156,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-02T14:39:46.937Z",
+      "via": "photon-resize",
+      "nameKey": "img_2415.jpg"
     }
   },
-  "updatedAt": "2026-12-02T14:02:15.152Z",
-  "count": 339,
+  "updatedAt": "2026-12-02T14:39:46.949Z",
+  "count": 337,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6445,6 +6427,18 @@
     "cadb52fe0dc57ddb": {
       "reason": "budget",
       "at": "2026-12-02T10:11:23.416Z"
+    },
+    "0a167e94fcbf5431": {
+      "reason": "budget",
+      "at": "2026-12-02T14:39:46.943Z"
+    },
+    "538d74dde9131954": {
+      "reason": "budget",
+      "at": "2026-12-02T14:39:46.945Z"
+    },
+    "7929864c56244142": {
+      "reason": "budget",
+      "at": "2026-12-02T14:39:46.947Z"
     }
   }
 }

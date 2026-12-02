@@ -1,32 +1,14 @@
 {
-  "updated": "2026-12-02T14:01:11.252Z",
-  "total": 1244,
+  "updated": "2026-12-02T14:38:38.380Z",
+  "total": 1245,
   "pool": 67,
   "incomplete": 25,
-  "withLeadExcerpt": 351,
+  "withLeadExcerpt": 352,
   "candidates": 25,
-  "enriched": 0,
+  "enriched": 1,
   "failed": 1,
   "ok": true,
   "samples": [
-    {
-      "title": "Les professeurs en grève",
-      "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
-      "ok": true,
-      "score": 96,
-      "chars": 291,
-      "sample": "Cette décision était attendue depuis le mois dernier, lorsque les membres de la Faculté des arts, de",
-      "changed": false
-    },
-    {
-      "title": "Étudier, sans savoir de quoi demain sera fait",
-      "link": "https://www.delitfrancais.com/2026/11/25/etudier-sans-savoir-de-quoi-demain-sera-fait/",
-      "ok": true,
-      "score": 100,
-      "chars": 474,
-      "sample": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un aveni",
-      "changed": false
-    },
     {
       "title": "Deux mois de Parti québécois",
       "link": "https://www.delitfrancais.com/2026/11/25/deux-mois-de-parti-quebecois/",
@@ -43,6 +25,24 @@
       "score": 100,
       "chars": 424,
       "sample": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années o",
+      "changed": false
+    },
+    {
+      "title": "Les professeurs en grève",
+      "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
+      "ok": true,
+      "score": 96,
+      "chars": 291,
+      "sample": "Cette décision était attendue depuis le mois dernier, lorsque les membres de la Faculté des arts, de",
+      "changed": false
+    },
+    {
+      "title": "Étudier, sans savoir de quoi demain sera fait",
+      "link": "https://www.delitfrancais.com/2026/11/25/etudier-sans-savoir-de-quoi-demain-sera-fait/",
+      "ok": true,
+      "score": 100,
+      "chars": 474,
+      "sample": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un aveni",
       "changed": false
     },
     {
