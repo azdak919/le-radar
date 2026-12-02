@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:07:00.102Z",
+  "updatedAt": "2026-12-02T06:07:16.457Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:16.850Z"
+      "checkedAt": "2026-12-02T06:06:26.698Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Les sentinelles de l'art (reprise)",
-        "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/les-sentinelles-de-lart"
-      },
-      "next": {
         "title": "Mix franco",
         "source": "schedule",
         "start": "01:00",
         "end": "02:00",
         "url": "https://cism893.ca/emissions/mix-franco"
       },
+      "next": {
+        "title": "Fréquence 440",
+        "source": "schedule",
+        "start": "02:00",
+        "end": "03:00",
+        "url": "https://cism893.ca/emissions/frequence-440"
+      },
       "track": "",
-      "showTitle": "Les sentinelles de l'art (reprise)",
+      "showTitle": "Mix franco",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:29.915Z"
+      "checkedAt": "2026-12-02T06:06:39.784Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:36.978Z"
+      "checkedAt": "2026-12-02T06:06:41.928Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:38.065Z"
+      "checkedAt": "2026-12-02T06:06:55.404Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:39.378Z"
+      "checkedAt": "2026-12-02T06:06:56.404Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "11:00",
         "slug": "shoggoth"
       },
-      "track": "Gilla Band — Jacobsons",
+      "track": "Fires in the Distance — Agonal Dreaming",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -149,7 +149,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T05:06:59.753Z"
+      "checkedAt": "2026-12-02T06:07:16.106Z"
     }
   }
 }
