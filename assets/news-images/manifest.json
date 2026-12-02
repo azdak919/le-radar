@@ -966,15 +966,6 @@
       "via": "disk",
       "nameKey": "nst26_pq_government_and_palestine_8109.jpg"
     },
-    "575fc4aea3baee86": {
-      "local": "assets/news-images/575fc4aea3baee86.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-27_900_600_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 193686,
-      "updatedAt": "2026-11-17T10:28:01.807Z",
-      "via": "disk",
-      "nameKey": "yann_rfd-27.jpg"
-    },
     "426e8bffe1cefa87": {
       "local": "assets/news-images/426e8bffe1cefa87.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/10/IMG_0876.jpeg",
@@ -3307,10 +3298,40 @@
       "updatedAt": "2026-12-02T19:09:04.267Z",
       "via": "resize-proxy",
       "nameKey": "design-sans-titre.png"
+    },
+    "3d0a0d13a742791e": {
+      "local": "assets/news-images/3d0a0d13a742791e.png",
+      "remote": "https://cdn.impactcampus.ca/wp-content/uploads/2026/12/02141056/apetul.png",
+      "host": "cdn.impactcampus.ca",
+      "bytes": 143948,
+      "contentType": "image/png",
+      "updatedAt": "2026-12-02T19:40:01.776Z",
+      "via": "origin",
+      "nameKey": "apetul.png"
+    },
+    "d5cc1419b593521a": {
+      "local": "assets/news-images/d5cc1419b593521a.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_0497-2.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 86031,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T19:40:03.104Z",
+      "via": "resize-proxy",
+      "nameKey": "img_0497-2.jpg"
+    },
+    "c07ab9a094edcd28": {
+      "local": "assets/news-images/c07ab9a094edcd28.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_7725.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 111481,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T19:40:03.439Z",
+      "via": "resize-proxy",
+      "nameKey": "img_7725.jpeg"
     }
   },
-  "updatedAt": "2026-12-02T19:09:04.276Z",
-  "count": 342,
+  "updatedAt": "2026-12-02T19:40:03.445Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5307,7 +5328,7 @@
     },
     "d757250a77fad3ef": {
       "reason": "failed",
-      "at": "2026-12-01T19:10:31.999Z"
+      "at": "2026-12-02T19:40:02.190Z"
     },
     "c09c3e7a87e87172": {
       "reason": "budget",
@@ -5559,7 +5580,7 @@
     },
     "ab74741c6af119ea": {
       "reason": "failed",
-      "at": "2026-12-01T19:10:32.166Z"
+      "at": "2026-12-02T19:40:02.615Z"
     },
     "a80f5d612c8133a8": {
       "reason": "budget",
@@ -6492,6 +6513,10 @@
     "51490d55526b4721": {
       "reason": "budget",
       "at": "2026-12-02T19:09:04.274Z"
+    },
+    "575fc4aea3baee86": {
+      "reason": "budget",
+      "at": "2026-12-02T19:40:03.443Z"
     }
   }
 }

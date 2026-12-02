@@ -1,28 +1,35 @@
 {
-  "updated": "2026-12-02T19:10:11.577Z",
-  "total": 1263,
-  "withImage": 1132,
-  "withCredit": 1132,
-  "cited": 807,
-  "pending": 214,
+  "updated": "2026-12-02T19:41:15.432Z",
+  "total": 1266,
+  "withImage": 1135,
+  "withCredit": 1135,
+  "cited": 809,
+  "pending": 211,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 3,
+  "citedNew": 4,
+  "fallbackNew": 56,
   "samples": [
     {
-      "title": "Entendre l’urgence : la réalité des répartiteurs",
+      "title": "Devrait-on rendre obligatoire la sieste ?",
       "source": "La Pige",
-      "credit": "Photo : Julianne Landry",
+      "credit": "Photo : Merlin Restoux–Pinglot",
       "cited": true,
       "method": "body-line"
     },
     {
-      "title": "Le chalet québécois, entre héritage culturel et privilège",
+      "title": "Peut-on devenir daltonien au cours de sa vie?",
       "source": "La Pige",
-      "credit": "Photo : La Pige",
+      "credit": "Photo : Étienne Harvey-Soucy",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "L’association des parents étudiants fête ses 20 ans!",
+      "source": "Impact Campus",
+      "credit": "Photo : Impact Campus",
       "cited": false,
       "method": null
     }
