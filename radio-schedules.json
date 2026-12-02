@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:51:56.133Z",
+  "updatedAt": "2026-12-02T06:31:37.574Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -337,9 +337,9 @@
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-11-30T21:51:56.133Z",
+      "checkedAt": "2026-12-02T06:31:37.574Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 36
@@ -1108,10 +1108,12 @@
       ],
       "checkedAt": "2026-11-30T21:51:56.133Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "cism",
       "name": "CISM 89,3",
-      "coveragePercent": 100
+      "coveragePercent": 100,
+      "unverified": true,
+      "retainedReason": "source-collapsed"
     },
     "ckut": {
       "grid": [
@@ -1719,9 +1721,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-11-30T21:51:56.133Z",
+      "checkedAt": "2026-12-02T06:31:37.574Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2579,9 +2581,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-11-30T21:51:56.133Z",
+      "checkedAt": "2026-12-02T06:31:37.574Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2887,11 +2889,11 @@
       ],
       "sources": [
         "cfak:https://www.cfak.ca/programmation/",
-        "published-page-data:https://www.cfak.ca/_nuxt/static/1795544435/programmation/payload.js"
+        "published-page-data:https://www.cfak.ca/_nuxt/static/1796148469/programmation/payload.js"
       ],
-      "checkedAt": "2026-11-30T21:51:56.133Z",
+      "checkedAt": "2026-12-02T06:31:37.574Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 50
@@ -3033,13 +3035,6 @@
         },
         {
           "day": 4,
-          "start": "14:00",
-          "end": "15:00",
-          "title": "Dans les airs",
-          "url": "https://www.choq.ca/balados/dans-les-airs"
-        },
-        {
-          "day": 4,
           "start": "15:30",
           "end": "16:30",
           "title": "Palmarès CHOQ.ca",
@@ -3105,9 +3100,9 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-11-30T21:51:56.133Z",
+      "checkedAt": "2026-12-02T06:31:37.574Z",
       "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-11-30T21:51:56.133Z",
+      "attemptedAt": "2026-12-02T06:31:37.574Z",
       "id": "choq",
       "name": "CHOQ.ca",
       "coveragePercent": 18
