@@ -18,6 +18,7 @@
 // Usage : node scripts/social/revue-post.mjs [--gate] [--slot auto|matin|soir] [--now ISO]
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { POLICY, torontoDay } from './policy.mjs';
 import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant } from './une-lib.mjs';
@@ -28,6 +29,9 @@ import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
 import { torontoWeekday } from './policy.mjs';
 
+const require = createRequire(import.meta.url);
+const { coverQuietLine } = require('../revue/revue-linkedin.js');
+const { revueWantsVideo } = require('../revue/revue-video.js');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const STATE = path.join(ROOT, 'data/social/revue-state.json');
 const IG_STATE = path.join(ROOT, 'data/social/instagram-state.json');
@@ -47,6 +51,16 @@ export const NETS = ['linkedin', 'facebook', 'instagram', 'x', 'threads', 'blues
 export const BUFFER_NETS = new Set(['linkedin', 'facebook', 'instagram', 'x', 'threads', 'tiktok']);
 /** Vidéo muette 1:1. Instagram, TikTok, LinkedIn et Facebook gardent leurs carrousels. */
 export const VIDEO_NETS = new Set(['x', 'bluesky', 'mastodon']);
+/**
+ * Vidéo seulement pour X, Bluesky et Mastodon, et seulement si la revue compte
+ * au moins 2 articles. En dessous, ces réseaux reçoivent les images fixes.
+ * X exige une URL publique ; Bluesky et Mastodon acceptent le fichier local.
+ */
+export function videoForNet(net, { model, video } = {}) {
+  if (!VIDEO_NETS.has(net) || !revueWantsVideo(model) || !video) return null;
+  if (net === 'x') return video.url ? video : null;
+  return video.file || video.url ? video : null;
+}
 /** Images par réseau : X, Bluesky et Mastodon 4 au plus (repli si la vidéo manque) ; les autres, tout le carrousel. */
 const MAX_IMAGES = { x: 4, bluesky: 4, mastodon: 4 };
 
@@ -156,9 +170,11 @@ export function revueText(net, model, { limit = 2000, hashtags = 1 } = {}) {
   const emoji = ed.emoji ? ed.emoji + ' ' : '';
   const head = `${emoji}${ed.label || 'La revue'} · ${frDate(ed.day)}`;
   const nArt = `${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec`;
+  const quiet = coverQuietLine(sm);
+  const lc = (s) => s.replace(/^\p{L}/u, (c) => c.toLocaleLowerCase('fr-CA'));
   const intro = items.length
     ? (total > items.length ? `${nArt}, choisis parmi les ${total} de la revue. Faites défiler ➡️` : `${nArt}. Faites défiler ➡️`)
-    : 'Pas de nouvel article des médias étudiants depuis la dernière revue : place au sport et aux radios étudiantes ➡️';
+    : `Pas de nouvel article des médias étudiants depuis la dernière revue : ${lc(quiet)} ➡️`;
   const line = (it) => `• ${it.title}${it.source ? ` — ${it.source}` : ''}`;
   const sport = [...(sm.sports?.results || []).slice(0, 1), ...(sm.sports?.next || [])][0];
   const show = (sm.radio || [])[0];
@@ -176,10 +192,10 @@ export function revueText(net, model, { limit = 2000, hashtags = 1 } = {}) {
   const build = (n, withExtra = true) => {
     if (style === 'accroche') {
       const lead = items[0] ? `À la une : ${items[0].title} (${items[0].source}).` : (sport ? `${sportText(sport)}.` : '');
-      return [`${emoji}${ed.label || 'La revue'} du ${frShort(ed.day)} : ${items.length ? `${nArt} à faire défiler ➡️` : 'sport et radios étudiantes à faire défiler ➡️'}`, lead, 'La revue complète : lien en bio.', tags.join(' ')].filter(Boolean).join('\n');
+      return [`${emoji}${ed.label || 'La revue'} du ${frShort(ed.day)} : ${items.length ? `${nArt} à faire défiler ➡️` : `${lc(quiet)} à faire défiler ➡️`}`, lead, 'La revue complète : lien en bio.', tags.join(' ')].filter(Boolean).join('\n');
     }
     if (style === 'courte') {
-      return [head, `${items.length ? `${nArt} à faire défiler 👇` : 'Sport et radios étudiantes 👇'}${n ? '\n' + items.slice(0, n).map(line).join('\n') : ''}`, url, tags.join(' ')].filter(Boolean).join('\n\n');
+      return [head, `${items.length ? `${nArt} à faire défiler 👇` : `${quiet} 👇`}${n ? '\n' + items.slice(0, n).map(line).join('\n') : ''}`, url, tags.join(' ')].filter(Boolean).join('\n\n');
     }
     const list = items.slice(0, n).map(line).concat(more(n) ? [more(n)] : []).join('\n');
     return [head, intro + (list ? '\n' + list : ''), style === 'longue' && withExtra ? extra.join('\n') : '', cta, credit, tags.join(' ')].filter(Boolean).join('\n\n');
@@ -352,10 +368,15 @@ async function main() {
   const rv = revueFor(slot);
   if (!rv.ok) { console.log(rv.why); if (!dry) delete state[slot.revueId]; return; }
   const key = `${slot.day}:${slot.id}`;
-  const [doc, images, ttImages, video] = await Promise.all([linkedinCarousel(key), revueCarousel(key), tiktokCarousel(key), revueVideo(key, { root: ROOT })]);
+  const wantsVideo = revueWantsVideo(rv.model);
+  const [doc, images, ttImages, video] = await Promise.all([
+    linkedinCarousel(key), revueCarousel(key), tiktokCarousel(key),
+    wantsVideo ? revueVideo(key, { root: ROOT }) : null,
+  ]);
   const texts = revueTexts(nets, rv.model);
   for (const [n, v] of Object.entries(texts)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text}`);
-  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'} ; TikTok ${ttImages ? ttImages.length + ' en ligne' : 'absent'} ; vidéo ${video?.url ? 'en ligne' : video?.file ? 'locale, URL pas encore publique' : 'absente'}.`);
+  const videoNote = !wantsVideo ? 'non prévue (moins de 2 articles)' : video?.url ? 'en ligne' : video?.file ? 'locale, URL pas encore publique' : 'absente';
+  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'} ; TikTok ${ttImages ? ttImages.length + ' en ligne' : 'absent'} ; vidéo ${videoNote}.`);
   if (dry) { console.log('Essai (DRY_RUN) : aucun envoi.'); return; }
   if (CFG.publish !== true) { console.log('Publication désactivée (formats.revue.publish = false).'); return; }
   const igState = rd(IG_STATE, {});
@@ -368,11 +389,11 @@ async function main() {
     // Bluesky et Mastodon ne se programment pas : on attend leur heure (passage suivant, toutes les 30 min).
     if (!BUFFER_NETS.has(n) && Date.now() < dueFor(slot, n) - 2 * 60e3) { console.log(`${n} : à ${slot.networks[n]}, publication au premier passage après cette heure.`); continue; }
     const when = BUFFER_NETS.has(n) ? whenFor(slot, n, Date.now()) : { now: true };
-    if (n === 'x' && xVideoDecision({ video, dueAt: when.dueAt, now: Date.now() }) === 'wait') {
+    if (n === 'x' && wantsVideo && xVideoDecision({ video, dueAt: when.dueAt, now: Date.now() }) === 'wait') {
       console.log(`${n} : vidéo pas encore en ligne sur le-radar.ca, nouvel essai au prochain passage.`);
       continue;
     }
-    const videoFor = VIDEO_NETS.has(n) && (n === 'x' ? video?.url : (video?.file || video?.url)) ? video : null;
+    const videoFor = videoForNet(n, { model: rv.model, video });
     if (n === 'linkedin' ? !doc : n === 'tiktok' ? !ttImages : (!images && !videoFor)) { console.log(`${n} : carrousel pas encore en ligne, nouvel essai au prochain passage.`); continue; }
     try {
       const r = await sendOne(n, { text: t.text, doc, images: n === 'tiktok' ? (ttImages || images) : images, model: rv.model, env, igState, slot, when, video: videoFor });

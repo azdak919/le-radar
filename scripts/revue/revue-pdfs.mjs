@@ -24,6 +24,7 @@ import { publishRevueVideo } from './revue-video-encode.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
 const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, dropBrokenCoverCards, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { revueWantsVideo } = createRequire(import.meta.url)('./revue-video.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -239,27 +240,33 @@ async function printLinkedIn(browser, id) {
   console.log(`   carrousel-1..${n}.jpg carrousel.json`);
   await page.close();
   await printTikTok(browser, id, model);
-  // Vidéo muette 1:1 (X, Bluesky, Mastodon). Un échec ne bloque pas les carrousels :
-  // la publication retombe sur les 4 images fixes.
-  try {
-    const ranked = socialModel(raw, { root, notBefore, extra, max: 40 }).items;
-    const dayMedia = [...new Set((raw.items || []).map((it) => it?.source).filter(Boolean))];
-    await publishRevueVideo(browser, {
-      id, root, port: PORT,
-      model: { ...model, items: ranked.length ? ranked : model.items, dayMedia },
-      routeImages: async (route) => {
-        if (/icon-512|favicon/i.test(route.request().url())) { await route.continue(); return; }
-        try {
-          const res = await route.fetch();
-          const buf = await res.body();
-          let out = buf;
-          try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', '1080x1080>', '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
-          await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
-        } catch { await route.continue(); }
-      },
-    });
-  } catch (e) {
-    console.log(`::warning::vidéo muette de ${id} non générée (${e.message || e}) ; X, Bluesky et Mastodon resteront sur les images.`);
+  // Vidéo muette 1:1 (X, Bluesky, Mastodon) seulement à partir de 2 articles.
+  // En dessous, les images fixes restent plus confortables à lire (horaires, édition courte).
+  // Un échec d'encodage ne bloque pas les carrousels : la publication retombe sur les images.
+  if (!revueWantsVideo(raw)) {
+    for (const name of ['revue.mp4', 'revue-video.json']) rmSync(join(outDir, name), { force: true });
+    console.log(`   revue.mp4 non générée (${(raw.items || []).length} article) : X, Bluesky et Mastodon restent sur les images.`);
+  } else {
+    try {
+      const ranked = socialModel(raw, { root, notBefore, extra, max: 40 }).items;
+      const dayMedia = [...new Set((raw.items || []).map((it) => it?.source).filter(Boolean))];
+      await publishRevueVideo(browser, {
+        id, root, port: PORT,
+        model: { ...model, items: ranked.length ? ranked : model.items, dayMedia },
+        routeImages: async (route) => {
+          if (/icon-512|favicon/i.test(route.request().url())) { await route.continue(); return; }
+          try {
+            const res = await route.fetch();
+            const buf = await res.body();
+            let out = buf;
+            try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', '1080x1080>', '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+            await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
+          } catch { await route.continue(); }
+        },
+      });
+    } catch (e) {
+      console.log(`::warning::vidéo muette de ${id} non générée (${e.message || e}) ; X, Bluesky et Mastodon resteront sur les images.`);
+    }
   }
 }
 

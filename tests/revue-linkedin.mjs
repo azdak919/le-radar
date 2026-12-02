@@ -300,3 +300,51 @@ console.log('revue-linkedin (genre et TikTok 9:16) : ok');
   assert.match(alts[0], /^Couverture : La revue du soir du Radar, mercredi 25 novembre 2026\. À la une :/);
 }
 console.log('revue-linkedin (couverture sommaire) : ok');
+
+// Sans article : jamais « 0 article ». La ligne nomme les matchs, les radios, ou les deux.
+{
+  const { carouselAlts, coverQuietLine } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  const edition = { emoji: '🌙', label: 'La revue du soir', day: '2026-12-02' };
+  const next = [{ emoji: '🏀', sport: 'Basketball (F)', sportKey: 'basketball', kind: 'avenir', verb: 'reçoit', date: '2026-12-05', time: '19:00', teams: [{ name: 'Rouge et Or', inst: 'Université Laval' }, { name: 'Carabins', inst: 'UdeM' }] }];
+  const results = [{ emoji: '🏒', sport: 'Hockey (H)', sportKey: 'hockey', kind: 'resultat', date: '2026-12-01', teams: [{ name: 'Rouge et Or', inst: 'Université Laval', score: 3 }, { name: 'Carabins', inst: 'UdeM', score: 2 }] }];
+  const radio = [{ station: 'CHYZ 94,3', shows: [{ title: 'Funk Connection', when: '19 h 30 à 21 h 30' }] }];
+  const image = { url: '/assets/stock-images/3b4417fae26393d1.jpg', credit: 'Photo : campus' };
+  const coverOf = (html) => html.split(/<section class="li-page/).slice(1)[0];
+  const both = renderLinkedInCarousel({ edition, items: [], totalItems: 0, sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(both, /0 article/);
+  assert.match(coverOf(both), /Horaire des prochains matchs et radios étudiantes · glissez →/);
+  assert.match(coverOf(both), /li-cover--quiet/);
+  assert.match(coverOf(both), /li-swipe--quiet/, 'la ligne reste en bas de la photo, comme le décompte habituel');
+  assert.match(both, /li-cover--quiet \.li-credit--cover \{[^}]*bottom: 108px/, 'crédit de campus au-dessus du pied');
+  assert.match(both, /Basketball féminin/);
+  assert.doesNotMatch(both, /week-end|\([FHM]\)/i);
+  assert.ok((both.match(/<section class="li-page/g) || []).length >= 2, 'carrousel 4:5 : couverture et fin, inchangé');
+  const tt = renderTikTokCarousel({ edition, items: [], sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(tt, /0 article/);
+  assert.match(coverOf(tt), /Horaire des prochains matchs et radios étudiantes/);
+  assert.match(coverOf(tt), /Glissez\u00A0→/);
+  assert.doesNotMatch(coverOf(tt), /li-cover__img|À la une/, 'TikTok : sommaire, pas la photo pleine du 4:5');
+  const games = renderLinkedInCarousel({ edition, items: [], sports: { results: [], next }, radio: [], image });
+  assert.match(coverOf(games), /Horaire des prochains matchs · glissez →/);
+  assert.doesNotMatch(coverOf(games), /radios étudiantes/);
+  const radios = renderLinkedInCarousel({ edition, items: [], sports: { results: [], next: [] }, radio, image });
+  assert.match(coverOf(radios), /Horaires des radios étudiantes · glissez →/);
+  assert.doesNotMatch(coverOf(radios), /prochains matchs/);
+  const scored = renderLinkedInCarousel({ edition, items: [], sports: { results, next: [] }, radio: [], image });
+  assert.match(coverOf(scored), /Résultats du sport étudiant · glissez →/);
+  assert.match(scored, /Hockey masculin/);
+  const alts = carouselAlts({ edition, items: [], sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(alts.join('\n'), /0 article/);
+  assert.match(alts[0], /Horaire des prochains matchs et radios étudiantes/);
+  assert.equal(coverQuietLine({ sports: { next }, radio }), 'Horaire des prochains matchs et radios étudiantes');
+  const one = renderLinkedInCarousel({ edition, items: [{ title: 'Un seul papier', source: 'Le Délit', image: '/assets/icon-512.png' }], sports: { results: [], next }, radio, image });
+  assert.match(coverOf(one), /1 article des médias étudiants du Québec · glissez →/);
+  assert.match(one, /À la une/);
+  assert.doesNotMatch(coverOf(one), /li-swipe--quiet/);
+  assert.doesNotMatch(one, /0 article/);
+  const many = renderLinkedInCarousel(model);
+  assert.match(many, /article/);
+  assert.doesNotMatch(many, /0 article/);
+  assert.match(many, /<section class="li-page/);
+}
+console.log('revue-linkedin (couverture sans article) : ok');

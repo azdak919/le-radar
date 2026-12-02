@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const IC = require('../institution-color-lib.js');
 const core = require('../social/match-list-core.cjs');
-const { coverHighlights, coverPhotos, sportLabelFr } = require('./revue-linkedin.js');
+const { coverHighlights, coverPhotos, sportLabelFr, coverQuietLine } = require('./revue-linkedin.js');
 
 const W = 1080, H = 1080;
 const COVER_S = 2.2, SLIDE_S = 2.4;
@@ -111,8 +111,8 @@ function videoRadios(model, max = MAX_RADIOS) {
   return out;
 }
 
-function countLine(shown, total) {
-  if (!shown) return 'Sport et radios étudiantes';
+function countLine(shown, total, model) {
+  if (!shown) return coverQuietLine(model);
   const n = `${shown} article${shown > 1 ? 's' : ''}`;
   return total > shown ? `${n} parmi les ${total} de la revue` : `${n} des médias étudiants du Québec`;
 }
@@ -148,7 +148,7 @@ function coverPage(model, picked, segs, index, total) {
   const cards = photos.map((url) => `<figure class="rv-card"><img src="${esc(url)}" alt="" /></figure>`).join('');
   const rows = picked.map((it) => `<li><span class="rv-src" style="color:${videoInk(it, COVER_BG, 7)}">${esc(it.source || it.theme || it.institution || '')}</span><span class="rv-stitle">${esc(it.title || '')}</span></li>`).join('');
   const media = dayMedia(model, picked);
-  const foot = [countLine(picked.length, model.totalItems ?? (model.items || []).length), ...media].filter(Boolean).join(' · ');
+  const foot = [countLine(picked.length, model.totalItems ?? (model.items || []).length, model), ...media].filter(Boolean).join(' · ');
   return `<section ${slideAttrs('cover', segs, index, COVER_S, false)}>
   ${barHtml(segs, index)}
   <p class="rv-count">${index + 1} / ${total}</p>
@@ -247,7 +247,7 @@ function renderRevueVideo(model = {}) {
   const alt = [
     `${ed.label || 'La revue'} du ${frDateLong(ed.day)}.`.replace(/\s+\./, '.'),
     picked.map((it) => it.title).filter(Boolean).join(' ; '),
-    'Sport étudiant et radios étudiantes.',
+    picked.length ? 'Sport étudiant et radios étudiantes.' : `${coverQuietLine(model)}.`,
     REVUES_URL,
   ].filter(Boolean).join(' ').replace(/\s+/g, ' ').slice(0, 1400);
   const duration = Math.round(slides.reduce((n, s) => n + s.duration, 0) * 10) / 10;
@@ -482,7 +482,18 @@ function fitRevueVideo() {
   return { titles };
 }
 
+/** Vidéo muette seulement à partir de 2 articles. En dessous, les images fixes restent lisibles. */
+const VIDEO_MIN_ARTICLES = 2;
+function revueArticleCount(model) {
+  if (Number.isInteger(model?.totalItems)) return model.totalItems;
+  return Array.isArray(model?.items) ? model.items.length : 0;
+}
+function revueWantsVideo(model) {
+  return revueArticleCount(model) >= VIDEO_MIN_ARTICLES;
+}
+
 module.exports = {
   renderRevueVideo, fitRevueVideo, barLayout, videoInk, videoSports, COVER_S, SLIDE_S,
   MAX_ARTICLES, W, H, BAR_H, BAR_GAP, COVER_BG, PAPER, FILL, WORDMARK,
+  revueWantsVideo, revueArticleCount, VIDEO_MIN_ARTICLES,
 };

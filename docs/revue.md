@@ -196,9 +196,13 @@ Désactiver : repasser `"publish": false`. Les pages déjà publiées restent ; 
 
 ## Vidéo muette (X, Bluesky, Mastodon)
 
-À chaque édition, `scripts/revue/revue-pdfs.mjs` écrit aussi `revues/<id>/revue.mp4` et `revue-video.json` : carré 1080×1080, H.264 High (`avc1`), `yuv420p`, `+faststart`, 30 im/s, **sans piste audio**, en principe 1 à 2 Mo. Couverture 2,2 s, jusqu'à 6 articles 2,4 s, carton final 2,4 s. La barre du haut a un segment par diapositive ; le segment actif se remplit pendant la diapositive.
+La vidéo n'est générée et publiée que si la revue compte **au moins 2 articles**. Avec 0 ou 1 article, `revue.mp4` n'est pas produit : X, Bluesky et Mastodon reçoivent les images fixes du carrousel, pour que les horaires de matchs et une édition courte restent lisibles et zoomables. Instagram, TikTok, LinkedIn et Facebook gardent leurs carrousels dans tous les cas.
 
-La marque (icône `/assets/icon-512.png` + `LE-RADAR.ca`) est sur chaque diapositive : plus grande sur la couverture, en tête des articles et du carton. Instagram, TikTok, LinkedIn et Facebook gardent leurs carrousels (4:5 ou 9:16).
+À partir de 2 articles, `scripts/revue/revue-pdfs.mjs` écrit `revues/<id>/revue.mp4` et `revue-video.json` : carré 1080×1080, H.264 High (`avc1`), `yuv420p`, `+faststart`, 30 im/s, **sans piste audio**, en principe 1 à 2 Mo. Couverture 2,2 s, jusqu'à 6 articles 2,4 s, carton final 2,4 s. La barre du haut a un segment par diapositive ; le segment actif se remplit pendant la diapositive.
+
+La marque (icône `/assets/icon-512.png` + `LE-RADAR.ca`) est sur chaque diapositive : plus grande sur la couverture, en tête des articles et du carton.
+
+Couverture sans article : la ligne de décompte ne dit jamais « 0 article ». Elle nomme ce que l'édition contient (horaire des prochains matchs, radios étudiantes, résultats, ou la combinaison présente). Le texte du post et le texte alternatif de la couverture disent la même chose.
 
 Publication (`scripts/social/revue-post.mjs`, flux « Social — La revue ») :
 

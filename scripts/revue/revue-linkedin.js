@@ -103,8 +103,26 @@ function coverPhotos(items = []) {
   }
   return out;
 }
+/**
+ * Couverture sans article : on nomme ce que l'édition contient vraiment.
+ * Jamais « 0 article des médias étudiants du Québec ».
+ */
+function coverQuietLine(model = {}) {
+  const next = (model.sports?.next || []).length > 0;
+  const results = (model.sports?.results || []).length > 0;
+  const radio = (model.radio || []).some((r) => (r.shows || []).length);
+  if (next && results && radio) return 'Prochains matchs, résultats et radios étudiantes';
+  if (next && radio) return 'Horaire des prochains matchs et radios étudiantes';
+  if (results && radio) return 'Résultats du sport étudiant et radios étudiantes';
+  if (next && results) return 'Prochains matchs et résultats du sport étudiant';
+  if (next) return 'Horaire des prochains matchs';
+  if (results) return 'Résultats du sport étudiant';
+  if (radio) return 'Horaires des radios étudiantes';
+  return 'Sport et radios étudiantes';
+}
 // Même phrase que l’ancienne couverture : le décompte de l’édition, puis « Glissez → » sur sa ligne.
 function editionCountLine(model, total) {
+  if (!total) return coverQuietLine(model);
   const n = `${total} article${total > 1 ? 's' : ''}`;
   return model.totalItems > total
     ? `${n} choisi${total > 1 ? 's' : ''} parmi les ${model.totalItems} de la revue`
@@ -417,16 +435,14 @@ function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
   const plan = sportsPlan(model, items.length);
   const shows = (model.radio || []).flatMap((r) => (r.shows || []).slice(0, 1).map((s) => ({ station: r.station, ...s }))).slice(0, 4);
   const total = items.length;
-  const swipe = model.totalItems > total
-    ? `${total} articles choisis parmi les ${model.totalItems} de la revue`
-    : `${total} article${total > 1 ? 's' : ''} des médias étudiants du Québec`;
+  const swipe = editionCountLine(model, total);
   const pages = tiktok ? [
     sommaireCover(model, items),
     ...items.map((it) => tiktokArticlePage(it, model)),
     ...plan.pages.map((blk) => sportsPage(blk, { tiktok: true })),
     tiktokFinalePage(plan, shows),
   ] : [
-    `<section class="li-page li-cover">
+    `<section class="li-page li-cover${items.length ? '' : ' li-cover--quiet'}">
   ${cover ? `<img class="li-cover__img" src="${esc(cover)}" alt="" />` : ''}
   <div class="li-cover__shade"></div>
   <div class="li-cover__content">
@@ -434,7 +450,7 @@ function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
     <p class="li-edition">${esc(model.edition?.emoji || '')} ${esc(model.edition?.label || 'La revue')}</p>
     <p class="li-date">${esc(frDate(model.edition?.day))}</p>
     ${lead.title ? `<p class="li-lead-k">À la une · ${esc(lead.source || '')}</p><h1 class="li-lead">${esc(clip(lead.title, 120))}</h1>` : ''}
-    <p class="li-swipe">${swipe} · glissez →</p>
+    <p class="li-swipe${lead.title ? '' : ' li-swipe--quiet'}">${esc(swipe)} · glissez →</p>
   </div>
   ${model.image?.credit ? `<span class="li-credit li-credit--cover">${esc(model.image.credit)}</span>` : ''}
   ${creditsLine('li-credits--cover')}
@@ -485,6 +501,10 @@ html, body { background: #111; }
 .li-lead-k { margin-top: auto; font: 700 28px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #f3c1e3; }
 .li-lead { margin-top: 18px; font: 700 64px/1.08 var(--serif); }
 .li-swipe { margin-top: 30px; font: 600 30px/1.3 var(--sans); color: #eee; }
+.li-cover .li-swipe--quiet { margin-top: auto; }
+/* Édition sans article : crédit de la photo de campus, souvent long, au-dessus du pied. */
+.li-cover--quiet .li-cover__content { bottom: 168px; }
+.li-cover--quiet .li-credit--cover { left: 64px; right: 64px; bottom: 108px; max-width: none; text-align: right; background: none; color: rgba(255,255,255,.8); padding: 0; }
 .li-credit--cover { bottom: 24px; right: 24px; }
 .li-credits--cover { position: absolute; left: 64px; right: 300px; bottom: 26px; margin: 0; color: rgba(255,255,255,.75); z-index: 2; }
 /* Articles */
@@ -635,8 +655,11 @@ function carouselAlts(model = {}) {
   const ed = `${model.edition?.label || 'La revue'} du Radar, ${frDate(model.edition?.day)}`;
   const lead = items[0];
   const plan = sportsPlan(model, items.length), shows = (model.radio || []).some((r) => (r.shows || []).length);
+  const countBit = items.length
+    ? `${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec`
+    : coverQuietLine(model);
   return [
-    `Couverture : ${ed}.${lead?.title ? ` À la une : ${lead.title} (${lead.source || ''}).` : ''} ${items.length} article${items.length > 1 ? 's' : ''} des médias étudiants du Québec.`,
+    `Couverture : ${ed}.${lead?.title ? ` À la une : ${lead.title} (${lead.source || ''}).` : ''} ${countBit}.`,
     ...items.map((it, i) => `Article ${i + 1} sur ${items.length} : ${it.title}. ${authorsOf(it) ? `Par ${authorsOf(it)}, ` : ''}${it.source || ''}.${it.resume || it.excerpt ? ' ' + clip(it.resume || it.excerpt, 230) : ''}`),
     ...plan.pages.map((blk) => `${blk.title}${blk.sub ? `, ${blk.sub.replace(/^./, (c) => c.toLowerCase())}` : ''} : ${sportsAlt(blk)}`),
     `Et aussi : ${plan.inline ? `sport étudiant (${sportsAlt(plan.inline)})${shows ? ' et ' : ''}` : ''}${shows ? 'radios étudiantes' : ''}${plan.inline || shows ? '. ' : ''}Toutes les revues sur ${REVUES_URL.replace(/^https?:\/\//, '').replace(/\/$/, '')}.`,
@@ -654,4 +677,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, coverHighlights, mediaInk, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, coverHighlights, coverQuietLine, mediaInk, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
