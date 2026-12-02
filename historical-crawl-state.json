@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-26T17:18:59.849Z",
+  "updated": "2026-12-02T03:35:23.828Z",
   "sources": {
     "la-pige": {
       "strategy": "wordpress-rest",
@@ -132,18 +132,18 @@
     },
     "the-campus": {
       "strategy": "unsupported",
-      "lastAttemptAt": "2026-11-01T13:47:16.419Z",
+      "lastAttemptAt": "2026-12-02T03:35:16.579Z",
       "error": "wordpress_http_404",
-      "retryAt": "2026-12-01T13:47:16.419Z",
-      "windowStart": "2023-11-01T19:47:16.342Z",
+      "retryAt": "2027-01-01T03:35:16.579Z",
+      "windowStart": "2023-12-02T09:35:16.491Z",
       "windowYears": 3
     },
     "the-link": {
       "strategy": "unsupported",
-      "lastAttemptAt": "2026-11-01T13:47:16.683Z",
+      "lastAttemptAt": "2026-12-02T03:35:16.998Z",
       "error": "wordpress_http_404",
-      "retryAt": "2026-12-01T13:47:16.683Z",
-      "windowStart": "2023-11-01T19:47:16.342Z",
+      "retryAt": "2027-01-01T03:35:16.998Z",
+      "windowStart": "2023-12-02T09:35:16.491Z",
       "windowYears": 3
     },
     "the-mcgill-daily": {
@@ -160,11 +160,14 @@
     },
     "the-plant": {
       "strategy": "unsupported",
-      "lastAttemptAt": "2026-11-01T13:47:17.777Z",
-      "error": "wordpress_http_404",
-      "retryAt": "2026-12-01T13:47:17.777Z",
-      "windowStart": "2023-11-01T19:47:16.342Z",
-      "windowYears": 3
+      "lastAttemptAt": "2026-12-02T03:35:22.299Z",
+      "error": null,
+      "retryAt": null,
+      "windowStart": "2023-12-02T09:35:16.491Z",
+      "windowYears": 3,
+      "nextPage": 5,
+      "totalPages": 8,
+      "lastSuccessAt": "2026-12-02T03:35:22.299Z"
     },
     "the-tribune": {
       "strategy": "wordpress-rest",
