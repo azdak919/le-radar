@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:10:43.770Z",
+  "updated": "2026-12-02T11:40:09.853Z",
   "total": 1244,
   "withPhoto": 1130,
   "withStock": 119,
@@ -9,9 +9,9 @@
   "pageScraped": 7,
   "photosRecovered": 7,
   "imagesCleared": 0,
-  "stockSearches": 3,
-  "stockFound": 21,
-  "campusBankFound": 17,
+  "stockSearches": 6,
+  "stockFound": 19,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -21,10 +21,28 @@
       "image": null
     },
     {
+      "title": "25 ans de cinéma… et de souvenirs!",
+      "link": "https://montrealcampus.ca/2026/11/05/25-ans-de-cinema-et-de-souvenirs/",
+      "reason": "no-stock-match",
+      "image": "https://montrealcampus.ca/wp-content/uploads/2026/09/Uber-One-for-Students-RIDES-WEB-728x80-CA-FR.jpg"
+    },
+    {
+      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
+      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+    },
+    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
       "image": null
+    },
+    {
+      "title": "Should Quebec pass on first-past-the-post?",
+      "link": "https://theconcordian.com/2026/11/quebec-first-past-the-post",
+      "reason": "stock-too-small",
+      "image": "https://theconcordian.com/wp-content/uploads/2026/09/NobileHannah_290926_ElectionSwingRidings_VOL44-2-1024x683.jpg"
     },
     {
       "title": "Battling Adversity",
