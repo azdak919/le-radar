@@ -7,7 +7,7 @@ import path from 'node:path';
 export const PDS = 'https://bsky.social';
 export const MAX_BLOB = 976 * 1024;
 
-export function createBluesky({ handle, password, fetchImpl = fetch, pds = PDS }) {
+export function createBluesky({ handle, password, fetchImpl = fetch, pds = PDS, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), videoService = 'https://video.bsky.app' }) {
   let s = null;
   async function x(method, nsid, { body, query, raw, type } = {}) {
     const u = `${pds}/xrpc/${nsid}${query ? '?' + new URLSearchParams(query) : ''}`;
@@ -39,6 +39,42 @@ export function createBluesky({ handle, password, fetchImpl = fetch, pds = PDS }
         if (buf.length > MAX_BLOB) return null;
       }
       return (await x('POST', 'com.atproto.repo.uploadBlob', { raw: buf, type })).blob;
+    },
+    /**
+     * Vidéo MP4 (service vidéo Bluesky, pas le PDS : le blob dépasse souvent 1 Mo).
+     * Jeton de service `app.bsky.video.uploadVideo`, puis attente de JOB_STATE_COMPLETED.
+     * `input` : Buffer, ou URL http(s).
+     */
+    async uploadVideo(input, { name = 'revue.mp4' } = {}) {
+      let buf = Buffer.isBuffer(input) ? input : null;
+      if (!buf && typeof input === 'string') {
+        const r = await fetchImpl(input, { signal: AbortSignal.timeout(60000) });
+        if (!r.ok) throw new Error(`vidéo Bluesky illisible (${r.status})`);
+        buf = Buffer.from(await r.arrayBuffer());
+      }
+      if (!buf || buf.length < 32 || buf.length > 50 * 1024 * 1024) throw new Error('vidéo Bluesky hors limite');
+      const auth = await x('GET', 'com.atproto.server.getServiceAuth', { query: { aud: 'did:web:video.bsky.app', lxm: 'app.bsky.video.uploadVideo' } });
+      const token = auth.token;
+      if (!token) throw new Error('jeton vidéo Bluesky absent');
+      const up = await fetchImpl(`${videoService}/xrpc/app.bsky.video.uploadVideo?did=${encodeURIComponent(s.did)}&name=${encodeURIComponent(name)}`, {
+        method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'video/mp4' }, body: buf, signal: AbortSignal.timeout(120000),
+      });
+      const job = await up.json().catch(() => ({}));
+      if (!up.ok) throw new Error(`Bluesky uploadVideo ${up.status}: ${job.message || job.error || ''}`.trim());
+      let blob = job.blob || job.jobStatus?.blob;
+      const jobId = job.jobId || job.jobStatus?.jobId;
+      for (let i = 0; !blob && jobId && i < 30; i++) {
+        await sleep(2000);
+        const st = await fetchImpl(`${videoService}/xrpc/app.bsky.video.getJobStatus?jobId=${encodeURIComponent(jobId)}`, {
+          headers: { authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30000),
+        });
+        const sj = await st.json().catch(() => ({}));
+        if (!st.ok) throw new Error(`Bluesky getJobStatus ${st.status}`);
+        if ((sj.jobStatus?.state || '') === 'JOB_STATE_FAILED') throw new Error(sj.jobStatus?.error || sj.jobStatus?.message || 'encodage Bluesky refusé');
+        blob = sj.jobStatus?.blob || null;
+      }
+      if (!blob) throw new Error('vidéo Bluesky non prête');
+      return blob;
     },
     async getProfile() {
       const j = await x('GET', 'com.atproto.repo.getRecord', { query: { repo: s.did, collection: 'app.bsky.actor.profile', rkey: 'self' } });

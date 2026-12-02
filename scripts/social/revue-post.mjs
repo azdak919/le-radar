@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { POLICY, torontoDay } from './policy.mjs';
 import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant } from './une-lib.mjs';
 import { institutionTag } from './hashtags.mjs';
-import { linkedinCarousel, revueCarousel, tiktokCarousel } from './revue-carousel.mjs';
+import { linkedinCarousel, revueCarousel, tiktokCarousel, revueVideo } from './revue-carousel.mjs';
 import { socialModel } from '../revue/revue-social-pick.mjs';
 import { NETWORKS } from './networks/index.mjs';
 import { instagramSlotAllowed } from './instagram.mjs';
@@ -45,8 +45,38 @@ export const CFG = { ...DEFAULTS, ...(POLICY.formats?.revue || {}) };
 export const NETS = ['linkedin', 'facebook', 'instagram', 'x', 'threads', 'bluesky', 'mastodon', 'tiktok'];
 /** Programmés dans Buffer à leur heure ; Bluesky et Mastodon (API directes) partent au premier passage après leur heure. */
 export const BUFFER_NETS = new Set(['linkedin', 'facebook', 'instagram', 'x', 'threads', 'tiktok']);
-/** Images par réseau : X, Bluesky et Mastodon 4 au plus ; les autres, tout le carrousel. */
+/** Vidéo muette 1:1. Instagram, TikTok, LinkedIn et Facebook gardent leurs carrousels. */
+export const VIDEO_NETS = new Set(['x', 'bluesky', 'mastodon']);
+/** Images par réseau : X, Bluesky et Mastodon 4 au plus (repli si la vidéo manque) ; les autres, tout le carrousel. */
 const MAX_IMAGES = { x: 4, bluesky: 4, mastodon: 4 };
+
+/**
+ * X via Buffer exige une URL publique. Si le MP4 est déjà dans le dépôt mais pas encore servi
+ * par le site, on attend le prochain passage tant que l'heure du réseau n'est pas passée.
+ */
+export function xVideoDecision({ video, dueAt, now = Date.now() } = {}) {
+  if (video?.url) return 'video';
+  if (video?.file && dueAt && Date.parse(dueAt) - now > 2 * 60e3) return 'wait';
+  return 'images';
+}
+
+/** Vidéo d'abord. Toute erreur (fichier, téléversement, refus du réseau) republie les images, sans bloquer la revue. */
+export async function withVideoFallback(video, sendVideo, sendImages, log = console.log) {
+  if (!video) return sendImages();
+  try { return await sendVideo(); }
+  catch (err) {
+    log(`vidéo non envoyée (${String(err?.message || err).slice(0, 180)}), repli vers les images`);
+    return sendImages();
+  }
+}
+
+async function loadVideo(video) {
+  if (video?.file) return fs.readFileSync(video.file);
+  if (!video?.url) throw new Error('vidéo absente');
+  const r = await fetch(video.url, { signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`vidéo introuvable (${r.status})`);
+  return Buffer.from(await r.arrayBuffer());
+}
 /** TikTok : préparé, éteint tant que le compte n'est pas connecté dans Buffer (formats.revue.tiktok.enabled). */
 export const tiktokEnabled = (cfg = CFG) => cfg.tiktok?.enabled === true;
 const MAX_ATTEMPTS = 3;
@@ -180,7 +210,7 @@ export function revueTexts(nets, model) {
 }
 
 // ── Exécution ──────────────────────────────────────────────────────────────────
-async function sendOne(net, { text, doc, images, model, env, igState, slot, when }) {
+async function sendOne(net, { text, doc, images, model, env, igState, slot, when, video }) {
   const { createXBuffer } = await import('./channels/x-buffer.mjs');
   const { postMetadata } = await import('./buffer-pages.mjs');
   const pages = rd('data/social/buffer-pages.json', {});
@@ -194,11 +224,17 @@ async function sendOne(net, { text, doc, images, model, env, igState, slot, when
     const post = await ch.add({ text, ...when, images, metadata: postMetadata('facebook') });
     return { id: post.id, status: post.status || '' };
   }
-  const imgs = images.slice(0, MAX_IMAGES[net] || images.length);
+  const imgs = Array.isArray(images) ? images.slice(0, MAX_IMAGES[net] || images.length) : [];
   if (net === 'x') {
     const ch = createXBuffer({ key: env.BUFFER_API_KEY, fallbackId: env.BUFFER_CHANNEL_ID || undefined });
-    const post = await ch.add({ text, ...when, images: imgs });
-    return { id: post.id, status: post.status || '' };
+    return withVideoFallback(video?.url ? video : null, async () => {
+      const post = await ch.add({ text, ...when, video: { url: video.url } });
+      return { id: post.id, status: post.status || '', video: true };
+    }, async () => {
+      if (!imgs.length) throw new Error('images absentes');
+      const post = await ch.add({ text, ...when, images: imgs });
+      return { id: post.id, status: post.status || '' };
+    });
   }
   if (net === 'threads') {
     // Compte Buffer d'Instagram ; un seul sujet, sans mot-clic (module networks/threads.mjs).
@@ -219,20 +255,42 @@ async function sendOne(net, { text, doc, images, model, env, igState, slot, when
     await bs.login();
     const head = text.split('\n')[0];
     if ((await bs.listPosts(30)).some((p) => p.text.startsWith(head))) return { id: 'deja-present', dedup: true };
-    const blobs = [];
-    for (const im of imgs) { const b = await bs.uploadImage(im.url); if (!b) throw new Error('image Bluesky refusée'); blobs.push({ image: b, alt: String(im.alt || '').slice(0, 2000), aspectRatio: { width: 1080, height: net === 'tiktok' ? 1920 : 1350 } }); }
-    const p = await bs.post({ $type: 'app.bsky.feed.post', text, createdAt: new Date().toISOString(), langs: ['fr'], facets: facets(text), embed: { $type: 'app.bsky.embed.images', images: blobs } });
-    return { id: p.uri, url: p.url };
+    const sendImages = async () => {
+      if (!imgs.length) throw new Error('images absentes');
+      const blobs = [];
+      for (const im of imgs) { const b = await bs.uploadImage(im.url); if (!b) throw new Error('image Bluesky refusée'); blobs.push({ image: b, alt: String(im.alt || '').slice(0, 2000), aspectRatio: { width: 1080, height: 1350 } }); }
+      const p = await bs.post({ $type: 'app.bsky.feed.post', text, createdAt: new Date().toISOString(), langs: ['fr'], facets: facets(text), embed: { $type: 'app.bsky.embed.images', images: blobs } });
+      return { id: p.uri, url: p.url };
+    };
+    const sendVideo = async () => {
+      const blob = await bs.uploadVideo(await loadVideo(video));
+      const p = await bs.post({
+        $type: 'app.bsky.feed.post', text, createdAt: new Date().toISOString(), langs: ['fr'], facets: facets(text),
+        embed: { $type: 'app.bsky.embed.video', video: blob, aspectRatio: { width: 1080, height: 1080 }, alt: String(video.alt || '').slice(0, 1000) },
+      });
+      return { id: p.uri, url: p.url, video: true };
+    };
+    return withVideoFallback(video?.file || video?.url ? video : null, sendVideo, sendImages);
   }
   if (net === 'mastodon') {
     const { createMastodon, idemKey, mastodonInstance } = await import('./channels/mastodon.mjs');
     const md = createMastodon({ instance: mastodonInstance(env), token: env.MASTODON_TOKEN, acct: env.MASTODON_ACCT || 'leradar' });
     const head = text.split('\n')[0];
     if ((await md.listStatuses(30)).some((s) => String(s.content || '').includes(head.slice(3, 40)))) return { id: 'deja-present', dedup: true };
-    const ids = [];
-    for (const im of imgs) { const id = await md.uploadImage(im.url, im.alt); if (!id) throw new Error('image Mastodon refusée'); ids.push(id); }
-    const p = await md.post({ status: text, mediaIds: ids, lang: 'fr', key: idemKey(`revue:${slot.revueId}:mastodon`) });
-    return { id: p.id, url: p.url };
+    const sendImages = async () => {
+      if (!imgs.length) throw new Error('images absentes');
+      const ids = [];
+      for (const im of imgs) { const id = await md.uploadImage(im.url, im.alt); if (!id) throw new Error('image Mastodon refusée'); ids.push(id); }
+      const p = await md.post({ status: text, mediaIds: ids, lang: 'fr', key: idemKey(`revue:${slot.revueId}:mastodon`) });
+      return { id: p.id, url: p.url };
+    };
+    const sendVideo = async () => {
+      const id = await md.uploadVideo(await loadVideo(video), video.alt || '');
+      if (!id) throw new Error('vidéo Mastodon refusée');
+      const p = await md.post({ status: text, mediaIds: [id], lang: 'fr', key: idemKey(`revue:${slot.revueId}:mastodon:video`) });
+      return { id: p.id, url: p.url, video: true };
+    };
+    return withVideoFallback(video?.file || video?.url ? video : null, sendVideo, sendImages);
   }
   // Instagram : arrêt au premier avertissement ou à la première erreur Buffer (état partagé avec La une), sans réessai.
   const { deliverInstagram, openInstagramIssue } = await import('./instagram.mjs');
@@ -294,10 +352,10 @@ async function main() {
   const rv = revueFor(slot);
   if (!rv.ok) { console.log(rv.why); if (!dry) delete state[slot.revueId]; return; }
   const key = `${slot.day}:${slot.id}`;
-  const [doc, images, ttImages] = await Promise.all([linkedinCarousel(key), revueCarousel(key), tiktokCarousel(key)]);
+  const [doc, images, ttImages, video] = await Promise.all([linkedinCarousel(key), revueCarousel(key), tiktokCarousel(key), revueVideo(key, { root: ROOT })]);
   const texts = revueTexts(nets, rv.model);
   for (const [n, v] of Object.entries(texts)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text}`);
-  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'} ; TikTok ${ttImages ? ttImages.length + ' en ligne' : 'absent'}.`);
+  console.log(`\nCarrousel : PDF ${doc ? 'en ligne' : 'absent'} ; images ${images ? images.length + ' en ligne' : 'absentes'} ; TikTok ${ttImages ? ttImages.length + ' en ligne' : 'absent'} ; vidéo ${video?.url ? 'en ligne' : video?.file ? 'locale, URL pas encore publique' : 'absente'}.`);
   if (dry) { console.log('Essai (DRY_RUN) : aucun envoi.'); return; }
   if (CFG.publish !== true) { console.log('Publication désactivée (formats.revue.publish = false).'); return; }
   const igState = rd(IG_STATE, {});
@@ -307,12 +365,17 @@ async function main() {
     if (netDone(e)) continue;
     const t = texts[n];
     if (t.problems.length) { console.log(`::warning::${n} : texte refusé (${t.problems.join(', ')})`); e.attempts = MAX_ATTEMPTS; e.failed = true; e.error = t.problems.join(', '); continue; }
-    if (n === 'linkedin' ? !doc : n === 'tiktok' ? !ttImages : !images) { console.log(`${n} : carrousel pas encore en ligne, nouvel essai au prochain passage.`); continue; }
     // Bluesky et Mastodon ne se programment pas : on attend leur heure (passage suivant, toutes les 30 min).
     if (!BUFFER_NETS.has(n) && Date.now() < dueFor(slot, n) - 2 * 60e3) { console.log(`${n} : à ${slot.networks[n]}, publication au premier passage après cette heure.`); continue; }
+    const when = BUFFER_NETS.has(n) ? whenFor(slot, n, Date.now()) : { now: true };
+    if (n === 'x' && xVideoDecision({ video, dueAt: when.dueAt, now: Date.now() }) === 'wait') {
+      console.log(`${n} : vidéo pas encore en ligne sur le-radar.ca, nouvel essai au prochain passage.`);
+      continue;
+    }
+    const videoFor = VIDEO_NETS.has(n) && (n === 'x' ? video?.url : (video?.file || video?.url)) ? video : null;
+    if (n === 'linkedin' ? !doc : n === 'tiktok' ? !ttImages : (!images && !videoFor)) { console.log(`${n} : carrousel pas encore en ligne, nouvel essai au prochain passage.`); continue; }
     try {
-      const when = BUFFER_NETS.has(n) ? whenFor(slot, n, Date.now()) : { now: true };
-      const r = await sendOne(n, { text: t.text, doc, images: n === 'tiktok' ? (ttImages || images) : images, model: rv.model, env, igState, slot, when });
+      const r = await sendOne(n, { text: t.text, doc, images: n === 'tiktok' ? (ttImages || images) : images, model: rv.model, env, igState, slot, when, video: videoFor });
       if (r.skip) { console.log(`${n} : ${r.skip}`); e.attempts = MAX_ATTEMPTS; e.failed = true; e.error = r.skip; continue; }
       Object.assign(e, { at: new Date().toISOString(), id: r.id, failed: false, ...(when.dueAt ? { dueAt: when.dueAt } : {}) });
       console.log(`→ ${n} : ${r.id}${when.dueAt ? ` (programmée pour ${new Date(when.dueAt).toLocaleString('fr-CA', { timeZone: 'America/Toronto' })})` : ' (publiée tout de suite)'}`);
