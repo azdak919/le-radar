@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:07:19.885Z",
+  "updatedAt": "2026-12-02T12:07:06.085Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T11:06:26.786Z"
+      "checkedAt": "2026-12-02T12:06:25.339Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T11:06:40.309Z"
+      "checkedAt": "2026-12-02T12:06:38.702Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Full Circle",
-        "source": "api-live",
-        "start": "04:00",
-        "end": "07:00"
-      },
-      "next": {
         "title": "The Wednesday Morning After",
         "source": "api-live",
         "start": "07:00",
         "end": "09:00"
       },
+      "next": {
+        "title": "The Sleepy King/Terminal 5",
+        "source": "api-live",
+        "start": "09:00",
+        "end": "11:00"
+      },
       "track": "",
-      "showTitle": "Full Circle",
+      "showTitle": "The Wednesday Morning After",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T11:06:43.102Z"
+      "checkedAt": "2026-12-02T12:06:41.635Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -102,34 +102,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T11:06:57.494Z"
+      "checkedAt": "2026-12-02T12:06:56.005Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T11:06:58.539Z"
+      "checkedAt": "2026-12-02T12:06:57.307Z"
     },
     "choq": {
       "id": "choq",
@@ -142,15 +142,18 @@
         "end": "11:00",
         "slug": "shoggoth"
       },
-      "track": "Joël Martel — Il me reste quelque chose comme deux points sur mon permis",
+      "track": "ID - ID Larynx.mp3",
       "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live"
       ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-02T11:07:19.534Z"
+      "clientPoll": {
+        "type": "triton-np",
+        "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
+      },
+      "checkedAt": "2026-12-02T12:07:05.734Z"
     }
   }
 }
