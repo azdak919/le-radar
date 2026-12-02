@@ -875,15 +875,6 @@
       "via": "disk",
       "nameKey": "jvc26_1105_phensy_0266.jpg"
     },
-    "51490d55526b4721": {
-      "local": "assets/news-images/51490d55526b4721.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05.fringe.dear_america.aicha.online_690_900_90.jpeg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 213302,
-      "updatedAt": "2026-11-17T10:04:13.403Z",
-      "via": "disk",
-      "nameKey": "05.fringe.dear_america.aicha.online.jpeg"
-    },
     "066bb1d53c9bf73e": {
       "local": "assets/news-images/066bb1d53c9bf73e.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_FRINGE_Archives_Gaies_Halle_Keays_690_1213.png",
@@ -2935,16 +2926,6 @@
       "via": "origin",
       "nameKey": "societe_resultats-du-referendum-en-suisse_getty-images.jpg"
     },
-    "b3c08023b0c0393b": {
-      "local": "assets/news-images/b3c08023b0c0393b.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_SPORTS_Trans_Athletes_William_Hould_900_675_90.jpeg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 103472,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-01T17:39:16.294Z",
-      "via": "origin",
-      "nameKey": "05_sports_trans_athletes_william_hould.jpeg"
-    },
     "a1292c9e009c934b": {
       "local": "assets/news-images/a1292c9e009c934b.jpg",
       "remote": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-01-a-16.02.14.png",
@@ -3296,10 +3277,40 @@
       "updatedAt": "2026-12-02T17:47:30.552Z",
       "via": "disk",
       "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "5ca8760b2bc4a510": {
+      "local": "assets/news-images/5ca8760b2bc4a510.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_SPORTS_Trans_Athletes_William_Hould_690_518_90.jpeg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 72592,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T19:09:01.261Z",
+      "via": "origin",
+      "nameKey": "05_sports_trans_athletes_william_hould.jpeg"
+    },
+    "d7a6cf48431772e8": {
+      "local": "assets/news-images/d7a6cf48431772e8.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A1611-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 149513,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T19:09:02.621Z",
+      "via": "resize-proxy",
+      "nameKey": "0e8a1611.jpg"
+    },
+    "9d3292ccb70fff91": {
+      "local": "assets/news-images/9d3292ccb70fff91.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Design-sans-titre.png",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 48716,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T19:09:04.267Z",
+      "via": "resize-proxy",
+      "nameKey": "design-sans-titre.png"
     }
   },
-  "updatedAt": "2026-12-02T18:08:57.976Z",
-  "count": 341,
+  "updatedAt": "2026-12-02T19:09:04.276Z",
+  "count": 342,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6477,6 +6488,10 @@
     "1dec29c4d084fdb2": {
       "reason": "budget",
       "at": "2026-12-02T17:47:31.367Z"
+    },
+    "51490d55526b4721": {
+      "reason": "budget",
+      "at": "2026-12-02T19:09:04.274Z"
     }
   }
 }

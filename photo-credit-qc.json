@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-02T18:10:14.840Z",
-  "total": 1261,
-  "withImage": 1130,
-  "withCredit": 1130,
-  "cited": 806,
-  "pending": 213,
+  "updated": "2026-12-02T19:10:11.577Z",
+  "total": 1263,
+  "withImage": 1132,
+  "withCredit": 1132,
+  "cited": 807,
+  "pending": 214,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Entendre l’urgence : la réalité des répartiteurs",
+      "source": "La Pige",
+      "credit": "Photo : Julianne Landry",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Le chalet québécois, entre héritage culturel et privilège",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
