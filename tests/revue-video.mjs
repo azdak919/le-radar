@@ -10,13 +10,19 @@ const require = createRequire(import.meta.url);
 const V = require('../scripts/revue/revue-video.js');
 const IC = require('../scripts/institution-color-lib.js');
 const { revueVideo } = await import('../scripts/social/revue-carousel.mjs');
-const { xVideoDecision, withVideoFallback, VIDEO_NETS } = await import('../scripts/social/revue-post.mjs');
+const { xVideoDecision, withVideoFallback, videoForNet, VIDEO_NETS } = await import('../scripts/social/revue-post.mjs');
 const { encodeSlides, probeVideo } = await import('../scripts/revue/revue-video-encode.mjs');
 
 const rgb = (s) => String(s).match(/\d+/g).map(Number);
 const soir = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-12-01-soir.json', import.meta.url), 'utf8'));
 
 assert.deepEqual([...VIDEO_NETS], ['x', 'bluesky', 'mastodon']);
+assert.equal(V.VIDEO_MIN_ARTICLES, 2);
+assert.equal(V.revueWantsVideo({ items: [] }), false);
+assert.equal(V.revueWantsVideo({ items: [{}] }), false);
+assert.equal(V.revueWantsVideo({ totalItems: 1, items: [{}, {}] }), false, 'le décompte de la revue prime sur le sous-ensemble affiché');
+assert.equal(V.revueWantsVideo({ items: [{}, {}] }), true);
+assert.equal(V.revueWantsVideo({ totalItems: 14, items: [{}, {}, {}, {}, {}, {}, {}, {}] }), true);
 assert.equal(V.W, 1080); assert.equal(V.H, 1080); assert.equal(V.BAR_H, 4);
 assert.equal(V.COVER_S, 2.2); assert.equal(V.SLIDE_S, 2.4);
 
@@ -98,6 +104,52 @@ assert.equal(xVideoDecision({}), 'images');
   assert.equal(fb.id, 'img');
   const none = await withVideoFallback(null, async () => ({ id: 'vid' }), async () => ({ id: 'img' }), () => {});
   assert.equal(none.id, 'img');
+}
+
+// Moins de 2 articles : images fixes, même si un MP4 traîne. Dès 2 : vidéo, et repli images si l'envoi échoue.
+{
+  const vid = { url: 'https://le-radar.ca/revues/2026-12-02-soir/revue.mp4', file: '/tmp/revue.mp4', alt: 'La revue' };
+  const imgs = [{ url: 'https://le-radar.ca/revues/x/carrousel-1.jpg', alt: 'Couverture' }, { url: 'https://le-radar.ca/revues/x/carrousel-2.jpg', alt: 'Matchs' }];
+  for (const n of [0, 1]) {
+    const model = { items: Array.from({ length: n }, (_, i) => ({ title: `a${i}` })) };
+    for (const net of ['x', 'bluesky', 'mastodon']) {
+      assert.equal(videoForNet(net, { model, video: vid }), null, `${n} article(s) : ${net} en images fixes`);
+      const sent = await withVideoFallback(videoForNet(net, { model, video: vid }), async () => ({ id: 'vid', video: true }), async () => ({ id: 'img', images: imgs }), () => {});
+      assert.equal(sent.id, 'img', `${n} article(s) : ${net} publie les images`);
+      assert.equal(sent.video, undefined);
+    }
+  }
+  const two = { items: [{ title: 'a' }, { title: 'b' }] };
+  assert.equal(videoForNet('x', { model: two, video: { file: vid.file } }), null, 'X : pas de vidéo sans URL publique');
+  assert.equal(videoForNet('x', { model: two, video: vid }), vid);
+  assert.equal(videoForNet('bluesky', { model: two, video: { file: vid.file } })?.file, vid.file);
+  assert.equal(videoForNet('mastodon', { model: two, video: vid }), vid);
+  const posted = await withVideoFallback(videoForNet('mastodon', { model: two, video: vid }), async () => ({ id: 'vid', video: true }), async () => ({ id: 'img' }), () => {});
+  assert.equal(posted.video, true, '2 articles : la vidéo part');
+  const refused = await withVideoFallback(videoForNet('bluesky', { model: two, video: vid }), async () => { throw new Error('refus'); }, async () => ({ id: 'img', images: imgs }), () => {});
+  assert.equal(refused.id, 'img', '2 articles : repli images si la vidéo est refusée');
+  for (const net of ['instagram', 'tiktok', 'linkedin', 'facebook']) {
+    assert.equal(videoForNet(net, { model: { totalItems: 8, items: [{}, {}, {}, {}, {}, {}, {}, {}] }, video: vid }), null, `${net} garde son carrousel`);
+  }
+}
+
+// Couverture vidéo sans article : le pied nomme le contenu, jamais « 0 article ».
+{
+  const quiet = V.renderRevueVideo({
+    edition: { id: 'soir', label: 'La revue du soir', emoji: '🌙', day: '2026-12-02' },
+    items: [],
+    sports: { results: [], next: [{ emoji: '🏀', sport: 'Basketball (F)', sportKey: 'basketball', kind: 'avenir', verb: 'reçoit', date: '2026-12-05', time: '19:00', teams: [{ name: 'Rouge et Or', inst: 'Université Laval' }, { name: 'Carabins', inst: 'UdeM' }] }] },
+    radio: [{ station: 'CHYZ 94,3', shows: [{ title: 'Funk Connection', when: '19 h 30 à 21 h 30' }] }],
+  });
+  assert.equal(quiet.articles, 0);
+  assert.doesNotMatch(quiet.html, /0 article/);
+  assert.match(quiet.html, /Horaire des prochains matchs et radios étudiantes/);
+  assert.doesNotMatch(quiet.html, /glissez/i);
+  assert.doesNotMatch(quiet.html, /week-end/i);
+  assert.match(quiet.html, /Basketball féminin/);
+  const onlyRadio = V.renderRevueVideo({ items: [], radio: [{ station: 'CKUT 90,3', shows: [{ title: 'Jazz Euphorium', when: '20 h à 22 h' }] }] });
+  assert.match(onlyRadio.html, /Horaires des radios étudiantes/);
+  assert.doesNotMatch(onlyRadio.html, /prochains matchs/);
 }
 
 // Buffer : une asset vidéo, jamais les images en même temps. Bluesky : embed vidéo 1:1. Mastodon : attente du traitement.

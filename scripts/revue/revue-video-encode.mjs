@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 
-const { renderRevueVideo, fitRevueVideo } = createRequire(import.meta.url)('./revue-video.js');
+const { renderRevueVideo, fitRevueVideo, revueWantsVideo, revueArticleCount } = createRequire(import.meta.url)('./revue-video.js');
 
 const CRF = process.env.REVUE_VIDEO_CRF || '26';
 
@@ -70,6 +70,10 @@ export function probeVideo(file, { ffprobe = 'ffprobe' } = {}) {
  * revues/<id>/revue.mp4 + revue-video.json. Les PNG intermédiaires ne restent pas.
  */
 export async function publishRevueVideo(browser, { id, model, root, port, routeImages }) {
+  if (!revueWantsVideo(model)) {
+    console.log(`   revue.mp4 non générée (${revueArticleCount(model)} article) : moins de 2 articles, X, Bluesky et Mastodon restent sur les images.`);
+    return null;
+  }
   const built = renderRevueVideo(model);
   const outDir = path.join(root, 'revues', id);
   const page = await browser.newPage({ viewport: { width: built.width, height: built.height }, deviceScaleFactor: 1 });
