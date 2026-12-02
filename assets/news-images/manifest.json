@@ -2304,15 +2304,6 @@
       "via": "disk",
       "nameKey": "illustration_sst_sans_personne.png"
     },
-    "cadb52fe0dc57ddb": {
-      "local": "assets/news-images/cadb52fe0dc57ddb.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-11.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 141064,
-      "updatedAt": "2026-11-27T17:08:45.733Z",
-      "via": "disk",
-      "nameKey": "image-11.jpg"
-    },
     "b68f228ae6b1ce1d": {
       "local": "assets/news-images/b68f228ae6b1ce1d.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-18.jpeg",
@@ -3287,9 +3278,19 @@
       "updatedAt": "2026-12-02T01:16:52.468Z",
       "via": "disk",
       "nameKey": "photo-dejarin-.avif"
+    },
+    "0367d44a3e6d26b4": {
+      "local": "assets/news-images/0367d44a3e6d26b4.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/4.jpg",
+      "host": "theconcordian.com",
+      "bytes": 151689,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-02T10:11:23.409Z",
+      "via": "resize-proxy",
+      "nameKey": "4.jpg"
     }
   },
-  "updatedAt": "2026-12-02T08:08:59.171Z",
+  "updatedAt": "2026-12-02T10:11:23.417Z",
   "count": 339,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -4911,7 +4912,7 @@
     },
     "43b86bec94169bb9": {
       "reason": "failed",
-      "at": "2026-12-01T08:10:03.521Z"
+      "at": "2026-12-02T10:11:21.780Z"
     },
     "9a20e27119031429": {
       "reason": "budget",
@@ -5251,11 +5252,11 @@
     },
     "eb59bcfd3fbdc886": {
       "reason": "failed",
-      "at": "2026-12-01T08:10:00.600Z"
+      "at": "2026-12-02T10:11:20.905Z"
     },
     "6b5378ae44760ce5": {
       "reason": "failed",
-      "at": "2026-12-01T08:09:59.585Z"
+      "at": "2026-12-02T10:11:20.883Z"
     },
     "af3f79ee87a691ca": {
       "reason": "budget",
@@ -5529,10 +5530,6 @@
       "reason": "budget",
       "at": "2026-11-27T23:08:48.525Z"
     },
-    "0367d44a3e6d26b4": {
-      "reason": "failed",
-      "at": "2026-12-01T09:45:50.332Z"
-    },
     "2bf3bfaf723c2921": {
       "reason": "budget",
       "at": "2026-11-28T10:10:14.763Z"
@@ -5583,7 +5580,7 @@
     },
     "734b502fa8d3538a": {
       "reason": "failed",
-      "at": "2026-12-01T08:09:59.669Z"
+      "at": "2026-12-02T10:11:21.291Z"
     },
     "6dacc4b050f7ad54": {
       "reason": "budget",
@@ -6444,6 +6441,10 @@
     "8c1507d7ef3f25d6": {
       "reason": "budget",
       "at": "2026-12-02T06:08:54.725Z"
+    },
+    "cadb52fe0dc57ddb": {
+      "reason": "budget",
+      "at": "2026-12-02T10:11:23.416Z"
     }
   }
 }

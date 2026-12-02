@@ -1,6 +1,8 @@
 {
-  "at": "2026-12-02T08:08:59.174Z",
+  "at": "2026-12-02T10:11:23.420Z",
   "targets": 1121,
-  "failed": 0,
-  "failReasons": {}
+  "failed": 4,
+  "failReasons": {
+    "too large": 4
+  }
 }
