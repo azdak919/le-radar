@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-02T13:34:17.914Z",
+  "updatedAt": "2026-12-02T15:07:29.521Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Mercredi Bonbon",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/mercredi-bonbon/"
-      },
-      "next": {
         "title": "Conduite Antisportive",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "10:00",
         "end": "11:00",
         "url": "https://chyz.ca/emission/conduite-antisportive/"
       },
+      "next": {
+        "title": "Question de savoir",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "11:30",
+        "url": "https://chyz.ca/emission/question-de-savoir/"
+      },
       "track": "",
-      "showTitle": "Mercredi Bonbon",
+      "showTitle": "Conduite Antisportive",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T13:33:37.052Z"
+      "checkedAt": "2026-12-02T15:06:46.937Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La collation",
+        "title": "À la loupe du droit",
         "source": "schedule",
-        "start": "08:00",
-        "end": "09:00",
-        "url": "https://cism893.ca/emissions/mix-collation"
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/a-la-loupe-du-droit"
       },
       "next": {
-        "title": "La 13",
+        "title": "La carte cadeau",
         "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/la-13e"
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/la-carte-cadeau"
       },
       "track": "",
-      "showTitle": "La collation",
+      "showTitle": "À la loupe du droit",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T13:33:50.345Z"
+      "checkedAt": "2026-12-02T15:07:00.262Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "The Wednesday Morning After",
-        "source": "api-live",
-        "start": "07:00",
-        "end": "09:00"
-      },
-      "next": {
         "title": "The Sleepy King/Terminal 5",
         "source": "api-live",
         "start": "09:00",
         "end": "11:00"
       },
+      "next": {
+        "title": "Free City Radio",
+        "source": "api-live",
+        "start": "11:00",
+        "end": "11:30"
+      },
       "track": "",
-      "showTitle": "The Wednesday Morning After",
+      "showTitle": "The Sleepy King/Terminal 5",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,75 +81,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T13:33:54.242Z"
+      "checkedAt": "2026-12-02T15:07:03.743Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
+        "title": "Democracy Now",
         "source": "schedule-live",
-        "start": "08:00",
-        "end": "09:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+        "start": "10:00",
+        "end": "11:00",
+        "url": "http://www.cjlo.com/shows/democracy-now"
       },
       "next": {
-        "title": "Are We There Yet?",
+        "title": "Code Switch",
         "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/are-we-there-yet"
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/code-switch"
       },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T13:34:08.122Z"
+      "checkedAt": "2026-12-02T15:07:17.840Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Palmarès CFAK",
-        "source": "schedule-live",
-        "start": "08:00",
-        "end": "08:59",
-        "url": "https://www.cfak.ca/balados/palmares-cfak"
-      },
-      "next": {
         "title": "Le NEUF",
         "source": "schedule-live",
         "start": "09:00",
         "end": "10:59",
         "url": "https://www.cfak.ca/balados/le-neuf"
       },
+      "next": {
+        "title": "Le DOUZE",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-douze"
+      },
       "track": "",
-      "showTitle": "Palmarès CFAK",
+      "showTitle": "Le NEUF",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T13:34:09.091Z"
+      "checkedAt": "2026-12-02T15:07:19.785Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Shoggoth",
         "source": "api-live",
         "start": "10:00",
         "end": "11:00",
         "slug": "shoggoth"
       },
-      "track": "Mykalle - Lacrimosa (Mozart",
-      "showTitle": "",
+      "next": {
+        "title": "Miroirs d’Orient",
+        "source": "api-live",
+        "start": "11:00",
+        "end": "12:00",
+        "slug": "miroirs-dorient"
+      },
+      "track": "Shoggothepisode1Etiennelanglois",
+      "showTitle": "Shoggoth",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -159,7 +165,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-02T13:34:17.564Z"
+      "checkedAt": "2026-12-02T15:07:29.171Z"
     }
   }
 }
