@@ -1,72 +1,80 @@
 {
-  "updatedAt": "2026-12-02T19:36:58.980Z",
+  "updatedAt": "2026-12-03T16:18:16.327Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "Sons de Cloches",
+        "source": "api-live",
+        "start": "10:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/sons-de-cloches/"
+      },
       "next": {
         "title": "Chéri.e, j’arrive!",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
-        "end": "17:30",
+        "end": "17:00",
         "url": "https://chyz.ca/emission/cheri-e-jarrive/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Sons de Cloches",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T19:36:42.129Z"
+      "checkedAt": "2026-12-03T16:17:53.367Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Vibrance: voyage dance vers Montréal et ailleurs",
+        "title": "La grande ludothèque",
         "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/vibrance"
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
       },
       "next": {
-        "title": "Le cours de math",
+        "title": "Le palmarès",
         "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/le-cours-de-math"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "https://cism893.ca/emissions/palmares-de-cism"
       },
       "track": "",
-      "showTitle": "Vibrance: voyage dance vers Montréal et ailleurs",
+      "showTitle": "La grande ludothèque",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T19:36:43.428Z"
+      "checkedAt": "2026-12-03T16:18:06.616Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Radyo Kapwa",
+        "title": "Under The Olive Tree",
         "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
+        "start": "11:00",
+        "end": "12:00"
       },
       "next": {
-        "title": "All Da Way Live",
+        "title": "Venus Radio",
         "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
+        "start": "12:00",
+        "end": "14:00"
       },
       "track": "",
-      "showTitle": "Radyo Kapwa",
+      "showTitle": "Under The Olive Tree",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,69 +82,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T19:36:47.579Z"
+      "checkedAt": "2026-12-03T16:18:10.329Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Cherry Vamp and the Sonic Coffin",
+        "title": "Chi and Ri",
         "source": "schedule-live",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/cherry-vamp-and-the-sonic-coffin"
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/chi-and-ri"
       },
       "next": {
-        "title": "Patch Notes",
+        "title": "The Power Hour",
         "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/patch-notes"
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/the-power-hour"
       },
       "track": "",
-      "showTitle": "Cherry Vamp and the Sonic Coffin",
+      "showTitle": "Chi and Ri",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T19:36:49.678Z"
+      "checkedAt": "2026-12-03T16:18:12.314Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
+      "current": {
+        "title": "À nous le futur",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "11:59",
+        "url": "https://www.cfak.ca/balados/a-nous-le-futur"
+      },
       "next": {
-        "title": "Le SEIZE",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/le-seize"
+        "title": "Le DOUZE",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-douze"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "À nous le futur",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-02T19:36:50.772Z"
+      "checkedAt": "2026-12-03T16:18:13.713Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
-        "title": "Palmarès CHOQ.ca",
+      "current": {
+        "title": "Altitude",
         "source": "api-live",
-        "start": "15:00",
-        "end": "16:00",
-        "slug": "palmareschoq"
+        "start": "11:00",
+        "end": "12:00",
+        "slug": "altitude"
       },
-      "track": "Hot Hot Heat - Bandages (Remastered)",
-      "showTitle": "",
+      "next": {
+        "title": "Onde de CHOQ",
+        "source": "api-live",
+        "start": "13:00",
+        "end": "13:45",
+        "slug": "onde-de-choq"
+      },
+      "track": "episode1Altitudevf",
+      "showTitle": "Altitude",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -146,7 +166,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-02T19:36:58.629Z"
+      "checkedAt": "2026-12-03T16:18:15.976Z"
     }
   }
 }
