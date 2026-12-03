@@ -1,28 +1,30 @@
 {
-  "checkedAt": "2026-12-02T18:10:25.016Z",
+  "checkedAt": "2026-12-03T22:04:29.361Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 4,
+    "stable": 3,
     "drift": [
-      "cism"
+      "chyz",
+      "cism",
+      "cfak"
     ],
     "overhaul": [],
-    "unreachable": [
-      "cjlo"
-    ]
+    "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
       "published": 47,
-      "fresh": 47,
+      "fresh": 46,
       "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "removed": [
+        "jeu 16:00–17:00 Chéri.e, j’arrive!"
+      ],
+      "changed": 1,
+      "ratio": 0.021,
+      "status": "drift"
     },
     {
       "id": "cism",
@@ -53,22 +55,34 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 0,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "unreachable"
-    },
-    {
-      "id": "cfak",
-      "published": 37,
-      "fresh": 37,
+      "fresh": 121,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
       "status": "stable"
+    },
+    {
+      "id": "cfak",
+      "published": 37,
+      "fresh": 48,
+      "added": [
+        "dim 10:00–11:30 Remix ta console (En rediffusion)",
+        "dim 14:00–14:59 La Souterraine (En rediffusion)",
+        "dim 20:00–21:59 Dichotomie 88.3 (En rediffusion)",
+        "lun 12:00–12:59 Le Ré-show : Deuxième service (En rediffusion)",
+        "mar 13:00–14:59 Ciné-Histoire (En rediffusion)",
+        "mer 14:00–14:59 Ma radio Académia (En rediffusion)",
+        "mer 19:00–19:59 Mangue, Goyave et Reggae (En rediffusion)",
+        "mer 21:00–21:59 La Récréation (En rediffusion)",
+        "jeu 21:00–21:59 Le terrain sportif (En rediffusion)",
+        "sam 12:00–12:59 À nous le futur (En rediffusion)",
+        "sam 17:30–18:59 L'Aut'Rock (En rediffusion)"
+      ],
+      "removed": [],
+      "changed": 11,
+      "ratio": 0.297,
+      "status": "drift"
     },
     {
       "id": "choq",
