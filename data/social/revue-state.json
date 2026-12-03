@@ -350,11 +350,30 @@
  "2026-12-02-soir": {
   "at": "2026-12-03T00:18:24.178Z",
   "nets": {
-   "facebook": {},
-   "tiktok": {},
+   "facebook": {
+    "at": "2026-12-03T00:43:20.222Z",
+    "id": "6b10bb28612a287985b01f11",
+    "failed": false,
+    "dueAt": "2026-12-03T01:00:00.000Z"
+   },
+   "tiktok": {
+    "at": "2026-12-03T00:43:21.784Z",
+    "id": "6b10bb2903a0b41ee9c665f6",
+    "failed": false,
+    "dueAt": "2026-12-03T01:30:00.000Z"
+   },
    "bluesky": {},
-   "instagram": {},
-   "threads": {}
+   "instagram": {
+    "attempts": 3,
+    "failed": true,
+    "error": "Instagram : format revue hors de cette phase"
+   },
+   "threads": {
+    "at": "2026-12-03T00:43:22.842Z",
+    "id": "6b10bb2af45a8107a9709098",
+    "failed": false,
+    "dueAt": "2026-12-03T02:30:00.000Z"
+   }
   }
  }
 }
