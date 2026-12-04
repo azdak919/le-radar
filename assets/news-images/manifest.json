@@ -732,16 +732,6 @@
       "via": "resize-proxy",
       "nameKey": "lil-baby-fresh.png"
     },
-    "4c8c3a0508ac9e2c": {
-      "local": "assets/news-images/4c8c3a0508ac9e2c.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-5.43.00-PM.png",
-      "host": "theconcordian.com",
-      "bytes": 140377,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-17T10:04:12.852Z",
-      "via": "resize-proxy",
-      "nameKey": "screenshot-2026-11-09-at-5.43.00-pm.png"
-    },
     "c14a4773dda7bfda": {
       "local": "assets/news-images/c14a4773dda7bfda.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Rex-Orange-County-Dream-Fatigue.png",
@@ -751,15 +741,6 @@
       "updatedAt": "2026-11-17T10:04:14.412Z",
       "via": "resize-proxy",
       "nameKey": "rex-orange-county-dream-fatigue.png"
-    },
-    "2aa52bd9057f962e": {
-      "local": "assets/news-images/2aa52bd9057f962e.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/HannahNobile_011126_SupraSemis_VOL44-11-1.jpg",
-      "host": "theconcordian.com",
-      "bytes": 116796,
-      "updatedAt": "2026-11-17T10:28:01.805Z",
-      "via": "disk",
-      "nameKey": "hannahnobile_011126_suprasemis_vol44-11-1.jpg"
     },
     "426e8bffe1cefa87": {
       "local": "assets/news-images/426e8bffe1cefa87.jpg",
@@ -3293,9 +3274,29 @@
       "updatedAt": "2026-12-04T21:18:59.209Z",
       "via": "disk",
       "nameKey": "snapchat-2048883568.jpg"
+    },
+    "4aec2b0999cab031": {
+      "local": "assets/news-images/4aec2b0999cab031.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/manif-mtl.jpg",
+      "host": "theplantnews.com",
+      "bytes": 136700,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-04T21:40:13.435Z",
+      "via": "resize-proxy",
+      "nameKey": "manif-mtl.jpg"
+    },
+    "e81188aafea1c48f": {
+      "local": "assets/news-images/e81188aafea1c48f.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/LouCarla_1126_MoulinCinemania_VOL44-2.jpg",
+      "host": "theconcordian.com",
+      "bytes": 55894,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-04T21:40:16.492Z",
+      "via": "photon-resize",
+      "nameKey": "loucarla_1126_moulincinemania_vol44-2.jpg"
     }
   },
-  "updatedAt": "2026-12-04T21:19:09.384Z",
+  "updatedAt": "2026-12-04T21:40:16.505Z",
   "count": 341,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6586,6 +6587,18 @@
     "ad039c85a5579cc4": {
       "reason": "budget",
       "at": "2026-12-04T21:19:09.383Z"
+    },
+    "ceeb728ff9200953": {
+      "reason": "failed",
+      "at": "2026-12-04T21:40:14.075Z"
+    },
+    "2aa52bd9057f962e": {
+      "reason": "budget",
+      "at": "2026-12-04T21:40:16.500Z"
+    },
+    "4c8c3a0508ac9e2c": {
+      "reason": "budget",
+      "at": "2026-12-04T21:40:16.503Z"
     }
   }
 }
