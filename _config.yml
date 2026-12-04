@@ -19,3 +19,9 @@ exclude:
   - mobile/www/
   # Outil d’administration : jamais publié sur le site public.
   - mise-a-jour/
+  # Documentation interne et consignes d’agents : restent dans le dépôt,
+  # jamais sur le site. Aucun .md n’est une page du site (pas de front matter).
+  - "*.md"
+  - docs/
+  - store/
+  - workers/
