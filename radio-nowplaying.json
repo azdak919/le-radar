@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-04T22:07:47.070Z",
+  "updatedAt": "2026-12-04T23:07:13.669Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, j’arrive!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Au delà du geste",
+        "source": "schedule-live",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/au-dela-du-geste/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, j’arrive!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,114 +28,113 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T22:06:57.455Z"
+      "checkedAt": "2026-12-04T23:06:34.268Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "OK Doomer",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/ok-doomer"
-      },
-      "next": {
         "title": "Mix électro",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/mix-electro"
       },
+      "next": {
+        "title": "Rave de nuit",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://cism893.ca/emissions/rave-de-nuit"
+      },
       "track": "",
-      "showTitle": "OK Doomer",
+      "showTitle": "Mix électro",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T22:07:10.748Z"
+      "checkedAt": "2026-12-04T23:06:47.339Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
-      },
-      "next": {
         "title": "Café",
         "source": "api-live",
         "start": "18:00",
         "end": "19:00"
       },
+      "next": {
+        "title": "LLA/Macondo",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
+      "showTitle": "Café",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T22:07:13.647Z"
+      "checkedAt": "2026-12-04T23:06:50.064Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Groove Master's Hour",
-        "source": "schedule",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
-      },
-      "next": {
         "title": "The Go-Go Radio Magic Show",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "18:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
-      "track": "",
-      "showTitle": "The Groove Master's Hour",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-04T22:07:37.732Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Remix ta console",
-        "source": "schedule-live",
-        "start": "16:30",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/remix-ta-console"
-      },
       "next": {
-        "title": "La Récréation",
+        "title": "El Encuentro Latino",
         "source": "schedule-live",
-        "start": "18:00",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/la-recreation"
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/el-encuentro-latino"
       },
       "track": "",
-      "showTitle": "Remix ta console",
+      "showTitle": "The Go-Go Radio Magic Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T22:07:38.832Z"
+      "checkedAt": "2026-12-04T23:07:03.646Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "La Récréation",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/la-recreation"
+      },
+      "next": {
+        "title": "Enfin vendredi",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:59",
+        "url": "https://www.cfak.ca/balados/enfin-vendredi"
+      },
+      "track": "",
+      "showTitle": "La Récréation",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-04T23:07:04.675Z"
     },
     "choq": {
       "id": "choq",
@@ -148,7 +147,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Yoo Doo Right - Industriestraße 9",
+      "track": "Radiant Baby - Une image en couleurs",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -160,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-04T22:07:46.719Z"
+      "checkedAt": "2026-12-04T23:07:13.319Z"
     }
   }
 }
