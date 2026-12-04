@@ -37,11 +37,11 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/d/d5/Da
 "https://upload.wikimedia.org/wikipedia/commons/f/fc/Loyola_College_Building_15.JPG":"assets/stock-images/ca2d98efaaca18bb.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg":"assets/stock-images/ce37a73d5c9f7bf4.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/c/c0/McGill_University_downtown_campus_31.JPG":"assets/stock-images/d83f724160b348eb.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg":"assets/stock-images/092de80c27d19529.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a0/Grand_Axe_ULaval.jpg":"assets/stock-images/638f8d74ce92f23a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/7/78/University_building_at_Universite_Laval.jpg":"assets/stock-images/790b1eae931f4e63.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pavillon_DKN%2C_Universit%C3%A9_Laval_10.jpg":"assets/stock-images/61ad1fc61b4f15f1.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/e/e5/Pavillon_Adrien-Pouliot_02.jpg":"assets/stock-images/b5d04c7f47bceb5c.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/2/2d/McGill_University_Montr%C3%A9al.jpeg":"assets/stock-images/2879683e6f383c05.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/e8/Roddick_Gates_%28McGill_University%29_2005-09-02.jpg":"assets/stock-images/5372d010500f87e7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/da/McGill_University_downtown_campus_16.JPG":"assets/stock-images/c3672e57ab9b123b.jpg",
@@ -111,6 +111,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/d/d5/Da
 "https://upload.wikimedia.org/wikipedia/commons/a/a5/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%283%29.jpg":"assets/stock-images/71d6de8044c15f97.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8b/Universit%C3%A9_de_Sherbrooke_-_Centre_multifonctionnel.jpg":"assets/stock-images/a677cd0ea4dacce6.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/66/Pavillon_Adrien-Pouliot_01.jpg":"assets/stock-images/f0b7ee2de14eab1a.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/e/e5/Pavillon_Adrien-Pouliot_02.jpg":"assets/stock-images/b5d04c7f47bceb5c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/96/Pavillon_Adrien-Pouliot_03.jpg":"assets/stock-images/91b8560ff50f0291.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pavillon_DKN%2C_Universit%C3%A9_Laval_03.jpg":"assets/stock-images/573487065f7368a2.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg":"assets/stock-images/b5ddec82ff714881.jpg",
@@ -173,5 +174,4 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/d/d5/Da
 "https://upload.wikimedia.org/wikipedia/commons/d/d2/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Montr%C3%A9al_%28UQAM%29_-_Montreal%2C_Canada_-_DSC08309.jpg":"assets/stock-images/782107a7f0ebf607.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/16/Telus_Stadium%2C_Laval_University.jpg":"assets/stock-images/d370becfa12a7952.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tree_in_a_meadow_at_Universite_Laval.jpg":"assets/stock-images/12e8dcf14099d480.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg":"assets/stock-images/092de80c27d19529.jpg"};
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg"};
