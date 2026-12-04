@@ -1,72 +1,79 @@
 {
-  "updatedAt": "2026-12-04T17:49:44.735Z",
+  "updatedAt": "2026-12-04T22:07:47.070Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "Chéri.e, j’arrive!",
+        "source": "api-live",
+        "start": "16:00",
+        "end": "17:30",
+        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+      },
       "next": {
-        "title": "Conduite Antisportive",
-        "source": "schedule",
-        "start": "13:30",
-        "end": "15:00",
-        "url": "https://chyz.ca/emission/conduite-antisportive/"
+        "title": "Les Arshitechs du Son",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Chéri.e, j’arrive!",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T17:49:07.357Z"
+      "checkedAt": "2026-12-04T22:06:57.455Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rebelles soniques",
+        "title": "OK Doomer",
         "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/rebelles-soniques"
+        "start": "16:00",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/ok-doomer"
       },
       "next": {
-        "title": "Le palmarès",
+        "title": "Mix électro",
         "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/mix-electro"
       },
       "track": "",
-      "showTitle": "Rebelles soniques",
+      "showTitle": "OK Doomer",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T17:49:20.587Z"
+      "checkedAt": "2026-12-04T22:07:10.748Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Butcher T's Noontime Cuts",
+        "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
         "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
+        "start": "17:00",
+        "end": "18:00"
       },
       "next": {
-        "title": "NNB/SQUAT FM/QPIRG/knots",
+        "title": "Café",
         "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
+        "start": "18:00",
+        "end": "19:00"
       },
-      "track": "Butcher T",
-      "showTitle": "Butcher T's Noontime Cuts",
+      "track": "",
+      "showTitle": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,91 +81,86 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T17:49:22.818Z"
+      "checkedAt": "2026-12-04T22:07:13.647Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Charts & Crafts",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/charts-and-crafts"
+        "title": "The Groove Master's Hour",
+        "source": "schedule",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
       },
       "next": {
-        "title": "the castle",
-        "source": "schedule-live",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/the-castle"
+        "title": "The Go-Go Radio Magic Show",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
       "track": "",
-      "showTitle": "Charts & Crafts",
+      "showTitle": "The Groove Master's Hour",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T17:49:36.028Z"
+      "checkedAt": "2026-12-04T22:07:37.732Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Ciné-Histoire",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:59",
-        "url": "https://www.cfak.ca/balados/cine-histoire"
-      },
-      "next": {
         "title": "Remix ta console",
         "source": "schedule-live",
         "start": "16:30",
         "end": "17:59",
         "url": "https://www.cfak.ca/balados/remix-ta-console"
       },
+      "next": {
+        "title": "La Récréation",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/la-recreation"
+      },
       "track": "",
-      "showTitle": "Ciné-Histoire",
+      "showTitle": "Remix ta console",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T17:49:37.084Z"
+      "checkedAt": "2026-12-04T22:07:38.832Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Montréal au courant",
-        "source": "api-live",
-        "start": "12:45",
-        "end": "12:55",
-        "slug": "montreal-au-courant"
-      },
+      "current": null,
       "next": {
-        "title": "Onde de CHOQ",
-        "source": "api-live",
-        "start": "13:00",
-        "end": "13:45",
-        "slug": "onde-de-choq"
+        "title": "Podcast Nomade: L'art de se rencontrer",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Lennie Rayen - Blue Pill",
-      "showTitle": "Montréal au courant",
+      "track": "Yoo Doo Right - Industriestraße 9",
+      "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-04T17:49:44.385Z"
+      "checkedAt": "2026-12-04T22:07:46.719Z"
     }
   }
 }
