@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:49:35.545Z",
+  "updated": "2026-12-04T18:26:18.658Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7537,10 +7537,10 @@
   "stats": {
     "total": 1319,
     "lastRun": {
-      "saved": 3,
+      "saved": 0,
       "skipped": 0,
-      "failed": 3,
-      "stoppedEarly": true
+      "failed": 20,
+      "stoppedEarly": false
     }
   },
   "sources": {
@@ -7557,7 +7557,8 @@
     "The Link": {
       "host": "thelinknewspaper.ca",
       "pages": 138,
-      "checkedAt": "2026-11-25T23:46:24.089Z"
+      "checkedAt": "2026-11-25T23:46:24.089Z",
+      "stale": true
     },
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
@@ -7567,7 +7568,8 @@
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
       "pages": 9,
-      "checkedAt": "2026-11-26T23:59:03.004Z"
+      "checkedAt": "2026-11-26T23:59:03.004Z",
+      "stale": true
     },
     "L'Exemplaire": {
       "host": "www.exemplaire.com.ulaval.ca",
@@ -7582,7 +7584,8 @@
     "The Plant": {
       "host": "theplantnews.com",
       "pages": 3,
-      "checkedAt": "2026-11-26T23:59:07.625Z"
+      "checkedAt": "2026-11-26T23:59:07.625Z",
+      "stale": true
     },
     "Montréal Campus": {
       "host": "montrealcampus.ca",
