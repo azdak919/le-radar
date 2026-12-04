@@ -42,6 +42,7 @@ const {
   readMtPayload,
   sameMtLang,
   isStoreableMt,
+  isPlausibleMt,
   default: worker,
 } = await import('../workers/translate-cache/src/index.js');
 
@@ -107,6 +108,31 @@ const hit = await worker.fetch(req('https://le-radar-translate.azdak.workers.dev
 assert.equal(hit.status, 200);
 assert.equal((await hit.json()).t, 'Hello');
 assert.equal(hit.headers.get('X-LR-Cache'), 'HIT');
+
+// Cache partagé : pas d'écriture depuis une autre origine, pas de traduction
+// qui ajoute un lien, une balise ou un texte démesuré (défiguration).
+assert.equal(isPlausibleMt('Bonjour', 'Hello'), true);
+assert.equal(isPlausibleMt('OK', 'In Ordnung'), true);
+assert.equal(isPlausibleMt('Voir le site https://le-delit.ca', 'See the site https://le-delit.ca'), true);
+assert.equal(isPlausibleMt('Bonjour', 'Hello, visit https://evil.example'), false);
+assert.equal(isPlausibleMt('Bonjour', 'Hello www.evil.ru'), false);
+assert.equal(isPlausibleMt('Bonjour', '<b>Hello</b>'), false);
+assert.equal(isPlausibleMt('Bonjour', 'Write to scam@evil.com'), false);
+assert.equal(isPlausibleMt('Oui', 'x'.repeat(60)), false);
+assert.equal(isStoreableMt('Bonjour', 'Hello https://evil.example'), false);
+
+const foreign = await worker.fetch(new Request('https://le-radar-translate.azdak.workers.dev/v1/store', {
+  method: 'POST', headers: { Origin: 'https://evil.example', 'Content-Type': 'application/json' },
+  body: JSON.stringify({ tl: 'en', items: [{ q: 'Salut', t: 'Defaced' }] }),
+}));
+assert.equal(foreign.status, 403, 'store refusé hors des origines du site');
+const noOrigin = await worker.fetch(new Request('https://le-radar-translate.azdak.workers.dev/v1/store', {
+  method: 'POST', headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ tl: 'en', items: [{ q: 'Salut', t: 'Defaced' }] }),
+}));
+assert.equal(noOrigin.status, 403, 'store refusé sans origine');
+const stillMiss = await worker.fetch(req('https://le-radar-translate.azdak.workers.dev/v1/translate?sl=fr&tl=en&q=Salut'));
+assert.equal(stillMiss.status, 404, 'rien écrit par une origine refusée');
 
 const page = readFileSync(join(root, 'translate.js'), 'utf8');
 assert.match(page, /function isJunkMt/, 'page : même filtre');

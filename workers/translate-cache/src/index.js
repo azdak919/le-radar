@@ -109,12 +109,29 @@ function sameMtText(a = '', b = '') {
 }
 
 /** Traduction réelle seulement — pas d’écho (identité) ni de poubelle. */
+// Le cache est partagé entre tous les lecteurs : une traduction écrite par
+// /v1/store est montrée à tous. On refuse ce qui ne ressemble pas à une
+// traduction de q : lien, balise ou arobase absents de l'original, ou texte
+// démesuré (défiguration du site, hameçonnage).
+const ADDED_LINK = /https?:\/\/|www\.|\.(?:com|net|org|ru|xyz|top|io|ly)\b/i;
+
+export function isPlausibleMt(q, t) {
+  const core = String(q || '');
+  const out = String(t || '');
+  if (out.length > core.length * 3 + 40) return false;
+  if (ADDED_LINK.test(out) && !ADDED_LINK.test(core)) return false;
+  if (/[<>]/.test(out) && !/[<>]/.test(core)) return false;
+  if (out.includes('@') && !core.includes('@')) return false;
+  return true;
+}
+
 export function isStoreableMt(q, t) {
   const core = String(q || '').trim();
   const out = String(t || '').trim();
   if (!core || !out) return false;
   if (core.length > MAX_Q) return false;
   if (isJunkMt(out)) return false;
+  if (!isPlausibleMt(core, out)) return false;
   if (sameMtText(out, core) || out === core.toUpperCase()) return false;
   return true;
 }
@@ -204,6 +221,11 @@ export default {
     }
 
     if (url.pathname === '/v1/store' && request.method === 'POST') {
+      // Écriture réservée aux pages du site : refuse les autres origines
+      // (un autre site ne peut pas faire écrire le navigateur d'un lecteur).
+      if (!ALLOWED_ORIGINS.has(request.headers.get('Origin'))) {
+        return json({ error: 'origine refusée' }, request, 403);
+      }
       const body = await parseJsonBody(request);
       const tl = clipTl(body?.tl);
       const items = Array.isArray(body?.items) ? body.items : [];
