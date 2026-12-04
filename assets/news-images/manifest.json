@@ -713,15 +713,6 @@
       "via": "disk",
       "nameKey": "dscf5500.png"
     },
-    "5a970a533bfa6254": {
-      "local": "assets/news-images/5a970a533bfa6254.png",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/For-web.png",
-      "host": "theconcordian.com",
-      "bytes": 277650,
-      "updatedAt": "2026-11-17T10:04:12.641Z",
-      "via": "disk",
-      "nameKey": "for-web.png"
-    },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
@@ -3294,10 +3285,40 @@
       "updatedAt": "2026-12-04T21:40:16.492Z",
       "via": "photon-resize",
       "nameKey": "loucarla_1126_moulincinemania_vol44-2.jpg"
+    },
+    "f5538c116a95826c": {
+      "local": "assets/news-images/f5538c116a95826c.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/DA5DF5C1-319E-408C-8AA6-4D0846CF1118.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 42488,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-04T22:10:38.270Z",
+      "via": "origin",
+      "nameKey": "da5df5c1-319e-408c-8aa6-4d0846cf1118.jpeg"
+    },
+    "593ce8dfbad56005": {
+      "local": "assets/news-images/593ce8dfbad56005.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image35.png",
+      "host": "theplantnews.com",
+      "bytes": 105441,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-04T22:10:39.559Z",
+      "via": "resize-proxy",
+      "nameKey": "image35.png"
+    },
+    "5aab5549e187dd68": {
+      "local": "assets/news-images/5aab5549e187dd68.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/HYbQ2HfaQAAt0tU-scaled.jpeg",
+      "host": "leclubecole.com",
+      "bytes": 192085,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-04T22:10:39.562Z",
+      "via": "resize-proxy",
+      "nameKey": "hybq2hfaqaat0tu.jpeg"
     }
   },
-  "updatedAt": "2026-12-04T21:40:16.505Z",
-  "count": 341,
+  "updatedAt": "2026-12-04T22:10:39.572Z",
+  "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6599,6 +6620,10 @@
     "4c8c3a0508ac9e2c": {
       "reason": "budget",
       "at": "2026-12-04T21:40:16.503Z"
+    },
+    "5a970a533bfa6254": {
+      "reason": "budget",
+      "at": "2026-12-04T22:10:39.569Z"
     }
   }
 }

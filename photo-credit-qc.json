@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-04T21:41:18.080Z",
-  "total": 1289,
-  "withImage": 1159,
-  "withCredit": 1159,
-  "cited": 827,
-  "pending": 215,
+  "updated": "2026-12-04T22:12:25.436Z",
+  "total": 1292,
+  "withImage": 1162,
+  "withCredit": 1162,
+  "cited": 828,
+  "pending": 216,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "checked": 59,
+  "updatedCount": 4,
+  "citedNew": 6,
+  "fallbackNew": 53,
   "samples": [
     {
-      "title": "QUICKSPIN: Conway the Machine – OTIS",
-      "source": "The Concordian",
-      "credit": "Photo : OTIS Album Cover",
+      "title": "Canadien de Montréal : qu’est-ce qui ne va pas ?",
+      "source": "Le Club-École",
+      "credit": "Photo : Le Club-École",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Détournement cognitif médical en santé mentale envers les femmes : deux étudiantes témoignent de leur vécu",
+      "source": "Quartier Libre",
+      "credit": "Photo : PxHere",
       "cited": true,
-      "method": "figcaption-bare"
+      "method": "figcaption-copyright"
+    },
+    {
+      "title": "It’s a Bird, It’s a Plane, It’s a Tsunami!",
+      "source": "The Plant",
+      "credit": "Photo: The Plant",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
     }
   ]
 }
