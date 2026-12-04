@@ -56,6 +56,7 @@ function main() {
     radio: report.actions.includes('radio'),
     news: report.actions.includes('news'),
     leagues: report.actions.includes('leagues'),
+    stuck: report.stuck.join(','),
   };
 
   console.log(JSON.stringify({ ...report, flags }, null, 2));
@@ -63,7 +64,7 @@ function main() {
   if (githubOutput) {
     const dest = process.env.GITHUB_OUTPUT;
     if (dest) {
-      const lines = Object.entries(flags).map(([k, v]) => `${k}=${v ? 'true' : 'false'}`);
+      const lines = Object.entries(flags).map(([k, v]) => `${k}=${typeof v === 'string' ? v : (v ? 'true' : 'false')}`);
       fs.appendFileSync(dest, `${lines.join('\n')}\n`);
     }
   }

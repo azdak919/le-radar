@@ -151,4 +151,18 @@ assert.doesNotMatch(discoverYml, /git add[^\n]*news\.json/);
 const windowSrc = readFileSync(join(ROOT, 'scripts/maintenance-window.mjs'), 'utf8');
 assert.match(windowSrc, /guard-harvest-freshness\.yml/);
 
+// Alarme news : 4 h sans publication = gardien rouge (2–4 déc. 2026, 2 jours figés).
+{
+  const NOW = Date.parse('2026-12-04T15:35:00-05:00');
+  const base = { now: NOW, sportsUpdated: new Date(NOW).toISOString(), radioUpdated: new Date(NOW).toISOString(), leaguesGenerated: new Date(NOW).toISOString() };
+  const stuck = Harvest.evaluateHarvest({ ...base, newsUpdated: '2026-12-02T19:37:14.509Z' });
+  assert.deepEqual(stuck.stuck, ['news'], 'news figées 2 jours = alarme');
+  const late = Harvest.evaluateHarvest({ ...base, newsUpdated: new Date(NOW - 120 * 60000).toISOString() });
+  assert.ok(late.actions.includes('news') && late.stuck.length === 0, '2 h : relance, pas d’alarme');
+  const night = Harvest.evaluateHarvest({ ...base, now: Date.parse('2026-12-04T03:00:00-05:00'), newsUpdated: '2026-12-03T22:00:00-05:00' });
+  assert.ok(!night.actions.includes('news') && night.stuck.includes('news'), 'nuit : 5 h sans battement = alarme même sous le SLA de 12 h');
+}
+const guardYml = readFileSync(join(ROOT, '.github/workflows/guard-harvest-freshness.yml'), 'utf8');
+assert.match(guardYml, /steps\.eval\.outputs\.stuck != ''[\s\S]*exit 1/, 'gardien : rouge quand une récolte est bloquée');
+
 console.log('OK harvest-freshness');

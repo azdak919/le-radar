@@ -51,8 +51,22 @@ if [[ "$code" -ne 0 ]]; then
   # à chaque cron : une seule issue, les fichiers générés sont abandonnés.
   if [[ -n "${GITHUB_ACTIONS:-}" ]]; then
     key="contrôle ${GITHUB_WORKFLOW:-bots}"
-    node scripts/source-incident.js --state open --key "$key" --body-file "$log" || true
+    incident="$(node scripts/source-incident.js --state open --key "$key" --body-file "$log" || true)"
+    echo "$incident"
     rm -f "$log"
+    # PREPUSH_ON_FAIL=publish (Update Student News) : un test rouge ne retient
+    # JAMAIS les articles. On garde les fichiers générés, le workflow publie
+    # (« integrity gate deferred ») et signale. alert=true à l'ouverture ou la
+    # réouverture de l'incident seulement : un courriel par panne, pas par cron.
+    # (2–4 déc. 2026 : un test vidéo sans ffmpeg a figé le fil 2 jours.)
+    if [[ "${PREPUSH_ON_FAIL:-}" == "publish" ]]; then
+      if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
+        echo "failed=true" >> "$GITHUB_OUTPUT"
+        if grep -qE '"created"|"reopened":true' <<<"$incident"; then echo "alert=true" >> "$GITHUB_OUTPUT"; fi
+      fi
+      echo "bot-prepush-check: échec consigné, publication maintenue (PREPUSH_ON_FAIL=publish)"
+      exit 0
+    fi
     git reset --hard HEAD
     git clean -fd -e node_modules -e .npm
     echo "bot-prepush-check: échec consigné, dernières données conservées"

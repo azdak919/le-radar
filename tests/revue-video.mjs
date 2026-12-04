@@ -220,7 +220,14 @@ assert.equal(xVideoDecision({}), 'images');
 }
 
 // Encode : 1080×1080, H.264 High, yuv420p, faststart, aucune piste audio, sous 4 Mo.
-{
+// Les runners des bots (Update Student News, etc.) n'ont pas ffmpeg : sans lui,
+// on saute l'encodage au lieu de faire tomber bot-prepush-check (2–4 déc. 2026 :
+// nouvelles figées 2 jours). Vérification pose REQUIRE_FFMPEG=1 et l'exige.
+const hasBin = (bin) => { try { execFileSync(bin, ['-version'], { stdio: 'ignore' }); return true; } catch { return false; } };
+const canEncode = hasBin('ffmpeg') && hasBin('ffprobe');
+if (!canEncode && process.env.REQUIRE_FFMPEG === '1') throw new Error('revue-video : ffmpeg/ffprobe requis (REQUIRE_FFMPEG=1)');
+if (!canEncode) console.log('revue-video : ffmpeg absent, encodage sauté');
+if (canEncode) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rv-enc-'));
   const pngs = [0, 1].map((i) => {
     const p = path.join(dir, `s${i}.png`);
