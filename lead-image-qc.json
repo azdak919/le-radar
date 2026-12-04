@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-04T22:41:52.630Z",
+  "updated": "2026-12-04T23:09:11.701Z",
   "total": 1292,
   "withPhoto": 1166,
-  "withStock": 122,
+  "withStock": 123,
   "withCampusBank": 109,
-  "fullyCovered": 1264,
-  "leadReadyPhotos": 1248,
-  "pageScraped": 6,
-  "photosRecovered": 6,
-  "imagesCleared": 2,
-  "stockSearches": 4,
-  "stockFound": 19,
-  "campusBankFound": 15,
+  "fullyCovered": 1265,
+  "leadReadyPhotos": 1249,
+  "pageScraped": 5,
+  "photosRecovered": 5,
+  "imagesCleared": 0,
+  "stockSearches": 7,
+  "stockFound": 22,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -21,9 +21,27 @@
       "image": null
     },
     {
+      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
+    },
+    {
+      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
+      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+    },
+    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
+      "image": null
+    },
+    {
+      "title": "Pour Halloween, ce sont les pesticides qui font peur",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/pour-halloween-ce-sont-les-pesticides-qui-font-peur",
+      "reason": "no-stock-match",
       "image": null
     },
     {
