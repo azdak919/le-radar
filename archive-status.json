@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:10:36.238Z",
+  "updated": "2026-12-04T08:49:35.545Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7514,15 +7514,33 @@
       "via": "save-page-now",
       "source": "La Pige",
       "snapshot": "https://web.archive.org/web/20261203121021/https://lapige.atmjonquiere.com/2026/12/02/le-chalet-quebecois-entre-heritage-culturel-et-privilege"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/01/etre-trans-en-region-le-difficile-acces-aux-soins/": {
+      "at": "2026-12-04T08:47:20.120Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261204084704/https://lapige.atmjonquiere.com/2026/12/01/etre-trans-en-region-le-difficile-acces-aux-soins/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/01/la-35e-edition-de-la-guignolee-des-medias-les-benevoles-au-rendez-vous-le-3-decembre/": {
+      "at": "2026-12-04T08:47:42.580Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261204084727/https://lapige.atmjonquiere.com/2026/12/01/la-35e-edition-de-la-guignolee-des-medias-les-benevoles-au-rendez-vous-le-3-decembre/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/01/maltraitance-animale-un-sujet-qui-fait-parler/": {
+      "at": "2026-12-04T08:48:59.124Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261204084841/https://lapige.atmjonquiere.com/2026/12/01/maltraitance-animale-un-sujet-qui-fait-parler/"
     }
   },
   "stats": {
-    "total": 1316,
+    "total": 1319,
     "lastRun": {
-      "saved": 19,
+      "saved": 3,
       "skipped": 0,
-      "failed": 1,
-      "stoppedEarly": false
+      "failed": 3,
+      "stoppedEarly": true
     }
   },
   "sources": {
@@ -7544,7 +7562,7 @@
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
       "pages": 235,
-      "checkedAt": "2026-11-25T23:46:21.242Z"
+      "checkedAt": "2026-12-04T08:47:00.399Z"
     },
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
@@ -7559,7 +7577,7 @@
     "Quartier Libre": {
       "host": "quartierlibre.ca",
       "pages": 40,
-      "checkedAt": "2026-11-25T13:28:18.322Z"
+      "checkedAt": "2026-12-04T08:46:47.806Z"
     },
     "The Plant": {
       "host": "theplantnews.com",
@@ -7579,7 +7597,7 @@
     "Exil": {
       "host": "exilecvm.wordpress.com",
       "pages": 1,
-      "checkedAt": "2026-11-25T23:46:19.159Z"
+      "checkedAt": "2026-12-04T08:46:54.741Z"
     },
     "The Campus": {
       "host": "thebucampus.ca",
