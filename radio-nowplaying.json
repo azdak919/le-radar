@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:59:09.485Z",
+  "updatedAt": "2026-12-04T17:49:44.735Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -7,11 +7,11 @@
       "name": "CHYZ 94,3",
       "current": null,
       "next": {
-        "title": "Vendredi Nostalgie",
+        "title": "Conduite Antisportive",
         "source": "schedule",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/vendredi-nostalgie/"
+        "start": "13:30",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/conduite-antisportive/"
       },
       "track": "",
       "showTitle": "",
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T08:58:39.323Z"
+      "checkedAt": "2026-12-04T17:49:07.357Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Club classique (reprise)",
+        "title": "Rebelles soniques",
         "source": "schedule",
-        "start": "02:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/club-classique"
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
       "next": {
-        "title": "Le Séismix",
+        "title": "Le palmarès",
         "source": "schedule",
-        "start": "04:00",
-        "end": "06:00",
-        "url": "https://cism893.ca/emissions/le-seismix"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "https://cism893.ca/emissions/palmares-de-cism"
       },
       "track": "",
-      "showTitle": "Club classique (reprise)",
+      "showTitle": "Rebelles soniques",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T08:58:42.049Z"
+      "checkedAt": "2026-12-04T17:49:20.587Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Listen! You Smell Something?",
+        "title": "Butcher T's Noontime Cuts",
         "source": "api-live",
-        "start": "01:00",
-        "end": "04:00"
+        "start": "12:00",
+        "end": "14:00"
       },
       "next": {
-        "title": "G-Flex Survivor's Corner",
+        "title": "NNB/SQUAT FM/QPIRG/knots",
         "source": "api-live",
-        "start": "04:00",
-        "end": "07:00"
+        "start": "14:00",
+        "end": "15:00"
       },
-      "track": "",
-      "showTitle": "Listen! You Smell Something?",
+      "track": "Butcher T",
+      "showTitle": "Butcher T's Noontime Cuts",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,75 +74,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T08:58:45.333Z"
+      "checkedAt": "2026-12-04T17:49:22.818Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO Late Night",
+        "title": "Charts & Crafts",
         "source": "schedule-live",
-        "start": "02:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/charts-and-crafts"
       },
       "next": {
-        "title": "Wake up Folks!",
+        "title": "the castle",
         "source": "schedule-live",
-        "start": "06:00",
-        "end": "09:00",
-        "url": "http://www.cjlo.com/shows/wake-up-folks"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/the-castle"
       },
       "track": "",
-      "showTitle": "CJLO Late Night",
+      "showTitle": "Charts & Crafts",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T08:58:59.413Z"
+      "checkedAt": "2026-12-04T17:49:36.028Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
+        "title": "Ciné-Histoire",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "start": "12:00",
+        "end": "13:59",
+        "url": "https://www.cfak.ca/balados/cine-histoire"
       },
       "next": {
-        "title": "Folkswagen",
+        "title": "Remix ta console",
         "source": "schedule-live",
-        "start": "07:00",
-        "end": "07:59",
-        "url": "https://www.cfak.ca/balados/Folkswagen"
+        "start": "16:30",
+        "end": "17:59",
+        "url": "https://www.cfak.ca/balados/remix-ta-console"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Ciné-Histoire",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-04T08:59:00.367Z"
+      "checkedAt": "2026-12-04T17:49:37.084Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
-        "title": "Opération beurre de cinoche",
+      "current": {
+        "title": "Montréal au courant",
         "source": "api-live",
-        "start": "11:30",
-        "end": "12:30",
-        "slug": "box-sophisme"
+        "start": "12:45",
+        "end": "12:55",
+        "slug": "montreal-au-courant"
       },
-      "track": "The Blind Philosopher - Sand of the Seas",
-      "showTitle": "",
+      "next": {
+        "title": "Onde de CHOQ",
+        "source": "api-live",
+        "start": "13:00",
+        "end": "13:45",
+        "slug": "onde-de-choq"
+      },
+      "track": "Lennie Rayen - Blue Pill",
+      "showTitle": "Montréal au courant",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -152,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-04T08:59:09.134Z"
+      "checkedAt": "2026-12-04T17:49:44.385Z"
     }
   }
 }
