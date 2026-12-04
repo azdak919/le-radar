@@ -85,4 +85,16 @@ assert.match(read('.github/workflows/pages-deploy.yml'), /cancel-in-progress:\s*
 assert.match(read('.github/workflows/revue.yml'), /cancel-in-progress:\s*true/);
 assert.match(read('.github/workflows/revue.yml'), /group: data-writers-[a-z-]+\n\s*cancel-in-progress: false/);
 
+// Un test rouge ne retient jamais les articles (2–4 déc. 2026 : fil figé 2 jours).
+{
+  const news = readFileSync(new URL('.github/workflows/update-news.yml', root), 'utf8');
+  const gate = readFileSync(new URL('scripts/bot-prepush-check.sh', root), 'utf8');
+  assert.match(news, /PREPUSH_ON_FAIL: publish/, 'update-news : le contrôle rouge publie quand même');
+  assert.match(news, /GH_TOKEN: \$\{\{ secrets\.GITHUB_TOKEN \}\}\n\s+run: bash scripts\/bot-prepush-check\.sh/, 'update-news : jeton pour ouvrir l’incident');
+  assert.match(news, /needs: aggregate\n\s+if: \$\{\{ !cancelled\(\) && needs\.aggregate\.outputs\.publish == 'true' \}\}/, 'publish tourne même si l’alerte rend aggregate rouge');
+  assert.match(news, /steps\.prepush\.outputs\.alert == 'true'[\s\S]*?exit 1/, 'update-news : run rouge (courriel) à l’ouverture de l’incident');
+  const publishBranch = gate.indexOf('PREPUSH_ON_FAIL:-}" == "publish"');
+  assert.ok(publishBranch > 0 && publishBranch < gate.indexOf('git reset --hard HEAD'), 'publish sort avant le reset des fichiers générés');
+}
+
 console.log('workflow-resilience ok');

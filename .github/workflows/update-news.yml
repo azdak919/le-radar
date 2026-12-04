@@ -318,6 +318,10 @@ jobs:
         if: ${{ !cancelled() && steps.gate.outputs.skip != 'true' && steps.fetch.outcome == 'success' && steps.check.outputs.changed == 'true' }}
         timeout-minutes: 8
         continue-on-error: true
+        env:
+          # Ne jamais retenir les articles : publier, ouvrir l'incident, alerter.
+          PREPUSH_ON_FAIL: publish
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit updates (publication déléguée au job publish)
@@ -403,6 +407,14 @@ jobs:
           name: news-commit
           path: news.bundle
           retention-days: 1
+
+      # Le commit part quand même (job publish : !cancelled()). Ce pas rend
+      # le run rouge — courriel d'échec — à l'ouverture de l'incident seulement.
+      - name: Alert on bot gate failure
+        if: ${{ !cancelled() && steps.prepush.outputs.alert == 'true' }}
+        run: |
+          echo "::error::bot-prepush-check rouge : articles publiés quand même. Incident « contrôle Update Student News » ouvert ; mettre le test fautif en pause et corriger."
+          exit 1
 
       # UNE seule issue permanente : créée / mise à jour s'il y a un problème,
       # fermée automatiquement quand tout est réglé.

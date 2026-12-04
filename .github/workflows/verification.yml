@@ -79,6 +79,10 @@ jobs:
           fi
       - name: Static and data checks
         run: npm run check
+        env:
+          # tests/revue-video.mjs saute l'encodage sans ffmpeg (runners des
+          # bots) ; ici ffmpeg est installé, l'encodage est donc exigé.
+          REQUIRE_FFMPEG: '1'
       - name: Revue du matin et du soir (unitaires)
         run: npm run test:revue
 
