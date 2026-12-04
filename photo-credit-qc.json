@@ -1,35 +1,98 @@
 {
-  "updated": "2026-12-02T19:41:15.432Z",
-  "total": 1266,
-  "withImage": 1135,
-  "withCredit": 1135,
-  "cited": 809,
-  "pending": 211,
+  "updated": "2026-12-04T21:20:14.449Z",
+  "total": 1285,
+  "withImage": 1156,
+  "withCredit": 1156,
+  "cited": 824,
+  "pending": 217,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 4,
-  "fallbackNew": 56,
+  "updatedCount": 18,
+  "citedNew": 12,
+  "fallbackNew": 48,
   "samples": [
     {
-      "title": "Devrait-on rendre obligatoire la sieste ?",
+      "title": "Le rêve humaniste du directeur Lee Chang-dong et son film “Amours possibles”",
+      "source": "The Concordian",
+      "credit": "Photo: The Concordian",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "A journalist’s guide to hijacking a genocide",
+      "source": "The Concordian",
+      "credit": "Photo : Tony Webster",
+      "cited": true,
+      "method": "wp-caption"
+    },
+    {
+      "title": "Des résidents laissés sans place de stationnement cet hiver",
       "source": "La Pige",
-      "credit": "Photo : Merlin Restoux–Pinglot",
+      "credit": "Photo : Marine De Ville",
       "cited": true,
       "method": "body-line"
     },
     {
-      "title": "Peut-on devenir daltonien au cours de sa vie?",
+      "title": "Les « fidget toys », populaires, mais toujours utiles contre l’anxiété",
       "source": "La Pige",
-      "credit": "Photo : Étienne Harvey-Soucy",
+      "credit": "Photo : Dominic Delude",
       "cited": true,
       "method": "body-line"
     },
     {
-      "title": "L’association des parents étudiants fête ses 20 ans!",
-      "source": "Impact Campus",
-      "credit": "Photo : Impact Campus",
+      "title": "La « vanlife » disponible au Saguenay",
+      "source": "La Pige",
+      "credit": "Photo : Karine Morin",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "What happened on Dec. 2: A timeline of a shooting threat that rocked Concordia University",
+      "source": "The Concordian",
+      "credit": "Photo: The Concordian",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Makerspace restrictions spark student concerns",
+      "source": "The Concordian",
+      "credit": "Photo: Elisa Barbier",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Hundreds gather outside Montreal City Hall for Kraft Dinner protest",
+      "source": "The Link",
+      "credit": "Photo: Cléo Clamen",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Educators advocate for Palestinian studies program at Concordia",
+      "source": "The Link",
+      "credit": "Photo: Cléo Clamen",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Concordia campus security apprehends student following arrest",
+      "source": "The Link",
+      "credit": "Photo: Nicolas Tremblay",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Détournement cognitif médical en santé mentale envers les femmes : l’avis de spécialistes dans le domaine",
+      "source": "Quartier Libre",
+      "credit": "Photo : PxHere",
+      "cited": true,
+      "method": "figcaption-copyright"
+    },
+    {
+      "title": "Lutte contre la faim : Moisson Saguenay lance le Mouvement Nourrir",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
       "cited": false,
       "method": null
     }
