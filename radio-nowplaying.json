@@ -1,80 +1,72 @@
 {
-  "updatedAt": "2026-12-03T16:18:16.327Z",
+  "updatedAt": "2026-12-04T08:59:09.485Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Sons de Cloches",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "https://chyz.ca/emission/sons-de-cloches/"
-      },
+      "current": null,
       "next": {
-        "title": "Chéri.e, j’arrive!",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+        "title": "Vendredi Nostalgie",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/vendredi-nostalgie/"
       },
       "track": "",
-      "showTitle": "Sons de Cloches",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-03T16:17:53.367Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "La grande ludothèque",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
-      },
-      "next": {
-        "title": "Le palmarès",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
-      },
-      "track": "",
-      "showTitle": "La grande ludothèque",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:06.616Z"
+      "checkedAt": "2026-12-04T08:58:39.323Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Club classique (reprise)",
+        "source": "schedule",
+        "start": "02:00",
+        "end": "04:00",
+        "url": "https://cism893.ca/emissions/club-classique"
+      },
+      "next": {
+        "title": "Le Séismix",
+        "source": "schedule",
+        "start": "04:00",
+        "end": "06:00",
+        "url": "https://cism893.ca/emissions/le-seismix"
+      },
+      "track": "",
+      "showTitle": "Club classique (reprise)",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-04T08:58:42.049Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Under The Olive Tree",
+        "title": "Listen! You Smell Something?",
         "source": "api-live",
-        "start": "11:00",
-        "end": "12:00"
+        "start": "01:00",
+        "end": "04:00"
       },
       "next": {
-        "title": "Venus Radio",
+        "title": "G-Flex Survivor's Corner",
         "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
+        "start": "04:00",
+        "end": "07:00"
       },
       "track": "",
-      "showTitle": "Under The Olive Tree",
+      "showTitle": "Listen! You Smell Something?",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,81 +74,75 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:10.329Z"
+      "checkedAt": "2026-12-04T08:58:45.333Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Chi and Ri",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/chi-and-ri"
+        "start": "02:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
-        "title": "The Power Hour",
+        "title": "Wake up Folks!",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/the-power-hour"
+        "start": "06:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/wake-up-folks"
       },
       "track": "",
-      "showTitle": "Chi and Ri",
+      "showTitle": "CJLO Late Night",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:12.314Z"
+      "checkedAt": "2026-12-04T08:58:59.413Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "À nous le futur",
+        "title": "Les nuits CFAK",
         "source": "schedule-live",
-        "start": "11:00",
-        "end": "11:59",
-        "url": "https://www.cfak.ca/balados/a-nous-le-futur"
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "next": {
-        "title": "Le DOUZE",
+        "title": "Folkswagen",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/le-douze"
+        "start": "07:00",
+        "end": "07:59",
+        "url": "https://www.cfak.ca/balados/Folkswagen"
       },
       "track": "",
-      "showTitle": "À nous le futur",
+      "showTitle": "Les nuits CFAK",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:13.713Z"
+      "checkedAt": "2026-12-04T08:59:00.367Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Altitude",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "slug": "altitude"
-      },
+      "current": null,
       "next": {
-        "title": "Onde de CHOQ",
+        "title": "Opération beurre de cinoche",
         "source": "api-live",
-        "start": "13:00",
-        "end": "13:45",
-        "slug": "onde-de-choq"
+        "start": "11:30",
+        "end": "12:30",
+        "slug": "box-sophisme"
       },
-      "track": "episode1Altitudevf",
-      "showTitle": "Altitude",
+      "track": "The Blind Philosopher - Sand of the Seas",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -166,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-03T16:18:15.976Z"
+      "checkedAt": "2026-12-04T08:59:09.134Z"
     }
   }
 }
