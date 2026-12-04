@@ -62,7 +62,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
       - name: Setup Node.js
@@ -71,9 +71,9 @@ jobs:
           node-version: '24'
       - name: Regenerate sports pages
         run: node scripts/generate-seo.js --update --sports-only
-      - uses: actions/configure-pages@v6
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
         if: vars.PAGES_ARTIFACT == '1'
-      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
         with:
           source: ./
           destination: ./_site
@@ -100,7 +100,7 @@ jobs:
           ls _site/*sw*.js >/dev/null
           test "$(cat _site/CNAME)" = "le-radar.ca"
           du -sh _site
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         if: steps.mirror.outputs.skip != 'true'
         with:
           path: ./_site
@@ -126,7 +126,7 @@ jobs:
       # juste après l'envoi. Jusqu'à deux nouveaux essais, avec une pause.
       # Chaque run publie son propre SHA ; la concurrence annule un run plus ancien.
       - id: d
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           timeout: 420000
@@ -135,7 +135,7 @@ jobs:
         run: sleep 30
       - id: d2
         if: steps.d.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
         with:
           timeout: 600000
@@ -144,6 +144,6 @@ jobs:
         run: sleep 30
       - id: d3
         if: steps.d2.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         with:
           timeout: 600000
