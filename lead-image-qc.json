@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-05T02:36:11.155Z",
-  "total": 1294,
-  "withPhoto": 1171,
+  "updated": "2026-12-05T03:38:18.574Z",
+  "total": 1295,
+  "withPhoto": 1179,
   "withStock": 122,
   "withCampusBank": 109,
-  "fullyCovered": 1269,
-  "leadReadyPhotos": 1262,
-  "pageScraped": 8,
-  "photosRecovered": 8,
+  "fullyCovered": 1277,
+  "leadReadyPhotos": 1269,
+  "pageScraped": 12,
+  "photosRecovered": 12,
   "imagesCleared": 0,
-  "stockSearches": 8,
-  "stockFound": 18,
-  "campusBankFound": 15,
+  "stockSearches": 5,
+  "stockFound": 25,
+  "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Huîtres, drogues et les tournants de la vie",
-      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -27,14 +21,8 @@
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 26 octobre",
-      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
-      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
+      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,22 +33,16 @@
       "image": null
     },
     {
-      "title": "A Tradition on the Edge: The Future of Homecoming",
-      "link": "https://thebucampus.ca/2026/09/30/a-tradition-on-the-edge-the-future-of-homecoming",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Reportages La Pige radio 2 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "La Corse résonne dans une église de Chicoutimi",
+      "link": "https://lapige.atmjonquiere.com/2026/09/25/la-corse-resonne-dans-une-eglise-de-chicoutimi",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }

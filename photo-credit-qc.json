@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-05T02:37:32.996Z",
-  "total": 1294,
-  "withImage": 1166,
-  "withCredit": 1166,
-  "cited": 832,
-  "pending": 219,
+  "updated": "2026-12-05T03:39:46.644Z",
+  "total": 1295,
+  "withImage": 1173,
+  "withCredit": 1173,
+  "cited": 836,
+  "pending": 222,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Montreal’s anti-fascist black metal festival returns for a second year",
+      "source": "The Link",
+      "credit": "Photo: Cléo Clamen",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }
