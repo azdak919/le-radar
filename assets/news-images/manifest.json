@@ -2989,16 +2989,6 @@
       "via": "origin",
       "nameKey": "05_sports_trans_athletes_william_hould.jpeg"
     },
-    "d7a6cf48431772e8": {
-      "local": "assets/news-images/d7a6cf48431772e8.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A1611-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 149513,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-02T19:09:02.621Z",
-      "via": "resize-proxy",
-      "nameKey": "0e8a1611.jpg"
-    },
     "9d3292ccb70fff91": {
       "local": "assets/news-images/9d3292ccb70fff91.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Design-sans-titre.png",
@@ -3298,15 +3288,6 @@
       "via": "disk",
       "nameKey": "cléo_clamen_palestine_studies_photo_085a0456.jpg"
     },
-    "614ed74faba62962": {
-      "local": "assets/news-images/614ed74faba62962.webp",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/setup-photo-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 54774,
-      "updatedAt": "2026-12-05T03:38:49.178Z",
-      "via": "disk",
-      "nameKey": "setup-photo.jpg"
-    },
     "35aa20f592e2006a": {
       "local": "assets/news-images/35aa20f592e2006a.jpg",
       "remote": "https://thelinknewspaper.ca/images/articles/_resized/085A1487.jpg",
@@ -3317,19 +3298,28 @@
       "via": "origin",
       "nameKey": "085a1487.jpg"
     },
-    "09437eb0499f972e": {
-      "local": "assets/news-images/09437eb0499f972e.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/IMG_9785.jpg",
+    "81e72a259edd939b": {
+      "local": "assets/news-images/81e72a259edd939b.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Sans-titre-1.jpg",
       "host": "lapige.atmjonquiere.com",
-      "bytes": 108140,
+      "bytes": 207717,
+      "updatedAt": "2026-12-05T21:06:19.488Z",
+      "via": "disk",
+      "nameKey": "sans-titre-1.jpg"
+    },
+    "325f6805df9ebcf1": {
+      "local": "assets/news-images/325f6805df9ebcf1.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-2.png",
+      "host": "leclubecole.com",
+      "bytes": 116859,
       "contentType": "image/jpeg",
-      "updatedAt": "2026-12-05T03:38:51.766Z",
+      "updatedAt": "2026-12-05T21:06:23.277Z",
       "via": "resize-proxy",
-      "nameKey": "img_9785.jpg"
+      "nameKey": "image-2.png"
     }
   },
-  "updatedAt": "2026-12-05T20:38:42.052Z",
-  "count": 344,
+  "updatedAt": "2026-12-05T21:06:23.283Z",
+  "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6675,6 +6665,10 @@
     "1c83f88a53f7aafa": {
       "reason": "budget",
       "at": "2026-12-05T03:38:53.371Z"
+    },
+    "09437eb0499f972e": {
+      "reason": "budget",
+      "at": "2026-12-05T21:06:23.282Z"
     }
   }
 }
