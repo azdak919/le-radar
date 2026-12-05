@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T22:08:56.215Z",
-  "total": 1295,
-  "withAuthor": 1295,
-  "mismatches": 64,
+  "updated": "2026-12-05T23:08:05.863Z",
+  "total": 1296,
+  "withAuthor": 1296,
+  "mismatches": 60,
   "ok": true,
   "samples": [
     {
@@ -44,14 +44,6 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
-      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Sonia Berman et Justin Friedberg",
-      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
-      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Embracing Uncertainty",
@@ -164,7 +156,15 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
+      "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 64
+  "fixed": 60
 }

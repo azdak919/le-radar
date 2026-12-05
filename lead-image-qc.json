@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-05T22:09:46.499Z",
-  "total": 1295,
+  "updated": "2026-12-05T23:08:57.241Z",
+  "total": 1296,
   "withPhoto": 1180,
-  "withStock": 120,
-  "withCampusBank": 107,
-  "fullyCovered": 1276,
-  "leadReadyPhotos": 1268,
-  "pageScraped": 6,
-  "photosRecovered": 6,
-  "imagesCleared": 0,
-  "stockSearches": 4,
+  "withStock": 121,
+  "withCampusBank": 108,
+  "fullyCovered": 1277,
+  "leadReadyPhotos": 1269,
+  "pageScraped": 8,
+  "photosRecovered": 8,
+  "imagesCleared": 2,
+  "stockSearches": 5,
   "stockFound": 17,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -27,16 +33,16 @@
       "image": null
     },
     {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "La crosse en forte décroissance",
-      "link": "https://lapige.atmjonquiere.com/2026/12/02/la-crosse-en-forte-decroissance/?utm_source=rss&utm_medium=rss&utm_campaign=la-crosse-en-forte-decroissance",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AdobeStock_382247367.jpeg"
     }
   ]
 }

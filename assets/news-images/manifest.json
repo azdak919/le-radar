@@ -3220,16 +3220,6 @@
       "via": "resize-proxy",
       "nameKey": "manif-mtl.jpg"
     },
-    "e81188aafea1c48f": {
-      "local": "assets/news-images/e81188aafea1c48f.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/LouCarla_1126_MoulinCinemania_VOL44-2.jpg",
-      "host": "theconcordian.com",
-      "bytes": 55894,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-04T21:40:16.492Z",
-      "via": "photon-resize",
-      "nameKey": "loucarla_1126_moulincinemania_vol44-2.jpg"
-    },
     "f5538c116a95826c": {
       "local": "assets/news-images/f5538c116a95826c.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/DA5DF5C1-319E-408C-8AA6-4D0846CF1118.jpeg",
@@ -3317,10 +3307,30 @@
       "updatedAt": "2026-12-05T22:10:18.313Z",
       "via": "resize-proxy",
       "nameKey": "hsxolimwqaait4l.jpeg"
+    },
+    "dcbda55d8ab4a79f": {
+      "local": "assets/news-images/dcbda55d8ab4a79f.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/LouCarla_1126_MoulinCinemania_VOL44-1-1.jpg",
+      "host": "theconcordian.com",
+      "bytes": 62742,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-05T23:09:27.371Z",
+      "via": "photon-resize",
+      "nameKey": "loucarla_1126_moulincinemania_vol44-1-1.jpg"
+    },
+    "1d425d31fa4a3d2a": {
+      "local": "assets/news-images/1d425d31fa4a3d2a.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2024/12/WEB-CSU-Catherine-5.jpg",
+      "host": "theconcordian.com",
+      "bytes": 33584,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-05T23:09:27.614Z",
+      "via": "photon-resize",
+      "nameKey": "web-csu-catherine-5.jpg"
     }
   },
-  "updatedAt": "2026-12-05T22:10:18.501Z",
-  "count": 343,
+  "updatedAt": "2026-12-05T23:09:27.618Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"

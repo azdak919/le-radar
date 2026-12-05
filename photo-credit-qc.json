@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-05T22:11:11.326Z",
-  "total": 1295,
-  "withImage": 1174,
-  "withCredit": 1174,
-  "cited": 836,
+  "updated": "2026-12-05T23:10:47.541Z",
+  "total": 1296,
+  "withImage": 1175,
+  "withCredit": 1175,
+  "cited": 837,
   "pending": 219,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 3,
+  "citedNew": 7,
+  "fallbackNew": 53,
   "samples": [
     {
-      "title": "Victoire de Montréal : Saison terminée pour Marie-Philip Poulin",
-      "source": "Le Club-École",
-      "credit": "Photo : Le Club-École",
-      "cited": false,
-      "method": null
+      "title": "CSU urges admin to make accommodations for students in light of shooting threat",
+      "source": "The Concordian",
+      "credit": "Photo : Catherine Reynolds",
+      "cited": true,
+      "method": "wp-caption"
+    },
+    {
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
     }
   ]
 }
