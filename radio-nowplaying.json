@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:46:28.234Z",
+  "updatedAt": "2026-12-05T10:06:59.770Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T08:46:01.795Z"
+      "checkedAt": "2026-12-05T10:06:26.649Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix franco",
-        "source": "schedule",
-        "start": "01:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/mix-franco"
-      },
-      "next": {
         "title": "Voix tropicale",
         "source": "schedule",
         "start": "04:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/voix-tropicale"
       },
+      "next": {
+        "title": "Elkin Polo El Show",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "12:00",
+        "url": "https://cism893.ca/emissions/elkin-polo-el-show"
+      },
       "track": "",
-      "showTitle": "Mix franco",
+      "showTitle": "Voix tropicale",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T08:46:02.902Z"
+      "checkedAt": "2026-12-05T10:06:28.046Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Soca Sessions",
-        "source": "api-live",
-        "start": "02:00",
-        "end": "04:00"
-      },
-      "next": {
         "title": "The Mash Time Show",
         "source": "api-live",
         "start": "04:00",
         "end": "06:00"
       },
+      "next": {
+        "title": "Quebec Acadie",
+        "source": "api-live",
+        "start": "06:00",
+        "end": "10:00"
+      },
       "track": "",
-      "showTitle": "Soca Sessions",
+      "showTitle": "The Mash Time Show",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T08:46:05.249Z"
+      "checkedAt": "2026-12-05T10:06:31.145Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,34 +101,28 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T08:46:18.676Z"
+      "checkedAt": "2026-12-05T10:06:48.883Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T08:46:19.508Z"
+      "checkedAt": "2026-12-05T10:06:50.578Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "11:00",
         "slug": "podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Kaatayra - Caminhos de Agua",
+      "track": "Duu - Un bruit blanc sur la riviere du Bic",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T08:46:27.884Z"
+      "checkedAt": "2026-12-05T10:06:59.419Z"
     }
   }
 }
