@@ -1,48 +1,34 @@
 {
-  "checkedAt": "2026-12-04T11:31:12.969Z",
+  "checkedAt": "2026-12-05T04:15:29.533Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 2,
-    "drift": [
-      "chyz",
-      "cism",
-      "cfak"
-    ],
+    "stable": 6,
+    "drift": [],
     "overhaul": [],
-    "unreachable": [
-      "cjlo"
-    ]
+    "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
-      "published": 47,
+      "published": 46,
       "fresh": 46,
       "added": [],
-      "removed": [
-        "jeu 16:00–17:00 Chéri.e, j’arrive!"
-      ],
-      "changed": 1,
-      "ratio": 0.021,
-      "status": "drift"
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cism",
-      "published": 108,
+      "published": 110,
       "fresh": 110,
-      "added": [
-        "dim 15:00–16:00 La Grapevine",
-        "dim 16:00–17:00 Le grand repos",
-        "dim 17:00–19:00 Symbiose"
-      ],
-      "removed": [
-        "dim 15:00–19:00 Le 21e GAMIQ en direct sur les ondes!"
-      ],
-      "changed": 4,
-      "ratio": 0.037,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "ckut",
@@ -57,34 +43,22 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 0,
+      "fresh": 121,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "unreachable"
+      "status": "stable"
     },
     {
       "id": "cfak",
-      "published": 37,
+      "published": 48,
       "fresh": 48,
-      "added": [
-        "dim 10:00–11:30 Remix ta console (En rediffusion)",
-        "dim 14:00–14:59 La Souterraine (En rediffusion)",
-        "dim 20:00–21:59 Dichotomie 88.3 (En rediffusion)",
-        "lun 12:00–12:59 Le Ré-show : Deuxième service (En rediffusion)",
-        "mar 13:00–14:59 Ciné-Histoire (En rediffusion)",
-        "mer 14:00–14:59 Ma radio Académia (En rediffusion)",
-        "mer 19:00–19:59 Mangue, Goyave et Reggae (En rediffusion)",
-        "mer 21:00–21:59 La Récréation (En rediffusion)",
-        "jeu 21:00–21:59 Le terrain sportif (En rediffusion)",
-        "sam 12:00–12:59 À nous le futur (En rediffusion)",
-        "sam 17:30–18:59 L'Aut'Rock (En rediffusion)"
-      ],
+      "added": [],
       "removed": [],
-      "changed": 11,
-      "ratio": 0.297,
-      "status": "drift"
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "choq",
