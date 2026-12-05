@@ -1,61 +1,54 @@
 {
-  "updatedAt": "2026-12-05T16:37:09.768Z",
+  "updatedAt": "2026-12-05T17:37:02.255Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Le Ré-Show : Deuxième Service",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
-      },
+      "current": null,
       "next": {
-        "title": "Un Monde de Couleurs et de Son",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "12:30",
-        "url": "https://chyz.ca/emission/un-monde-de-couleurs-et-de-son/"
+        "title": "Radio Futura",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "16:00",
+        "url": "https://chyz.ca/emission/radio-futura/"
       },
       "track": "",
-      "showTitle": "Le Ré-Show : Deuxième Service",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-05T16:36:41.766Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Elkin Polo El Show",
-        "source": "schedule",
-        "start": "08:00",
-        "end": "12:00",
-        "url": "https://cism893.ca/emissions/elkin-polo-el-show"
-      },
-      "next": {
-        "title": "Change le beat",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/change-le-beat"
-      },
-      "track": "",
-      "showTitle": "Elkin Polo El Show",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T16:36:42.862Z"
+      "checkedAt": "2026-12-05T17:36:33.621Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Change le beat",
+        "source": "schedule",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/change-le-beat"
+      },
+      "next": {
+        "title": "Basses fréquences",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "15:00",
+        "url": "https://cism893.ca/emissions/basses-frequences"
+      },
+      "track": "",
+      "showTitle": "Change le beat",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-05T17:36:34.976Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,55 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T16:36:45.733Z"
+      "checkedAt": "2026-12-05T17:36:37.194Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Gospel Unlimited",
-        "source": "schedule-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/gospel-unlimited"
-      },
-      "next": {
         "title": "Anatomy of Caribbean Music",
         "source": "schedule-live",
         "start": "12:00",
         "end": "14:00",
         "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
       },
+      "next": {
+        "title": "Caribbean Callaloo",
+        "source": "schedule-live",
+        "start": "14:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/caribbean-callaloo"
+      },
       "track": "",
-      "showTitle": "Gospel Unlimited",
+      "showTitle": "Anatomy of Caribbean Music",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T16:36:59.738Z"
+      "checkedAt": "2026-12-05T17:36:53.554Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
+      "next": {
+        "title": "L'Aut'Rock (En rediffusion)",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "À nous le futur (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T16:37:00.627Z"
+      "checkedAt": "2026-12-05T17:36:54.495Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +141,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Wilting David - Novembr",
+      "track": "BLAMM - Passe donc a maison",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T16:37:09.418Z"
+      "checkedAt": "2026-12-05T17:37:01.904Z"
     }
   }
 }
