@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:37:32.051Z",
+  "updatedAt": "2026-12-05T22:37:19.913Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T21:36:42.769Z"
+      "checkedAt": "2026-12-05T22:36:33.980Z"
     },
     "cism": {
       "id": "cism",
@@ -55,7 +55,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T21:37:05.051Z"
+      "checkedAt": "2026-12-05T22:36:46.992Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,55 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T21:37:08.423Z"
+      "checkedAt": "2026-12-05T22:36:51.280Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Mi Dun Talk",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/mi-dun-talk"
-      },
-      "next": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
+      "next": {
+        "title": "The Limelight",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-limelight"
+      },
       "track": "",
-      "showTitle": "Mi Dun Talk",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T21:37:22.195Z"
+      "checkedAt": "2026-12-05T22:37:10.244Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "L'Aut'Rock (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "17:30",
         "end": "18:59",
         "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "04:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "L'Aut'Rock (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T21:37:23.632Z"
+      "checkedAt": "2026-12-05T22:37:11.238Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +148,7 @@
         "end": "00:00",
         "slug": "damour-et-de-sexe"
       },
-      "track": "thaïs - Arrete de danser",
+      "track": "JPEGMAFIA, Helena Deland - Free The Frail",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T21:37:31.701Z"
+      "checkedAt": "2026-12-05T22:37:19.563Z"
     }
   }
 }
