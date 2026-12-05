@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:40:13.869Z",
+  "updatedAt": "2026-12-05T03:07:00.367Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T00:39:33.777Z"
+      "checkedAt": "2026-12-05T03:06:30.461Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rave de nuit",
+        "title": "Mix Anglo",
         "source": "schedule",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "https://cism893.ca/emissions/rave-de-nuit"
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
       },
       "next": {
-        "title": "Le 120e parallèle (reprise)",
+        "title": "Rebelles soniques (reprise)",
         "source": "schedule",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/le-120e-parallele"
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
       "track": "",
-      "showTitle": "Rave de nuit",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T00:39:47.218Z"
+      "checkedAt": "2026-12-05T03:06:31.561Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "LLA/Macondo",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "22:00"
-      },
-      "next": {
         "title": "Weekend Groove",
         "source": "api-live",
         "start": "22:00",
         "end": "00:00"
       },
+      "next": {
+        "title": "WEFUNK",
+        "source": "api-live",
+        "start": "00:00",
+        "end": "02:00"
+      },
       "track": "",
-      "showTitle": "LLA/Macondo",
+      "showTitle": "Weekend Groove",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,61 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T00:39:50.752Z"
+      "checkedAt": "2026-12-05T03:06:33.879Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Go-Go Radio Magic Show",
+        "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
-        "start": "18:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
+        "start": "22:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
-        "title": "El Encuentro Latino",
+        "title": "Jazz Boulevard",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/el-encuentro-latino"
+        "start": "00:00",
+        "end": "02:00",
+        "url": "http://www.cjlo.com/shows/jazz-boulevard"
       },
       "track": "",
-      "showTitle": "The Go-Go Radio Magic Show",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T00:40:04.553Z"
+      "checkedAt": "2026-12-05T03:06:49.849Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Enfin vendredi",
+        "title": "Entre ciel et terre",
         "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:59",
-        "url": "https://www.cfak.ca/balados/enfin-vendredi"
+        "start": "22:00",
+        "end": "23:59",
+        "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
       },
       "next": {
-        "title": "Mangue, Goyave et Reggae",
+        "title": "Les nuits CFAK",
         "source": "schedule-live",
-        "start": "21:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+        "start": "00:00",
+        "end": "04:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
-      "showTitle": "Enfin vendredi",
+      "showTitle": "Entre ciel et terre",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T00:40:05.896Z"
+      "checkedAt": "2026-12-05T03:06:50.752Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Täbï Yösha - Red Flag",
+      "track": "@ - I",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T00:40:13.518Z"
+      "checkedAt": "2026-12-05T03:07:00.016Z"
     }
   }
 }
