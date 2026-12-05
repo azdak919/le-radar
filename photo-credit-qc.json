@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-04T23:41:35.475Z",
-  "total": 1293,
-  "withImage": 1162,
-  "withCredit": 1162,
-  "cited": 828,
+  "updated": "2026-12-05T00:42:04.673Z",
+  "total": 1294,
+  "withImage": 1163,
+  "withCredit": 1163,
+  "cited": 829,
   "pending": 219,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
   "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "A Norman Rockwell America",
-      "source": "The Plant",
-      "credit": "Photo: The Plant",
-      "cited": false,
-      "method": null
+      "title": "Why these Montreal skateboarders just can’t quit",
+      "source": "The Link",
+      "credit": "Photo: Charlie Hassett",
+      "cited": true,
+      "method": "figcaption-trailing"
     }
   ]
 }

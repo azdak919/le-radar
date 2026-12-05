@@ -1,19 +1,43 @@
 {
-  "updated": "2026-12-04T23:39:44.015Z",
-  "total": 1293,
-  "withPhoto": 1167,
+  "updated": "2026-12-05T00:40:12.699Z",
+  "total": 1294,
+  "withPhoto": 1169,
   "withStock": 122,
-  "withCampusBank": 109,
-  "fullyCovered": 1265,
-  "leadReadyPhotos": 1251,
+  "withCampusBank": 108,
+  "fullyCovered": 1267,
+  "leadReadyPhotos": 1256,
   "pageScraped": 6,
   "photosRecovered": 6,
   "imagesCleared": 0,
-  "stockSearches": 2,
-  "stockFound": 15,
-  "campusBankFound": 14,
+  "stockSearches": 6,
+  "stockFound": 19,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Bulletins de nouvelles La Pige Radio",
+      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
+      "image": null
+    },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
@@ -21,8 +45,8 @@
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Cancer du sein : la sensibilisation au-delà d’Octobre rose",
-      "link": "https://lapige.atmjonquiere.com/2026/10/26/cancer-du-sein-la-sensibilisation-au-dela-doctobre-rose",
+      "title": "Reportages radio du 19 octobre 2026",
+      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
       "reason": "no-stock-match",
       "image": null
     }

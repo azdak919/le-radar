@@ -773,16 +773,6 @@
       "via": "origin",
       "nameKey": "dyvyf1rlnokad1n7nek0vdpysv6-0-600-0-900-crop.jpg"
     },
-    "c9de75e3e9a3580b": {
-      "local": "assets/news-images/c9de75e3e9a3580b.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/IMG_0251.png",
-      "host": "theconcordian.com",
-      "bytes": 149202,
-      "contentType": "image/webp",
-      "updatedAt": "2026-11-18T03:39:42.534Z",
-      "via": "photon-resize",
-      "nameKey": "img_0251.png"
-    },
     "63eeda217342819e": {
       "local": "assets/news-images/63eeda217342819e.jpg",
       "remote": "https://thelinknewspaper.ca/images/articles/_resized/HEADLINE.jpg",
@@ -3315,9 +3305,19 @@
       "updatedAt": "2026-12-04T22:10:39.562Z",
       "via": "resize-proxy",
       "nameKey": "hybq2hfaqaat0tu.jpeg"
+    },
+    "94c09c6854a86b83": {
+      "local": "assets/news-images/94c09c6854a86b83.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/CHX26_1031_SKATEBOARD_3795_900_600_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 85498,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-05T00:40:51.341Z",
+      "via": "origin",
+      "nameKey": "chx26_1031_skateboard_3795.jpg"
     }
   },
-  "updatedAt": "2026-12-04T23:40:21.614Z",
+  "updatedAt": "2026-12-05T00:40:51.348Z",
   "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6624,6 +6624,10 @@
     "d753c4c58493bc3f": {
       "reason": "failed",
       "at": "2026-12-04T23:40:21.608Z"
+    },
+    "c9de75e3e9a3580b": {
+      "reason": "budget",
+      "at": "2026-12-05T00:40:51.347Z"
     }
   }
 }
