@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:37:02.255Z",
+  "updatedAt": "2026-12-05T17:46:03.340Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T17:36:33.621Z"
+      "checkedAt": "2026-12-05T17:45:40.785Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T17:36:34.976Z"
+      "checkedAt": "2026-12-05T17:45:42.163Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T17:36:37.194Z"
+      "checkedAt": "2026-12-05T17:45:45.383Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T17:36:53.554Z"
+      "checkedAt": "2026-12-05T17:45:59.934Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T17:36:54.495Z"
+      "checkedAt": "2026-12-05T17:46:00.834Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "BLAMM - Passe donc a maison",
+      "track": "Miro Chino - Tour a tour",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T17:37:01.904Z"
+      "checkedAt": "2026-12-05T17:46:02.990Z"
     }
   }
 }
