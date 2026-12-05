@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-05T03:38:18.574Z",
+  "updated": "2026-12-05T05:08:05.445Z",
   "total": 1295,
-  "withPhoto": 1179,
+  "withPhoto": 1178,
   "withStock": 122,
   "withCampusBank": 109,
-  "fullyCovered": 1277,
+  "fullyCovered": 1276,
   "leadReadyPhotos": 1269,
-  "pageScraped": 12,
-  "photosRecovered": 12,
+  "pageScraped": 5,
+  "photosRecovered": 5,
   "imagesCleared": 0,
   "stockSearches": 5,
-  "stockFound": 25,
-  "campusBankFound": 22,
+  "stockFound": 17,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Remettre un classique au goût du jour",
+      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -21,8 +27,8 @@
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
-      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
+      "title": "Bulletin 21 septembre 11h30",
+      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
       "reason": "no-stock-match",
       "image": null
     },
@@ -37,12 +43,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "La Corse résonne dans une église de Chicoutimi",
-      "link": "https://lapige.atmjonquiere.com/2026/09/25/la-corse-resonne-dans-une-eglise-de-chicoutimi",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }
