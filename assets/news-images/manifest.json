@@ -704,15 +704,6 @@
       "via": "disk",
       "nameKey": "life_sleeping-01.png"
     },
-    "c38d12e5f3f21e89": {
-      "local": "assets/news-images/c38d12e5f3f21e89.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/DSCF5500.png",
-      "host": "theconcordian.com",
-      "bytes": 291068,
-      "updatedAt": "2026-11-17T10:04:12.641Z",
-      "via": "disk",
-      "nameKey": "dscf5500.png"
-    },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
@@ -3129,15 +3120,6 @@
       "via": "disk",
       "nameKey": "085a0492.jpg"
     },
-    "81ce63fb400b7663": {
-      "local": "assets/news-images/81ce63fb400b7663.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Cle%CC%81o_Clamen_palestine_studies_photo_085A0456_900_655_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 165213,
-      "updatedAt": "2026-12-04T21:18:58.812Z",
-      "via": "disk",
-      "nameKey": "cléo_clamen_palestine_studies_photo_085a0456.jpg"
-    },
     "77498d0430305c8a": {
       "local": "assets/news-images/77498d0430305c8a.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_IMG_5725_900_600_90.jpg",
@@ -3191,15 +3173,6 @@
       "updatedAt": "2026-12-04T21:18:58.813Z",
       "via": "disk",
       "nameKey": "adobestock_382247367.jpeg"
-    },
-    "614ed74faba62962": {
-      "local": "assets/news-images/614ed74faba62962.webp",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/setup-photo-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 54774,
-      "updatedAt": "2026-12-04T21:18:58.813Z",
-      "via": "disk",
-      "nameKey": "setup-photo.jpg"
     },
     "0a53227150e06ad1": {
       "local": "assets/news-images/0a53227150e06ad1.jpg",
@@ -3315,10 +3288,30 @@
       "updatedAt": "2026-12-05T00:40:51.341Z",
       "via": "origin",
       "nameKey": "chx26_1031_skateboard_3795.jpg"
+    },
+    "124a46a0b41e25d3": {
+      "local": "assets/news-images/124a46a0b41e25d3.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Cléo_Clamen_palestine_studies_photo_085A0456_690_502_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 109031,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-05T02:36:41.228Z",
+      "via": "origin",
+      "nameKey": "cléo_clamen_palestine_studies_photo_085a0456.jpg"
+    },
+    "81e72a259edd939b": {
+      "local": "assets/news-images/81e72a259edd939b.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Sans-titre-1.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 207717,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-05T02:36:41.421Z",
+      "via": "resize-proxy",
+      "nameKey": "sans-titre-1.jpg"
     }
   },
-  "updatedAt": "2026-12-05T02:09:20.171Z",
-  "count": 343,
+  "updatedAt": "2026-12-05T02:36:42.410Z",
+  "count": 342,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6628,6 +6621,22 @@
     "c9de75e3e9a3580b": {
       "reason": "budget",
       "at": "2026-12-05T00:40:51.347Z"
+    },
+    "15a582defe534769": {
+      "reason": "budget",
+      "at": "2026-12-05T02:36:42.403Z"
+    },
+    "ae56777f1a6fdc38": {
+      "reason": "budget",
+      "at": "2026-12-05T02:36:42.405Z"
+    },
+    "92368e25ff0c3464": {
+      "reason": "budget",
+      "at": "2026-12-05T02:36:42.408Z"
+    },
+    "c38d12e5f3f21e89": {
+      "reason": "budget",
+      "at": "2026-12-05T02:36:42.409Z"
     }
   }
 }
