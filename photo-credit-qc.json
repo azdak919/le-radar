@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:09:31.867Z",
+  "updated": "2026-12-05T06:49:53.673Z",
   "total": 1295,
   "withImage": 1173,
   "withCredit": 1173,
@@ -8,8 +8,23 @@
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "What happened on Dec. 2: A timeline of a shooting threat that rocked Concordia University",
+      "source": "The Concordian",
+      "credit": "Photo: The Concordian",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }
