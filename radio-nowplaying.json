@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:07:00.139Z",
+  "updatedAt": "2026-12-05T07:07:05.738Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T06:06:25.774Z"
+      "checkedAt": "2026-12-05T07:06:35.608Z"
     },
     "cism": {
       "id": "cism",
@@ -48,42 +48,43 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T06:06:27.203Z"
+      "checkedAt": "2026-12-05T07:06:37.221Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "WEFUNK",
-        "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
-      },
-      "next": {
         "title": "Soca Sessions",
         "source": "api-live",
         "start": "02:00",
         "end": "04:00"
       },
+      "next": {
+        "title": "The Mash Time Show",
+        "source": "api-live",
+        "start": "04:00",
+        "end": "06:00"
+      },
       "track": "",
-      "showTitle": "WEFUNK",
+      "showTitle": "Soca Sessions",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T06:06:29.464Z"
+      "checkedAt": "2026-12-05T07:06:41.012Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Jazz Boulevard",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
         "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/jazz-boulevard"
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "World-Up'",
@@ -93,14 +94,14 @@
         "url": "http://www.cjlo.com/shows/world-up"
       },
       "track": "",
-      "showTitle": "Jazz Boulevard",
+      "showTitle": "CJLO Late Night",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T06:06:45.371Z"
+      "checkedAt": "2026-12-05T07:06:56.006Z"
     },
     "cfak": {
       "id": "cfak",
@@ -127,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T06:06:47.059Z"
+      "checkedAt": "2026-12-05T07:06:56.954Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +141,7 @@
         "end": "11:00",
         "slug": "podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Converge - Dream Debris",
+      "track": "SOUL GLO - February Theory",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T06:06:59.788Z"
+      "checkedAt": "2026-12-05T07:07:05.387Z"
     }
   }
 }
