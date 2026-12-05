@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-05T00:39:12.707Z",
+  "updated": "2026-12-05T02:07:37.320Z",
   "total": 1294,
   "withAuthor": 1294,
-  "mismatches": 65,
+  "mismatches": 63,
   "ok": true,
   "samples": [
-    {
-      "title": "Why these Montreal skateboarders just can’t quit",
-      "link": "https://thelinknewspaper.ca/article/16614",
-      "source": "The Link",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Charlie Hassett",
-      "reason": "page-byline"
-    },
     {
       "title": "Letters from the Editors December 2026",
       "link": "https://theplantnews.com/2026/12/04/letters-from-the-editors-december-2026/",
@@ -46,19 +38,19 @@
       "reason": "no-author-source"
     },
     {
-      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
-      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy et Shivantika Shegar",
-      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
-      "reason": "page-byline-overrides-rss"
-    },
-    {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
       "source": "Quartier Libre",
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Embracing Uncertainty",
+      "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     },
     {
@@ -158,13 +150,21 @@
       "reason": "no-author-source"
     },
     {
-      "title": "CF Montréal is up for sale",
-      "link": "https://theconcordian.com/2026/11/cf-montreal-up-for-sale-joey-saputo",
-      "source": "The Concordian",
+      "title": "Editorial: Sweeping away the dead Republican leaves",
+      "link": "https://thelinknewspaper.ca/article/16559",
+      "source": "The Link",
       "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Anthony Tapia Ancinez",
-      "reason": "page-byline"
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Artificial Intelligence in Journalism: The Daily’s Stance",
+      "link": "https://www.mcgilldaily.com/2026/11/artificial-intelligence-in-journalism-the-dailys-stance/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 65
+  "fixed": 63
 }
