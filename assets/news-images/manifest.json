@@ -695,15 +695,6 @@
       "via": "disk",
       "nameKey": "sports_alouettesfinalecoupegrey_sourcefacebookalouettesdemontreal.jpg"
     },
-    "51cb2e84bcd6cf81": {
-      "local": "assets/news-images/51cb2e84bcd6cf81.png",
-      "remote": "https://theconcordian.com/wp-content/uploads/2013/09/LIFE_sleeping-01.png",
-      "host": "theconcordian.com",
-      "bytes": 289417,
-      "updatedAt": "2026-11-17T10:04:12.641Z",
-      "via": "disk",
-      "nameKey": "life_sleeping-01.png"
-    },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
@@ -3316,9 +3307,19 @@
       "updatedAt": "2026-12-05T21:06:23.277Z",
       "via": "resize-proxy",
       "nameKey": "image-2.png"
+    },
+    "29bf398158f2b556": {
+      "local": "assets/news-images/29bf398158f2b556.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/HSxOlImWQAAit4l-scaled.jpeg",
+      "host": "leclubecole.com",
+      "bytes": 160604,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-05T22:10:18.313Z",
+      "via": "resize-proxy",
+      "nameKey": "hsxolimwqaait4l.jpeg"
     }
   },
-  "updatedAt": "2026-12-05T21:06:23.283Z",
+  "updatedAt": "2026-12-05T22:10:18.501Z",
   "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -4940,7 +4941,7 @@
     },
     "43b86bec94169bb9": {
       "reason": "failed",
-      "at": "2026-12-04T21:19:09.302Z"
+      "at": "2026-12-05T22:10:18.493Z"
     },
     "9a20e27119031429": {
       "reason": "budget",
@@ -5280,11 +5281,11 @@
     },
     "eb59bcfd3fbdc886": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.317Z"
+      "at": "2026-12-05T22:10:17.730Z"
     },
     "6b5378ae44760ce5": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.365Z"
+      "at": "2026-12-05T22:10:17.687Z"
     },
     "af3f79ee87a691ca": {
       "reason": "budget",
@@ -5316,7 +5317,7 @@
     },
     "d757250a77fad3ef": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.103Z"
+      "at": "2026-12-05T22:10:17.309Z"
     },
     "c09c3e7a87e87172": {
       "reason": "budget",
@@ -5564,7 +5565,7 @@
     },
     "ab74741c6af119ea": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.207Z"
+      "at": "2026-12-05T22:10:17.574Z"
     },
     "a80f5d612c8133a8": {
       "reason": "budget",
@@ -5604,7 +5605,7 @@
     },
     "734b502fa8d3538a": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.430Z"
+      "at": "2026-12-05T22:10:17.771Z"
     },
     "6dacc4b050f7ad54": {
       "reason": "budget",
@@ -5620,7 +5621,7 @@
     },
     "ea6cda724eb8cda8": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.287Z"
+      "at": "2026-12-05T22:10:17.489Z"
     },
     "01ce395aa755dc41": {
       "reason": "budget",
@@ -5652,7 +5653,7 @@
     },
     "a32c9befae8ae981": {
       "reason": "failed",
-      "at": "2026-12-04T21:18:59.302Z"
+      "at": "2026-12-05T22:10:17.670Z"
     },
     "ecbc2610f49fe8c9": {
       "reason": "budget",
@@ -6608,7 +6609,7 @@
     },
     "ceeb728ff9200953": {
       "reason": "failed",
-      "at": "2026-12-04T21:40:14.075Z"
+      "at": "2026-12-05T22:10:17.532Z"
     },
     "2aa52bd9057f962e": {
       "reason": "budget",
@@ -6669,6 +6670,10 @@
     "09437eb0499f972e": {
       "reason": "budget",
       "at": "2026-12-05T21:06:23.282Z"
+    },
+    "51cb2e84bcd6cf81": {
+      "reason": "budget",
+      "at": "2026-12-05T22:10:18.500Z"
     }
   }
 }
