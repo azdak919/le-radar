@@ -1,34 +1,27 @@
 {
-  "updatedAt": "2026-12-05T14:37:09.782Z",
+  "updatedAt": "2026-12-05T15:37:12.360Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Au delà du geste",
-        "source": "api-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/au-dela-du-geste/"
-      },
+      "current": null,
       "next": {
-        "title": "Palmarès CHYZ",
-        "source": "schedule-live",
-        "start": "10:00",
-        "end": "10:30",
-        "url": "https://chyz.ca/emission/palmares-chyz/"
+        "title": "Le Ré-Show : Deuxième Service",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
       },
       "track": "",
-      "showTitle": "Au delà du geste",
+      "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live",
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T14:36:37.911Z"
+      "checkedAt": "2026-12-05T15:36:41.746Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T14:36:39.241Z"
+      "checkedAt": "2026-12-05T15:36:42.794Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Quebec Acadie",
+        "title": "Samedi Midi",
         "source": "api-live",
-        "start": "06:00",
-        "end": "10:00"
+        "start": "10:30",
+        "end": "14:00"
       },
       "next": {
-        "title": "Making Contact/Anything Goes",
+        "title": "Funky Revolutions",
         "source": "api-live",
-        "start": "10:00",
-        "end": "10:30"
+        "start": "14:00",
+        "end": "16:00"
       },
       "track": "",
-      "showTitle": "Quebec Acadie",
+      "showTitle": "Samedi Midi",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T14:36:42.117Z"
+      "checkedAt": "2026-12-05T15:36:48.032Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Live Wire Show",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/the-live-wire-show"
-      },
-      "next": {
         "title": "Gospel Unlimited",
         "source": "schedule-live",
         "start": "10:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/gospel-unlimited"
       },
+      "next": {
+        "title": "Anatomy of Caribbean Music",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
+      },
       "track": "",
-      "showTitle": "The Live Wire Show",
+      "showTitle": "Gospel Unlimited",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T14:36:58.750Z"
+      "checkedAt": "2026-12-05T15:37:03.590Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,21 +122,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T14:37:00.208Z"
+      "checkedAt": "2026-12-05T15:37:04.537Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Podcast Nomade: L'art de se rencontrer",
         "source": "api-live",
         "start": "10:00",
         "end": "11:00",
         "slug": "podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Status/Non-Status - Bitumen Eyes",
-      "showTitle": "",
+      "next": {
+        "title": "Palmarès CHOQ.ca",
+        "source": "api-live",
+        "start": "15:00",
+        "end": "16:00",
+        "slug": "palmareschoq"
+      },
+      "track": "nomade - ep2",
+      "showTitle": "Podcast Nomade: L'art de se rencontrer",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -153,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T14:37:09.431Z"
+      "checkedAt": "2026-12-05T15:37:12.010Z"
     }
   }
 }
