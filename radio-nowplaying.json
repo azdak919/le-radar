@@ -1,54 +1,61 @@
 {
-  "updatedAt": "2026-12-06T14:37:09.002Z",
+  "updatedAt": "2026-12-06T15:12:14.396Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHYZ",
-        "source": "schedule",
+        "source": "api-live",
         "start": "10:00",
         "end": "10:30",
         "url": "https://chyz.ca/emission/palmares-chyz/"
       },
+      "next": {
+        "title": "Le Ré-Show : Deuxième Service",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Palmarès CHYZ",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T14:36:40.338Z"
+      "checkedAt": "2026-12-06T15:11:46.336Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Ya Raï",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/ya-rai"
-      },
-      "next": {
         "title": "Effets sonores",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "https://cism893.ca/emissions/effets-sonores"
       },
+      "next": {
+        "title": "Les sirènes",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/les-sirenes"
+      },
       "track": "",
-      "showTitle": "Ya Raï",
+      "showTitle": "Effets sonores",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T14:36:41.654Z"
+      "checkedAt": "2026-12-06T15:11:47.652Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,56 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T14:36:44.519Z"
+      "checkedAt": "2026-12-06T15:11:50.341Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "REVC",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/revc"
-      },
-      "next": {
         "title": "Rigged Sessions",
         "source": "schedule-live",
         "start": "10:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/rigged-sessions"
       },
+      "next": {
+        "title": "Brave Little Emo Girl",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/brave-little-emo-girl"
+      },
       "track": "",
-      "showTitle": "REVC",
+      "showTitle": "Rigged Sessions",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T14:36:59.208Z"
+      "checkedAt": "2026-12-06T15:12:04.713Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Remix ta console (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "10:00",
         "end": "11:30",
         "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
       },
+      "next": {
+        "title": "La Souterraine (En rediffusion)",
+        "source": "schedule-live",
+        "start": "14:00",
+        "end": "14:59",
+        "url": "https://www.cfak.ca/balados/souterraine-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Remix ta console (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T14:37:00.276Z"
+      "checkedAt": "2026-12-06T15:12:05.716Z"
     },
     "choq": {
       "id": "choq",
@@ -136,7 +148,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Mike Paul Kuekuatsheu - Shine bright",
+      "track": "Armand Hammer - don’t say it if it isn’t true",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -147,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T14:37:08.651Z"
+      "checkedAt": "2026-12-06T15:12:14.045Z"
     }
   }
 }
