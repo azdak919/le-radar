@@ -31,16 +31,6 @@
       "via": "resize-proxy",
       "nameKey": "sanstexte.png"
     },
-    "3bdeb14517d16223": {
-      "local": "assets/news-images/3bdeb14517d16223.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png",
-      "host": "www.delitfrancais.com",
-      "bytes": 196758,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:36.654Z",
-      "via": "resize-proxy",
-      "nameKey": "matteo1.png"
-    },
     "d595ac9a1dbd592d": {
       "local": "assets/news-images/d595ac9a1dbd592d.jpg",
       "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/photoserbie_sergio-oren-scaled.jpg",
@@ -3348,9 +3338,19 @@
       "updatedAt": "2026-12-06T07:51:00.880Z",
       "via": "disk",
       "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "289af9cfac03b59a": {
+      "local": "assets/news-images/289af9cfac03b59a.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/905826611_1518646070087300_6897585933414805383_n-e1795812187179.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 218991,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T15:08:53.154Z",
+      "via": "origin",
+      "nameKey": "905826611_1518646070087300_6897585933414805383_n-e1795812187179.jpg"
     }
   },
-  "updatedAt": "2026-12-06T14:38:48.643Z",
+  "updatedAt": "2026-12-06T15:08:53.167Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6649,6 +6649,10 @@
     "b3f8c351ffdd42d1": {
       "reason": "budget",
       "at": "2026-12-06T07:51:01.379Z"
+    },
+    "3bdeb14517d16223": {
+      "reason": "budget",
+      "at": "2026-12-06T15:08:53.164Z"
     }
   }
 }
