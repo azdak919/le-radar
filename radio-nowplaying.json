@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:37:16.282Z",
+  "updatedAt": "2026-12-06T02:37:34.576Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T01:36:34.800Z"
+      "checkedAt": "2026-12-06T02:36:48.287Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T01:36:47.809Z"
+      "checkedAt": "2026-12-06T02:37:01.758Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Masters At Work",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "21:00"
-      },
-      "next": {
         "title": "Howls From Hell/Too Loud For The Crowd",
         "source": "api-live",
         "start": "21:00",
         "end": "23:00"
       },
+      "next": {
+        "title": "SKEwInGTheWaBeS$$",
+        "source": "api-live",
+        "start": "23:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Masters At Work",
+      "showTitle": "Howls From Hell/Too Loud For The Crowd",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T01:36:50.381Z"
+      "checkedAt": "2026-12-06T02:37:05.336Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
+        "title": "The Go Go Radio Magic Show",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+        "start": "21:30",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
       "next": {
-        "title": "The Spacious Astrology Playlist",
+        "title": "Brave New Jams",
         "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/the-spacious-astrology-playlist"
+        "start": "22:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/brave-new-jams"
       },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "The Go Go Radio Magic Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T01:37:05.834Z"
+      "checkedAt": "2026-12-06T02:37:24.674Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T01:37:06.822Z"
+      "checkedAt": "2026-12-06T02:37:25.644Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "00:00",
         "slug": "damour-et-de-sexe"
       },
-      "track": "PAR.SEK - AUCUN EFFORT",
+      "track": "AKRIILA - moriria y moriria",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T01:37:15.932Z"
+      "checkedAt": "2026-12-06T02:37:34.225Z"
     }
   }
 }
