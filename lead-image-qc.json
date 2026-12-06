@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T01:39:43.022Z",
-  "total": 1299,
-  "withPhoto": 1184,
-  "withStock": 121,
+  "updated": "2026-12-06T02:09:24.577Z",
+  "total": 1301,
+  "withPhoto": 1186,
+  "withStock": 120,
   "withCampusBank": 107,
-  "fullyCovered": 1281,
-  "leadReadyPhotos": 1271,
-  "pageScraped": 7,
-  "photosRecovered": 7,
+  "fullyCovered": 1282,
+  "leadReadyPhotos": 1273,
+  "pageScraped": 6,
+  "photosRecovered": 6,
   "imagesCleared": 1,
-  "stockSearches": 7,
-  "stockFound": 23,
-  "campusBankFound": 17,
+  "stockSearches": 5,
+  "stockFound": 17,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -21,34 +21,28 @@
       "image": null
     },
     {
-      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
-      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
-    },
-    {
-      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
-      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
-    },
-    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
       "image": null
     },
     {
-      "title": "Pour Halloween, ce sont les pesticides qui font peur",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/pour-halloween-ce-sont-les-pesticides-qui-font-peur",
+      "title": "Concordia lose to Ottawa in Division One Classic",
+      "link": "https://theconcordian.com/2026/10/concordia-loss-ottawa-mens-hockey",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://theconcordian.com/wp-content/uploads/2026/10/HannahNobile_111026_HockeyvsMcGill_Vol44-7.jpg"
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Cancer du sein : la sensibilisation au-delà d’Octobre rose",
+      "link": "https://lapige.atmjonquiere.com/2026/10/26/cancer-du-sein-la-sensibilisation-au-dela-doctobre-rose",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }

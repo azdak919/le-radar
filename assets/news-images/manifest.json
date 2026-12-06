@@ -1,16 +1,6 @@
 {
   "version": 1,
   "files": {
-    "8d8f15341423175c": {
-      "local": "assets/news-images/8d8f15341423175c.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/IMG_0009.jpeg",
-      "host": "theconcordian.com",
-      "bytes": 68352,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:38.812Z",
-      "via": "resize-proxy",
-      "nameKey": "img_0009.jpeg"
-    },
     "91db7bfdcc48d56e": {
       "local": "assets/news-images/91db7bfdcc48d56e.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/P1055703.jpeg",
@@ -3250,15 +3240,6 @@
       "via": "origin",
       "nameKey": "chx26_1031_skateboard_3795.jpg"
     },
-    "81ce63fb400b7663": {
-      "local": "assets/news-images/81ce63fb400b7663.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Cle%CC%81o_Clamen_palestine_studies_photo_085A0456_900_655_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 165213,
-      "updatedAt": "2026-12-05T03:38:49.177Z",
-      "via": "disk",
-      "nameKey": "cléo_clamen_palestine_studies_photo_085a0456.jpg"
-    },
     "35aa20f592e2006a": {
       "local": "assets/news-images/35aa20f592e2006a.jpg",
       "remote": "https://thelinknewspaper.ca/images/articles/_resized/085A1487.jpg",
@@ -3347,10 +3328,39 @@
       "updatedAt": "2026-12-06T01:40:19.693Z",
       "via": "origin",
       "nameKey": "image31.jpg"
+    },
+    "124a46a0b41e25d3": {
+      "local": "assets/news-images/124a46a0b41e25d3.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Cléo_Clamen_palestine_studies_photo_085A0456_690_502_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 109031,
+      "updatedAt": "2026-12-06T02:09:55.969Z",
+      "via": "disk",
+      "nameKey": "cléo_clamen_palestine_studies_photo_085a0456.jpg"
+    },
+    "6f27ccfe533389e8": {
+      "local": "assets/news-images/6f27ccfe533389e8.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image27.png",
+      "host": "theplantnews.com",
+      "bytes": 49250,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T02:09:57.253Z",
+      "via": "resize-proxy",
+      "nameKey": "image27.png"
+    },
+    "ce0e87c2b428b200": {
+      "local": "assets/news-images/ce0e87c2b428b200.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image40.png",
+      "host": "theplantnews.com",
+      "bytes": 215290,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T02:09:58.430Z",
+      "via": "resize-proxy",
+      "nameKey": "image40.png"
     }
   },
-  "updatedAt": "2026-12-06T01:40:19.698Z",
-  "count": 346,
+  "updatedAt": "2026-12-06T02:09:58.801Z",
+  "count": 347,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6653,10 +6663,6 @@
       "reason": "budget",
       "at": "2026-12-04T22:10:39.569Z"
     },
-    "d753c4c58493bc3f": {
-      "reason": "failed",
-      "at": "2026-12-06T00:18:15.643Z"
-    },
     "c9de75e3e9a3580b": {
       "reason": "budget",
       "at": "2026-12-05T00:40:51.347Z"
@@ -6712,6 +6718,14 @@
     "1f328f69e32d0ba8": {
       "reason": "budget",
       "at": "2026-12-06T01:12:39.257Z"
+    },
+    "b1f5d98fb68f31ff": {
+      "reason": "failed",
+      "at": "2026-12-06T02:09:58.793Z"
+    },
+    "8d8f15341423175c": {
+      "reason": "budget",
+      "at": "2026-12-06T02:09:58.799Z"
     }
   }
 }
