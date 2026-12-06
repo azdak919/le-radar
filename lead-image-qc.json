@@ -1,34 +1,28 @@
 {
-  "updated": "2026-12-06T04:08:21.014Z",
+  "updated": "2026-12-06T05:46:14.998Z",
   "total": 1304,
   "withPhoto": 1189,
   "withStock": 120,
-  "withCampusBank": 106,
+  "withCampusBank": 107,
   "fullyCovered": 1285,
-  "leadReadyPhotos": 1272,
+  "leadReadyPhotos": 1275,
   "pageScraped": 6,
   "photosRecovered": 6,
   "imagesCleared": 1,
-  "stockSearches": 5,
-  "stockFound": 23,
-  "campusBankFound": 19,
+  "stockSearches": 7,
+  "stockFound": 18,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "La femme parfaite est un objet",
-      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Health First!",
-      "link": "https://www.mcgilldaily.com/2026/10/health-first",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Bulletins La Pige radio 26 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
       "reason": "no-stock-match",
       "image": null
     },
@@ -39,10 +33,28 @@
       "image": null
     },
     {
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Reportages La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
