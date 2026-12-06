@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:37:10.980Z",
+  "updatedAt": "2026-12-06T05:07:12.353Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T03:36:29.939Z"
+      "checkedAt": "2026-12-06T05:06:30.632Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "20:30",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "Rythmologie (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/rythmologie"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "06:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "Rythmologie (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T03:36:43.308Z"
+      "checkedAt": "2026-12-06T05:06:43.953Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Howls From Hell/Too Loud For The Crowd",
+        "title": "stereOphobic",
         "source": "api-live",
-        "start": "21:00",
-        "end": "23:00"
+        "start": "00:00",
+        "end": "02:00"
       },
       "next": {
-        "title": "SKEwInGTheWaBeS$$",
+        "title": "Utopia's Paradise",
         "source": "api-live",
-        "start": "23:00",
-        "end": "00:00"
+        "start": "02:00",
+        "end": "06:00"
       },
       "track": "",
-      "showTitle": "Howls From Hell/Too Loud For The Crowd",
+      "showTitle": "stereOphobic",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,75 +74,75 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T03:36:46.555Z"
+      "checkedAt": "2026-12-06T05:06:47.121Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Brave New Jams",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/brave-new-jams"
-      },
-      "next": {
         "title": "Floydian Slip",
         "source": "schedule-live",
         "start": "00:00",
         "end": "01:00",
         "url": "http://www.cjlo.com/shows/floydian-slip"
       },
+      "next": {
+        "title": "CJLO Late Night",
+        "source": "schedule-live",
+        "start": "01:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+      },
       "track": "",
-      "showTitle": "Brave New Jams",
+      "showTitle": "Floydian Slip",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T03:37:01.039Z"
+      "checkedAt": "2026-12-06T05:07:01.894Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les nuits CFAK",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "00:00",
         "end": "04:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
+      "next": {
+        "title": "Remix ta console (En rediffusion)",
+        "source": "schedule-live",
+        "start": "10:00",
+        "end": "11:30",
+        "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Les nuits CFAK",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T03:37:02.474Z"
+      "checkedAt": "2026-12-06T05:07:03.364Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "D'amour et de sexe",
-        "source": "api-live",
-        "start": "22:00",
-        "end": "00:00",
-        "slug": "damour-et-de-sexe"
-      },
+      "current": null,
       "next": {
-        "title": "Kongossa na UQAM",
+        "title": "OPUS",
         "source": "api-live",
-        "start": "10:00",
-        "end": "11:00",
-        "slug": "kongossa-na-uqam"
+        "start": "12:00",
+        "end": "13:00",
+        "slug": "opus"
       },
       "track": "DAEDS422",
-      "showTitle": "D'amour et de sexe",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T03:37:10.629Z"
+      "checkedAt": "2026-12-06T05:07:12.002Z"
     }
   }
 }
