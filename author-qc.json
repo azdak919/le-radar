@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-06T01:10:21.716Z",
-  "total": 1297,
-  "withAuthor": 1297,
-  "mismatches": 64,
+  "updated": "2026-12-06T01:38:37.823Z",
+  "total": 1299,
+  "withAuthor": 1299,
+  "mismatches": 66,
   "ok": true,
   "samples": [
     {
-      "title": "The Stingers end the Gaiters’ perfect start",
-      "link": "https://thelinknewspaper.ca/article/16616",
-      "source": "The Link",
+      "title": "Shiota’s Gaze: Weaving the Thread of Mortality",
+      "link": "https://theplantnews.com/2026/12/05/shiotas-gaze-weaving-the-thread-of-mortality/",
+      "source": "The Plant",
       "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Aylee Ahmadzadeh",
+      "canonicalAuthor": "Samantha Levine",
+      "reason": "page-byline"
+    },
+    {
+      "title": "More Than Meets the Eye: On Amedeo Modigliani",
+      "link": "https://theplantnews.com/2026/12/05/more-than-meets-the-eye-on-amedeo-modigliani/",
+      "source": "The Plant",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "Sibora Dibra",
       "reason": "page-byline"
     },
     {
@@ -20,6 +28,14 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
+    },
+    {
+      "title": "What You Can’t Find Online: Volunteering at Fall Open House",
+      "link": "https://thebucampus.ca/2026/12/02/what-you-cant-find-online-volunteering-at-fall-open-house/",
+      "source": "The Campus",
+      "fieldAuthor": "Zachary James",
+      "canonicalAuthor": "Zachary James Saint Cyr",
+      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "The winter is cold. We don’t have to be.",
@@ -148,23 +164,7 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
-    },
-    {
-      "title": "SEO-Optimized Article Guide: Tips for Better Rankings",
-      "link": "https://theplantnews.com/2026/11/14/letters-from-the-editors-november-2026",
-      "source": "The Plant",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Editorial: Sweeping away the dead Republican leaves",
-      "link": "https://thelinknewspaper.ca/article/16559",
-      "source": "The Link",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 64
+  "fixed": 66
 }

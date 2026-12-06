@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-06T01:12:09.349Z",
-  "total": 1297,
-  "withPhoto": 1183,
-  "withStock": 119,
-  "withCampusBank": 106,
-  "fullyCovered": 1278,
-  "leadReadyPhotos": 1270,
-  "pageScraped": 6,
-  "photosRecovered": 6,
-  "imagesCleared": 0,
-  "stockSearches": 4,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "updated": "2026-12-06T01:39:43.022Z",
+  "total": 1299,
+  "withPhoto": 1184,
+  "withStock": 121,
+  "withCampusBank": 107,
+  "fullyCovered": 1281,
+  "leadReadyPhotos": 1271,
+  "pageScraped": 7,
+  "photosRecovered": 7,
+  "imagesCleared": 1,
+  "stockSearches": 7,
+  "stockFound": 23,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Editorial: Lowering immigration, but at what cost?",
-      "link": "https://thelinknewspaper.ca/article/16517",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -27,9 +21,27 @@
       "image": null
     },
     {
+      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
+    },
+    {
+      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
+      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+    },
+    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
+      "image": null
+    },
+    {
+      "title": "Pour Halloween, ce sont les pesticides qui font peur",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/pour-halloween-ce-sont-les-pesticides-qui-font-peur",
+      "reason": "no-stock-match",
       "image": null
     },
     {
