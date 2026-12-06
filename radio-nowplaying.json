@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:07:04.331Z",
+  "updatedAt": "2026-12-06T10:07:00.714Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T09:06:37.318Z"
+      "checkedAt": "2026-12-06T10:06:23.954Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T09:06:38.375Z"
+      "checkedAt": "2026-12-06T10:06:25.217Z"
     },
     "ckut": {
       "id": "ckut",
@@ -73,21 +73,21 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T09:06:40.887Z"
+      "checkedAt": "2026-12-06T10:06:27.751Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "CJLO Late Night",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "01:00",
         "end": "06:00",
         "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "Sun Ra, Sun Rise",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/sun-ra-sun-rise"
@@ -95,39 +95,33 @@
       "track": "",
       "showTitle": "CJLO Late Night",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T09:06:54.361Z"
+      "checkedAt": "2026-12-06T10:06:51.455Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "Remix ta console (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "10:00",
         "end": "11:30",
         "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T09:06:55.280Z"
+      "checkedAt": "2026-12-06T10:06:52.468Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +134,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Adieu Narcisse - Le bonheur des autres",
+      "track": "P'tit Belliveau - Parfait pays (ft. Kinji00)",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +145,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T09:07:03.980Z"
+      "checkedAt": "2026-12-06T10:07:00.363Z"
     }
   }
 }
