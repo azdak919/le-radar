@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-06T07:09:58.014Z",
+  "updated": "2026-12-06T07:51:46.504Z",
   "total": 1304,
-  "withImage": 1159,
-  "withCredit": 1159,
-  "cited": 827,
+  "withImage": 1163,
+  "withCredit": 1163,
+  "cited": 831,
   "pending": 214,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }
