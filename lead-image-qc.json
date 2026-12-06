@@ -1,30 +1,42 @@
 {
-  "updated": "2026-12-06T20:39:45.545Z",
+  "updated": "2026-12-06T20:48:27.661Z",
   "total": 1306,
-  "withPhoto": 1165,
-  "withStock": 121,
+  "withPhoto": 1169,
+  "withStock": 120,
   "withCampusBank": 107,
-  "fullyCovered": 1262,
-  "leadReadyPhotos": 1253,
-  "pageScraped": 2,
-  "photosRecovered": 2,
+  "fullyCovered": 1265,
+  "leadReadyPhotos": 1256,
+  "pageScraped": 6,
+  "photosRecovered": 6,
   "imagesCleared": 1,
-  "stockSearches": 2,
-  "stockFound": 16,
+  "stockSearches": 4,
+  "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
+      "image": null
+    },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Concordia Student Union by-election results",
-      "link": "https://thelinknewspaper.ca/article/16617",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }
