@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:37:02.090Z",
+  "updatedAt": "2026-12-06T22:27:12.533Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T21:36:35.701Z"
+      "checkedAt": "2026-12-06T22:26:35.845Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le grand repos",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://cism893.ca/emissions/le-grand-repos"
-      },
-      "next": {
         "title": "Symbiose",
         "source": "schedule",
         "start": "17:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/symbiose"
       },
+      "next": {
+        "title": "London café (reprise)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:30",
+        "url": "https://cism893.ca/emissions/london-cafe"
+      },
       "track": "",
-      "showTitle": "Le grand repos",
+      "showTitle": "Symbiose",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T21:36:36.776Z"
+      "checkedAt": "2026-12-06T22:26:36.986Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T21:36:39.617Z"
+      "checkedAt": "2026-12-06T22:26:39.498Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Grade A Explosives",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/grade-a-explosives"
       },
       "next": {
         "title": "Bills Country and Western Favourites",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/bills-country-and-western-favourites"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Grade A Explosives",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T21:36:53.079Z"
+      "checkedAt": "2026-12-06T22:27:03.506Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,21 +129,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T21:36:53.983Z"
+      "checkedAt": "2026-12-06T22:27:04.504Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Mutations",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00",
         "slug": "mutations"
       },
-      "track": "Shay Lia - TAKUTA",
-      "showTitle": "",
+      "next": {
+        "title": "Les rois de l'arène",
+        "source": "api-live",
+        "start": "05:00",
+        "end": "07:00",
+        "slug": "les-rois-de-larene"
+      },
+      "track": "Mononc",
+      "showTitle": "Mutations",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -153,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T21:37:01.739Z"
+      "checkedAt": "2026-12-06T22:27:12.182Z"
     }
   }
 }
