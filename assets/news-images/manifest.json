@@ -71,16 +71,6 @@
       "via": "resize-proxy",
       "nameKey": "nino.jpeg"
     },
-    "9e270dc02c612b36": {
-      "local": "assets/news-images/9e270dc02c612b36.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/00.-OISEAU-@-Christophe-Raynaud-de-Lage-2-scaled.jpg",
-      "host": "www.delitfrancais.com",
-      "bytes": 86024,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:37.075Z",
-      "via": "resize-proxy",
-      "nameKey": "00.-oiseau-@-christophe-raynaud-de-lage-2.jpg"
-    },
     "7cb6900bfa3b24b2": {
       "local": "assets/news-images/7cb6900bfa3b24b2.jpg",
       "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Cop31.png",
@@ -90,16 +80,6 @@
       "updatedAt": "2026-11-12T16:08:37.247Z",
       "via": "resize-proxy",
       "nameKey": "cop31.png"
-    },
-    "7db834a9a50bff1f": {
-      "local": "assets/news-images/7db834a9a50bff1f.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/jiayuan-sans-background-transparent.png",
-      "host": "www.delitfrancais.com",
-      "bytes": 121322,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:37.153Z",
-      "via": "resize-proxy",
-      "nameKey": "jiayuan-sans-background-transparent.png"
     },
     "d33f96d81540271c": {
       "local": "assets/news-images/d33f96d81540271c.jpg",
@@ -3348,9 +3328,29 @@
       "updatedAt": "2026-12-06T15:08:53.154Z",
       "via": "origin",
       "nameKey": "905826611_1518646070087300_6897585933414805383_n-e1795812187179.jpg"
+    },
+    "23bc6292670c4f74": {
+      "local": "assets/news-images/23bc6292670c4f74.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/HYyCom9XgAEII1q.jpeg",
+      "host": "leclubecole.com",
+      "bytes": 59455,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T22:39:51.287Z",
+      "via": "origin",
+      "nameKey": "hyycom9xgaeii1q.jpeg"
+    },
+    "ceeb728ff9200953": {
+      "local": "assets/news-images/ceeb728ff9200953.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/Conway-the-Machine-OTIS.png",
+      "host": "theconcordian.com",
+      "bytes": 117700,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T22:39:52.630Z",
+      "via": "resize-proxy",
+      "nameKey": "conway-the-machine-otis.png"
     }
   },
-  "updatedAt": "2026-12-06T22:08:44.002Z",
+  "updatedAt": "2026-12-06T22:39:52.649Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -4972,7 +4972,7 @@
     },
     "43b86bec94169bb9": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:18.493Z"
+      "at": "2026-12-06T22:39:52.218Z"
     },
     "9a20e27119031429": {
       "reason": "budget",
@@ -5312,11 +5312,11 @@
     },
     "eb59bcfd3fbdc886": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.730Z"
+      "at": "2026-12-06T22:39:51.622Z"
     },
     "6b5378ae44760ce5": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.687Z"
+      "at": "2026-12-06T22:39:51.458Z"
     },
     "af3f79ee87a691ca": {
       "reason": "budget",
@@ -5348,7 +5348,7 @@
     },
     "d757250a77fad3ef": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.309Z"
+      "at": "2026-12-06T22:39:51.309Z"
     },
     "c09c3e7a87e87172": {
       "reason": "budget",
@@ -5596,7 +5596,7 @@
     },
     "ab74741c6af119ea": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.574Z"
+      "at": "2026-12-06T22:39:51.481Z"
     },
     "a80f5d612c8133a8": {
       "reason": "budget",
@@ -5636,7 +5636,7 @@
     },
     "734b502fa8d3538a": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.771Z"
+      "at": "2026-12-06T22:39:51.651Z"
     },
     "6dacc4b050f7ad54": {
       "reason": "budget",
@@ -5652,7 +5652,7 @@
     },
     "ea6cda724eb8cda8": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.489Z"
+      "at": "2026-12-06T22:39:51.498Z"
     },
     "01ce395aa755dc41": {
       "reason": "budget",
@@ -5684,7 +5684,7 @@
     },
     "a32c9befae8ae981": {
       "reason": "failed",
-      "at": "2026-12-05T22:10:17.670Z"
+      "at": "2026-12-06T22:39:51.539Z"
     },
     "ecbc2610f49fe8c9": {
       "reason": "budget",
@@ -6554,10 +6554,6 @@
       "reason": "budget",
       "at": "2026-12-04T21:19:09.383Z"
     },
-    "ceeb728ff9200953": {
-      "reason": "failed",
-      "at": "2026-12-05T22:10:17.532Z"
-    },
     "2aa52bd9057f962e": {
       "reason": "budget",
       "at": "2026-12-04T21:40:16.500Z"
@@ -6653,6 +6649,14 @@
     "3bdeb14517d16223": {
       "reason": "budget",
       "at": "2026-12-06T15:08:53.164Z"
+    },
+    "7db834a9a50bff1f": {
+      "reason": "budget",
+      "at": "2026-12-06T22:39:52.638Z"
+    },
+    "9e270dc02c612b36": {
+      "reason": "budget",
+      "at": "2026-12-06T22:39:52.644Z"
     }
   }
 }
