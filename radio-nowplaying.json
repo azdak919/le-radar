@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:49:23.373Z",
+  "updatedAt": "2026-12-06T00:37:27.083Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T23:48:51.670Z"
+      "checkedAt": "2026-12-06T00:36:42.097Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Solénoïde",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/solenoide"
-      },
-      "next": {
         "title": "InfiniBIT!",
         "source": "schedule",
         "start": "19:00",
         "end": "20:30",
         "url": "https://cism893.ca/emissions/infinibit"
       },
+      "next": {
+        "title": "Mix Anglo",
+        "source": "schedule",
+        "start": "20:30",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
+      },
       "track": "",
-      "showTitle": "Solénoïde",
+      "showTitle": "InfiniBIT!",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T23:49:04.706Z"
+      "checkedAt": "2026-12-06T00:36:55.163Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "West Indian Rhythms",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "Masters At Work",
         "source": "api-live",
         "start": "19:00",
         "end": "21:00"
       },
+      "next": {
+        "title": "Howls From Hell/Too Loud For The Crowd",
+        "source": "api-live",
+        "start": "21:00",
+        "end": "23:00"
+      },
       "track": "",
-      "showTitle": "West Indian Rhythms",
+      "showTitle": "Masters At Work",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,61 +74,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T23:49:06.839Z"
+      "checkedAt": "2026-12-06T00:36:57.474Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Limelight",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/the-limelight"
-      },
-      "next": {
         "title": "Screamers",
         "source": "schedule-live",
         "start": "19:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/screamers"
       },
+      "next": {
+        "title": "CJLO's Alternative Mega Mix",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+      },
       "track": "",
-      "showTitle": "The Limelight",
+      "showTitle": "Screamers",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T23:49:20.182Z"
+      "checkedAt": "2026-12-06T00:37:15.929Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "L'Aut'Rock (En rediffusion)",
-        "source": "schedule-live",
-        "start": "17:30",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "Les nuits CFAK",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "00:00",
         "end": "04:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
-      "showTitle": "L'Aut'Rock (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-05T23:49:21.093Z"
+      "checkedAt": "2026-12-06T00:37:17.994Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "00:00",
         "slug": "damour-et-de-sexe"
       },
-      "track": "Emma Ruth Rundle - Enough",
+      "track": "Hana Stretton - Seagull Theory II",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-05T23:49:23.022Z"
+      "checkedAt": "2026-12-06T00:37:26.733Z"
     }
   }
 }
