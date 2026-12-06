@@ -1,26 +1,6 @@
 {
   "version": 1,
   "files": {
-    "91db7bfdcc48d56e": {
-      "local": "assets/news-images/91db7bfdcc48d56e.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/P1055703.jpeg",
-      "host": "theconcordian.com",
-      "bytes": 166344,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:41.319Z",
-      "via": "resize-proxy",
-      "nameKey": "p1055703.jpeg"
-    },
-    "5ebdd3c017ef86b4": {
-      "local": "assets/news-images/5ebdd3c017ef86b4.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/P1177191.jpeg",
-      "host": "theconcordian.com",
-      "bytes": 244804,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:37.453Z",
-      "via": "resize-proxy",
-      "nameKey": "p1177191.jpeg"
-    },
     "c0d63608dadbc145": {
       "local": "assets/news-images/c0d63608dadbc145.jpg",
       "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Debat.jpeg",
@@ -70,16 +50,6 @@
       "updatedAt": "2026-11-12T16:08:36.997Z",
       "via": "resize-proxy",
       "nameKey": "photoserbie_sergio-oren.jpg"
-    },
-    "86357e7a01d4e116": {
-      "local": "assets/news-images/86357e7a01d4e116.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png",
-      "host": "www.delitfrancais.com",
-      "bytes": 246430,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:36.889Z",
-      "via": "resize-proxy",
-      "nameKey": "naomi-catvy.png"
     },
     "1b0626cf67fb35b2": {
       "local": "assets/news-images/1b0626cf67fb35b2.png",
@@ -2712,15 +2682,6 @@
       "via": "disk",
       "nameKey": "8_peur-de-vieillir.png"
     },
-    "c84d225eacf01e81": {
-      "local": "assets/news-images/c84d225eacf01e81.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2024/06/campus_votersurlecampus-1.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 89853,
-      "updatedAt": "2026-12-01T22:08:32.428Z",
-      "via": "disk",
-      "nameKey": "campus_votersurlecampus-1.jpg"
-    },
     "fc30ce659d78d035": {
       "local": "assets/news-images/fc30ce659d78d035.webp",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/12/BachBui_281126_MBBStingersGaiters_VOL44-43.jpg",
@@ -3357,10 +3318,40 @@
       "updatedAt": "2026-12-06T02:09:58.430Z",
       "via": "resize-proxy",
       "nameKey": "image40.png"
+    },
+    "c66af2385b0f2ebf": {
+      "local": "assets/news-images/c66af2385b0f2ebf.webp",
+      "remote": "https://i0.wp.com/theplantnews.com/wp-content/uploads/2026/12/image3.png?fit=802%2C298&ssl=1",
+      "host": "i0.wp.com",
+      "bytes": 276120,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-06T02:40:39.198Z",
+      "via": "origin",
+      "nameKey": "image3.png"
+    },
+    "2d07291c4201bb71": {
+      "local": "assets/news-images/2d07291c4201bb71.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image12.png",
+      "host": "theplantnews.com",
+      "bytes": 224981,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-06T02:40:41.419Z",
+      "via": "resize-proxy",
+      "nameKey": "image12.png"
+    },
+    "4755c21cc5c84076": {
+      "local": "assets/news-images/4755c21cc5c84076.webp",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image24.jpg",
+      "host": "theplantnews.com",
+      "bytes": 215984,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-06T02:40:41.549Z",
+      "via": "photon-resize",
+      "nameKey": "image24.jpg"
     }
   },
-  "updatedAt": "2026-12-06T02:09:58.801Z",
-  "count": 347,
+  "updatedAt": "2026-12-06T02:40:41.562Z",
+  "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6726,6 +6717,22 @@
     "8d8f15341423175c": {
       "reason": "budget",
       "at": "2026-12-06T02:09:58.799Z"
+    },
+    "5ebdd3c017ef86b4": {
+      "reason": "budget",
+      "at": "2026-12-06T02:40:41.554Z"
+    },
+    "91db7bfdcc48d56e": {
+      "reason": "budget",
+      "at": "2026-12-06T02:40:41.556Z"
+    },
+    "c84d225eacf01e81": {
+      "reason": "budget",
+      "at": "2026-12-06T02:40:41.558Z"
+    },
+    "86357e7a01d4e116": {
+      "reason": "budget",
+      "at": "2026-12-06T02:40:41.561Z"
     }
   }
 }
