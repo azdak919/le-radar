@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:37:34.576Z",
+  "updatedAt": "2026-12-06T03:37:10.980Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T02:36:48.287Z"
+      "checkedAt": "2026-12-06T03:36:29.939Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T02:37:01.758Z"
+      "checkedAt": "2026-12-06T03:36:43.308Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T02:37:05.336Z"
+      "checkedAt": "2026-12-06T03:36:46.555Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Go Go Radio Magic Show",
-        "source": "schedule-live",
-        "start": "21:30",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
-      },
-      "next": {
         "title": "Brave New Jams",
         "source": "schedule-live",
         "start": "22:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/brave-new-jams"
       },
+      "next": {
+        "title": "Floydian Slip",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "01:00",
+        "url": "http://www.cjlo.com/shows/floydian-slip"
+      },
       "track": "",
-      "showTitle": "The Go Go Radio Magic Show",
+      "showTitle": "Brave New Jams",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T02:37:24.674Z"
+      "checkedAt": "2026-12-06T03:37:01.039Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,21 +122,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-06T02:37:25.644Z"
+      "checkedAt": "2026-12-06T03:37:02.474Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "D'amour et de sexe",
         "source": "api-live",
         "start": "22:00",
         "end": "00:00",
         "slug": "damour-et-de-sexe"
       },
-      "track": "AKRIILA - moriria y moriria",
-      "showTitle": "",
+      "next": {
+        "title": "Kongossa na UQAM",
+        "source": "api-live",
+        "start": "10:00",
+        "end": "11:00",
+        "slug": "kongossa-na-uqam"
+      },
+      "track": "DAEDS422",
+      "showTitle": "D'amour et de sexe",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -146,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-06T02:37:34.225Z"
+      "checkedAt": "2026-12-06T03:37:10.629Z"
     }
   }
 }
