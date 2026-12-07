@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:34:01.254Z",
+  "updated": "2026-12-07T12:09:41.190Z",
   "total": 1315,
   "withImage": 1194,
   "withCredit": 1194,
@@ -8,8 +8,16 @@
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }
