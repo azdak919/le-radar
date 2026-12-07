@@ -2740,15 +2740,6 @@
       "via": "disk",
       "nameKey": "image1.jpg"
     },
-    "0b79edb323f3009b": {
-      "local": "assets/news-images/0b79edb323f3009b.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AdobeStock_382247367.jpeg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 90090,
-      "updatedAt": "2026-12-04T21:18:58.813Z",
-      "via": "disk",
-      "nameKey": "adobestock_382247367.jpeg"
-    },
     "0a53227150e06ad1": {
       "local": "assets/news-images/0a53227150e06ad1.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Photo-1.png",
@@ -3377,9 +3368,19 @@
       "updatedAt": "2026-12-07T22:08:53.420Z",
       "via": "resize-proxy",
       "nameKey": "10_11_greve-photo-2.jpg"
+    },
+    "f5f080c46035715a": {
+      "local": "assets/news-images/f5f080c46035715a.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AdobeStock_382247367-scaled.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 90735,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T23:06:42.490Z",
+      "via": "resize-proxy",
+      "nameKey": "adobestock_382247367.jpeg"
     }
   },
-  "updatedAt": "2026-12-07T22:08:53.432Z",
+  "updatedAt": "2026-12-07T23:06:57.924Z",
   "count": 348,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -5001,7 +5002,7 @@
     },
     "43b86bec94169bb9": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:52.218Z"
+      "at": "2026-12-07T23:06:46.086Z"
     },
     "9a20e27119031429": {
       "reason": "budget",
@@ -5341,11 +5342,11 @@
     },
     "eb59bcfd3fbdc886": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.622Z"
+      "at": "2026-12-07T23:06:42.287Z"
     },
     "6b5378ae44760ce5": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.458Z"
+      "at": "2026-12-07T23:06:41.787Z"
     },
     "af3f79ee87a691ca": {
       "reason": "budget",
@@ -5377,7 +5378,7 @@
     },
     "d757250a77fad3ef": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.309Z"
+      "at": "2026-12-07T23:06:41.036Z"
     },
     "c09c3e7a87e87172": {
       "reason": "budget",
@@ -5625,7 +5626,7 @@
     },
     "ab74741c6af119ea": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.481Z"
+      "at": "2026-12-07T23:06:42.498Z"
     },
     "a80f5d612c8133a8": {
       "reason": "budget",
@@ -5665,7 +5666,7 @@
     },
     "734b502fa8d3538a": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.651Z"
+      "at": "2026-12-07T23:06:44.214Z"
     },
     "6dacc4b050f7ad54": {
       "reason": "budget",
@@ -5681,7 +5682,7 @@
     },
     "ea6cda724eb8cda8": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.498Z"
+      "at": "2026-12-07T23:06:57.918Z"
     },
     "01ce395aa755dc41": {
       "reason": "budget",
@@ -5713,7 +5714,7 @@
     },
     "a32c9befae8ae981": {
       "reason": "failed",
-      "at": "2026-12-06T22:39:51.539Z"
+      "at": "2026-12-07T23:06:43.631Z"
     },
     "ecbc2610f49fe8c9": {
       "reason": "budget",
