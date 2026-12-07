@@ -3152,16 +3152,6 @@
       "via": "disk",
       "nameKey": "sans-titre-1.jpg"
     },
-    "325f6805df9ebcf1": {
-      "local": "assets/news-images/325f6805df9ebcf1.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-2.png",
-      "host": "leclubecole.com",
-      "bytes": 116859,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-05T21:06:23.277Z",
-      "via": "resize-proxy",
-      "nameKey": "image-2.png"
-    },
     "29bf398158f2b556": {
       "local": "assets/news-images/29bf398158f2b556.jpg",
       "remote": "https://leclubecole.com/wp-content/uploads/2026/12/HSxOlImWQAAit4l-scaled.jpeg",
@@ -3348,10 +3338,30 @@
       "updatedAt": "2026-12-07T02:40:05.829Z",
       "via": "resize-proxy",
       "nameKey": "image30.png"
+    },
+    "bb324c288c0b72b3": {
+      "local": "assets/news-images/bb324c288c0b72b3.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-4.png",
+      "host": "leclubecole.com",
+      "bytes": 65192,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T04:09:57.444Z",
+      "via": "resize-proxy",
+      "nameKey": "image-4.png"
+    },
+    "f4a31a8c0a950e4b": {
+      "local": "assets/news-images/f4a31a8c0a950e4b.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-2-1024x618.png",
+      "host": "leclubecole.com",
+      "bytes": 81530,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T04:09:57.927Z",
+      "via": "resize-proxy",
+      "nameKey": "image-2.png"
     }
   },
-  "updatedAt": "2026-12-07T02:40:05.838Z",
-  "count": 346,
+  "updatedAt": "2026-12-07T04:09:57.933Z",
+  "count": 347,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
