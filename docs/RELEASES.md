@@ -3,17 +3,17 @@
 Ce fichier suit l'état des trois canaux de diffusion du Radar. À mettre à jour à chaque
 déploiement notable, changement de cache du service worker ou étiquette Android.
 
-_Dernière mise à jour : 30 novembre 2026._
+_Dernière mise à jour : 7 décembre 2026._
 
 ## 1. Web (GitHub Pages, le-radar.ca)
 
 | Élément | Valeur |
 |---|---|
-| Dernier commit `main` déployé | `0491d218a` — archive des articles étudiants dans la Wayback Machine (auto), 30 nov. 2026, 9 h 34 (HNE) |
-| Dernier changement de code déployé | `69b67d6f4` — bleu de station CHOQ #128BBC, #603, 30 nov. 2026, 8 h 31 (HNE) |
-| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `0491d218a`) |
-| Date du déploiement | 30 novembre 2026, 9 h 36 (HNE) |
-| le-radar.ca | ✅ HTTP 200 (vérifié le 30 nov. 2026, 9 h 38 HNE) |
+| Dernier commit `main` déployé | `62ac249fb` — archive des articles étudiants dans la Wayback Machine (auto), 7 déc. 2026, 9 h 20 (HNE) |
+| Dernier changement de code déployé | `ccf05a973` — retrait des .md et de la documentation interne du site, #623, 3 déc. 2026, 21 h 13 (HNE) |
+| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `62ac249fb`) |
+| Date du déploiement | 7 décembre 2026, 9 h 28 (HNE) |
+| le-radar.ca | ✅ HTTP 200 (vérifié le 7 déc. 2026, 9 h 33 HNE) |
 
 Le site se déploie automatiquement à chaque poussée sur `main`, par artefact depuis le 26 oct.
 (21 h 43 HAE, `41dc6e9bf`; retour arrière : `build_type=legacy`). Vérifier avec
@@ -23,14 +23,15 @@ Le site se déploie automatiquement à chaque poussée sur `main`, par artefact 
 
 | Service worker | Cache actuel en ligne |
 |---|---|
-| `sw.js` (site) | `radar-shell-v1088` (+ `radar-offline-v23`) — introduit par `4877364ad` (26 nov., 20 h 57 HNE) |
-| `sports/sw.js` (Sports) | `sports-shell-v460` — introduit par `4877364ad` |
+| `sw.js` (site) | `radar-shell-v1094` (+ `radar-offline-v23`) — introduit par `4512f3128` (30 nov., 21 h 45 HNE) |
+| `sports/sw.js` (Sports) | `sports-shell-v465` — introduit par `4512f3128` |
 
 Le `sw.js` et le `sports/sw.js` servis en ligne correspondent à ceux de `main` (pas de version périmée).
 Le cache hors ligne `radar-offline-v23` a été introduit par `330568e9e` (21 nov., 20 h 01 HNE).
 
 ### Historique récent des correctifs PWA
 
+- 2026-11-30 — `4512f3128` : l'ancre MTL/QC garde son max/min au téléphone (#612) (v1094 / v465).
 - 2026-11-26 — `4877364ad` : TikTok dans le mât et le pied, réseaux réordonnés, icônes
   qui remplissent la rangée, son au choix (notification) (v1088 / v460).
 - 2026-11-26 — `7dbcec7c3` : doodle de novembre désactivé dès le 26 nov. (v1086 / v458).
@@ -121,43 +122,43 @@ Le cache hors ligne `radar-offline-v23` a été introduit par `330568e9e` (21 no
 | `android-v1.2.4` | 2026-10-25 | ✅ publiée (recette MR 54228 du 2026-10-26, saveur `fdroid` ; vue sur f-droid.org le 2026-11-02, après le 29 oct.) |
 | `android-v1.2.5` | 2026-11-01 (9 h 54 HNE, `82c39961e`) | ✅ publiée (recette `ef7a9107` du 2026-11-02, 1 h 33 HNE ; APK sur f-droid.org le 2026-11-04) |
 | `android-v1.2.6` | 2026-11-22 (14 h 27 HNE, `d57831334`) | ✅ publiée (recette `99fc6322` du 2026-11-23, 4 h 08 HNE, MR fdroiddata 58786 ; licence ajustée `c478f391` le 2026-11-23, 5 h 22 HNE ; APK sur f-droid.org le 2026-11-25) |
+| `android-v1.2.7` | 2026-12-02 (0 h 41 HNE, `71ec72fa9`) | ⏳ recette `0f31ea34` du 2026-12-03, 4 h 00 HNE ; pas encore sur f-droid.org |
 
-Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-11-30) :
-**1.2.6 (versionCode 11)** (suggérée ; 1.2.5 / 10 et 1.2.4 / 9 encore listées). Recette fdroiddata : CurrentVersion **1.2.6 (11)**. `main` est à **1.2.6 (versionCode 11)**.
+Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-12-07) :
+**1.2.6 (versionCode 11)** (suggérée ; 1.2.5 / 10 et 1.2.4 / 9 encore listées). Recette fdroiddata : CurrentVersion **1.2.7 (12)**. `main` est à **1.2.7 (versionCode 12)**.
 
 F-Droid construit par lots ; compter quelques jours à une semaine après l'étiquette.
 L'APK embarque son propre code (pas de `server.url`) ; seules les données viennent de
 le-radar.ca en direct.
 
-### Changements pas encore dans l'APK (après `android-v1.2.6`)
+### Changements pas encore dans l'APK (après `android-v1.2.7`)
 
-Dans `mobile/` depuis l'étiquette :
-
-- `c8b0b13af` — la page des revues passe de `/revue/` à `/revues/`.
-- `62580f0ed` — menu « Revues » (pluriel) et titres du McGill Daily sans suffixe.
+Aucun changement dans `mobile/` depuis l'étiquette.
 
 Côté site :
 
-- `4877364ad` — TikTok dans le mât et le pied, réseaux réordonnés, icônes qui remplissent la rangée, son au choix (notification).
-- `7dbcec7c3` — doodle de novembre désactivé dès le 26 nov.
-- `6676fa701` — Threads remplace Tumblr dans le mât et le pied.
-- `c74ba4750`, `2830ecde5`, `199ff91b2` — la météo réessaie le Worker et garde le cache récent (#543).
-- `4386232f6`, `4627c0928` — liens vers le kit-média et la licence CC BY 4.0 au pied.
-- `f35132f51`, `69b67d6f4` — bleu de station CHOQ #128BBC, distinct de l'UQAM (#603).
-- `554d5d026`, `9a5ba7c64` — 12 px entre la météo et le logo (#542).
-- `8166d64f7`, `b47338ec4` — « Résultat à venir » en jaune, lettres noires (#541).
-- `539fb070f` — plafond du bandeau partagé entre résultats et matchs à venir.
-- `fefe1a091` — le texte « projet indépendant » remplit sa colonne.
-- `883f8f9e4`, `ba5b38945` — espaces du mât (réseaux et barre radio).
-- `a9ebaf770` — refaire le max/min météo quand une puce s'élargit.
-- `c309ce7b5` — la source choisie se place à droite de Le Radar.
-- `47eca8ad6` — aligner « Installer LE-RADAR.ca » à gauche.
-- `61c75dce6` — infobulle redondante des sources retirée.
-- `77a11d021` — barre Suivre au-dessus du fil ; En bref non étiré.
-- `2666bf482` — marge au pouce des barres superposées dans le rail.
-- `a1119225f` — grilles d'horaires de stations lisibles.
-- Correctifs des pages Une et Revues (carrousel, mise en page) depuis le 26 nov.
-- Kit média, studio `/affiches/` et publications sociales (Bluesky, Tumblr, Buffer, Mastodon, Threads, TikTok) : hors application.
+- `ccf05a973` — retrait des .md et de la documentation interne du site (#623).
+- `7e868c83a` — un test rouge ne retient plus jamais les articles à la collecte (#627).
+- `9506daa51`, `b4b4ab7fa` — cache de traduction en lecture seule, plus d'auto-fusion des majeures, actions GitHub épinglées sur un SHA (#624, #625).
+
+Kit média, studio `/affiches/` et publications sociales (y compris la vidéo muette des revues pour X, Bluesky et Mastodon, #621 et #622) : hors application.
+
+### Contenu de `android-v1.2.7` (versionCode 12)
+
+Reprend les changements du site et de `mobile/` faits depuis 1.2.6 jusqu'à `71ec72fa9`
+(PR #618). Notamment : dans l'APK, la page des revues passe de `/revue/` à `/revues/`
+(`c8b0b13af`) et le menu « Revues » (pluriel), avec les titres du McGill Daily sans suffixe
+(`62580f0ed`) ; TikTok dans le mât et le pied, réseaux réordonnés, icônes qui remplissent
+la rangée, son au choix (`4877364ad`) ; doodle de novembre désactivé dès le 26 nov.
+(`7dbcec7c3`) ; Threads remplace Tumblr dans le mât et le pied (`6676fa701`) ; la météo
+réessaie le Worker, garde le cache récent (#543) et l'ancre MTL/QC conserve son max/min
+au téléphone (#612, `4512f3128`) ; bleu de station CHOQ #128BBC (`69b67d6f4`) ; liens
+vers le kit-média et la licence CC BY 4.0 au pied ; 12 px entre la météo et le logo
+(#542) ; « Résultat à venir » en jaune, lettres noires (#541) ; correctifs du mât, du
+pied et du rail des sources ; mise en page des PDF de La revue, QR, revue de la semaine
+le samedi matin, vides comblés et couverture sombre des carrousels (#611, #614, #615,
+#616, #617). Caches embarqués : `radar-shell-v1094`, `sports-shell-v465`,
+`radar-offline-v23`.
 
 ### Contenu de `android-v1.2.6` (versionCode 11)
 
