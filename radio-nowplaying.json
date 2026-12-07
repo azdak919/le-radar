@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-07T14:39:55.597Z",
+  "updatedAt": "2026-12-07T15:37:04.221Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Lundi Indie",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/lundie-indie-playlist-du-matin/"
-      },
-      "next": {
         "title": "K-C'EST ÇA ?",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "10:00",
         "end": "11:00",
         "url": "https://chyz.ca/emission/k-cest-ca/"
       },
+      "next": {
+        "title": "APRIORI",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/apriori/"
+      },
       "track": "",
-      "showTitle": "Lundi Indie",
+      "showTitle": "K-C'EST ÇA ?",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T14:39:20.389Z"
+      "checkedAt": "2026-12-07T15:36:35.095Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Faits de société!",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/faits-de-societe"
-      },
-      "next": {
         "title": "o'keb",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "https://cism893.ca/emissions/okeb"
       },
+      "next": {
+        "title": "L'alter ego",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/lalter-ego"
+      },
       "track": "",
-      "showTitle": "Faits de société!",
+      "showTitle": "o'keb",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T14:39:33.720Z"
+      "checkedAt": "2026-12-07T15:36:36.608Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T14:39:36.828Z"
+      "checkedAt": "2026-12-07T15:36:39.625Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Death of the Midrange",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/death-of-the-midrange"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "I Think You Might Like This",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
+      },
       "track": "",
-      "showTitle": "Death of the Midrange",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T14:39:51.215Z"
+      "checkedAt": "2026-12-07T15:36:53.920Z"
     },
     "cfak": {
       "id": "cfak",
@@ -135,21 +135,27 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T14:39:52.265Z"
+      "checkedAt": "2026-12-07T15:36:54.919Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Kongossa na UQAM",
         "source": "api-live",
         "start": "10:00",
         "end": "11:00",
         "slug": "kongossa-na-uqam"
       },
-      "track": "The Dears - 22: The Death Of All The Romance",
-      "showTitle": "",
+      "next": {
+        "title": "Onde de CHOQ",
+        "source": "api-live",
+        "start": "13:00",
+        "end": "13:45",
+        "slug": "onde-de-choq"
+      },
+      "track": "kongossana",
+      "showTitle": "Kongossa na UQAM",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -159,7 +165,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-07T14:39:55.247Z"
+      "checkedAt": "2026-12-07T15:37:03.870Z"
     }
   }
 }
