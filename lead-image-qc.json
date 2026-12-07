@@ -1,23 +1,35 @@
 {
-  "updated": "2026-12-07T16:11:50.771Z",
-  "total": 1320,
-  "withPhoto": 1199,
-  "withStock": 123,
+  "updated": "2026-12-07T16:39:09.842Z",
+  "total": 1329,
+  "withPhoto": 1211,
+  "withStock": 122,
   "withCampusBank": 109,
-  "fullyCovered": 1298,
-  "leadReadyPhotos": 1290,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 1,
-  "stockSearches": 2,
-  "stockFound": 16,
+  "fullyCovered": 1309,
+  "leadReadyPhotos": 1301,
+  "pageScraped": 5,
+  "photosRecovered": 5,
+  "imagesCleared": 0,
+  "stockSearches": 5,
+  "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Un laminoir à Saguenay : les discussions se poursuivent",
-      "link": "https://lapige.atmjonquiere.com/2026/12/06/un-laminoir-a-saguenay-les-discussions-se-poursuivent/?utm_source=rss&utm_medium=rss&utm_campaign=un-laminoir-a-saguenay-les-discussions-se-poursuivent",
+      "title": "Professors report self-censoring four years after Bill 32",
+      "link": "https://thebucampus.ca/2026/12/07/professors-report-self-censoring-four-years-after-bill-32/",
       "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
       "image": null
     },
     {
@@ -25,6 +37,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bishop’s Pre-Law Society looks ahead to an exciting year of opportunities",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-pre-law-society-looks-ahead-to-an-exciting-year-of-opportunities/",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
