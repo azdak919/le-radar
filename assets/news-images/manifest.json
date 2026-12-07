@@ -1,16 +1,6 @@
 {
   "version": 1,
   "files": {
-    "8de8955b46d69bfa": {
-      "local": "assets/news-images/8de8955b46d69bfa.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Can_Champ_CF_MTL_9962_900_600_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 122827,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-13T18:08:41.219Z",
-      "via": "origin",
-      "nameKey": "nst26_can_champ_cf_mtl_9962.jpg"
-    },
     "90130adc3eeb1c1a": {
       "local": "assets/news-images/90130adc3eeb1c1a.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/33cb2ba4-2ced-4d78-9da2-4e10cf761db4-e1794686681805.jpg",
@@ -1537,24 +1527,6 @@
       "updatedAt": "2026-11-27T13:13:11.843Z",
       "via": "resize-proxy",
       "nameKey": "dsc0212.jpg"
-    },
-    "71769c73348198f6": {
-      "local": "assets/news-images/71769c73348198f6.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A1017.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 118308,
-      "updatedAt": "2026-11-27T17:08:45.722Z",
-      "via": "disk",
-      "nameKey": "0e8a1017.jpg"
-    },
-    "7923141d202a227f": {
-      "local": "assets/news-images/7923141d202a227f.png",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/illustration_sst_sans_personne.png",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 147737,
-      "updatedAt": "2026-11-27T17:08:45.722Z",
-      "via": "disk",
-      "nameKey": "illustration_sst_sans_personne.png"
     },
     "b68f228ae6b1ce1d": {
       "local": "assets/news-images/b68f228ae6b1ce1d.jpg",
@@ -3128,16 +3100,6 @@
       "via": "resize-proxy",
       "nameKey": "capture-decran-le-2026-12-07-a-10.57.00.png"
     },
-    "24604cf2da3705ac": {
-      "local": "assets/news-images/24604cf2da3705ac.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Intercity_travel_Mira_de_Koven_900_680.png",
-      "host": "thelinknewspaper.ca",
-      "bytes": 86704,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-07T16:12:32.412Z",
-      "via": "resize-proxy",
-      "nameKey": "06_ops_intercity_travel_mira_de_koven_900_680.png"
-    },
     "5ede325814c1d6cd": {
       "local": "assets/news-images/5ede325814c1d6cd.jpg",
       "remote": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.54.37.png",
@@ -3357,16 +3319,6 @@
       "via": "origin",
       "nameKey": "photo-manifestation-pour-le-logement-social-au-bureau-de-charles-milliard-a-magog.jpeg"
     },
-    "c5d178b6c98d1c1b": {
-      "local": "assets/news-images/c5d178b6c98d1c1b.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/image1.jpg",
-      "host": "theconcordian.com",
-      "bytes": 132752,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-07T20:09:18.324Z",
-      "via": "photon-resize",
-      "nameKey": "image1.jpg"
-    },
     "2f837b254a612061": {
       "local": "assets/news-images/2f837b254a612061.webp",
       "remote": "https://journallagriffe.ca/wp-content/uploads/2026/12/kimi-flag.webp",
@@ -3386,10 +3338,49 @@
       "updatedAt": "2026-12-07T20:39:24.778Z",
       "via": "resize-proxy",
       "nameKey": "1_couverture.jpg"
+    },
+    "6ba8548b9b55cf6f": {
+      "local": "assets/news-images/6ba8548b9b55cf6f.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/book-review-ops-12-.jpg",
+      "host": "theconcordian.com",
+      "bytes": 112955,
+      "updatedAt": "2026-12-07T21:08:58.496Z",
+      "via": "disk",
+      "nameKey": "book-review-ops-12-.jpg"
+    },
+    "f5c7f34d452eab17": {
+      "local": "assets/news-images/f5c7f34d452eab17.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/926215002_122250923210770042_545768390812781227_n.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 101328,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T21:08:58.926Z",
+      "via": "origin",
+      "nameKey": "926215002_122250923210770042_545768390812781227_n.jpg"
+    },
+    "def50563e0e920d9": {
+      "local": "assets/news-images/def50563e0e920d9.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IMG_7420_2._Courtesy_Raphael_Nikiema_900_675_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 151533,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T21:08:59.377Z",
+      "via": "origin",
+      "nameKey": "img_7420_2._courtesy_raphael_nikiema.jpg"
+    },
+    "db8ed0bda0ae3f8a": {
+      "local": "assets/news-images/db8ed0bda0ae3f8a.png",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Intercity_travel_Mira_de_Koven_690_521.png",
+      "host": "thelinknewspaper.ca",
+      "bytes": 262048,
+      "contentType": "image/png",
+      "updatedAt": "2026-12-07T21:08:59.977Z",
+      "via": "origin",
+      "nameKey": "06_ops_intercity_travel_mira_de_koven_690_521.png"
     }
   },
-  "updatedAt": "2026-12-07T20:39:24.790Z",
-  "count": 349,
+  "updatedAt": "2026-12-07T21:09:00.005Z",
+  "count": 348,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6895,6 +6886,18 @@
     "a15228aadfa9426a": {
       "reason": "budget",
       "at": "2026-12-07T20:39:24.789Z"
+    },
+    "8de8955b46d69bfa": {
+      "reason": "budget",
+      "at": "2026-12-07T21:08:59.987Z"
+    },
+    "7923141d202a227f": {
+      "reason": "budget",
+      "at": "2026-12-07T21:08:59.994Z"
+    },
+    "71769c73348198f6": {
+      "reason": "budget",
+      "at": "2026-12-07T21:09:00.003Z"
     }
   }
 }

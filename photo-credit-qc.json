@@ -1,30 +1,44 @@
 {
-  "updated": "2026-12-07T20:39:59.559Z",
-  "total": 1342,
-  "withImage": 1218,
-  "withCredit": 1218,
-  "cited": 853,
-  "pending": 247,
+  "updated": "2026-12-07T21:09:42.266Z",
+  "total": 1344,
+  "withImage": 1220,
+  "withCredit": 1220,
+  "cited": 854,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 4,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Record battu ! Le plus jeune champion de la Formula 1 : un résumé de saison",
-      "source": "La Griffe",
-      "credit": "Photo : La Griffe",
+      "title": "Impro Alma triomphe en Belgique",
+      "source": "La Pige",
+      "credit": "Photo : IA Impro Alma – Facebook",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Paint the town",
+      "source": "The Link",
+      "credit": "Photo: Courtesy of Raphael Nikiema",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Singing the holiday travel blues",
+      "source": "The Link",
+      "credit": "Photo: The Link",
       "cited": false,
       "method": null
     },
     {
-      "title": "Ça change quoi?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
     }
   ]
 }
