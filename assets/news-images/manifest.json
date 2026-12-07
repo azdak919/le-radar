@@ -804,16 +804,6 @@
       "via": "origin",
       "nameKey": "456d9025-8bf8-4b7a-9504-1a54425eba79.jpg"
     },
-    "78b16a5211853298": {
-      "local": "assets/news-images/78b16a5211853298.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/HW-AjvVXYAABPJT-scaled.jpeg",
-      "host": "leclubecole.com",
-      "bytes": 129135,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-23T19:05:45.110Z",
-      "via": "resize-proxy",
-      "nameKey": "hw-ajvvxyaabpjt.jpeg"
-    },
     "9968157305aa5a28": {
       "local": "assets/news-images/9968157305aa5a28.jpg",
       "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image13.png",
@@ -3377,9 +3367,19 @@
       "updatedAt": "2026-12-07T21:08:59.977Z",
       "via": "origin",
       "nameKey": "06_ops_intercity_travel_mira_de_koven_690_521.png"
+    },
+    "e5c3f3e9b896ed9f": {
+      "local": "assets/news-images/e5c3f3e9b896ed9f.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/10_11_greve-photo-2.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 191467,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T22:08:53.420Z",
+      "via": "resize-proxy",
+      "nameKey": "10_11_greve-photo-2.jpg"
     }
   },
-  "updatedAt": "2026-12-07T21:09:00.005Z",
+  "updatedAt": "2026-12-07T22:08:53.432Z",
   "count": 348,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6898,6 +6898,10 @@
     "71769c73348198f6": {
       "reason": "budget",
       "at": "2026-12-07T21:09:00.003Z"
+    },
+    "78b16a5211853298": {
+      "reason": "budget",
+      "at": "2026-12-07T22:08:53.429Z"
     }
   }
 }

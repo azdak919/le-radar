@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T21:11:26.649Z",
-  "count": 24,
+  "updated": "2026-12-07T22:11:16.114Z",
+  "count": 25,
   "items": [
     {
       "name": "Quartier Libre",
@@ -19,7 +19,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/QuartierLibre.ca",
           "handle": "QuartierLibre.ca",
-          "stats": "Quartier Libre, Montreal. 6,550 followers · 1 talking about this. Magazine indépendant des étudiant(e)s de l'UdeM, émission tous les vendredis à 12 h sur CISM",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -48,7 +48,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/montrealcampus",
           "handle": "montrealcampus",
-          "stats": "Montréal Campus. 6,237 followers · 1 talking about this. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
+          "stats": "Montréal Campus. 6,237 followers. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
           "label": "Facebook"
         },
         {
@@ -252,7 +252,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/2008",
           "handle": "2008",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -310,7 +310,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/profile.php",
           "handle": "profile.php",
-          "stats": "",
+          "stats": "Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and videos, send messages and get updates.",
           "label": "Facebook"
         }
       ]
@@ -385,6 +385,28 @@
           "handle": "WordPresscom",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "",
+          "label": "X"
         }
       ]
     },
@@ -625,13 +647,6 @@
           "handle": "@choq_ca",
           "stats": "",
           "label": "X"
-        },
-        {
-          "type": "tiktok",
-          "url": "https://www.tiktok.com/@aseauqam",
-          "handle": "@aseauqam",
-          "stats": "",
-          "label": "TikTok"
         }
       ]
     }
