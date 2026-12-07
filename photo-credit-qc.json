@@ -1,21 +1,49 @@
 {
-  "updated": "2026-12-07T15:09:46.883Z",
-  "total": 1315,
-  "withImage": 1194,
-  "withCredit": 1194,
+  "updated": "2026-12-07T16:13:32.210Z",
+  "total": 1320,
+  "withImage": 1198,
+  "withCredit": 1198,
   "cited": 851,
-  "pending": 224,
+  "pending": 228,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
+  "updatedCount": 5,
   "citedNew": 1,
   "fallbackNew": 59,
   "samples": [
     {
-      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
-      "source": "The Concordian",
-      "credit": "Photo: Azel-H. Brunet",
+      "title": "Adapt or get left behind: Entrepreneurship in the age of AI",
+      "source": "The Campus",
+      "credit": "Photo: The Campus",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Bishop’s University music students take the stage for an evening of jazz and pop",
+      "source": "The Campus",
+      "credit": "Photo: The Campus",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Moe Clark leads drum-making workshop",
+      "source": "The Campus",
+      "credit": "Photo: The Campus",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "The Antipodes asks: how weird is too weird?",
+      "source": "The Campus",
+      "credit": "Photo: The Campus",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Singing the holiday travel blues",
+      "source": "The Link",
+      "credit": "Illustration: Mira De Koven",
       "cited": true,
       "method": "figcaption-trailing"
     }
