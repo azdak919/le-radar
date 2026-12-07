@@ -1,26 +1,6 @@
 {
   "version": 1,
   "files": {
-    "92c167d1809365fa": {
-      "local": "assets/news-images/92c167d1809365fa.jpg",
-      "remote": "https://cdn.impactcampus.ca/wp-content/uploads/2026/11/12133919/Photo-A.jpg",
-      "host": "cdn.impactcampus.ca",
-      "bytes": 127883,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T19:05:42.649Z",
-      "via": "resize-proxy",
-      "nameKey": "photo-a.jpg"
-    },
-    "f6415156bb81db12": {
-      "local": "assets/news-images/f6415156bb81db12.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/10/Respirer_DSF7286WEB_StephaneBourgeois.jpg",
-      "host": "montrealcampus.ca",
-      "bytes": 203777,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T20:38:59.732Z",
-      "via": "origin",
-      "nameKey": "respirer_dsf7286web_stephanebourgeois.jpg"
-    },
     "a15228aadfa9426a": {
       "local": "assets/news-images/a15228aadfa9426a.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/P1055409.jpeg",
@@ -3384,9 +3364,29 @@
       "updatedAt": "2026-12-07T18:39:34.165Z",
       "via": "resize-proxy",
       "nameKey": "capture-decran-le-2026-12-07-a-13.25.44.png"
+    },
+    "c8b541a90c17f580": {
+      "local": "assets/news-images/c8b541a90c17f580.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-16.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 252388,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T19:08:49.361Z",
+      "via": "origin",
+      "nameKey": "image-16.jpg"
+    },
+    "8be93c71604cedac": {
+      "local": "assets/news-images/8be93c71604cedac.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 80142,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T19:08:52.217Z",
+      "via": "resize-proxy",
+      "nameKey": "dsc0108.jpg"
     }
   },
-  "updatedAt": "2026-12-07T18:39:34.179Z",
+  "updatedAt": "2026-12-07T19:08:52.229Z",
   "count": 349,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6877,6 +6877,14 @@
     "f030ad564700f278": {
       "reason": "budget",
       "at": "2026-12-07T18:39:34.179Z"
+    },
+    "92c167d1809365fa": {
+      "reason": "budget",
+      "at": "2026-12-07T19:08:52.223Z"
+    },
+    "f6415156bb81db12": {
+      "reason": "budget",
+      "at": "2026-12-07T19:08:52.228Z"
     }
   }
 }
