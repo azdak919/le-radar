@@ -2716,15 +2716,6 @@
       "via": "disk",
       "nameKey": "1752.jpg"
     },
-    "6ba8548b9b55cf6f": {
-      "local": "assets/news-images/6ba8548b9b55cf6f.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/book-review-ops-12-.jpg",
-      "host": "theconcordian.com",
-      "bytes": 112955,
-      "updatedAt": "2026-12-04T21:18:58.812Z",
-      "via": "disk",
-      "nameKey": "book-review-ops-12-.jpg"
-    },
     "4e97200c60d21be1": {
       "local": "assets/news-images/4e97200c60d21be1.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-9.02.23-PM.png",
@@ -3265,16 +3256,6 @@
       "via": "resize-proxy",
       "nameKey": "capture-decran-le-2026-12-07-a-11.09.52.png"
     },
-    "7f98d6ca8a705f19": {
-      "local": "assets/news-images/7f98d6ca8a705f19.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/Photo-SOCIETE-La-loi-21-maintenue-le-retour-dun-debat-de-societe-scaled.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 128768,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-07T17:09:04.465Z",
-      "via": "resize-proxy",
-      "nameKey": "photo-societe-la-loi-21-maintenue-le-retour-dun-debat-de-societe.jpg"
-    },
     "fd363dd08a576264": {
       "local": "assets/news-images/fd363dd08a576264.webp",
       "remote": "https://journallagriffe.ca/wp-content/uploads/2026/12/3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg",
@@ -3384,9 +3365,29 @@
       "updatedAt": "2026-12-07T19:08:52.217Z",
       "via": "resize-proxy",
       "nameKey": "dsc0108.jpg"
+    },
+    "7dfefa44078d2bc0": {
+      "local": "assets/news-images/7dfefa44078d2bc0.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/Photo-Manifestation-pour-le-logement-social-au-bureau-de-Charles-Milliard-a-Magog.jpeg",
+      "host": "lecollectif.ca",
+      "bytes": 96979,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T20:09:14.246Z",
+      "via": "origin",
+      "nameKey": "photo-manifestation-pour-le-logement-social-au-bureau-de-charles-milliard-a-magog.jpeg"
+    },
+    "c5d178b6c98d1c1b": {
+      "local": "assets/news-images/c5d178b6c98d1c1b.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/image1.jpg",
+      "host": "theconcordian.com",
+      "bytes": 132752,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-07T20:09:18.324Z",
+      "via": "photon-resize",
+      "nameKey": "image1.jpg"
     }
   },
-  "updatedAt": "2026-12-07T19:38:48.194Z",
+  "updatedAt": "2026-12-07T20:09:18.330Z",
   "count": 349,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
