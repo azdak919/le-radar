@@ -1,72 +1,30 @@
 {
-  "updated": "2026-12-07T16:40:41.476Z",
-  "total": 1329,
-  "withImage": 1206,
-  "withCredit": 1206,
-  "cited": 852,
+  "updated": "2026-12-07T17:09:56.388Z",
+  "total": 1330,
+  "withImage": 1207,
+  "withCredit": 1207,
+  "cited": 853,
   "pending": 235,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 8,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Tackle, push, pull: The future of the Student Patrol Program",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Quiet cuts and crowdfunding: What future for varsity sports in Canada?",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Take a Minute, Give Years: Bishop’s University’s Impact in Blood Donation",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "The Campus’ top five favourite study spots in Lennoxville",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "PISA guest lecture on the rise of Christian nationalism in America",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "The lessons we don’t find in textbooks",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Rent or buy? Sherbrooke’s market makes the call tricky: Advice from Bishop’s Real Estate Club",
-      "source": "The Campus",
-      "credit": "Photo: The Campus",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Un laminoir à Saguenay : les discussions se poursuivent",
-      "source": "La Pige",
-      "credit": "Photo : Facebook",
+      "title": "Manifestation pour le logement social à Magog",
+      "source": "Le Collectif",
+      "credit": "Photo : Wikimedia Commons",
       "cited": true,
-      "method": "body-line"
+      "method": "body-tail"
+    },
+    {
+      "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
+      "source": "The Concordian",
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
     }
   ]
 }
