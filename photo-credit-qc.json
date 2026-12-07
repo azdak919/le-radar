@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-07T20:10:07.071Z",
-  "total": 1340,
-  "withImage": 1216,
-  "withCredit": 1216,
+  "updated": "2026-12-07T20:39:59.559Z",
+  "total": 1342,
+  "withImage": 1218,
+  "withCredit": 1218,
   "cited": 853,
-  "pending": 246,
+  "pending": 247,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 2,
+  "citedNew": 0,
+  "fallbackNew": 60,
   "samples": [
     {
-      "title": "Manifestation pour le logement social à Magog",
-      "source": "Le Collectif",
-      "credit": "Photo : Wikimedia Commons",
-      "cited": true,
-      "method": "body-tail"
+      "title": "Record battu ! Le plus jeune champion de la Formula 1 : un résumé de saison",
+      "source": "La Griffe",
+      "credit": "Photo : La Griffe",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Ça change quoi?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
     }
   ]
 }

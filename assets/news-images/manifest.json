@@ -1,16 +1,6 @@
 {
   "version": 1,
   "files": {
-    "a15228aadfa9426a": {
-      "local": "assets/news-images/a15228aadfa9426a.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/P1055409.jpeg",
-      "host": "theconcordian.com",
-      "bytes": 228839,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-13T00:08:23.703Z",
-      "via": "resize-proxy",
-      "nameKey": "p1055409.jpeg"
-    },
     "8de8955b46d69bfa": {
       "local": "assets/news-images/8de8955b46d69bfa.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Can_Champ_CF_MTL_9962_900_600_90.jpg",
@@ -1814,15 +1804,6 @@
       "via": "disk",
       "nameKey": "capture-decran-le-2026-11-16-a-08.06.31.png"
     },
-    "fafdf0a33ef79228": {
-      "local": "assets/news-images/fafdf0a33ef79228.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/14-15_Cynisme-724x1024.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 107487,
-      "updatedAt": "2026-11-28T19:00:52.925Z",
-      "via": "disk",
-      "nameKey": "14-15_cynisme.jpg"
-    },
     "42cdc92d906c225b": {
       "local": "assets/news-images/42cdc92d906c225b.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/MedecinsImage.png",
@@ -3385,9 +3366,29 @@
       "updatedAt": "2026-12-07T20:09:18.324Z",
       "via": "photon-resize",
       "nameKey": "image1.jpg"
+    },
+    "2f837b254a612061": {
+      "local": "assets/news-images/2f837b254a612061.webp",
+      "remote": "https://journallagriffe.ca/wp-content/uploads/2026/12/kimi-flag.webp",
+      "host": "journallagriffe.ca",
+      "bytes": 103256,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-07T20:39:21.050Z",
+      "via": "origin",
+      "nameKey": "kimi-flag.webp"
+    },
+    "16bcce3adfc1765a": {
+      "local": "assets/news-images/16bcce3adfc1765a.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/1_couverture.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 205768,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T20:39:24.778Z",
+      "via": "resize-proxy",
+      "nameKey": "1_couverture.jpg"
     }
   },
-  "updatedAt": "2026-12-07T20:09:18.330Z",
+  "updatedAt": "2026-12-07T20:39:24.790Z",
   "count": 349,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6886,6 +6887,14 @@
     "f6415156bb81db12": {
       "reason": "budget",
       "at": "2026-12-07T19:08:52.228Z"
+    },
+    "fafdf0a33ef79228": {
+      "reason": "budget",
+      "at": "2026-12-07T20:39:24.784Z"
+    },
+    "a15228aadfa9426a": {
+      "reason": "budget",
+      "at": "2026-12-07T20:39:24.789Z"
     }
   }
 }
