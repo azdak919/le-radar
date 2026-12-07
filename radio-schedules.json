@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:48:25.700Z",
+  "updatedAt": "2026-12-07T15:04:28.647Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -330,9 +330,9 @@
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 36
@@ -1113,9 +1113,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1282,7 +1282,7 @@
           "day": 1,
           "start": "19:00",
           "end": "20:00",
-          "title": "Dykes on Mykes"
+          "title": "Lesbo-sons"
         },
         {
           "day": 1,
@@ -1378,7 +1378,7 @@
           "day": 2,
           "start": "18:00",
           "end": "19:00",
-          "title": "Prison Radio"
+          "title": "Rez Rock Radio"
         },
         {
           "day": 2,
@@ -1486,7 +1486,7 @@
           "day": 3,
           "start": "22:00",
           "end": "00:00",
-          "title": "Lo Signal _First of the Month"
+          "title": "Untethered"
         },
         {
           "day": 4,
@@ -1552,7 +1552,7 @@
           "day": 4,
           "start": "17:00",
           "end": "18:00",
-          "title": "Off the Hour: Trib Talks"
+          "title": "Off The Hour: La Voix des Immigrants"
         },
         {
           "day": 4,
@@ -1582,7 +1582,7 @@
           "day": 4,
           "start": "23:00",
           "end": "01:00",
-          "title": "L'aire du Diable"
+          "title": "You Need A Heart To Live 2"
         },
         {
           "day": 5,
@@ -1647,8 +1647,14 @@
         {
           "day": 5,
           "start": "19:00",
+          "end": "20:00",
+          "title": "Listening to Latin America: Blanca-Victoria"
+        },
+        {
+          "day": 5,
+          "start": "20:00",
           "end": "22:00",
-          "title": "LLA/Macondo"
+          "title": "Macondo"
         },
         {
           "day": 5,
@@ -1726,9 +1732,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2586,9 +2592,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2984,9 +2990,9 @@
         "cfak:https://www.cfak.ca/programmation/",
         "published-page-data:https://www.cfak.ca/_nuxt/static/1796402810/programmation/payload.js"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 58
@@ -3016,6 +3022,13 @@
         },
         {
           "day": 1,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Kongossa na UQAM",
+          "url": "https://www.choq.ca/balados/kongossa-na-uqam"
+        },
+        {
+          "day": 1,
           "start": "13:00",
           "end": "13:45",
           "title": "Onde de CHOQ",
@@ -3029,18 +3042,18 @@
           "url": "https://www.choq.ca/balados/palmareschoq"
         },
         {
-          "day": 1,
-          "start": "19:00",
-          "end": "20:00",
-          "title": "Bitume",
-          "url": "https://www.choq.ca/balados/bitume"
-        },
-        {
           "day": 2,
           "start": "05:00",
           "end": "07:00",
           "title": "Les rois de l'arène",
           "url": "https://www.choq.ca/balados/les-rois-de-larene"
+        },
+        {
+          "day": 2,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Le Monde Dans Mes Oreilles",
+          "url": "https://www.choq.ca/balados/le-monde-dans-mes-oreilles"
         },
         {
           "day": 2,
@@ -3065,38 +3078,17 @@
         },
         {
           "day": 2,
-          "start": "16:00",
-          "end": "17:30",
-          "title": "Passion Psy",
-          "url": "https://www.choq.ca/balados/passion-psy"
-        },
-        {
-          "day": 2,
           "start": "18:00",
           "end": "19:00",
           "title": "Le Studio",
           "url": "https://www.choq.ca/balados/live"
         },
         {
-          "day": 3,
-          "start": "10:00",
-          "end": "11:00",
-          "title": "Shoggoth",
-          "url": "https://www.choq.ca/balados/shoggoth"
-        },
-        {
-          "day": 3,
-          "start": "11:00",
-          "end": "12:00",
-          "title": "Miroirs d’Orient",
-          "url": "https://www.choq.ca/balados/miroirs-dorient"
-        },
-        {
-          "day": 3,
-          "start": "13:00",
-          "end": "14:00",
-          "title": "Échos du monde",
-          "url": "https://www.choq.ca/balados/echos-du-monde"
+          "day": 2,
+          "start": "20:30",
+          "end": "22:30",
+          "title": "10 sur 10 : un podcast 100% rap",
+          "url": "https://www.choq.ca/balados/10-sur-10-un-podcast-100-rap"
         },
         {
           "day": 3,
@@ -3107,17 +3099,17 @@
         },
         {
           "day": 3,
-          "start": "19:00",
-          "end": "20:00",
-          "title": "Les Amazones",
-          "url": "https://www.choq.ca/balados/les-amazones"
+          "start": "17:00",
+          "end": "18:00",
+          "title": "J'm'en niche les babines",
+          "url": "https://www.choq.ca/balados/jmen-niche-les-babines"
         },
         {
-          "day": 4,
-          "start": "11:00",
-          "end": "12:00",
-          "title": "Altitude",
-          "url": "https://www.choq.ca/balados/altitude"
+          "day": 3,
+          "start": "18:00",
+          "end": "19:00",
+          "title": "Les chroniques atmosphériques",
+          "url": "https://www.choq.ca/balados/les-chroniques-atmospheriques"
         },
         {
           "day": 4,
@@ -3132,6 +3124,20 @@
           "end": "16:30",
           "title": "Palmarès CHOQ.ca",
           "url": "https://www.choq.ca/balados/palmareschoq"
+        },
+        {
+          "day": 4,
+          "start": "18:30",
+          "end": "19:45",
+          "title": "Les Apatrides Anonymes",
+          "url": "https://www.choq.ca/balados/apatrides-anonymes"
+        },
+        {
+          "day": 4,
+          "start": "20:00",
+          "end": "21:00",
+          "title": "La nouvelle école des surdoués",
+          "url": "https://www.choq.ca/balados/la-nouvelle-ecole-des-surdoues"
         },
         {
           "day": 4,
@@ -3163,17 +3169,24 @@
         },
         {
           "day": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Les fleurs du tapis",
+          "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+        },
+        {
+          "day": 5,
           "start": "16:00",
           "end": "17:00",
           "title": "Histoire de passer le temps",
           "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
         },
         {
-          "day": 6,
-          "start": "10:00",
-          "end": "11:00",
-          "title": "Podcast Nomade: L'art de se rencontrer",
-          "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
+          "day": 5,
+          "start": "17:00",
+          "end": "18:00",
+          "title": "La Niche",
+          "url": "https://www.choq.ca/balados/la-niche"
         },
         {
           "day": 6,
@@ -3193,12 +3206,12 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-12-06T23:48:25.700Z",
-      "verifiedWeekOf": "2026-11-30",
-      "attemptedAt": "2026-12-06T23:48:25.700Z",
+      "checkedAt": "2026-12-07T15:04:28.647Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-07T15:04:28.647Z",
       "id": "choq",
       "name": "CHOQ.ca",
-      "coveragePercent": 18
+      "coveragePercent": 19
     }
   }
 }
