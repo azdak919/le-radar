@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:37:27.297Z",
+  "updatedAt": "2026-12-07T01:37:19.508Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T00:36:37.448Z"
+      "checkedAt": "2026-12-07T01:36:38.189Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "London café (reprise)",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "20:30",
-        "url": "https://cism893.ca/emissions/london-cafe"
-      },
-      "next": {
         "title": "Mix Anglo",
         "source": "schedule",
         "start": "20:30",
         "end": "23:00",
         "url": "https://cism893.ca/emissions/mix-anglo"
       },
+      "next": {
+        "title": "Basses fréquences (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/basses-frequences"
+      },
       "track": "",
-      "showTitle": "London café (reprise)",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T00:36:50.585Z"
+      "checkedAt": "2026-12-07T01:36:51.571Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Bluegrass Rambling",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
-      },
-      "next": {
         "title": "Country Classics",
         "source": "api-live",
         "start": "20:00",
         "end": "21:00"
       },
+      "next": {
+        "title": "Cha Cha In Blue",
+        "source": "api-live",
+        "start": "21:00",
+        "end": "23:00"
+      },
       "track": "",
-      "showTitle": "Bluegrass Rambling",
+      "showTitle": "Country Classics",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,55 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T00:36:53.153Z"
+      "checkedAt": "2026-12-07T01:36:54.458Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "No Boundaries",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/no-boundaries"
+        "title": "Towards A Common Horizon",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/towards-a-common-horizon"
       },
       "next": {
-        "title": "Eastern Promises",
-        "source": "schedule",
-        "start": "20:00",
-        "end": "20:30",
-        "url": "http://www.cjlo.com/shows/eastern-promises"
+        "title": "Afro Archives",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/afro-archives"
       },
       "track": "",
-      "showTitle": "No Boundaries",
+      "showTitle": "Towards A Common Horizon",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T00:37:17.294Z"
+      "checkedAt": "2026-12-07T01:37:08.609Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Dichotomie 88.3 (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "20:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:01",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Dichotomie 88.3 (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T00:37:18.368Z"
+      "checkedAt": "2026-12-07T01:37:10.133Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +148,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Johnny Ola - Session Shooting",
+      "track": "Loïc Lafrance - 400 CROIX",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-07T00:37:26.947Z"
+      "checkedAt": "2026-12-07T01:37:19.158Z"
     }
   }
 }
