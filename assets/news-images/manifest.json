@@ -21,16 +21,6 @@
       "via": "resize-proxy",
       "nameKey": "fast-fashionbien.png"
     },
-    "277db1987e411802": {
-      "local": "assets/news-images/277db1987e411802.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/sanstexte.png",
-      "host": "www.delitfrancais.com",
-      "bytes": 71326,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:36.858Z",
-      "via": "resize-proxy",
-      "nameKey": "sanstexte.png"
-    },
     "d595ac9a1dbd592d": {
       "local": "assets/news-images/d595ac9a1dbd592d.jpg",
       "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/photoserbie_sergio-oren-scaled.jpg",
@@ -60,16 +50,6 @@
       "updatedAt": "2026-11-12T16:08:36.920Z",
       "via": "resize-proxy",
       "nameKey": "v2referendum-aeum.jpeg"
-    },
-    "5932e5fb94f9ac46": {
-      "local": "assets/news-images/5932e5fb94f9ac46.jpg",
-      "remote": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Nino-scaled.jpeg",
-      "host": "www.delitfrancais.com",
-      "bytes": 281526,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-12T16:08:37.052Z",
-      "via": "resize-proxy",
-      "nameKey": "nino.jpeg"
     },
     "7cb6900bfa3b24b2": {
       "local": "assets/news-images/7cb6900bfa3b24b2.jpg",
@@ -3348,9 +3328,29 @@
       "updatedAt": "2026-12-06T22:39:52.630Z",
       "via": "resize-proxy",
       "nameKey": "conway-the-machine-otis.png"
+    },
+    "bfb052892c93f0f6": {
+      "local": "assets/news-images/bfb052892c93f0f6.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image26.png",
+      "host": "theplantnews.com",
+      "bytes": 186832,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T02:40:05.711Z",
+      "via": "resize-proxy",
+      "nameKey": "image26.png"
+    },
+    "b6646b1b4da722f7": {
+      "local": "assets/news-images/b6646b1b4da722f7.jpg",
+      "remote": "https://theplantnews.com/wp-content/uploads/2026/12/image30.png",
+      "host": "theplantnews.com",
+      "bytes": 157866,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-07T02:40:05.829Z",
+      "via": "resize-proxy",
+      "nameKey": "image30.png"
     }
   },
-  "updatedAt": "2026-12-07T02:09:52.113Z",
+  "updatedAt": "2026-12-07T02:40:05.838Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6616,7 +6616,7 @@
     },
     "b1f5d98fb68f31ff": {
       "reason": "failed",
-      "at": "2026-12-06T02:09:58.793Z"
+      "at": "2026-12-07T02:40:05.795Z"
     },
     "8d8f15341423175c": {
       "reason": "budget",
@@ -6661,6 +6661,14 @@
     "0b94367067f1d44b": {
       "reason": "failed",
       "at": "2026-12-07T02:09:52.108Z"
+    },
+    "277db1987e411802": {
+      "reason": "budget",
+      "at": "2026-12-07T02:40:05.835Z"
+    },
+    "5932e5fb94f9ac46": {
+      "reason": "budget",
+      "at": "2026-12-07T02:40:05.837Z"
     }
   }
 }
