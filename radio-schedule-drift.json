@@ -1,13 +1,15 @@
 {
-  "checkedAt": "2026-12-06T03:54:02.680Z",
+  "checkedAt": "2026-12-07T04:12:45.634Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 6,
+    "stable": 5,
     "drift": [],
     "overhaul": [],
-    "unreachable": []
+    "unreachable": [
+      "cjlo"
+    ]
   },
   "stations": [
     {
@@ -43,12 +45,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 121,
+      "fresh": 0,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "stable"
+      "status": "unreachable"
     },
     {
       "id": "cfak",
