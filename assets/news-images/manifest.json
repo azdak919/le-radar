@@ -390,24 +390,6 @@
       "via": "disk",
       "nameKey": "image28.jpg"
     },
-    "c9e075d3c646791a": {
-      "local": "assets/news-images/c9e075d3c646791a.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/fanfic-article-1-1.jpg",
-      "host": "theplantnews.com",
-      "bytes": 150873,
-      "updatedAt": "2026-11-17T10:04:12.638Z",
-      "via": "disk",
-      "nameKey": "fanfic-article-1-1.jpg"
-    },
-    "5281823794ce166e": {
-      "local": "assets/news-images/5281823794ce166e.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/the-strange-case-of-dr.-jekyll-and-mr.-high.jpg",
-      "host": "theplantnews.com",
-      "bytes": 82793,
-      "updatedAt": "2026-11-17T10:04:12.638Z",
-      "via": "disk",
-      "nameKey": "the-strange-case-of-dr.-jekyll-and-mr.-high.jpg"
-    },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
@@ -784,16 +766,6 @@
       "updatedAt": "2026-11-23T16:12:43.963Z",
       "via": "origin",
       "nameKey": "photo-du-gala-honoris-leonis-couture_2026-11-08-29.jpg"
-    },
-    "4f9d5b09785da1ba": {
-      "local": "assets/news-images/4f9d5b09785da1ba.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/456D9025-8BF8-4B7A-9504-1A54425EBA79.jpg",
-      "host": "leclubecole.com",
-      "bytes": 183710,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-23T19:05:43.406Z",
-      "via": "origin",
-      "nameKey": "456d9025-8bf8-4b7a-9504-1a54425eba79.jpg"
     },
     "9968157305aa5a28": {
       "local": "assets/news-images/9968157305aa5a28.jpg",
@@ -2993,16 +2965,6 @@
       "via": "resize-proxy",
       "nameKey": "image-4.png"
     },
-    "f4a31a8c0a950e4b": {
-      "local": "assets/news-images/f4a31a8c0a950e4b.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-2-1024x618.png",
-      "host": "leclubecole.com",
-      "bytes": 81530,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-07T04:09:57.927Z",
-      "via": "resize-proxy",
-      "nameKey": "image-2.png"
-    },
     "5ee1a7bbce4005f8": {
       "local": "assets/news-images/5ee1a7bbce4005f8.webp",
       "remote": "https://i0.wp.com/theplantnews.com/wp-content/uploads/2026/11/75213aa6-41d4-4d4e-8e99-2b7cf0b9d056.png?fit=361%2C481&ssl=1",
@@ -3370,9 +3332,48 @@
       "updatedAt": "2026-12-08T04:10:15.230Z",
       "via": "resize-proxy",
       "nameKey": "img_1672.jpg"
+    },
+    "325f6805df9ebcf1": {
+      "local": "assets/news-images/325f6805df9ebcf1.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-2.png",
+      "host": "leclubecole.com",
+      "bytes": 116859,
+      "updatedAt": "2026-12-08T06:10:41.997Z",
+      "via": "disk",
+      "nameKey": "image-2.png"
+    },
+    "21ffaa77dc3493a5": {
+      "local": "assets/news-images/21ffaa77dc3493a5.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/DSC_0641_900_600_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 97446,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T06:10:42.240Z",
+      "via": "origin",
+      "nameKey": "dsc_0641.jpg"
+    },
+    "6f796413e52b1013": {
+      "local": "assets/news-images/6f796413e52b1013.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IY1_0125_copie_900_600_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 215026,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T06:10:42.630Z",
+      "via": "origin",
+      "nameKey": "iy1_0125_copie.jpg"
+    },
+    "5f2a886961ccb43a": {
+      "local": "assets/news-images/5f2a886961ccb43a.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/HannahNobile_191126_EmilieLavoieVictoire_Vol44-7.jpg",
+      "host": "theconcordian.com",
+      "bytes": 103091,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T06:10:44.336Z",
+      "via": "resize-proxy",
+      "nameKey": "hannahnobile_191126_emilielavoievictoire_vol44-7.jpg"
     }
   },
-  "updatedAt": "2026-12-08T04:10:15.267Z",
+  "updatedAt": "2026-12-08T06:10:44.354Z",
   "count": 347,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6891,6 +6892,22 @@
     "61416550eb75ecff": {
       "reason": "budget",
       "at": "2026-12-08T04:10:15.265Z"
+    },
+    "85ee9ba605b0e526": {
+      "reason": "budget",
+      "at": "2026-12-08T06:10:44.343Z"
+    },
+    "5281823794ce166e": {
+      "reason": "budget",
+      "at": "2026-12-08T06:10:44.346Z"
+    },
+    "4f9d5b09785da1ba": {
+      "reason": "budget",
+      "at": "2026-12-08T06:10:44.349Z"
+    },
+    "c9e075d3c646791a": {
+      "reason": "budget",
+      "at": "2026-12-08T06:10:44.352Z"
     }
   }
 }
