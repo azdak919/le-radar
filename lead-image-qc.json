@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-08T00:08:33.884Z",
+  "updated": "2026-12-08T01:40:33.670Z",
   "total": 1345,
   "withPhoto": 1229,
   "withStock": 122,
   "withCampusBank": 109,
   "fullyCovered": 1327,
-  "leadReadyPhotos": 1318,
-  "pageScraped": 11,
-  "photosRecovered": 11,
-  "imagesCleared": 2,
-  "stockSearches": 8,
-  "stockFound": 20,
-  "campusBankFound": 15,
+  "leadReadyPhotos": 1319,
+  "pageScraped": 9,
+  "photosRecovered": 9,
+  "imagesCleared": 0,
+  "stockSearches": 9,
+  "stockFound": 22,
+  "campusBankFound": 18,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -45,10 +51,10 @@
       "image": null
     },
     {
-      "title": "CSU byelections fee levy campaign: Honey’s Soupe Populaire",
-      "link": "https://theconcordian.com/2026/11/csu-by-elections-honeys-soupe-populaire",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8197/28541561483_fa2e96b0b7_b.jpg"
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
