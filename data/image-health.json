@@ -1,12 +1,58 @@
 {
-  "at": "2026-12-08T11:03:10.522Z",
+  "at": "2026-12-08T12:08:49.758Z",
   "cards": 1350,
-  "probedCards": 110,
+  "probedCards": 19,
   "queueDeferred": 0,
-  "urls": 105,
-  "broken": 1,
-  "repaired": 1,
+  "urls": 19,
+  "broken": 8,
+  "repaired": 3,
   "items": [
+    {
+      "source": "The Concordian",
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "field": "image",
+      "variant": "",
+      "url": "https://theconcordian.com/wp-content/uploads/2026/09/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-hieu-truong-truong-dai-hoc-concordia-cua-cannada.avif",
+      "status": 403,
+      "type": "text/html; charset=utf-8",
+      "transient": false,
+      "repaired": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_MarkCarneyDevoileSesAmbitionsEconomiques_Source-X-Francois-Philippe-Champagne-697x1024.png",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "field": "stockImage",
+      "variant": "",
+      "url": "https://live.staticflickr.com/4905/31162633417_536cd99aca_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Le climat devant la Cour suprême américaine",
+      "link": "https://lecollectif.ca/societe/le-climat-devant-la-cour-supreme-americaine",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/SOCIETE_Le-climat-devant-laCour-supreme-americaine_Getty-Images.jpg",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
     {
       "source": "The Campus",
       "title": "Battling Adversity",
@@ -18,6 +64,39 @@
       "type": "text/html",
       "transient": false,
       "repaired": true
+    },
+    {
+      "source": "La Pige",
+      "title": "Semaine de la vérité et de la réconciliation : « parler des choses malaisantes »",
+      "link": "https://lapige.atmjonquiere.com/2026/09/29/semaine-de-la-verite-et-de-la-reconciliation-parler-des-choses-malaisantes",
+      "field": "image",
+      "variant": "",
+      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/IMG_9785.jpg",
+      "status": 415,
+      "type": "text/html",
+      "transient": true
+    },
+    {
+      "source": "La Pige",
+      "title": "Journée mondiale du droit à l’avortement : toujours besoin de protection",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/journee-mondiale-du-droit-a-lavortement-toujours-besoin-de-protection",
+      "field": "image",
+      "variant": "",
+      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/Image-10.jpg",
+      "status": 415,
+      "type": "text/html",
+      "transient": true
+    },
+    {
+      "source": "Quartier Libre",
+      "title": "Cadre financier : la CAQ se distance de son rapport préélectoral",
+      "link": "https://quartierlibre.ca/cadre-financier-caq",
+      "field": "image",
+      "variant": "",
+      "url": "https://quartierlibre.ca/wp-content/uploads/2026/09/Frechette-Photo-Bus.jpg",
+      "status": 415,
+      "type": "text/html",
+      "transient": true
     }
   ]
 }

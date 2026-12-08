@@ -1,6 +1,8 @@
 {
-  "at": "2026-12-08T11:03:07.066Z",
-  "targets": 1223,
-  "failed": 0,
-  "failReasons": {}
+  "at": "2026-12-08T12:08:48.945Z",
+  "targets": 1201,
+  "failed": 1,
+  "failReasons": {
+    "HTTP 403": 1
+  }
 }

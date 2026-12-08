@@ -1,22 +1,34 @@
 {
-  "updated": "2026-12-08T11:02:24.702Z",
+  "updated": "2026-12-08T12:08:25.056Z",
   "total": 1350,
-  "withPhoto": 1232,
-  "withStock": 122,
+  "withPhoto": 1203,
+  "withStock": 126,
   "withCampusBank": 108,
-  "fullyCovered": 1330,
-  "leadReadyPhotos": 1298,
-  "pageScraped": 8,
-  "photosRecovered": 8,
-  "imagesCleared": 0,
-  "stockSearches": 10,
+  "fullyCovered": 1303,
+  "leadReadyPhotos": 1270,
+  "pageScraped": 2,
+  "photosRecovered": 2,
+  "imagesCleared": 23,
+  "stockSearches": 35,
   "stockFound": 20,
-  "campusBankFound": 16,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Health First!",
-      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "title": "Cinq nouvelles de la semaine",
+      "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Ce soir, Dubuc, nous y sommes ! » : Émile Simard remporte la circonscription",
+      "link": "https://lapige.atmjonquiere.com/2026/10/06/ce-soir-dubuc-nous-y-sommes-emile-simard-remporte-la-circonscription-2",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Yannick Gagnon défait dans Jonquière",
+      "link": "https://lapige.atmjonquiere.com/2026/10/06/yannick-gagnon-defait-dans-jonquiere",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,20 +39,26 @@
       "image": null
     },
     {
-      "title": "Blackface at McGill",
-      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
-      "reason": "stock-too-small",
-      "image": null
-    },
-    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Le PQ l’emporte dans Chicoutimi",
+      "link": "https://lapige.atmjonquiere.com/2026/10/06/le-pq-lemporte-dans-chicoutimi",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "William Fradette l’emporte avec 45% des voix",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/william-fradette-jamais-deux-sans-trois-le-parti-quebecois-gagne-la-circonscription-de-lac-saint-jean",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Une troisième place pour Marc Grandbois dans Dubuc",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/une-troisieme-place-pour-marc-grandbois-dans-dubuc",
       "reason": "no-stock-match",
       "image": null
     },
@@ -51,26 +69,20 @@
       "image": null
     },
     {
-      "title": "Searching For a Third Space",
-      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "title": "La CAQ détrônée dans Lac-Saint-Jean",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/la-caq-detronee-dans-le-lac-saint-jean",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Three arrested at anti-austerity student protest",
-      "link": "https://theconcordian.com/2026/11/3-arrests-at-anti-austerity-protest/",
+      "title": "Sandra Larouche satisfaite de sa campagne",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/sandra-larouche-satisfaite-de-sa-campagne",
       "reason": "no-stock-match",
-      "image": "https://theconcordian.com/wp-content/uploads/2026/11/MSP26-1113-laCRUESprotest-2479.jpg"
+      "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
-      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "title": "Catherine Morissette s’incline avec fierté dans Dubuc",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/catherine-morissette-sincline-avec-fierte-dans-dubuc",
       "reason": "no-stock-match",
       "image": null
     }
