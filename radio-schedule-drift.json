@@ -1,26 +1,31 @@
 {
-  "checkedAt": "2026-12-07T04:12:45.634Z",
+  "checkedAt": "2026-12-08T08:09:34.404Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
     "stable": 5,
-    "drift": [],
+    "drift": [
+      "chyz"
+    ],
     "overhaul": [],
-    "unreachable": [
-      "cjlo"
-    ]
+    "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
       "published": 46,
-      "fresh": 46,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 47,
+      "added": [
+        "jeu 18:45–21:30 Remparts de Québec",
+        "ven 18:45–21:30 Remparts de Québec"
+      ],
+      "removed": [
+        "sam 16:00–18:30 Remparts de Québec"
+      ],
+      "changed": 3,
+      "ratio": 0.065,
+      "status": "drift"
     },
     {
       "id": "cism",
@@ -34,8 +39,8 @@
     },
     {
       "id": "ckut",
-      "published": 100,
-      "fresh": 100,
+      "published": 101,
+      "fresh": 101,
       "added": [],
       "removed": [],
       "changed": 0,
@@ -45,12 +50,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 0,
+      "fresh": 121,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "unreachable"
+      "status": "stable"
     },
     {
       "id": "cfak",
@@ -64,8 +69,8 @@
     },
     {
       "id": "choq",
-      "published": 28,
-      "fresh": 28,
+      "published": 29,
+      "fresh": 29,
       "added": [],
       "removed": [],
       "changed": 0,
