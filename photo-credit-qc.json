@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-08T03:14:18.315Z",
-  "total": 1345,
-  "withImage": 1212,
-  "withCredit": 1212,
-  "cited": 847,
+  "updated": "2026-12-08T04:11:03.977Z",
+  "total": 1347,
+  "withImage": 1219,
+  "withCredit": 1219,
+  "cited": 854,
   "pending": 247,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Un exercice militaire du GCIA-E dans la région des Passes-Dangereuses",
+      "source": "La Pige",
+      "credit": "Photo : Alex Loiselle",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "A moment for community solidarity with Palestine",
+      "source": "The Link",
+      "credit": "Photo: Ola Choukair",
+      "cited": true,
+      "method": "figcaption-trailing"
+    }
+  ]
 }

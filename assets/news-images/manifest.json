@@ -408,15 +408,6 @@
       "via": "disk",
       "nameKey": "the-strange-case-of-dr.-jekyll-and-mr.-high.jpg"
     },
-    "61416550eb75ecff": {
-      "local": "assets/news-images/61416550eb75ecff.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/tent-school.jpeg",
-      "host": "theplantnews.com",
-      "bytes": 182973,
-      "updatedAt": "2026-11-17T10:04:12.638Z",
-      "via": "disk",
-      "nameKey": "tent-school.jpeg"
-    },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
@@ -1470,16 +1461,6 @@
       "via": "resize-proxy",
       "nameKey": "0e9a5684.jpg"
     },
-    "d62e6e687179b0e5": {
-      "local": "assets/news-images/d62e6e687179b0e5.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/IMG_3930.jpeg",
-      "host": "quartierlibre.ca",
-      "bytes": 131903,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-26T17:08:58.221Z",
-      "via": "resize-proxy",
-      "nameKey": "img_3930.jpeg"
-    },
     "e22ef03115105fed": {
       "local": "assets/news-images/e22ef03115105fed.jpg",
       "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/Untitled_Artwork.jpeg",
@@ -2390,15 +2371,6 @@
       "updatedAt": "2026-12-02T01:16:52.450Z",
       "via": "disk",
       "nameKey": "a3eb525c-3798-4a6f-aaa4-0f841eed29bf.jpeg"
-    },
-    "ebfd0e0cb64e1419": {
-      "local": "assets/news-images/ebfd0e0cb64e1419.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 200605,
-      "updatedAt": "2026-12-02T01:16:52.468Z",
-      "via": "disk",
-      "nameKey": "photo-dejarin-.avif"
     },
     "0367d44a3e6d26b4": {
       "local": "assets/news-images/0367d44a3e6d26b4.jpg",
@@ -3378,10 +3350,30 @@
       "updatedAt": "2026-12-07T23:06:42.490Z",
       "via": "resize-proxy",
       "nameKey": "adobestock_382247367.jpeg"
+    },
+    "ea0f3a951c047729": {
+      "local": "assets/news-images/ea0f3a951c047729.jpg",
+      "remote": "https://thelinknewspaper.ca/images/articles/_resized/WF269824.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 287314,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T04:10:13.039Z",
+      "via": "origin",
+      "nameKey": "wf269824.jpg"
+    },
+    "3063d9f62863d9ee": {
+      "local": "assets/news-images/3063d9f62863d9ee.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_1672-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 221401,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T04:10:15.230Z",
+      "via": "resize-proxy",
+      "nameKey": "img_1672.jpg"
     }
   },
-  "updatedAt": "2026-12-08T03:13:05.035Z",
-  "count": 348,
+  "updatedAt": "2026-12-08T04:10:15.267Z",
+  "count": 347,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6867,6 +6859,38 @@
     "78b16a5211853298": {
       "reason": "budget",
       "at": "2026-12-07T22:08:53.429Z"
+    },
+    "e0bf8d838931286d": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.237Z"
+    },
+    "e5a40697558babc3": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.243Z"
+    },
+    "d08b31cb1192ff72": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.247Z"
+    },
+    "82908e839cf3403e": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.251Z"
+    },
+    "939d8bd90e007bb7": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.254Z"
+    },
+    "ebfd0e0cb64e1419": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.257Z"
+    },
+    "d62e6e687179b0e5": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.261Z"
+    },
+    "61416550eb75ecff": {
+      "reason": "budget",
+      "at": "2026-12-08T04:10:15.265Z"
     }
   }
 }

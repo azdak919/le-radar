@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-08T03:08:37.774Z",
-  "total": 1345,
-  "withAuthor": 1345,
-  "mismatches": 66,
+  "updated": "2026-12-08T04:08:26.690Z",
+  "total": 1347,
+  "withAuthor": 1347,
+  "mismatches": 70,
   "ok": true,
   "samples": [
+    {
+      "title": "A moment for community solidarity with Palestine",
+      "link": "https://thelinknewspaper.ca/article/16621",
+      "source": "The Link",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "Frances Smith",
+      "reason": "page-byline"
+    },
     {
       "title": "Ça change quoi?",
       "link": "https://quartierlibre.ca/ca-change-quoi/",
@@ -52,6 +60,14 @@
       "fieldAuthor": "The editorial team",
       "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
+    },
+    {
+      "title": "What You Can’t Find Online: Volunteering at Fall Open House",
+      "link": "https://thebucampus.ca/2026/12/02/what-you-cant-find-online-volunteering-at-fall-open-house/",
+      "source": "The Campus",
+      "fieldAuthor": "Zachary James",
+      "canonicalAuthor": "Zachary James Saint Cyr",
+      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "The winter is cold. We don’t have to be.",
@@ -148,23 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Mark Carney dévoile ses ambitions économiques",
-      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Bilan des élections et des votes des dernières semaines au Canada",
-      "link": "https://lecollectif.ca/edition-papier/bilan-des-elections-et-des-votes-des-dernieres-semaines-au-canada",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 70
 }
