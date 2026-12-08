@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-08T21:37:49.525Z",
-  "total": 1355,
-  "withAuthor": 1355,
-  "mismatches": 68,
+  "updated": "2026-12-08T22:37:39.765Z",
+  "total": 1356,
+  "withAuthor": 1356,
+  "mismatches": 69,
   "ok": true,
   "samples": [
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "link": "https://quartierlibre.ca/que-faire-a-montreal-en-decembre/",
+      "source": "Quartier Libre",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Sarah-Jane Vincent",
+      "reason": "page-byline"
+    },
     {
       "title": "Stepping into Théâtre Paradoxe for VPS Student Boxing Night",
       "link": "https://thelinknewspaper.ca/article/16622",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Bilan des élections et des votes des dernières semaines au Canada",
-      "link": "https://lecollectif.ca/edition-papier/bilan-des-elections-et-des-votes-des-dernieres-semaines-au-canada",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 68
+  "fixed": 69
 }
