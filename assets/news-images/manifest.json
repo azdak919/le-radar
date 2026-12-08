@@ -1,46 +1,6 @@
 {
   "version": 1,
   "files": {
-    "90130adc3eeb1c1a": {
-      "local": "assets/news-images/90130adc3eeb1c1a.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/33cb2ba4-2ced-4d78-9da2-4e10cf761db4-e1794686681805.jpg",
-      "host": "montrealcampus.ca",
-      "bytes": 93991,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-14T20:38:41.836Z",
-      "via": "origin",
-      "nameKey": "33cb2ba4-2ced-4d78-9da2-4e10cf761db4-e1794686681805.jpg"
-    },
-    "8644b9e9427428b1": {
-      "local": "assets/news-images/8644b9e9427428b1.png",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image4.png",
-      "host": "theplantnews.com",
-      "bytes": 111000,
-      "contentType": "image/png",
-      "updatedAt": "2026-11-14T22:08:20.386Z",
-      "via": "origin",
-      "nameKey": "image4.png"
-    },
-    "605b1e12c6d7469c": {
-      "local": "assets/news-images/605b1e12c6d7469c.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image15.jpg",
-      "host": "theplantnews.com",
-      "bytes": 170713,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-14T22:38:34.469Z",
-      "via": "resize-proxy",
-      "nameKey": "image15.jpg"
-    },
-    "1b1d07ea38d34206": {
-      "local": "assets/news-images/1b1d07ea38d34206.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/chloenovemberarticle.jpg",
-      "host": "theplantnews.com",
-      "bytes": 215122,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-14T22:38:35.311Z",
-      "via": "resize-proxy",
-      "nameKey": "chloenovemberarticle.jpg"
-    },
     "d16474721c3773bd": {
       "local": "assets/news-images/d16474721c3773bd.jpg",
       "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image-2766bdaf.png",
@@ -380,15 +340,6 @@
       "updatedAt": "2026-11-20T17:57:32.278Z",
       "via": "origin",
       "nameKey": "edito_ratonlaveurrage_creditnabilomar.jpg"
-    },
-    "1617ce2834203461": {
-      "local": "assets/news-images/1617ce2834203461.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image28.jpg",
-      "host": "theplantnews.com",
-      "bytes": 53775,
-      "updatedAt": "2026-11-17T10:04:12.638Z",
-      "via": "disk",
-      "nameKey": "image28.jpg"
     },
     "a3f828284e367373": {
       "local": "assets/news-images/a3f828284e367373.jpg",
@@ -3370,10 +3321,40 @@
       "updatedAt": "2026-12-08T13:33:47.812Z",
       "via": "disk",
       "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "6a3f0d467ffe2829": {
+      "local": "assets/news-images/6a3f0d467ffe2829.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS-La-saga-Simon-Edvinsson-est-terminee_Credit-Eric-Ringwelski-Wikimedia-Commons-scaled.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 326122,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T16:10:11.153Z",
+      "via": "origin",
+      "nameKey": "sports-la-saga-simon-edvinsson-est-terminee_credit-eric-ringwelski-wikimedia-commons.jpg"
+    },
+    "640562f0daad4660": {
+      "local": "assets/news-images/640562f0daad4660.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE-La-loi-21-maintenue-le-retour-dun-debat-de-societe_Source-Wiki-Commons-scaled.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 128768,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T16:10:14.318Z",
+      "via": "resize-proxy",
+      "nameKey": "societe-la-loi-21-maintenue-le-retour-dun-debat-de-societe_source-wiki-commons.jpg"
+    },
+    "f96992c064d449a5": {
+      "local": "assets/news-images/f96992c064d449a5.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/CULTURE_charles-brunet_Source-Site-Web-Charles-Brunet.png",
+      "host": "lecollectif.ca",
+      "bytes": 126716,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T16:10:15.074Z",
+      "via": "resize-proxy",
+      "nameKey": "culture_charles-brunet_source-site-web-charles-brunet.png"
     }
   },
-  "updatedAt": "2026-12-08T14:39:17.180Z",
-  "count": 347,
+  "updatedAt": "2026-12-08T16:10:15.089Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6831,6 +6812,30 @@
     "84fb0d96f9d6dc91": {
       "reason": "budget",
       "at": "2026-12-08T13:33:49.818Z"
+    },
+    "fcd7c34d9ae1cf79": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.079Z"
+    },
+    "90130adc3eeb1c1a": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.081Z"
+    },
+    "8644b9e9427428b1": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.083Z"
+    },
+    "1617ce2834203461": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.085Z"
+    },
+    "605b1e12c6d7469c": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.087Z"
+    },
+    "1b1d07ea38d34206": {
+      "reason": "budget",
+      "at": "2026-12-08T16:10:15.089Z"
     }
   }
 }
