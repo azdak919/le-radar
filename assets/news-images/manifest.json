@@ -1,16 +1,6 @@
 {
   "version": 1,
   "files": {
-    "d16474721c3773bd": {
-      "local": "assets/news-images/d16474721c3773bd.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image-2766bdaf.png",
-      "host": "theplantnews.com",
-      "bytes": 112225,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-14T23:08:13.310Z",
-      "via": "resize-proxy",
-      "nameKey": "image-2766bdaf.png"
-    },
     "1b378c27ddc11c9b": {
       "local": "assets/news-images/1b378c27ddc11c9b.jpg",
       "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image12.png",
@@ -726,16 +716,6 @@
       "updatedAt": "2026-11-23T21:18:40.114Z",
       "via": "disk",
       "nameKey": "image13.png"
-    },
-    "f44ebc6e5b196c79": {
-      "local": "assets/news-images/f44ebc6e5b196c79.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image5.png",
-      "host": "theplantnews.com",
-      "bytes": 89955,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-23T21:18:42.353Z",
-      "via": "resize-proxy",
-      "nameKey": "image5.png"
     },
     "6c96920a455acefb": {
       "local": "assets/news-images/6c96920a455acefb.jpg",
@@ -3351,9 +3331,29 @@
       "updatedAt": "2026-12-08T16:10:15.074Z",
       "via": "resize-proxy",
       "nameKey": "culture_charles-brunet_source-site-web-charles-brunet.png"
+    },
+    "860824fedb18dcb4": {
+      "local": "assets/news-images/860824fedb18dcb4.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/1a6c1a5a-0056-4b7a-8424-46630108b12e.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 245866,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T17:09:09.190Z",
+      "via": "origin",
+      "nameKey": "1a6c1a5a-0056-4b7a-8424-46630108b12e.jpg"
+    },
+    "0f16ae529363af90": {
+      "local": "assets/news-images/0f16ae529363af90.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/AUCLAIR_PHOTOREPORTAGE_1-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 92022,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-08T17:09:14.779Z",
+      "via": "resize-proxy",
+      "nameKey": "auclair_photoreportage_1.jpg"
     }
   },
-  "updatedAt": "2026-12-08T16:39:29.348Z",
+  "updatedAt": "2026-12-08T17:09:14.787Z",
   "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6836,6 +6836,14 @@
     "1b1d07ea38d34206": {
       "reason": "budget",
       "at": "2026-12-08T16:10:15.089Z"
+    },
+    "f44ebc6e5b196c79": {
+      "reason": "budget",
+      "at": "2026-12-08T17:09:14.784Z"
+    },
+    "d16474721c3773bd": {
+      "reason": "budget",
+      "at": "2026-12-08T17:09:14.786Z"
     }
   }
 }
