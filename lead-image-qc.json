@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-08T19:08:46.206Z",
+  "updated": "2026-12-08T20:30:07.923Z",
   "total": 1355,
-  "withPhoto": 1218,
-  "withStock": 122,
+  "withPhoto": 1219,
+  "withStock": 123,
   "withCampusBank": 109,
-  "fullyCovered": 1316,
-  "leadReadyPhotos": 1283,
-  "pageScraped": 8,
-  "photosRecovered": 8,
+  "fullyCovered": 1317,
+  "leadReadyPhotos": 1281,
+  "pageScraped": 13,
+  "photosRecovered": 13,
   "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 18,
+  "stockSearches": 9,
+  "stockFound": 17,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -27,10 +21,16 @@
       "image": null
     },
     {
-      "title": "Blackface at McGill",
-      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
-      "reason": "stock-too-small",
-      "image": null
+      "title": "Bulletins La Pige radio 16 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/16/bulletins-la-pige-radio-16-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-16-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
@@ -45,10 +45,22 @@
       "image": null
     },
     {
+      "title": "Bulletins La Pige radio 9 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/09/bulletins-la-pige-radio-9-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 23 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/23/bulletins-la-pige-radio-23-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-23-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
