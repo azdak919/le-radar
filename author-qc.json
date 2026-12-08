@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-08T06:08:32.241Z",
+  "updated": "2026-12-08T07:46:10.508Z",
   "total": 1350,
   "withAuthor": 1350,
-  "mismatches": 70,
+  "mismatches": 68,
   "ok": true,
   "samples": [
-    {
-      "title": "Stingers 3, Rouge et Or 0: Concordia shuts out Laval in Teddy Bear Toss game",
-      "link": "https://thelinknewspaper.ca/article/16623",
-      "source": "The Link",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Aylee Ahmadzadeh",
-      "reason": "page-byline"
-    },
     {
       "title": "Stepping into Théâtre Paradoxe for VPS Student Boxing Night",
       "link": "https://thelinknewspaper.ca/article/16622",
@@ -70,14 +62,6 @@
       "reason": "no-author-source"
     },
     {
-      "title": "The winter is cold. We don’t have to be.",
-      "link": "https://thebucampus.ca/2026/12/02/the-winter-is-cold-we-dont-have-to-be/",
-      "source": "The Campus",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "Opens in new window",
-      "reason": "page-byline"
-    },
-    {
       "title": "La saga Jensen Huang et Nvidia",
       "link": "https://lecollectif.ca/societe/la-saga-jensen-huang-et-nvidia/",
       "source": "Le Collectif",
@@ -94,19 +78,19 @@
       "reason": "no-author-source"
     },
     {
+      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
+      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy et Shivantika Shegar",
+      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
+      "reason": "page-byline-overrides-rss"
+    },
+    {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
       "source": "Quartier Libre",
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "Embracing Uncertainty",
-      "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     },
     {
@@ -164,7 +148,23 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Bilan des élections et des votes des dernières semaines au Canada",
+      "link": "https://lecollectif.ca/edition-papier/bilan-des-elections-et-des-votes-des-dernieres-semaines-au-canada",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 70
+  "fixed": 68
 }
