@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-08T12:09:14.457Z",
+  "updated": "2026-12-08T13:34:31.364Z",
   "total": 1350,
-  "withImage": 1201,
-  "withCredit": 1201,
-  "cited": 843,
-  "pending": 240,
+  "withImage": 1204,
+  "withCredit": 1204,
+  "cited": 845,
+  "pending": 241,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
