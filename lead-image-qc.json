@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-08T14:08:25.475Z",
+  "updated": "2026-12-08T14:38:42.736Z",
   "total": 1350,
-  "withPhoto": 1213,
+  "withPhoto": 1214,
   "withStock": 122,
   "withCampusBank": 109,
-  "fullyCovered": 1311,
-  "leadReadyPhotos": 1278,
-  "pageScraped": 9,
-  "photosRecovered": 9,
-  "imagesCleared": 0,
+  "fullyCovered": 1312,
+  "leadReadyPhotos": 1279,
+  "pageScraped": 12,
+  "photosRecovered": 12,
+  "imagesCleared": 1,
   "stockSearches": 8,
   "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "CSU votes to conduct formal review of enuf Canada contract",
-      "link": "https://thelinknewspaper.ca/article/16391",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -31,6 +25,12 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Il faut le voir pour le croire",
+      "link": "https://www.delitfrancais.com/2026/09/16/il-faut-le-voir-pour-le-croire",
+      "reason": "no-stock-match",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/09/BanalisationViolence2-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -51,16 +51,16 @@
       "image": null
     },
     {
+      "title": "Bulletin La Pige radio 14h30 et 15h30",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-la-pige-radio-14h30",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletin 21 septembre 11h30",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
