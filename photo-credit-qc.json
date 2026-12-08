@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-07T23:08:27.982Z",
+  "updated": "2026-12-08T00:10:11.725Z",
   "total": 1345,
   "withImage": 1221,
   "withCredit": 1221,
-  "cited": 853,
-  "pending": 244,
+  "cited": 855,
+  "pending": 243,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 3,
+  "citedNew": 6,
+  "fallbackNew": 54,
   "samples": [
     {
       "title": "Pierrot, when are you buying me coffee? You owe me several hours of sleep",
       "source": "The Concordian",
-      "credit": "Photo: The Concordian",
-      "cited": false,
-      "method": null
+      "credit": "Photo: Azel-H. Brunet",
+      "cited": true,
+      "method": "figcaption-trailing"
+    },
+    {
+      "title": "Anik Salas présente les champions mondiaux de l’égalité des genres : La méthode scandinave",
+      "source": "La Pige",
+      "credit": "Photo : centre de solidarité internationale Saguenay lac St-Jean",
+      "cited": true,
+      "method": "near-image"
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
     }
   ]
 }

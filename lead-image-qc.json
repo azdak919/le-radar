@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-07T23:05:29.585Z",
+  "updated": "2026-12-08T00:08:33.884Z",
   "total": 1345,
   "withPhoto": 1229,
   "withStock": 122,
   "withCampusBank": 109,
   "fullyCovered": 1327,
-  "leadReadyPhotos": 1319,
-  "pageScraped": 10,
-  "photosRecovered": 10,
-  "imagesCleared": 1,
-  "stockSearches": 6,
-  "stockFound": 18,
+  "leadReadyPhotos": 1318,
+  "pageScraped": 11,
+  "photosRecovered": 11,
+  "imagesCleared": 2,
+  "stockSearches": 8,
+  "stockFound": 20,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Are university athletes students first, or employees?",
+      "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -33,22 +39,22 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Are university athletes students first, or employees?",
-      "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "CSU byelections fee levy campaign: Honey’s Soupe Populaire",
+      "link": "https://theconcordian.com/2026/11/csu-by-elections-honeys-soupe-populaire",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8197/28541561483_fa2e96b0b7_b.jpg"
+    },
+    {
+      "title": "Battling Adversity",
+      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     }
   ]
 }
