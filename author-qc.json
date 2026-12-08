@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T16:07:41.059Z",
+  "updated": "2026-12-08T16:17:36.267Z",
   "total": 1353,
   "withAuthor": 1353,
-  "mismatches": 68,
+  "mismatches": 69,
   "ok": true,
   "samples": [
     {
@@ -20,6 +20,14 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Bishop’s University music students take the stage for an evening of jazz and pop",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-university-music-students-take-the-stage-for-an-evening-of-jazz-and-pop/",
+      "source": "The Campus",
+      "fieldAuthor": "Olivia Norby",
+      "canonicalAuthor": "Olivia Norby – Editor-in-Chief",
+      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Creative Writing December 2026",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Bilan des élections et des votes des dernières semaines au Canada",
-      "link": "https://lecollectif.ca/edition-papier/bilan-des-elections-et-des-votes-des-dernieres-semaines-au-canada",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 68
+  "fixed": 69
 }

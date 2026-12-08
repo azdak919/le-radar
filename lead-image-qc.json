@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-08T16:09:34.793Z",
+  "updated": "2026-12-08T16:18:21.827Z",
   "total": 1353,
-  "withPhoto": 1218,
-  "withStock": 121,
-  "withCampusBank": 108,
-  "fullyCovered": 1315,
+  "withPhoto": 1216,
+  "withStock": 122,
+  "withCampusBank": 109,
+  "fullyCovered": 1314,
   "leadReadyPhotos": 1281,
-  "pageScraped": 12,
-  "photosRecovered": 12,
+  "pageScraped": 8,
+  "photosRecovered": 8,
   "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "stockSearches": 6,
+  "stockFound": 18,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -33,12 +33,6 @@
       "image": null
     },
     {
-      "title": "Editorial: Welcome to Concordia University",
-      "link": "https://thelinknewspaper.ca/article/16365",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Henry_F._Hall_Building_10.jpg"
-    },
-    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
@@ -51,22 +45,10 @@
       "image": null
     },
     {
-      "title": "Belonging is not something we have to earn",
-      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletin 12h La Pige radio",
-      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-10h30-la-pige-10h30",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0115-scaled.jpg"
     }
   ]
 }
