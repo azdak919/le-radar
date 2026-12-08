@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-08T22:37:39.765Z",
+  "updated": "2026-12-08T23:41:21.521Z",
   "total": 1356,
   "withAuthor": 1356,
   "mismatches": 69,
   "ok": true,
   "samples": [
-    {
-      "title": "Que faire à Montréal en décembre ?",
-      "link": "https://quartierlibre.ca/que-faire-a-montreal-en-decembre/",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Sarah-Jane Vincent",
-      "reason": "page-byline"
-    },
     {
       "title": "Stepping into Théâtre Paradoxe for VPS Student Boxing Night",
       "link": "https://thelinknewspaper.ca/article/16622",
@@ -92,6 +84,14 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
+      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "Sonia Berman et Justin Friedberg",
+      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
+      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Embracing Uncertainty",

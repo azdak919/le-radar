@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T22:41:31.282Z",
-  "count": 25,
+  "updated": "2026-12-08T23:44:50.987Z",
+  "count": 24,
   "items": [
     {
       "name": "Quartier Libre",
@@ -383,7 +383,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/WordPresscom",
           "handle": "WordPresscom",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         }
       ]
@@ -433,28 +433,6 @@
       ]
     },
     {
-      "name": "La Griffe",
-      "institution": "Cégep de l'Outaouais",
-      "type": "cegep",
-      "kind": "journal",
-      "networks": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/journallagriffe/",
-          "handle": "@journallagriffe",
-          "stats": "",
-          "label": "Instagram"
-        },
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/journallagriffe",
-          "handle": "journallagriffe",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
       "name": "Le Club-École",
       "institution": "UQAM",
       "type": "universite",
@@ -471,7 +449,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/leclubecole",
           "handle": "leclubecole",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -640,6 +618,13 @@
           "handle": "@choq.ca",
           "stats": "",
           "label": "Instagram"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/choq_ca",
+          "handle": "@choq_ca",
+          "stats": "",
+          "label": "X"
         }
       ]
     }

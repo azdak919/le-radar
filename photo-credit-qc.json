@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T22:39:54.009Z",
+  "updated": "2026-12-08T23:43:39.177Z",
   "total": 1356,
-  "withImage": 1211,
-  "withCredit": 1211,
-  "cited": 850,
-  "pending": 243,
+  "withImage": 1212,
+  "withCredit": 1212,
+  "cited": 851,
+  "pending": 238,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
   "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Que faire à Montréal en décembre ?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "source": "The Concordian",
+      "credit": "Photo: Courtesy of Vietnam News Agency",
+      "cited": true,
+      "method": "figcaption-trailing"
     }
   ]
 }
