@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:35:59.663Z",
+  "updated": "2026-12-08T14:10:53.982Z",
   "count": 24,
   "items": [
     {
@@ -77,7 +77,7 @@
           "type": "facebook",
           "url": "https://facebook.com/ledelitfrancais",
           "handle": "ledelitfrancais",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -389,24 +389,24 @@
       ]
     },
     {
-      "name": "Impact Campus",
-      "institution": "Université Laval",
+      "name": "The Concordian",
+      "institution": "Concordia University",
       "type": "universite",
       "kind": "journal",
       "networks": [
         {
-          "type": "instagram",
-          "url": "https://www.instagram.com/impact_campus_ul/",
-          "handle": "@impact_campus_ul",
-          "stats": "",
-          "label": "Instagram"
-        },
-        {
           "type": "facebook",
-          "url": "https://facebook.com/impactcampus",
-          "handle": "impactcampus",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "Concordia University’s independent student-run newspaper since 1973.",
+          "label": "X"
         }
       ]
     },
