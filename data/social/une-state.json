@@ -1,143 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-16:matin": {
-  "key": "2026-11-16:matin",
-  "at": "2026-11-16T12:37:38.387Z",
-  "ids": [
-   "f62e1ce0b7bb66a6",
-   "f4bbfbcffd245b62",
-   "45c0d1f072035cae",
-   "612e6f3766c69fe3"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · lundi 16 novembre\n\n▪️ Bruno Pelletier et l’OSS réunis pour un grand concert de Noël — Elizabeth Gagné · Le Collectif\n▪️ La musique à l’ère des réseaux sociaux — Frédérique Maysenhoelder · Le Collectif\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "☀️ La une du matin du Radar · lundi 16 novembre\n\n1. Bruno Pelletier et l’OSS réunis pour un grand concert de Noël\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/f62e1ce0b7bb66a6/\n\n2. La musique à l’ère des réseaux sociaux\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/f4bbfbcffd245b62/\n\n3. L’IA au cœur d’une entreprise de création montréalaise\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/45c0d1f072035cae/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeS #Québec",
-   "x": "☀️ La une du matin du Radar · lundi 16 novembre\n\n▪️ Bruno Pelletier et l’OSS réunis pour un grand concert de Noël — Elizabeth Gagné · Le Collectif\n\nhttps://le-radar.ca/article/f62e1ce0b7bb66a6/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "☀️ La une du matin du Radar · lundi 16 novembre\n\n1. Bruno Pelletier et l’OSS réunis pour un grand concert de Noël\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/f62e1ce0b7bb66a6/\n\n2. La musique à l’ère des réseaux sociaux\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/f4bbfbcffd245b62/\n\n3. L’IA au cœur d’une entreprise de création montréalaise\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/45c0d1f072035cae/\n\n4. Des nouveautés au parc solaire de l’UdeS\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/612e6f3766c69fe3/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 68-57 Stingers (Concordia) · Final · sam. 14 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · lundi 16 novembre\n\n1. Bruno Pelletier et l’OSS réunis pour un grand concert de Noël\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/f62e1ce0b7bb66a6/\n\n2. La musique à l’ère des réseaux sociaux\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/f4bbfbcffd245b62/\n\n3. L’IA au cœur d’une entreprise de création montréalaise\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/45c0d1f072035cae/\n\n4. Des nouveautés au parc solaire de l’UdeS\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/612e6f3766c69fe3/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 68-57 Stingers (Concordia) · Final · sam. 14 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nLundi Indie · CHYZ 94,3 · lun. 16 nov. · 8 h\nDemocracy Now · CJLO 1690AM · lun. 16 nov. · 10 h\nSolénoïde · CFAK 88,3 · lun. 16 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · lun. 16 nov. · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 · lun. 16 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · lundi 16 novembre\n\n1. Bruno Pelletier et l’OSS réunis pour un grand concert de Noël\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/f62e1ce0b7bb66a6/\n\n2. La musique à l’ère des réseaux sociaux\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/f4bbfbcffd245b62/\n\n3. L’IA au cœur d’une entreprise de création montréalaise\n✍️ Elizabeth Gagné · Le Collectif\nhttps://le-radar.ca/article/45c0d1f072035cae/\n\n4. Des nouveautés au parc solaire de l’UdeS\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/612e6f3766c69fe3/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 68-57 Stingers (Concordia) · Final · sam. 14 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nLundi Indie · CHYZ 94,3 · lun. 16 nov. · 8 h\nDemocracy Now · CJLO 1690AM · lun. 16 nov. · 10 h\nSolénoïde · CFAK 88,3 · lun. 16 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · lun. 16 nov. · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 · lun. 16 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeS #Québec",
-   "instagram": "☀️ La une du matin du Radar · lundi 16 novembre\n\n1. Bruno Pelletier et l’OSS réunis pour un grand concert de Noël\n✍️ Elizabeth Gagné · Le Collectif\n\n2. La musique à l’ère des réseaux sociaux\n✍️ Frédérique Maysenhoelder · Le Collectif\n\n3. L’IA au cœur d’une entreprise de création montréalaise\n✍️ Elizabeth Gagné · Le Collectif\n\n4. Des nouveautés au parc solaire de l’UdeS\n✍️ Sarah Gendreau Simoneau · Le Collectif\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 68-57 Stingers (Concordia) · Final · sam. 14 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nLundi Indie · CHYZ 94,3 · lun. 16 nov. · 8 h\nDemocracy Now · CJLO 1690AM · lun. 16 nov. · 10 h\nSolénoïde · CFAK 88,3 · lun. 16 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · lun. 16 nov. · 13 h\nWhose Vibe Is It Anyway · CKUT 90,3 · lun. 16 nov. · 15 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #UdeS #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "le collectif",
-   "udes"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, lundi 16 novembre. À la une : Bruno Pelletier et l’OSS réunis pour un grand concert de Noël, par Elizabeth Gagné, Le Collectif. Aussi : La musique à l’ère des réseaux sociaux (Frédérique Maysenhoelder, Le Collectif) ; L’IA au cœur d’une entreprise de création montréalaise (Elizabeth Gagné, Le Collectif) ; Des nouveautés au parc solaire de l’UdeS (Sarah Gendreau Simoneau, Le Collectif). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/503dd2496835e5d9212203f08de9cd3b900e931f/une/2026-11-16/matin-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-16T12:37:40.485Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2gk7lz2ll2g",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2gk7lz2ll2g"
-   },
-   "mastodon": {
-    "at": "2026-11-16T12:37:43.062Z",
-    "url": "https://piaille.fr/@leradar/117626153396197356",
-    "id": "117626153396197356"
-   },
-   "x": {
-    "at": "2026-11-16T12:37:45.886Z",
-    "id": "6afaf91791c178a8ccd917d9",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-16T12:37:46.681Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833442457992708097",
-    "id": "833442457992708097"
-   },
-   "facebook": {
-    "at": "2026-11-16T12:37:48.267Z",
-    "id": "6afaf91b91c178a8ccd9186f",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-16T12:37:59.136Z",
-    "id": "6afaf91c91c178a8ccd9195b",
-    "status": ""
-   }
-  }
- },
- "2026-11-16:soir": {
-  "key": "2026-11-16:soir",
-  "at": "2026-11-17T00:37:28.664Z",
-  "ids": [
-   "b34f7fe91f867369",
-   "d3c357b2be4df3e3",
-   "fb48edf8d004b6f0",
-   "b7804ad7a65f5604"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · lundi 16 novembre\n\n▪️ Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB — Shelly-Ann Canares · The Campus\n\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · lundi 16 novembre\n\n1. Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB\n✍️ Shelly-Ann Canares · The Campus\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n2. Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires\n✍️ Addison Walker · The Campus\nhttps://le-radar.ca/article/d3c357b2be4df3e3/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #BishopsU #Québec",
-   "x": "🌙 La une du soir du Radar · lundi 16 novembre\n\n▪️ Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB — Shelly-Ann Canares · The Campus\n\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "🌙 La une du soir du Radar · lundi 16 novembre\n\n1. Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB\n✍️ Shelly-Ann Canares · The Campus\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n2. Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires\n✍️ Addison Walker · The Campus\nhttps://le-radar.ca/article/d3c357b2be4df3e3/\n\n3. Ganesha peut-il vous aider à réussir vos examens de mi-session ?\n✍️ Tallula Russell · The Campus\nhttps://le-radar.ca/article/fb48edf8d004b6f0/\n\n4. Music Chez Nous : l’opéra pour tous\n✍️ Carly Wagschal · The Campus\nhttps://le-radar.ca/article/b7804ad7a65f5604/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Rouge et Or (ULaval) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · lundi 16 novembre\n\n1. Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB\n✍️ Shelly-Ann Canares · The Campus\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n2. Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires\n✍️ Addison Walker · The Campus\nhttps://le-radar.ca/article/d3c357b2be4df3e3/\n\n3. Ganesha peut-il vous aider à réussir vos examens de mi-session ?\n✍️ Tallula Russell · The Campus\nhttps://le-radar.ca/article/fb48edf8d004b6f0/\n\n4. Music Chez Nous : l’opéra pour tous\n✍️ Carly Wagschal · The Campus\nhttps://le-radar.ca/article/b7804ad7a65f5604/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Rouge et Or (ULaval) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nMono Fred (en stéréo) · CISM 89,3 · lun. 16 nov. · 19 h\nBitume · CHOQ.ca · lun. 16 nov. · 19 h\nLe terrain sportif · CFAK 88,3 · lun. 16 nov. · 20 h\nPast Tense · CJLO 1690AM · lun. 16 nov. · 22 h\n27th Hr. · CKUT 90,3 · lun. 16 nov. · 23 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · lundi 16 novembre\n\n1. Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB\n✍️ Shelly-Ann Canares · The Campus\nhttps://le-radar.ca/article/b34f7fe91f867369/\n\n2. Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires\n✍️ Addison Walker · The Campus\nhttps://le-radar.ca/article/d3c357b2be4df3e3/\n\n3. Ganesha peut-il vous aider à réussir vos examens de mi-session ?\n✍️ Tallula Russell · The Campus\nhttps://le-radar.ca/article/fb48edf8d004b6f0/\n\n4. Music Chez Nous : l’opéra pour tous\n✍️ Carly Wagschal · The Campus\nhttps://le-radar.ca/article/b7804ad7a65f5604/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Rouge et Or (ULaval) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nMono Fred (en stéréo) · CISM 89,3 · lun. 16 nov. · 19 h\nBitume · CHOQ.ca · lun. 16 nov. · 19 h\nLe terrain sportif · CFAK 88,3 · lun. 16 nov. · 20 h\nPast Tense · CJLO 1690AM · lun. 16 nov. · 22 h\n27th Hr. · CKUT 90,3 · lun. 16 nov. · 23 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #BishopsU #Québec",
-   "instagram": "🌙 La une du soir du Radar · lundi 16 novembre\n\n1. Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB\n✍️ Shelly-Ann Canares · The Campus\n\n2. Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires\n✍️ Addison Walker · The Campus\n\n3. Ganesha peut-il vous aider à réussir vos examens de mi-session ?\n✍️ Tallula Russell · The Campus\n\n4. Music Chez Nous : l’opéra pour tous\n✍️ Carly Wagschal · The Campus\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Rouge et Or (ULaval) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏀 Basketball (F) · Martlets (McGill) reçoit Citadins (UQAM) · jeu. 19 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nMono Fred (en stéréo) · CISM 89,3 · lun. 16 nov. · 19 h\nBitume · CHOQ.ca · lun. 16 nov. · 19 h\nLe terrain sportif · CFAK 88,3 · lun. 16 nov. · 20 h\nPast Tense · CJLO 1690AM · lun. 16 nov. · 22 h\n27th Hr. · CKUT 90,3 · lun. 16 nov. · 23 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #BishopsU #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the campus",
-   "bishopsu"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, lundi 16 novembre. À la une : Comment Beyond the Bubble peut vous guider en tant qu'étudiant du WSB, par Shelly-Ann Canares, The Campus. Aussi : Bishop’s et Queen’s lancent un nouveau parcours de maîtrise en affaires (Addison Walker, The Campus) ; Ganesha peut-il vous aider à réussir vos examens de mi-session ? (Tallula Russell, The Campus) ; Music Chez Nous : l’opéra pour tous (Carly Wagschal, The Campus). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/c7bba8e481d9760c0fdfe565b28d08858a57a859/une/2026-11-16/soir-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-17T00:37:31.069Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2hsgre3mk23",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2hsgre3mk23"
-   },
-   "mastodon": {
-    "at": "2026-11-17T00:37:33.042Z",
-    "url": "https://piaille.fr/@leradar/117628983896707047",
-    "id": "117628983896707047"
-   },
-   "x": {
-    "at": "2026-11-17T00:37:35.513Z",
-    "id": "6afba1cd3e42cd001e3fc444",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-17T00:37:36.475Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833487745678753792",
-    "id": "833487745678753792"
-   },
-   "facebook": {
-    "at": "2026-11-17T00:37:37.830Z",
-    "id": "6afba1d085dca6b14a0e0173",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-17T00:37:48.263Z",
-    "id": "6afba1d2797935b975cf4173",
-    "status": ""
-   }
-  }
- },
  "2026-11-17:matin": {
   "key": "2026-11-17:matin",
   "at": "2026-11-17T12:37:22.003Z",
@@ -2222,7 +2084,11 @@
   "9f6cbaab692212d1",
   "f83b48af0575850c",
   "6d8506e7734d044d",
-  "fcf4e96ff3cfdcff"
+  "fcf4e96ff3cfdcff",
+  "748e9a6d278f2b36",
+  "590e4920c1d3b76e",
+  "fcf1e46ff3cd9ea9",
+  "ca8bca2756f1b672"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3187,6 +3053,81 @@
    "instagram-story": {
     "at": "2026-12-07T12:50:37.716Z",
     "id": "6b16ab96bdbc5be186d09cd9",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-07:soir": {
+  "key": "2026-12-07:soir",
+  "at": "2026-12-08T00:48:21.896Z",
+  "ids": [
+   "748e9a6d278f2b36",
+   "590e4920c1d3b76e",
+   "fcf1e46ff3cd9ea9",
+   "ca8bca2756f1b672"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\n▪️ Faire grève : cinq jours au c… — Josephine Dao Devenyns · Quartier Libre\n\nhttps://le-radar.ca/article/748e9a6d278f2b36/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\n1. Faire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/748e9a6d278f2b36/\n\n2. Impro Alma triomphe en Belgique\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/590e4920c1d3b76e/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
+   "x": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\nFaire grève : cinq jours au cœur de la…\n✍️ Josephine Dao Devenyns · Quartier Libre\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#UdeM",
+   "tumblr": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\n1. Faire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/748e9a6d278f2b36/\n\n2. Impro Alma triomphe en Belgique\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/590e4920c1d3b76e/\n\n3. Peignez la ville\n✍️ Safa Hachi · The Link\nhttps://le-radar.ca/article/fcf1e46ff3cd9ea9/\n\n4. Nouveau Hunger Games : une préquelle à la hauteur ?\n✍️ Olivier Lapointe · La Griffe\nhttps://le-radar.ca/article/ca8bca2756f1b672/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Stingers (Concordia) 3-0 Rouge et Or (ULaval) · Final · sam. 5 déc.\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\n1. Faire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/748e9a6d278f2b36/\n\n2. Impro Alma triomphe en Belgique\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/590e4920c1d3b76e/\n\n3. Peignez la ville\n✍️ Safa Hachi · The Link\nhttps://le-radar.ca/article/fcf1e46ff3cd9ea9/\n\n4. Nouveau Hunger Games : une préquelle à la hauteur ?\n✍️ Olivier Lapointe · La Griffe\nhttps://le-radar.ca/article/ca8bca2756f1b672/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Stingers (Concordia) 3-0 Rouge et Or (ULaval) · Final · sam. 5 déc.\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\nLesbo-sons · CKUT 90,3 FM · lun. 7 déc. · 19 h\nLe terrain sportif · CFAK 88,3 FM · lun. 7 déc. · 20 h\nMix Anglo · CISM 89,3 FM · lun. 7 déc. · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · lun. 7 déc. · 23 h\nMardi Groovy · CHYZ 94,3 FM · mar. 8 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Faire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/748e9a6d278f2b36/\n\n2. Impro Alma triomphe en Belgique\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/590e4920c1d3b76e/\n\n3. Peignez la ville\n✍️ Safa Hachi · The Link\nhttps://le-radar.ca/article/fcf1e46ff3cd9ea9/\n\n4. Nouveau Hunger Games : une préquelle à la hauteur ?\n✍️ Olivier Lapointe · La Griffe\nhttps://le-radar.ca/article/ca8bca2756f1b672/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Stingers (Concordia) 3-0 Rouge et Or (ULaval) · Final · sam. 5 déc.\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\nLesbo-sons · CKUT 90,3 FM · lun. 7 déc. · 19 h\nLe terrain sportif · CFAK 88,3 FM · lun. 7 déc. · 20 h\nMix Anglo · CISM 89,3 FM · lun. 7 déc. · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · lun. 7 déc. · 23 h\nMardi Groovy · CHYZ 94,3 FM · mar. 8 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-07-soir/\n\nFaire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\n\nAussi à la une : Impro Alma triomphe en Belgique · Peignez la ville · Nouveau Hunger Games : une préquelle à la hauteur ?\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · lundi 7 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Faire grève : cinq jours au cœur de la solidarité étudiante\n✍️ Josephine Dao Devenyns · Quartier Libre\n\n2. Impro Alma triomphe en Belgique\n✍️ Olivier Dubois · La Pige\n\n3. Peignez la ville\n✍️ Safa Hachi · The Link\n\n4. Nouveau Hunger Games : une préquelle à la hauteur ?\n✍️ Olivier Lapointe · La Griffe\n\n🏟️ Sport étudiant :\n\n🏒 Hockey (F) · Stingers (Concordia) 3-0 Rouge et Or (ULaval) · Final · sam. 5 déc.\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\n\nLesbo-sons · CKUT 90,3 FM · 19 h\nLe terrain sportif · CFAK 88,3 FM · 20 h\nMix Anglo · CISM 89,3 FM · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · 23 h\nMardi Groovy · CHYZ 94,3 FM · mar. 8 déc. · 8 h\n\nToute la une : le-radar.ca\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Concordia #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem",
+   "la pige",
+   "cégepdejonquière",
+   "the link"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, lundi 7 décembre. À la une : Faire grève : cinq jours au cœur de la solidarité étudiante, par Josephine Dao Devenyns, Quartier Libre. Aussi : Impro Alma triomphe en Belgique (Olivier Dubois, La Pige) ; Peignez la ville (Safa Hachi, The Link) ; Nouveau Hunger Games : une préquelle à la hauteur ? (Olivier Lapointe, La Griffe). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/4dee67d62b7bff805612ed709b60fdcc551f9e9e/une/2026-12-07/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/4dee67d62b7bff805612ed709b60fdcc551f9e9e/une/2026-12-07/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/4dee67d62b7bff805612ed709b60fdcc551f9e9e/une/2026-12-07/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-08T00:48:24.304Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n44mtliu722s",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n44mtliu722s"
+   },
+   "mastodon": {
+    "at": "2026-12-08T00:48:26.859Z",
+    "url": "https://piaille.fr/@leradar/117747935262425754",
+    "id": "117747935262425754"
+   },
+   "x": {
+    "at": "2026-12-08T00:48:29.937Z",
+    "id": "6b1753db47d203cbe2cb9f37",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-08T00:48:40.602Z",
+    "id": "6b1753de47d203cbe2cb9fff",
+    "status": "sending"
+   },
+   "facebook-story": {
+    "at": "2026-12-08T00:48:57.500Z",
+    "id": "6b1753f4b97aa26dc90e436e",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-08T00:49:07.088Z",
+    "id": "6b1753f9b97aa26dc90e4657",
     "status": "sent"
    }
   }
