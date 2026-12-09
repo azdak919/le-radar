@@ -1,146 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-17:matin": {
-  "key": "2026-11-17:matin",
-  "at": "2026-11-17T12:37:22.003Z",
-  "ids": [
-   "70960a1d2c516ce3",
-   "248c30180fe7fe16",
-   "be48f37db710aca6",
-   "2912b3191309849f"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · mardi 17 novembre\n\n▪️ Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada — Kasi Peri · The Concordian\n▪️ Je n'aime pas attendre — Rita Kamel · The Concordian\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "☀️ La une du matin du Radar · mardi 17 novembre\n\n1. Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada\n✍️ Kasi Peri · The Concordian\nhttps://le-radar.ca/article/70960a1d2c516ce3/\n\n2. Je n'aime pas attendre\n✍️ Rita Kamel · The Concordian\nhttps://le-radar.ca/article/248c30180fe7fe16/\n\n3. QUICKSPIN : Lil Baby — FRAIS\n✍️ Aidan Flanagan · The Concordian\nhttps://le-radar.ca/article/be48f37db710aca6/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #Québec",
-   "x": "☀️ La une du matin du Radar · mardi 17 novembre\n\n▪️ Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada — Kasi Peri · The Concordian\n▪️ Je n'aime pas attendre — Rita Kamel · The Concordian\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "☀️ La une du matin du Radar · mardi 17 novembre\n\n1. Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada\n✍️ Kasi Peri · The Concordian\nhttps://le-radar.ca/article/70960a1d2c516ce3/\n\n2. Je n'aime pas attendre\n✍️ Rita Kamel · The Concordian\nhttps://le-radar.ca/article/248c30180fe7fe16/\n\n3. QUICKSPIN : Lil Baby — FRAIS\n✍️ Aidan Flanagan · The Concordian\nhttps://le-radar.ca/article/be48f37db710aca6/\n\n4. QUICKSPIN : Dove Cameron – DERNIÈRE FILLE\n✍️ Julia Imee Silva · The Concordian\nhttps://le-radar.ca/article/2912b3191309849f/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · mardi 17 novembre\n\n1. Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada\n✍️ Kasi Peri · The Concordian\nhttps://le-radar.ca/article/70960a1d2c516ce3/\n\n2. Je n'aime pas attendre\n✍️ Rita Kamel · The Concordian\nhttps://le-radar.ca/article/248c30180fe7fe16/\n\n3. QUICKSPIN : Lil Baby — FRAIS\n✍️ Aidan Flanagan · The Concordian\nhttps://le-radar.ca/article/be48f37db710aca6/\n\n4. QUICKSPIN : Dove Cameron – DERNIÈRE FILLE\n✍️ Julia Imee Silva · The Concordian\nhttps://le-radar.ca/article/2912b3191309849f/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nMardi Groovy · CHYZ 94,3 · mar. 17 nov. · 8 h\nPalmarès CFAK · CFAK 88,3 · mar. 17 nov. · 8 h\nTuesday Morning After Pt2 · CKUT 90,3 · mar. 17 nov. · 8 h\nShaking the Habitual · CJLO 1690AM · mar. 17 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · mar. 17 nov. · 14 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · mardi 17 novembre\n\n1. Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada\n✍️ Kasi Peri · The Concordian\nhttps://le-radar.ca/article/70960a1d2c516ce3/\n\n2. Je n'aime pas attendre\n✍️ Rita Kamel · The Concordian\nhttps://le-radar.ca/article/248c30180fe7fe16/\n\n3. QUICKSPIN : Lil Baby — FRAIS\n✍️ Aidan Flanagan · The Concordian\nhttps://le-radar.ca/article/be48f37db710aca6/\n\n4. QUICKSPIN : Dove Cameron – DERNIÈRE FILLE\n✍️ Julia Imee Silva · The Concordian\nhttps://le-radar.ca/article/2912b3191309849f/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nMardi Groovy · CHYZ 94,3 · mar. 17 nov. · 8 h\nPalmarès CFAK · CFAK 88,3 · mar. 17 nov. · 8 h\nTuesday Morning After Pt2 · CKUT 90,3 · mar. 17 nov. · 8 h\nShaking the Habitual · CJLO 1690AM · mar. 17 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · mar. 17 nov. · 14 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #Québec",
-   "instagram": "☀️ La une du matin du Radar · mardi 17 novembre\n\n1. Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada\n✍️ Kasi Peri · The Concordian\n\n2. Je n'aime pas attendre\n✍️ Rita Kamel · The Concordian\n\n3. QUICKSPIN : Lil Baby — FRAIS\n✍️ Aidan Flanagan · The Concordian\n\n4. QUICKSPIN : Dove Cameron – DERNIÈRE FILLE\n✍️ Julia Imee Silva · The Concordian\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nMardi Groovy · CHYZ 94,3 · mar. 17 nov. · 8 h\nPalmarès CFAK · CFAK 88,3 · mar. 17 nov. · 8 h\nTuesday Morning After Pt2 · CKUT 90,3 · mar. 17 nov. · 8 h\nShaking the Habitual · CJLO 1690AM · mar. 17 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · mar. 17 nov. · 14 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #Concordia #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the concordian",
-   "concordia"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, mardi 17 novembre. À la une : Les enfants ne vont pas bien : le problème du chômage des jeunes au Canada, par Kasi Peri, The Concordian. Aussi : Je n'aime pas attendre (Rita Kamel, The Concordian) ; QUICKSPIN : Lil Baby — FRAIS (Aidan Flanagan, The Concordian) ; QUICKSPIN : Dove Cameron – DERNIÈRE FILLE (Julia Imee Silva, The Concordian). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/7c345a509fb3e4b18b2c3e64e66d109c683ece2c/une/2026-11-17/matin-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-17T12:37:24.445Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2j2nzwhzq2v",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2j2nzwhzq2v"
-   },
-   "mastodon": {
-    "at": "2026-11-17T12:37:26.511Z",
-    "url": "https://piaille.fr/@leradar/117631814622928908",
-    "id": "117631814622928908"
-   },
-   "x": {
-    "at": "2026-11-17T12:37:29.227Z",
-    "id": "6afc4a87b7c36a6dabfc46ea",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-17T12:37:30.127Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833533037575847936",
-    "id": "833533037575847936"
-   },
-   "facebook": {
-    "at": "2026-11-17T12:37:31.662Z",
-    "id": "6afc4a8a55207cffaeea5282",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-17T12:37:42.415Z",
-    "id": "6afc4a8cb7c36a6dabfc482b",
-    "status": ""
-   }
-  }
- },
- "2026-11-17:soir": {
-  "key": "2026-11-17:soir",
-  "at": "2026-11-18T00:37:22.581Z",
-  "ids": [
-   "59697759eb19346b",
-   "4a90143c1dbb72ae",
-   "af496ec3960b21bf",
-   "1e58a6ab08a50494"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · mardi 17 novembre\n\n▪️ Pourquoi les jeunes devraient regarder plus de films comme Persépolis — Chloé Etienne · The Concordian\n▪️ Les cuisines fantômes hantent-elles les restaurants ? — Chloé Sylvestre · Montréal Campus\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · mardi 17 novembre\n\n1. Pourquoi les jeunes devraient regarder plus de films comme Persépolis\n✍️ Chloé Etienne · The Concordian\nhttps://le-radar.ca/article/59697759eb19346b/\n\n2. Les cuisines fantômes hantent-elles les restaurants ?\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/4a90143c1dbb72ae/\n\n3. Peut-on encore posséder de la culture ?\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/af496ec3960b21bf/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #UQAM #Québec",
-   "x": "🌙 La une du soir du Radar · mardi 17 novembre\n\n▪️ Pourquoi les jeunes devraient regarder plus de films comme Persépolis — Chloé Etienne · The Concordian\n\nhttps://le-radar.ca/article/59697759eb19346b/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "🌙 La une du soir du Radar · mardi 17 novembre\n\n1. Pourquoi les jeunes devraient regarder plus de films comme Persépolis\n✍️ Chloé Etienne · The Concordian\nhttps://le-radar.ca/article/59697759eb19346b/\n\n2. Les cuisines fantômes hantent-elles les restaurants ?\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/4a90143c1dbb72ae/\n\n3. Peut-on encore posséder de la culture ?\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/af496ec3960b21bf/\n\n4. QUICKSPIN : Rex Orange County – Fatigue des rêves\n✍️ Samantha Woo · The Concordian\nhttps://le-radar.ca/article/1e58a6ab08a50494/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · mardi 17 novembre\n\n1. Pourquoi les jeunes devraient regarder plus de films comme Persépolis\n✍️ Chloé Etienne · The Concordian\nhttps://le-radar.ca/article/59697759eb19346b/\n\n2. Les cuisines fantômes hantent-elles les restaurants ?\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/4a90143c1dbb72ae/\n\n3. Peut-on encore posséder de la culture ?\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/af496ec3960b21bf/\n\n4. QUICKSPIN : Rex Orange County – Fatigue des rêves\n✍️ Samantha Woo · The Concordian\nhttps://le-radar.ca/article/1e58a6ab08a50494/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 · mar. 17 nov. · 19 h\nDichotomie 88.3 · CFAK 88,3 · mar. 17 nov. · 20 h\nMarca-RO · CKUT 90,3 · mar. 17 nov. · 20 h 30\nMix Anglo · CISM 89,3 · mar. 17 nov. · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · mar. 17 nov. · 22 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · mardi 17 novembre\n\n1. Pourquoi les jeunes devraient regarder plus de films comme Persépolis\n✍️ Chloé Etienne · The Concordian\nhttps://le-radar.ca/article/59697759eb19346b/\n\n2. Les cuisines fantômes hantent-elles les restaurants ?\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/4a90143c1dbb72ae/\n\n3. Peut-on encore posséder de la culture ?\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/af496ec3960b21bf/\n\n4. QUICKSPIN : Rex Orange County – Fatigue des rêves\n✍️ Samantha Woo · The Concordian\nhttps://le-radar.ca/article/1e58a6ab08a50494/\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 · mar. 17 nov. · 19 h\nDichotomie 88.3 · CFAK 88,3 · mar. 17 nov. · 20 h\nMarca-RO · CKUT 90,3 · mar. 17 nov. · 20 h 30\nMix Anglo · CISM 89,3 · mar. 17 nov. · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · mar. 17 nov. · 22 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #Québec",
-   "instagram": "🌙 La une du soir du Radar · mardi 17 novembre\n\n1. Pourquoi les jeunes devraient regarder plus de films comme Persépolis\n✍️ Chloé Etienne · The Concordian\n\n2. Les cuisines fantômes hantent-elles les restaurants ?\n✍️ Chloé Sylvestre · Montréal Campus\n\n3. Peut-on encore posséder de la culture ?\n✍️ Maxence Gibault-Renault · La Pige\n\n4. QUICKSPIN : Rex Orange County – Fatigue des rêves\n✍️ Samantha Woo · The Concordian\n\n🏟️ Sport étudiant :\n⛵ Voile · Concordia · Championnat canadien de course en flotte · 3e/11 · dim. 15 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 5-2 Martlets (McGill) · Final · dim. 15 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Piranhas (ÉTS) · Final · dim. 15 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) visite Gaiters (Bishop’s) · jeu. 19 nov. · 18 h\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n\n📻 À l’écoute (radio étudiante) :\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 · mar. 17 nov. · 19 h\nDichotomie 88.3 · CFAK 88,3 · mar. 17 nov. · 20 h\nMarca-RO · CKUT 90,3 · mar. 17 nov. · 20 h 30\nMix Anglo · CISM 89,3 · mar. 17 nov. · 21 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · mar. 17 nov. · 22 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #Concordia #UQAM #CégepDeJonquière #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the concordian",
-   "concordia",
-   "montréal campus",
-   "uqam",
-   "la pige"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, mardi 17 novembre. À la une : Pourquoi les jeunes devraient regarder plus de films comme Persépolis, par Chloé Etienne, The Concordian. Aussi : Les cuisines fantômes hantent-elles les restaurants ? (Chloé Sylvestre, Montréal Campus) ; Peut-on encore posséder de la culture ? (Maxence Gibault-Renault, La Pige) ; QUICKSPIN : Rex Orange County – Fatigue des rêves (Samantha Woo, The Concordian). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/3cb798c411a9479a9ff499c4156c40f04a0888cd/une/2026-11-17/soir-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-18T00:37:25.716Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2kcvjnobi23",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2kcvjnobi23"
-   },
-   "mastodon": {
-    "at": "2026-11-18T00:37:28.254Z",
-    "url": "https://piaille.fr/@leradar/117634645892613514",
-    "id": "117634645892613514"
-   },
-   "x": {
-    "at": "2026-11-18T00:37:30.927Z",
-    "id": "6afcf34893fa11d37df5ffe8",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-18T00:37:31.765Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833578337857421312",
-    "id": "833578337857421312"
-   },
-   "facebook": {
-    "at": "2026-11-18T00:37:33.348Z",
-    "id": "6afcf34cab47737bddb792d0",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-18T00:37:44.055Z",
-    "id": "6afcf34d93fa11d37df600d7",
-    "status": ""
-   }
-  }
- },
  "2026-11-18:matin": {
   "key": "2026-11-18:matin",
   "at": "2026-11-18T12:49:00.651Z",
@@ -2092,7 +1951,11 @@
   "2a5ec4a64e5de343",
   "fcf1e36ff3cd9cf6",
   "9ef09d1f51eefa64",
-  "62cd0a4006adeb3f"
+  "62cd0a4006adeb3f",
+  "5255ebec2428acbe",
+  "5b91b771b20439ad",
+  "6b10b5fcfa6e5339",
+  "34f2d1af8f1e4275"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3221,6 +3084,81 @@
     "at": "2026-12-08T13:21:52.022Z",
     "id": "6b18046737d5e8c5125be3fd",
     "status": "sent"
+   }
+  }
+ },
+ "2026-12-08:soir": {
+  "key": "2026-12-08:soir",
+  "at": "2026-12-09T01:07:53.847Z",
+  "ids": [
+   "5255ebec2428acbe",
+   "5b91b771b20439ad",
+   "6b10b5fcfa6e5339",
+   "34f2d1af8f1e4275"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\n▪️ Que faire à Montréal en décembre ? — Sarah-Jane Vincent · Quartier Libre\n\nhttps://le-radar.ca/article/5255ebec2428acbe/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\n1. Que faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\nhttps://le-radar.ca/article/5255ebec2428acbe/\n\n2. Réparer plutôt que jeter, une alternative qui séduit de plus en plus\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/5b91b771b20439ad/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
+   "x": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\nQue faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#UdeM",
+   "tumblr": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\n1. Que faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\nhttps://le-radar.ca/article/5255ebec2428acbe/\n\n2. Réparer plutôt que jeter, une alternative qui séduit de plus en plus\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/5b91b771b20439ad/\n\n3. Art de la drag : La royauté pour tous et toutes !\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/6b10b5fcfa6e5339/\n\n4. La loi 21 maintenue : le retour d’un débat de société ?\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/34f2d1af8f1e4275/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\n1. Que faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\nhttps://le-radar.ca/article/5255ebec2428acbe/\n\n2. Réparer plutôt que jeter, une alternative qui séduit de plus en plus\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/5b91b771b20439ad/\n\n3. Art de la drag : La royauté pour tous et toutes !\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/6b10b5fcfa6e5339/\n\n4. La loi 21 maintenue : le retour d’un débat de société ?\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/34f2d1af8f1e4275/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (H) · Élans (Garneau) 90-84 Gaulois (La Pocatière) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n🏀 Basketball (F) · Diablos (Trois-Rivières) visite L’Indigo (Granby) · ven. 11 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\nAshes to Ashes · CJLO 1690AM · mar. 8 déc. · 19 h\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 FM · mar. 8 déc. · 19 h\nDichotomie 88.3 · CFAK 88,3 FM · mar. 8 déc. · 20 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Que faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\nhttps://le-radar.ca/article/5255ebec2428acbe/\n\n2. Réparer plutôt que jeter, une alternative qui séduit de plus en plus\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/5b91b771b20439ad/\n\n3. Art de la drag : La royauté pour tous et toutes !\n✍️ Chloé Sylvestre · Montréal Campus\nhttps://le-radar.ca/article/6b10b5fcfa6e5339/\n\n4. La loi 21 maintenue : le retour d’un débat de société ?\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/34f2d1af8f1e4275/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (H) · Élans (Garneau) 90-84 Gaulois (La Pocatière) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n🏀 Basketball (F) · Diablos (Trois-Rivières) visite L’Indigo (Granby) · ven. 11 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\nAshes to Ashes · CJLO 1690AM · mar. 8 déc. · 19 h\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 FM · mar. 8 déc. · 19 h\nDichotomie 88.3 · CFAK 88,3 FM · mar. 8 déc. · 20 h\n10 sur 10 : un podcast 100% rap · CHOQ.ca · mar. 8 déc. · 20 h 30\nMarca-RO · CKUT 90,3 FM · mar. 8 déc. · 20 h 30\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-08-soir/\n\nQue faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\n\nAussi à la une : Réparer plutôt que jeter, une alternative qui séduit de plus en plus · Art de la drag : La royauté pour tous et toutes ! · La loi 21 maintenue : le retour d’un débat de société ?\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · mardi 8 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Que faire à Montréal en décembre ?\n✍️ Sarah-Jane Vincent · Quartier Libre\n\n2. Réparer plutôt que jeter, une alternative qui séduit de plus en plus\n✍️ Juliette Pain · La Pige\n\n3. Art de la drag : La royauté pour tous et toutes !\n✍️ Chloé Sylvestre · Montréal Campus\n\n4. La loi 21 maintenue : le retour d’un débat de société ?\n✍️ Nicolas Hamel · Le Collectif\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (H) · Volontaires (Sherbrooke) 2-1 Lauréats (Saint-Hyacinthe) · Final · dim. 6 déc.\n⚽ Futsal (F) · Vikings (Maisonneuve) 4-3 Gladiateurs (Gérald-Godin) · Final · dim. 6 déc.\n🏀 Basketball (H) · Élans (Garneau) 90-84 Gaulois (La Pocatière) · Final · dim. 6 déc.\n🏀 Basketball (F) · Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal) · jeu. 10 déc. · 19 h\n🏀 Basketball (F) · Diablos (Trois-Rivières) visite L’Indigo (Granby) · ven. 11 déc. · 19 h\n\n📻 À l’écoute (radio étudiante) :\n\nAshes to Ashes · CJLO 1690AM · 19 h\nCATHJO FAIT DE LA RADIO · CHYZ 94,3 FM · 19 h\nDichotomie 88.3 · CFAK 88,3 FM · 20 h\n10 sur 10 : un podcast 100% rap · CHOQ.ca · 20 h 30\nMarca-RO · CKUT 90,3 FM · 20 h 30\n\nToute la une : le-radar.ca\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #UQAM #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem",
+   "la pige",
+   "cégepdejonquière",
+   "montréal campus"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, mardi 8 décembre. À la une : Que faire à Montréal en décembre ?, par Sarah-Jane Vincent, Quartier Libre. Aussi : Réparer plutôt que jeter, une alternative qui séduit de plus en plus (Juliette Pain, La Pige) ; Art de la drag : La royauté pour tous et toutes ! (Chloé Sylvestre, Montréal Campus) ; La loi 21 maintenue : le retour d’un débat de société ? (Nicolas Hamel, Le Collectif). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b7260a787401d151f4c502d2f7fa6f0a6ef6583c/une/2026-12-08/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/b7260a787401d151f4c502d2f7fa6f0a6ef6583c/une/2026-12-08/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b7260a787401d151f4c502d2f7fa6f0a6ef6583c/une/2026-12-08/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-09T01:07:56.589Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n476fgqoxz2k",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n476fgqoxz2k"
+   },
+   "mastodon": {
+    "at": "2026-12-09T01:07:58.824Z",
+    "url": "https://piaille.fr/@leradar/117753674377635580",
+    "id": "117753674377635580"
+   },
+   "x": {
+    "at": "2026-12-09T01:08:01.714Z",
+    "id": "6b18a9efe1411cd0875fd9a4",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-09T01:08:10.259Z",
+    "id": "6b18a9f2e1411cd0875fdafc",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-09T01:08:27.178Z",
+    "id": "6b18aa0503621d507151f9c8",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-09T01:08:37.811Z",
+    "id": "6b18aa0bee4647a4ea41f6c1",
+    "status": "sending"
    }
   }
  }
