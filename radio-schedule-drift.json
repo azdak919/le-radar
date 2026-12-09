@@ -1,12 +1,13 @@
 {
-  "checkedAt": "2026-12-08T08:09:34.404Z",
+  "checkedAt": "2026-12-09T07:38:41.194Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 5,
+    "stable": 4,
     "drift": [
-      "chyz"
+      "chyz",
+      "choq"
     ],
     "overhaul": [],
     "unreachable": []
@@ -70,12 +71,17 @@
     {
       "id": "choq",
       "published": 29,
-      "fresh": 29,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 30,
+      "added": [
+        "mer 17:00–18:00 J'men niche les babines",
+        "jeu 15:00–15:45 Les rois de l'arène"
+      ],
+      "removed": [
+        "mer 17:00–18:00 J'm'en niche les babines"
+      ],
+      "changed": 3,
+      "ratio": 0.103,
+      "status": "drift"
     }
   ]
 }
