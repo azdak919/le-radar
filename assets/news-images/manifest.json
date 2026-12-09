@@ -1712,15 +1712,6 @@
       "via": "disk",
       "nameKey": "image1-2.jpg"
     },
-    "d61fa8d6c0e1c0b8": {
-      "local": "assets/news-images/d61fa8d6c0e1c0b8.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/21_mouvement-lyceenjpeg.jpeg",
-      "host": "quartierlibre.ca",
-      "bytes": 341490,
-      "updatedAt": "2026-11-29T19:09:45.743Z",
-      "via": "disk",
-      "nameKey": "21_mouvement-lyceenjpeg.jpeg"
-    },
     "1477266ce236d071": {
       "local": "assets/news-images/1477266ce236d071.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/10-11_sensations-fortes_josephine.jpg",
@@ -3351,9 +3342,19 @@
       "updatedAt": "2026-12-09T21:08:45.415Z",
       "via": "resize-proxy",
       "nameKey": "0p7a6187.jpg"
+    },
+    "a2f467c1b3e3a21d": {
+      "local": "assets/news-images/a2f467c1b3e3a21d.jpg",
+      "remote": "https://zonecampus.ca/wp-content/uploads/2026/12/913930110_1464189139261233_4262758164299744129_n-819x1024.jpg",
+      "host": "zonecampus.ca",
+      "bytes": 323169,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-09T23:38:43.291Z",
+      "via": "origin",
+      "nameKey": "913930110_1464189139261233_4262758164299744129_n.jpg"
     }
   },
-  "updatedAt": "2026-12-09T22:08:45.425Z",
+  "updatedAt": "2026-12-09T23:38:43.296Z",
   "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
