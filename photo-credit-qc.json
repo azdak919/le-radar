@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-09T11:48:01.473Z",
+  "updated": "2026-12-09T13:09:38.269Z",
   "total": 1357,
-  "withImage": 1216,
-  "withCredit": 1216,
-  "cited": 854,
-  "pending": 244,
+  "withImage": 1237,
+  "withCredit": 1237,
+  "cited": 868,
+  "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Yannick Gagnon défait dans Jonquière",
+      "source": "La Pige",
+      "credit": "Photo : Zachary Rivard",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "La littérature québécoise : encore intéressante pour les jeunes",
+      "source": "La Pige",
+      "credit": "Photo : Julianne Pilon",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
