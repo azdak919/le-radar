@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "3032e7c1fb7b08cf": {
-      "local": "assets/news-images/3032e7c1fb7b08cf.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/10/Screenshot-2026-10-19-at-9.17.10-PM.png",
-      "host": "theconcordian.com",
-      "bytes": 135152,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-15T04:08:34.575Z",
-      "via": "resize-proxy",
-      "nameKey": "screenshot-2026-10-19-at-9.17.10-pm.png"
-    },
     "35a8e367fe6e5df2": {
       "local": "assets/news-images/35a8e367fe6e5df2.jpg",
       "remote": "https://thelinknewspaper.ca/images/articles/_resized/085A0216.jpg",
@@ -1372,16 +1362,6 @@
       "updatedAt": "2026-11-27T13:13:11.843Z",
       "via": "resize-proxy",
       "nameKey": "dsc0212.jpg"
-    },
-    "b68f228ae6b1ce1d": {
-      "local": "assets/news-images/b68f228ae6b1ce1d.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-18.jpeg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 108312,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-27T17:08:45.881Z",
-      "via": "origin",
-      "nameKey": "image-18.jpeg"
     },
     "3cd7aabddbee3d39": {
       "local": "assets/news-images/3cd7aabddbee3d39.jpg",
@@ -3361,10 +3341,20 @@
       "updatedAt": "2026-12-09T18:09:10.168Z",
       "via": "origin",
       "nameKey": "936628953_1682124496997289_3267170042868318691_n.jpeg"
+    },
+    "d5cf30523f180f1f": {
+      "local": "assets/news-images/d5cf30523f180f1f.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/0P7A6187.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 220686,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-09T21:08:45.415Z",
+      "via": "resize-proxy",
+      "nameKey": "0p7a6187.jpg"
     }
   },
-  "updatedAt": "2026-12-09T19:48:52.801Z",
-  "count": 346,
+  "updatedAt": "2026-12-09T21:08:45.427Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5064,8 +5054,8 @@
       "at": "2026-11-20T17:57:18.250Z"
     },
     "3032e7c1fb7b08cf": {
-      "reason": "failed",
-      "at": "2026-11-20T17:57:35.366Z"
+      "reason": "budget",
+      "at": "2026-12-09T21:08:45.425Z"
     },
     "1db0110786007144": {
       "reason": "budget",
@@ -6898,6 +6888,10 @@
     "5485d6c423b2ac5e": {
       "reason": "budget",
       "at": "2026-12-09T16:39:47.716Z"
+    },
+    "b68f228ae6b1ce1d": {
+      "reason": "budget",
+      "at": "2026-12-09T21:08:45.421Z"
     }
   }
 }

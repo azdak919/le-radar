@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-09T19:49:34.500Z",
-  "total": 1359,
-  "withImage": 1222,
-  "withCredit": 1222,
-  "cited": 853,
+  "updated": "2026-12-09T21:09:19.462Z",
+  "total": 1360,
+  "withImage": 1223,
+  "withCredit": 1223,
+  "cited": 854,
   "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Les vagues de Montréal font des adeptes",
+      "source": "Montréal Campus",
+      "credit": "Photo : Gracieuseté de Xavier Alcivar",
+      "cited": true,
+      "method": "figcaption-mention"
+    }
+  ]
 }
