@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T05:49:05.410Z",
+  "updated": "2026-12-09T07:08:50.604Z",
   "total": 1357,
   "withAuthor": 1357,
-  "mismatches": 67,
+  "mismatches": 68,
   "ok": true,
   "samples": [
     {
@@ -10,8 +10,8 @@
       "link": "https://thelinknewspaper.ca/article/16622",
       "source": "The Link",
       "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
+      "canonicalAuthor": "Noah Lakatosh",
+      "reason": "page-byline"
     },
     {
       "title": "Ça change quoi?",
@@ -166,5 +166,5 @@
       "reason": "no-author-source"
     }
   ],
-  "fixed": 67
+  "fixed": 68
 }
