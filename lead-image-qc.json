@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-09T02:40:10.197Z",
+  "updated": "2026-12-09T04:10:23.117Z",
   "total": 1357,
-  "withPhoto": 1223,
+  "withPhoto": 1222,
   "withStock": 122,
   "withCampusBank": 108,
   "fullyCovered": 1320,
-  "leadReadyPhotos": 1283,
-  "pageScraped": 9,
-  "photosRecovered": 9,
-  "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 22,
-  "campusBankFound": 17,
+  "leadReadyPhotos": 1306,
+  "pageScraped": 10,
+  "photosRecovered": 10,
+  "imagesCleared": 1,
+  "stockSearches": 8,
+  "stockFound": 18,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "“Decolonization”",
-      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -45,28 +39,22 @@
       "image": null
     },
     {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "CSU byelections fee levy campaign: Honey’s Soupe Populaire",
-      "link": "https://theconcordian.com/2026/11/csu-by-elections-honeys-soupe-populaire",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8197/28541561483_fa2e96b0b7_b.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletins La Pige radio 2 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
-      "reason": "stock-too-small",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
