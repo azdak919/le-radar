@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-08T23:43:39.177Z",
-  "total": 1356,
-  "withImage": 1212,
-  "withCredit": 1212,
-  "cited": 851,
+  "updated": "2026-12-09T01:11:41.214Z",
+  "total": 1357,
+  "withImage": 1213,
+  "withCredit": 1213,
+  "cited": 852,
   "pending": 238,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 2,
+  "citedNew": 5,
+  "fallbackNew": 55,
   "samples": [
     {
-      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
-      "source": "The Concordian",
-      "credit": "Photo: Courtesy of Vietnam News Agency",
+      "title": "Le Canada commence bien la Coupe du monde féminine de water-polo",
+      "source": "Le Club-École",
+      "credit": "Image tirée du compte Instagram de Water Polo Canada",
       "cited": true,
-      "method": "figcaption-trailing"
+      "method": "tiree-attribution"
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
     }
   ]
 }

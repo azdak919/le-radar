@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "41190a45ef25dd8e": {
-      "local": "assets/news-images/41190a45ef25dd8e.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image1.png",
-      "host": "theplantnews.com",
-      "bytes": 145870,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-14T23:08:13.452Z",
-      "via": "resize-proxy",
-      "nameKey": "image1.png"
-    },
     "4cbfe20d919da38d": {
       "local": "assets/news-images/4cbfe20d919da38d.jpg",
       "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image24.png",
@@ -3361,9 +3351,19 @@
       "updatedAt": "2026-12-08T22:39:06.894Z",
       "via": "origin",
       "nameKey": "20-21_noel-dans-le-parc-1.webp"
+    },
+    "0c57868f6cefe762": {
+      "local": "assets/news-images/0c57868f6cefe762.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/image-5.png",
+      "host": "leclubecole.com",
+      "bytes": 128583,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-09T01:10:14.226Z",
+      "via": "resize-proxy",
+      "nameKey": "image-5.png"
     }
   },
-  "updatedAt": "2026-12-08T23:42:36.259Z",
+  "updatedAt": "2026-12-09T01:10:14.242Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6858,6 +6858,10 @@
     "0643aa7bb9059a64": {
       "reason": "failed",
       "at": "2026-12-08T23:42:34.899Z"
+    },
+    "41190a45ef25dd8e": {
+      "reason": "budget",
+      "at": "2026-12-09T01:10:14.236Z"
     }
   }
 }
