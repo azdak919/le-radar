@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T21:10:33.688Z",
-  "count": 24,
+  "updated": "2026-12-09T22:10:36.997Z",
+  "count": 25,
   "items": [
     {
       "name": "Quartier Libre",
@@ -215,7 +215,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/journallecollectif",
           "handle": "journallecollectif",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         }
       ]
@@ -237,7 +237,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/WordPresscom",
           "handle": "WordPresscom",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         }
       ]
@@ -354,7 +354,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/CegepChicoutimi",
           "handle": "CegepChicoutimi",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -407,6 +407,28 @@
           "handle": "@theconcordian",
           "stats": "Concordia University’s independent student-run newspaper since 1973.",
           "label": "X"
+        }
+      ]
+    },
+    {
+      "name": "Impact Campus",
+      "institution": "Université Laval",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/impact_campus_ul/",
+          "handle": "@impact_campus_ul",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://facebook.com/impactcampus",
+          "handle": "impactcampus",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
         }
       ]
     },
@@ -594,7 +616,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/CFAK883",
           "handle": "CFAK883",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "stats": "",
           "label": "Facebook"
         },
         {
@@ -618,6 +640,13 @@
           "handle": "@choq.ca",
           "stats": "",
           "label": "Instagram"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/choq_ca",
+          "handle": "@choq_ca",
+          "stats": "📻 Podcasts • Reportages • Musique",
+          "label": "X"
         }
       ]
     }
