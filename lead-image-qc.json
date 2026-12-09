@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-09T13:08:08.727Z",
-  "total": 1357,
-  "withPhoto": 1246,
+  "updated": "2026-12-09T14:08:09.546Z",
+  "total": 1358,
+  "withPhoto": 1248,
   "withStock": 122,
   "withCampusBank": 108,
-  "fullyCovered": 1343,
+  "fullyCovered": 1346,
   "leadReadyPhotos": 1331,
-  "pageScraped": 30,
-  "photosRecovered": 30,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 0,
-  "stockSearches": 10,
-  "stockFound": 18,
-  "campusBankFound": 14,
+  "stockSearches": 9,
+  "stockFound": 25,
+  "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Huîtres, drogues et les tournants de la vie",
-      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
+      "title": "Remettre un classique au goût du jour",
+      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,10 +33,10 @@
       "image": null
     },
     {
-      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
-      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
+      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
+      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -45,20 +51,8 @@
       "image": null
     },
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "A Tradition on the Edge: The Future of Homecoming",
-      "link": "https://thebucampus.ca/2026/09/30/a-tradition-on-the-edge-the-future-of-homecoming",
       "reason": "no-stock-match",
       "image": null
     },
@@ -67,6 +61,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
