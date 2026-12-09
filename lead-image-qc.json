@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-09T09:11:04.171Z",
+  "updated": "2026-12-09T10:25:09.956Z",
   "total": 1357,
-  "withPhoto": 1226,
+  "withPhoto": 1225,
   "withStock": 122,
   "withCampusBank": 108,
   "fullyCovered": 1323,
-  "leadReadyPhotos": 1308,
-  "pageScraped": 11,
-  "photosRecovered": 11,
+  "leadReadyPhotos": 1307,
+  "pageScraped": 9,
+  "photosRecovered": 9,
   "imagesCleared": 0,
-  "stockSearches": 8,
-  "stockFound": 19,
-  "campusBankFound": 14,
+  "stockSearches": 7,
+  "stockFound": 22,
+  "campusBankFound": 19,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -25,12 +25,6 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "Reportages radio du 19 octobre 2026",
-      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -55,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins de nouvelles La Pige Radio",
+      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }

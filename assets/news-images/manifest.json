@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "4cbfe20d919da38d": {
-      "local": "assets/news-images/4cbfe20d919da38d.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image24.png",
-      "host": "theplantnews.com",
-      "bytes": 285085,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:38.558Z",
-      "via": "resize-proxy",
-      "nameKey": "image24.png"
-    },
     "3032e7c1fb7b08cf": {
       "local": "assets/news-images/3032e7c1fb7b08cf.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/10/Screenshot-2026-10-19-at-9.17.10-PM.png",
@@ -697,15 +687,6 @@
       "updatedAt": "2026-11-23T16:12:43.963Z",
       "via": "origin",
       "nameKey": "photo-du-gala-honoris-leonis-couture_2026-11-08-29.jpg"
-    },
-    "9968157305aa5a28": {
-      "local": "assets/news-images/9968157305aa5a28.jpg",
-      "remote": "https://theplantnews.com/wp-content/uploads/2026/11/image13.png",
-      "host": "theplantnews.com",
-      "bytes": 39339,
-      "updatedAt": "2026-11-23T21:18:40.114Z",
-      "via": "disk",
-      "nameKey": "image13.png"
     },
     "6c96920a455acefb": {
       "local": "assets/news-images/6c96920a455acefb.jpg",
@@ -3264,16 +3245,6 @@
       "via": "resize-proxy",
       "nameKey": "hannahnobile_191126_emilielavoievictoire_vol44-7.jpg"
     },
-    "d794d5423512cd6a": {
-      "local": "assets/news-images/d794d5423512cd6a.webp",
-      "remote": "https://i0.wp.com/journallagriffe.ca/wp-content/uploads/2026/12/3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg?fit=1024%2C577&ssl=1",
-      "host": "i0.wp.com",
-      "bytes": 56552,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-08T09:09:08.493Z",
-      "via": "origin",
-      "nameKey": "3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg"
-    },
     "15eff3d3eea9b1c8": {
       "local": "assets/news-images/15eff3d3eea9b1c8.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-14.jpg",
@@ -3361,10 +3332,19 @@
       "updatedAt": "2026-12-09T01:10:14.226Z",
       "via": "resize-proxy",
       "nameKey": "image-5.png"
+    },
+    "fd363dd08a576264": {
+      "local": "assets/news-images/fd363dd08a576264.webp",
+      "remote": "https://journallagriffe.ca/wp-content/uploads/2026/12/3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg",
+      "host": "journallagriffe.ca",
+      "bytes": 149290,
+      "updatedAt": "2026-12-09T10:26:01.481Z",
+      "via": "disk",
+      "nameKey": "3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg"
     }
   },
-  "updatedAt": "2026-12-09T09:11:42.982Z",
-  "count": 346,
+  "updatedAt": "2026-12-09T10:26:01.521Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6874,6 +6854,14 @@
     "5c126c1edbaf7272": {
       "reason": "budget",
       "at": "2026-12-09T05:50:43.820Z"
+    },
+    "9968157305aa5a28": {
+      "reason": "budget",
+      "at": "2026-12-09T10:26:01.517Z"
+    },
+    "4cbfe20d919da38d": {
+      "reason": "budget",
+      "at": "2026-12-09T10:26:01.519Z"
     }
   }
 }
