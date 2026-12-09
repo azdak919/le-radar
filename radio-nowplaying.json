@@ -1,72 +1,79 @@
 {
-  "updatedAt": "2026-12-09T01:25:45.712Z",
+  "updatedAt": "2026-12-09T13:16:14.789Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Mercredi Bonbon",
-        "source": "schedule",
+        "source": "api-live",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/mercredi-bonbon/"
       },
+      "next": {
+        "title": "Conduite Antisportive",
+        "source": "schedule-live",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://chyz.ca/emission/conduite-antisportive/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Mercredi Bonbon",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T01:25:23.502Z"
+      "checkedAt": "2026-12-09T13:15:34.204Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Les garçons pleurent aussi (reprise)",
+        "title": "La collation",
         "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
       },
       "next": {
-        "title": "Mix Anglo",
+        "title": "La 13",
         "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://cism893.ca/emissions/la-13e"
       },
       "track": "",
-      "showTitle": "Les garçons pleurent aussi (reprise)",
+      "showTitle": "La collation",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T01:25:24.876Z"
+      "checkedAt": "2026-12-09T13:15:47.376Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Soul Perspectives",
+        "title": "The Wednesday Morning After",
         "source": "api-live",
-        "start": "19:00",
-        "end": "20:30"
+        "start": "07:00",
+        "end": "09:00"
       },
       "next": {
-        "title": "Marca-RO",
+        "title": "The Sleepy King/Terminal 5",
         "source": "api-live",
-        "start": "20:30",
-        "end": "21:00"
+        "start": "09:00",
+        "end": "11:00"
       },
       "track": "",
-      "showTitle": "Soul Perspectives",
+      "showTitle": "The Wednesday Morning After",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,74 +81,74 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T01:25:28.099Z"
+      "checkedAt": "2026-12-09T13:15:49.901Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Hittin' All The Bases",
+        "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/hittin-all-the-bases"
+        "start": "08:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
-        "title": "NSIDE!",
+        "title": "Are We There Yet?",
         "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/nside"
+        "start": "09:00",
+        "end": "10:00",
+        "url": "http://www.cjlo.com/shows/are-we-there-yet"
       },
       "track": "",
-      "showTitle": "Hittin' All The Bases",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T01:25:41.889Z"
+      "checkedAt": "2026-12-09T13:16:04.174Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Dichotomie 88.3",
+        "title": "Palmarès CFAK",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/dichotomie-883"
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
       },
       "next": {
-        "title": "Les nuits CFAK",
+        "title": "Le NEUF",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "start": "09:00",
+        "end": "10:59",
+        "url": "https://www.cfak.ca/balados/le-neuf"
       },
       "track": "",
-      "showTitle": "Dichotomie 88.3",
+      "showTitle": "Palmarès CFAK",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T01:25:42.834Z"
+      "checkedAt": "2026-12-09T13:16:05.279Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "10 sur 10 : un podcast 100% rap",
+        "title": "Palmarès CHOQ.ca",
         "source": "api-live",
-        "start": "20:30",
-        "end": "22:30",
-        "slug": "10-sur-10-un-podcast-100-rap"
+        "start": "15:00",
+        "end": "16:00",
+        "slug": "palmareschoq"
       },
-      "track": "Rico Nasty - CDG Foams",
+      "track": "Alexandra Moreno - Entre mes mains",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-09T01:25:45.362Z"
+      "checkedAt": "2026-12-09T13:16:14.438Z"
     }
   }
 }
