@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-09T04:10:23.117Z",
+  "updated": "2026-12-09T05:50:00.568Z",
   "total": 1357,
-  "withPhoto": 1222,
-  "withStock": 122,
-  "withCampusBank": 108,
-  "fullyCovered": 1320,
-  "leadReadyPhotos": 1306,
-  "pageScraped": 10,
-  "photosRecovered": 10,
-  "imagesCleared": 1,
+  "withPhoto": 1226,
+  "withStock": 121,
+  "withCampusBank": 107,
+  "fullyCovered": 1322,
+  "leadReadyPhotos": 1307,
+  "pageScraped": 12,
+  "photosRecovered": 12,
+  "imagesCleared": 0,
   "stockSearches": 8,
-  "stockFound": 18,
-  "campusBankFound": 14,
+  "stockFound": 21,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -27,6 +27,12 @@
       "image": null
     },
     {
+      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
+      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+    },
+    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
@@ -37,12 +43,6 @@
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "What we liked this summer break",
-      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
