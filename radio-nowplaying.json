@@ -1,79 +1,78 @@
 {
-  "updatedAt": "2026-12-09T13:16:14.789Z",
+  "updatedAt": "2026-12-10T04:25:59.508Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Mercredi Bonbon",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/mercredi-bonbon/"
+        "title": "Nocturne",
+        "source": "schedule-live",
+        "start": "22:30",
+        "end": "00:00",
+        "url": "https://chyz.ca/emission/nocturne/"
       },
       "next": {
-        "title": "Conduite Antisportive",
+        "title": "Jeudi Révolte",
         "source": "schedule-live",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://chyz.ca/emission/conduite-antisportive/"
+        "start": "08:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/jeudi-revolte/"
       },
       "track": "",
-      "showTitle": "Mercredi Bonbon",
+      "showTitle": "Nocturne",
       "host": "",
-      "source": "api-live",
+      "source": "schedule-live",
       "sources": [
-        "api-live",
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T13:15:34.204Z"
+      "checkedAt": "2026-12-10T04:25:39.049Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La collation",
+        "title": "La carte cadeau (reprise)",
         "source": "schedule",
-        "start": "08:00",
-        "end": "09:00",
-        "url": "https://cism893.ca/emissions/mix-collation"
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/la-carte-cadeau"
       },
       "next": {
-        "title": "La 13",
+        "title": "Mix franco",
         "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/la-13e"
+        "start": "01:00",
+        "end": "02:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
       },
       "track": "",
-      "showTitle": "La collation",
+      "showTitle": "La carte cadeau (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T13:15:47.376Z"
+      "checkedAt": "2026-12-10T04:25:40.123Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "The Wednesday Morning After",
+        "title": "Untethered",
         "source": "api-live",
-        "start": "07:00",
-        "end": "09:00"
+        "start": "22:00",
+        "end": "00:00"
       },
       "next": {
-        "title": "The Sleepy King/Terminal 5",
+        "title": "Off The Hook",
         "source": "api-live",
-        "start": "09:00",
-        "end": "11:00"
+        "start": "00:00",
+        "end": "02:00"
       },
       "track": "",
-      "showTitle": "The Wednesday Morning After",
+      "showTitle": "Untethered",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,7 +80,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T13:15:49.901Z"
+      "checkedAt": "2026-12-10T04:25:42.524Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -89,16 +88,16 @@
       "current": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
-        "start": "08:00",
-        "end": "09:00",
+        "start": "23:00",
+        "end": "00:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
-        "title": "Are We There Yet?",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/are-we-there-yet"
+        "start": "00:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "track": "",
       "showTitle": "CJLO's Alternative Mega Mix",
@@ -108,47 +107,41 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T13:16:04.174Z"
+      "checkedAt": "2026-12-10T04:25:55.697Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Palmarès CFAK",
-        "source": "schedule-live",
-        "start": "08:00",
-        "end": "08:59",
-        "url": "https://www.cfak.ca/balados/palmares-cfak"
-      },
+      "current": null,
       "next": {
-        "title": "Le NEUF",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:59",
-        "url": "https://www.cfak.ca/balados/le-neuf"
+        "title": "Les nuits CFAK",
+        "source": "schedule",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
-      "showTitle": "Palmarès CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-09T13:16:05.279Z"
+      "checkedAt": "2026-12-10T04:25:56.543Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Palmarès CHOQ.ca",
+        "title": "Opération beurre de cinoche",
         "source": "api-live",
-        "start": "15:00",
-        "end": "16:00",
-        "slug": "palmareschoq"
+        "start": "11:30",
+        "end": "12:30",
+        "slug": "box-sophisme"
       },
-      "track": "Alexandra Moreno - Entre mes mains",
+      "track": "Cherry Lena - Rien ne se cree",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -159,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-09T13:16:14.438Z"
+      "checkedAt": "2026-12-10T04:25:59.157Z"
     }
   }
 }
