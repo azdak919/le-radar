@@ -7,7 +7,8 @@
  * Générique si :
  *  - le nom de fichier dit editorial / banner / default / logo (motifs ci-dessous) ;
  *  - l'empreinte est proche d'une bannière connue de data/generic-image-hashes.json ;
- *  - deux billets d'une même source, URL différentes, ont la même empreinte
+ *  - deux billets d'une même source, fichiers différents (pas seulement une autre
+ *    taille WordPress du même fichier), ont la même empreinte
  *    (l'empreinte est alors apprise dans le fichier).
  */
 const fs = require('fs');
@@ -140,7 +141,11 @@ async function findRubricBanners(items = [], { store = { generic: [], cache: {} 
   const list = [...hashes];
   for (let i = 0; i < list.length; i += 1) for (let j = i + 1; j < list.length; j += 1) {
     const [a, ha] = list[i]; const [b, hb] = list[j];
-    if (a.source !== b.source || a.image === b.image || distance(ha, hb) > MAX_DIST) continue;
+    // Même fichier en deux tailles WordPress (-1024x683 ↔ original) : c'est une
+    // photo reprise d'un billet à l'autre, pas une bannière réexportée. Le
+    // doublon est réglé ailleurs (la plus récente carte garde la photo). Quartier
+    // Libre, « Crise en France » et « colère lycéenne », 9 déc. 2026.
+    if (a.source !== b.source || ck(a.image) === ck(b.image) || distance(ha, hb) > MAX_DIST) continue;
     hits.add(a); hits.add(b);
     if (!store.generic.some((g) => g.source === a.source && distance(g.hash, ha) <= MAX_DIST)) store.generic.push({ source: a.source, hash: ha, example: a.image });
   }
