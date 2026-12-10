@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-10T14:22:20.522Z",
-  "total": 1362,
-  "withImage": 1210,
-  "withCredit": 1210,
-  "cited": 846,
-  "pending": 246,
+  "updated": "2026-12-10T15:40:03.694Z",
+  "total": 1363,
+  "withImage": 1219,
+  "withCredit": 1219,
+  "cited": 853,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Les enfants influenceurs : un fléau sur le net",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Dans la tête des tueurs en série : entre immersion et réflexion éthique",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }

@@ -1,22 +1,23 @@
 {
-  "at": "2026-12-10T14:21:56.143Z",
-  "cards": 1362,
-  "probedCards": 19,
+  "at": "2026-12-10T15:39:24.519Z",
+  "cards": 1363,
+  "probedCards": 14,
   "queueDeferred": 0,
   "urls": 13,
   "broken": 2,
-  "repaired": 1,
+  "repaired": 2,
   "items": [
     {
       "source": "Le Collectif",
       "title": "Mark Carney dévoile ses ambitions économiques",
       "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
-      "field": "image",
+      "field": "stockImage",
       "variant": "",
-      "url": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_MarkCarneyDevoileSesAmbitionsEconomiques_Source-X-Francois-Philippe-Champagne-697x1024.png",
-      "status": 415,
-      "type": "",
-      "transient": true
+      "url": "https://live.staticflickr.com/4905/31162633417_536cd99aca_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
     },
     {
       "source": "The Campus",
