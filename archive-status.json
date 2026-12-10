@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:08:36.843Z",
+  "updated": "2026-12-10T00:31:43.092Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7945,15 +7945,38 @@
       "via": "save-page-now",
       "source": "La Pige",
       "snapshot": "https://web.archive.org/web/20261209060720/https://lapige.atmjonquiere.com/2026/12/07/urbanisme-quel-saguenay-voulons-nous-leguer-dans-20-ans/"
+    },
+    "https://leclubecole.com/le-canada-commence-bien-la-coupe-du-monde-feminine-de-water-polo/": {
+      "at": "2026-12-10T00:21:43.050Z",
+      "via": "save-page-now",
+      "source": "Le Club-École",
+      "snapshot": "https://web.archive.org/web/20261210002117/https://leclubecole.com/le-canada-commence-bien-la-coupe-du-monde-feminine-de-water-polo/"
+    },
+    "https://lapige.atmjonquiere.com/2026/10/08/de-la-rue-aux-egouts-le-parcours-de-leau": {
+      "at": "2026-12-03T19:00:12.000Z",
+      "via": "existant",
+      "source": "La Pige"
+    },
+    "https://quartierlibre.ca/crise-en-france-lactualite-moral-jeunesse/": {
+      "at": "2026-12-10T00:29:17.637Z",
+      "via": "save-page-now",
+      "source": "Quartier Libre",
+      "snapshot": "https://web.archive.org/web/20261210002902/https://quartierlibre.ca/crise-en-france-lactualite-moral-jeunesse/"
+    },
+    "https://montrealcampus.ca/2026/12/09/les-vagues-de-montreal-font-des-adeptes/": {
+      "at": "2026-12-10T00:29:45.341Z",
+      "via": "save-page-now",
+      "source": "Montréal Campus",
+      "snapshot": "https://web.archive.org/web/20261210002931/https://montrealcampus.ca/2026/12/09/les-vagues-de-montreal-font-des-adeptes/"
     }
   },
   "stats": {
-    "total": 1388,
+    "total": 1392,
     "lastRun": {
-      "saved": 2,
-      "skipped": 0,
-      "failed": 5,
-      "stoppedEarly": true
+      "saved": 3,
+      "skipped": 1,
+      "failed": 16,
+      "stoppedEarly": false
     }
   },
   "sources": {
@@ -8005,7 +8028,7 @@
     "Zone Campus": {
       "host": "zonecampus.ca",
       "pages": 18,
-      "checkedAt": "2026-10-21T19:34:14.996Z"
+      "checkedAt": "2026-12-10T00:21:06.765Z"
     },
     "Exil": {
       "host": "exilecvm.wordpress.com",
