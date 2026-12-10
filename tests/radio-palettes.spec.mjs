@@ -1,6 +1,7 @@
 import {test,expect} from '@playwright/test';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);const {radioPalette}=require('../scripts/radio-palette-lib');
+const fs=require('node:fs');
 const ids=['cfak','choq','chyz','cism','cjlo','ckut'];
 const RadarDay=require('../scripts/radio-day-lib.js');
 // Grille réelle (mise à jour chaque semaine par le bot) : l'instant « en cours »
@@ -229,6 +230,12 @@ test('forced-colors uses system surfaces on the week grid @ci-critical',async({p
  expect(bars.upStyle).toBe('dashed');
 });
 test('honest bilingual hub hierarchy and next-day labels @ci-critical',async({page})=>{
+ // Grille réelle mise à jour par le robot : CFAK a parfois une émission le samedi
+ // après 13 h 10 (L'Aut'Rock 17:30, 10 déc. 2026). On retire ces créneaux pour que
+ // la prochaine émission tombe le dimanche, et que le test vérifie le libellé du jour.
+ const live=JSON.parse(fs.readFileSync(new URL('../radio-schedules.json',import.meta.url),'utf8'));
+ live.stations.cfak.grid=live.stations.cfak.grid.filter(s=>!(s.day===6&&s.start>'13:10'));
+ await page.route('**/radio-schedules.json*',route=>route.fulfill({json:live}));
  await open(page,1440);await expect(page.getByRole('heading',{name:'En ce moment à la radio',exact:true})).toBeVisible();
  const cfak=page.locator('.seo-radio-card[data-schedule-station="cfak"]');await expect(cfak.locator('.seo-radio-card__kicker')).toHaveText('Prochaine émission');await expect(cfak.locator('.seo-radio-card__when')).toContainText('dimanche');
  await expect(page.locator('.seo-radio-card[data-air-state="live"] .seo-radio-card__kicker').first()).toHaveText('À l’antenne');
