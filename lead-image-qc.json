@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-10T03:22:06.511Z",
+  "updated": "2026-12-10T05:11:23.163Z",
   "total": 1362,
-  "withPhoto": 1234,
+  "withPhoto": 1233,
   "withStock": 122,
   "withCampusBank": 108,
   "fullyCovered": 1331,
   "leadReadyPhotos": 1314,
-  "pageScraped": 10,
-  "photosRecovered": 10,
-  "imagesCleared": 0,
+  "pageScraped": 11,
+  "photosRecovered": 11,
+  "imagesCleared": 1,
   "stockSearches": 7,
-  "stockFound": 18,
+  "stockFound": 17,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
@@ -37,6 +37,12 @@
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
