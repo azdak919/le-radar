@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-10T02:54:19.860Z",
+  "updated": "2026-12-10T03:23:25.304Z",
   "total": 1362,
-  "withImage": 1223,
-  "withCredit": 1223,
-  "cited": 853,
-  "pending": 249,
+  "withImage": 1224,
+  "withCredit": 1224,
+  "cited": 854,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
-  "checked": 58,
-  "updatedCount": 0,
-  "citedNew": 4,
-  "fallbackNew": 54,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Crise en France : quand l’actualité pèse sur le moral des jeunes",
+      "source": "Quartier Libre",
+      "credit": "Photo : Clément Souchet",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
