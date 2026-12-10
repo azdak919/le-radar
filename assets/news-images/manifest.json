@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "35a8e367fe6e5df2": {
-      "local": "assets/news-images/35a8e367fe6e5df2.jpg",
-      "remote": "https://thelinknewspaper.ca/images/articles/_resized/085A0216.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 250026,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:34.106Z",
-      "via": "origin",
-      "nameKey": "085a0216.jpg"
-    },
     "ad36667b41fca526": {
       "local": "assets/news-images/ad36667b41fca526.jpg",
       "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_Quand-une-banque-fait-tomber-un-president_Getty-Images.jpg",
@@ -1619,16 +1609,6 @@
       "updatedAt": "2026-11-29T06:10:37.022Z",
       "via": "resize-proxy",
       "nameKey": "image-44.png"
-    },
-    "da18e6da7e8b63b6": {
-      "local": "assets/news-images/da18e6da7e8b63b6.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-14.png",
-      "host": "leclubecole.com",
-      "bytes": 222122,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-29T06:10:37.510Z",
-      "via": "resize-proxy",
-      "nameKey": "image-14.png"
     },
     "7752903b1845ef84": {
       "local": "assets/news-images/7752903b1845ef84.jpg",
@@ -3354,8 +3334,8 @@
       "nameKey": "913930110_1464189139261233_4262758164299744129_n.jpg"
     }
   },
-  "updatedAt": "2026-12-10T01:09:08.949Z",
-  "count": 345,
+  "updatedAt": "2026-12-10T05:12:06.757Z",
+  "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6516,7 +6496,7 @@
     },
     "b1f5d98fb68f31ff": {
       "reason": "failed",
-      "at": "2026-12-09T04:11:03.416Z"
+      "at": "2026-12-10T05:12:06.056Z"
     },
     "8d8f15341423175c": {
       "reason": "budget",
@@ -6556,7 +6536,7 @@
     },
     "0b94367067f1d44b": {
       "reason": "failed",
-      "at": "2026-12-09T04:11:02.792Z"
+      "at": "2026-12-10T05:12:06.753Z"
     },
     "277db1987e411802": {
       "reason": "budget",
@@ -6893,6 +6873,14 @@
     "b68f228ae6b1ce1d": {
       "reason": "budget",
       "at": "2026-12-09T21:08:45.421Z"
+    },
+    "da18e6da7e8b63b6": {
+      "reason": "budget",
+      "at": "2026-12-10T02:40:43.598Z"
+    },
+    "35a8e367fe6e5df2": {
+      "reason": "budget",
+      "at": "2026-12-10T02:40:43.608Z"
     }
   }
 }
