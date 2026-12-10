@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T16:07:21.364Z",
+  "updatedAt": "2026-12-10T17:08:21.805Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Sons de Cloches",
+        "title": "Conduite Antisportive",
         "source": "api-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "https://chyz.ca/emission/sons-de-cloches/"
+        "start": "11:30",
+        "end": "12:30",
+        "url": "https://chyz.ca/emission/conduite-antisportive/"
       },
       "next": {
         "title": "Les Arshitechs du Son",
@@ -20,16 +20,15 @@
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
       "track": "",
-      "showTitle": "Sons de Cloches",
+      "showTitle": "Conduite Antisportive",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-10T16:06:43.195Z"
+      "checkedAt": "2026-12-10T17:07:53.209Z"
     },
     "cism": {
       "id": "cism",
@@ -56,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-10T16:06:44.453Z"
+      "checkedAt": "2026-12-10T17:07:55.720Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Under The Olive Tree",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "next": {
         "title": "Venus Radio",
         "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
+      "next": {
+        "title": "Voices of Montreal: New Voices/Tranzister Radio/Radio Moon/Panacea",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "15:00"
+      },
       "track": "",
-      "showTitle": "Under The Olive Tree",
+      "showTitle": "Venus Radio",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,61 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-10T16:06:47.780Z"
+      "checkedAt": "2026-12-10T17:07:57.972Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Chi and Ri",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/chi-and-ri"
-      },
-      "next": {
         "title": "The Power Hour",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/the-power-hour"
       },
-      "track": "",
-      "showTitle": "Chi and Ri",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-10T16:07:11.785Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "À nous le futur",
-        "source": "schedule-live",
-        "start": "11:00",
-        "end": "11:59",
-        "url": "https://www.cfak.ca/balados/a-nous-le-futur"
-      },
       "next": {
-        "title": "Le DOUZE",
+        "title": "What's Happening in NDG",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/le-douze"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/whats-happening-in-ndg"
       },
       "track": "",
-      "showTitle": "À nous le futur",
+      "showTitle": "The Power Hour",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-10T16:07:13.019Z"
+      "checkedAt": "2026-12-10T17:08:11.819Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Le DOUZE",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-douze"
+      },
+      "next": {
+        "title": "Le terrain sportif (En rediffusion)",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/soccersports-en-rediffusion"
+      },
+      "track": "",
+      "showTitle": "Le DOUZE",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-10T17:08:13.326Z"
     },
     "choq": {
       "id": "choq",
@@ -149,7 +148,7 @@
         "end": "13:45",
         "slug": "onde-de-choq"
       },
-      "track": "worry - headrush",
+      "track": "AKRIILA - un <3 inestable",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -160,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-10T16:07:21.013Z"
+      "checkedAt": "2026-12-10T17:08:21.455Z"
     }
   }
 }
