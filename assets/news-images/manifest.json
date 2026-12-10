@@ -1610,16 +1610,6 @@
       "via": "resize-proxy",
       "nameKey": "image-44.png"
     },
-    "7752903b1845ef84": {
-      "local": "assets/news-images/7752903b1845ef84.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-42.png",
-      "host": "leclubecole.com",
-      "bytes": 132588,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-29T06:10:39.179Z",
-      "via": "resize-proxy",
-      "nameKey": "image-42.png"
-    },
     "b3d8217bf49ce950": {
       "local": "assets/news-images/b3d8217bf49ce950.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque.jpg",
@@ -3303,16 +3293,6 @@
       "via": "disk",
       "nameKey": "environnement_batimentaenergienettezero_credit-china-yu-pexels.jpg"
     },
-    "0486cf6fda6e2ab7": {
-      "local": "assets/news-images/0486cf6fda6e2ab7.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214-1024x768.jpeg",
-      "host": "quartierlibre.ca",
-      "bytes": 106119,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-10T15:39:16.389Z",
-      "via": "origin",
-      "nameKey": "img_0214.jpeg"
-    },
     "77eec1b1a3ae4d31": {
       "local": "assets/news-images/77eec1b1a3ae4d31.jpg",
       "remote": "https://firebasestorage.googleapis.com/v0/b/polyscope-6feba.appspot.com/o/blog-image%2FImage1.jpg?alt=media&token=062b09bd-3d86-4c96-b9a5-e234b777272d",
@@ -3352,9 +3332,28 @@
       "updatedAt": "2026-12-10T15:39:23.635Z",
       "via": "photon-resize",
       "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "4fcbd247da8dd272": {
+      "local": "assets/news-images/4fcbd247da8dd272.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 81018,
+      "updatedAt": "2026-12-10T16:09:39.376Z",
+      "via": "disk",
+      "nameKey": "img_0214.jpeg"
+    },
+    "02e0773cc1ae05f8": {
+      "local": "assets/news-images/02e0773cc1ae05f8.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/MarioageEtudiant_Fanny.png",
+      "host": "montrealcampus.ca",
+      "bytes": 112080,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-10T16:09:41.793Z",
+      "via": "resize-proxy",
+      "nameKey": "marioageetudiant_fanny.png"
     }
   },
-  "updatedAt": "2026-12-10T15:39:23.643Z",
+  "updatedAt": "2026-12-10T16:09:41.799Z",
   "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6877,6 +6876,10 @@
     "58bffa5b70d664a5": {
       "reason": "budget",
       "at": "2026-12-10T15:39:23.642Z"
+    },
+    "7752903b1845ef84": {
+      "reason": "budget",
+      "at": "2026-12-10T16:09:41.798Z"
     }
   }
 }

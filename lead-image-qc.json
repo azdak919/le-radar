@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-10T15:38:41.583Z",
-  "total": 1363,
-  "withPhoto": 1227,
-  "withStock": 122,
+  "updated": "2026-12-10T16:08:56.081Z",
+  "total": 1364,
+  "withPhoto": 1230,
+  "withStock": 121,
   "withCampusBank": 108,
-  "fullyCovered": 1324,
-  "leadReadyPhotos": 1297,
-  "pageScraped": 15,
-  "photosRecovered": 15,
+  "fullyCovered": 1327,
+  "leadReadyPhotos": 1299,
+  "pageScraped": 10,
+  "photosRecovered": 10,
   "imagesCleared": 0,
   "stockSearches": 7,
-  "stockFound": 19,
+  "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Remettre un classique au goût du jour",
-      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -55,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletin 21 septembre 11h30",
+      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
