@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-11T02:47:57.258Z",
-  "total": 1365,
-  "withPhoto": 1230,
+  "updated": "2026-12-11T04:10:56.413Z",
+  "total": 1366,
+  "withPhoto": 1231,
   "withStock": 121,
   "withCampusBank": 108,
-  "fullyCovered": 1327,
+  "fullyCovered": 1328,
   "leadReadyPhotos": 1296,
-  "pageScraped": 10,
-  "photosRecovered": 10,
-  "imagesCleared": 1,
+  "pageScraped": 9,
+  "photosRecovered": 9,
+  "imagesCleared": 0,
   "stockSearches": 7,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "stockFound": 20,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -25,12 +31,6 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
-      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
-      "reason": "no-stock-match",
-      "image": "https://theconcordian.com/wp-content/uploads/2026/09/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-hieu-truong-truong-dai-hoc-concordia-cua-cannada.avif"
     },
     {
       "title": "Blackface at McGill",
