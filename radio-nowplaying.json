@@ -1,54 +1,61 @@
 {
-  "updatedAt": "2026-12-11T20:07:36.737Z",
+  "updatedAt": "2026-12-11T21:07:25.841Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Chéri.e, j’arrive!",
-        "source": "schedule",
+        "source": "api-live",
         "start": "16:00",
         "end": "17:30",
         "url": "https://chyz.ca/emission/cheri-e-jarrive/"
       },
+      "next": {
+        "title": "Les Arshitechs du Son",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Chéri.e, j’arrive!",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T20:07:08.879Z"
+      "checkedAt": "2026-12-11T21:06:38.722Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Turbo Tannant",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/turbo-tannant"
-      },
-      "next": {
         "title": "OK Doomer",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/ok-doomer"
       },
+      "next": {
+        "title": "Mix électro",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/mix-electro"
+      },
       "track": "",
-      "showTitle": "Turbo Tannant",
+      "showTitle": "OK Doomer",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T20:07:10.225Z"
+      "checkedAt": "2026-12-11T21:06:39.998Z"
     },
     "ckut": {
       "id": "ckut",
@@ -65,7 +72,7 @@
         "start": "17:00",
         "end": "18:00"
       },
-      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "track": "",
       "showTitle": "New Shit",
       "host": "",
       "source": "api-live",
@@ -74,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T20:07:12.356Z"
+      "checkedAt": "2026-12-11T21:06:42.756Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Dead Beats",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/dead-beats"
-      },
-      "next": {
         "title": "Tapeworms",
         "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/tapeworms"
       },
+      "next": {
+        "title": "The Groove Master's Hour",
+        "source": "schedule-live",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
+      },
       "track": "",
-      "showTitle": "Dead Beats",
+      "showTitle": "Tapeworms",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T20:07:26.313Z"
+      "checkedAt": "2026-12-11T21:06:57.262Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,37 +129,37 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T20:07:27.636Z"
+      "checkedAt": "2026-12-11T21:06:58.522Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Les fleurs du tapis",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "16:00",
-        "slug": "les-fleurs-du-tapis"
-      },
-      "next": {
         "title": "Histoire de passer le temps",
-        "source": "api-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "17:00",
-        "slug": "histoire-de-passer-le-temps"
+        "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
       },
-      "track": "lisabraultt",
-      "showTitle": "Les fleurs du tapis",
+      "next": {
+        "title": "La Niche",
+        "source": "schedule",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "https://www.choq.ca/balados/la-niche"
+      },
+      "track": "ID - Alix-Fernz",
+      "showTitle": "Histoire de passer le temps",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-11T20:07:36.386Z"
+      "checkedAt": "2026-12-11T21:07:25.491Z"
     }
   }
 }
