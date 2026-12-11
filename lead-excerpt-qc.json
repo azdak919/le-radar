@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-10T22:38:48.712Z",
-  "total": 1364,
+  "updated": "2026-12-11T00:10:37.914Z",
+  "total": 1365,
   "pool": 67,
   "incomplete": 26,
-  "withLeadExcerpt": 468,
+  "withLeadExcerpt": 469,
   "candidates": 26,
-  "enriched": 0,
-  "failed": 4,
+  "enriched": 1,
+  "failed": 2,
   "ok": true,
   "samples": [
+    {
+      "title": "Deux mois de Parti québécois",
+      "link": "https://www.delitfrancais.com/2026/11/25/deux-mois-de-parti-quebecois/",
+      "ok": true,
+      "score": 100,
+      "chars": 324,
+      "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
+      "changed": false
+    },
     {
       "title": "« Ceci n’est pas un jeu »",
       "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
@@ -34,15 +43,6 @@
       "score": 100,
       "chars": 474,
       "sample": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un aveni",
-      "changed": false
-    },
-    {
-      "title": "Deux mois de Parti québécois",
-      "link": "https://www.delitfrancais.com/2026/11/25/deux-mois-de-parti-quebecois/",
-      "ok": true,
-      "score": 100,
-      "chars": 324,
-      "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
       "changed": false
     },
     {

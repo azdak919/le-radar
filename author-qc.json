@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-10T22:38:21.439Z",
-  "total": 1364,
-  "withAuthor": 1364,
-  "mismatches": 63,
+  "updated": "2026-12-11T00:10:07.283Z",
+  "total": 1365,
+  "withAuthor": 1365,
+  "mismatches": 65,
   "ok": true,
   "samples": [
+    {
+      "title": "L’UdeM se mobilise-t-elle moins ?",
+      "link": "https://quartierlibre.ca/ludem-se-mobilise-t-elle-moins/",
+      "source": "Quartier Libre",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Charles-David Desrochers",
+      "reason": "page-byline"
+    },
     {
       "title": "Ça change quoi?",
       "link": "https://quartierlibre.ca/ca-change-quoi/",
@@ -78,6 +86,14 @@
       "reason": "no-author-source"
     },
     {
+      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
+      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "Sonia Berman et Justin Friedberg",
+      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
+      "reason": "page-byline-overrides-rss"
+    },
+    {
       "title": "Embracing Uncertainty",
       "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
       "source": "The McGill Daily",
@@ -148,23 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Bilan des élections et des votes des dernières semaines au Canada",
-      "link": "https://lecollectif.ca/edition-papier/bilan-des-elections-et-des-votes-des-dernieres-semaines-au-canada",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
-    },
-    {
-      "title": "“You do not have to be Good”: On the Nature of Being",
-      "link": "https://theplantnews.com/2026/11/14/you-do-not-have-to-be-good-on-the-nature-of-being/",
-      "source": "The Plant",
-      "fieldAuthor": "The editorial team",
-      "canonicalAuthor": "The editorial team",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 63
+  "fixed": 65
 }

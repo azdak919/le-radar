@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-10T22:40:23.541Z",
-  "total": 1364,
-  "withImage": 1218,
-  "withCredit": 1218,
-  "cited": 853,
-  "pending": 247,
+  "updated": "2026-12-11T00:13:21.270Z",
+  "total": 1365,
+  "withImage": 1221,
+  "withCredit": 1221,
+  "cited": 854,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "L’UdeM se mobilise-t-elle moins ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Impro Alma triomphe en Belgique",
+      "source": "La Pige",
+      "credit": "Photo : IA Impro Alma – Facebook",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
