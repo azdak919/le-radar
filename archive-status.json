@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:56:50.283Z",
+  "updated": "2026-12-11T11:10:32.672Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7968,14 +7968,19 @@
       "via": "save-page-now",
       "source": "Montréal Campus",
       "snapshot": "https://web.archive.org/web/20261210002931/https://montrealcampus.ca/2026/12/09/les-vagues-de-montreal-font-des-adeptes/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/09/les-enfants-influenceurs-un-fleau-sur-le-net/": {
+      "at": "2026-12-10T00:31:24.000Z",
+      "via": "existant",
+      "source": "La Pige"
     }
   },
   "stats": {
-    "total": 1392,
+    "total": 1393,
     "lastRun": {
       "saved": 0,
-      "skipped": 0,
-      "failed": 6,
+      "skipped": 1,
+      "failed": 7,
       "stoppedEarly": true
     }
   },
@@ -7998,7 +8003,7 @@
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
       "pages": 235,
-      "checkedAt": "2026-12-04T08:47:00.399Z"
+      "checkedAt": "2026-12-11T11:08:34.395Z"
     },
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
@@ -8013,7 +8018,7 @@
     "Quartier Libre": {
       "host": "quartierlibre.ca",
       "pages": 40,
-      "checkedAt": "2026-12-04T08:46:47.806Z"
+      "checkedAt": "2026-12-11T11:08:22.796Z"
     },
     "The Plant": {
       "host": "theplantnews.com",
@@ -8033,7 +8038,7 @@
     "Exil": {
       "host": "exilecvm.wordpress.com",
       "pages": 1,
-      "checkedAt": "2026-12-04T08:46:54.741Z"
+      "checkedAt": "2026-12-11T11:08:28.800Z"
     },
     "The Campus": {
       "host": "thebucampus.ca",
