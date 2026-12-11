@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-11T13:09:11.753Z",
+  "updated": "2026-12-11T13:18:48.268Z",
   "total": 1366,
-  "withPhoto": 1229,
+  "withPhoto": 1228,
   "withStock": 123,
   "withCampusBank": 109,
-  "fullyCovered": 1327,
-  "leadReadyPhotos": 1281,
-  "pageScraped": 13,
-  "photosRecovered": 13,
+  "fullyCovered": 1326,
+  "leadReadyPhotos": 1283,
+  "pageScraped": 9,
+  "photosRecovered": 9,
   "imagesCleared": 0,
   "stockSearches": 8,
-  "stockFound": 22,
-  "campusBankFound": 19,
+  "stockFound": 17,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -25,12 +31,6 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "Reportages radio du 19 octobre 2026",
-      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
     },
     {
       "title": "Blackface at McGill",
@@ -57,10 +57,10 @@
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Bulletins de nouvelles La Pige Radio",
-      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
       "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+      "image": null
     }
   ]
 }
