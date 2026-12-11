@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T11:39:26.312Z",
+  "updated": "2026-12-11T13:08:09.162Z",
   "total": 1366,
   "withAuthor": 1366,
-  "mismatches": 64,
+  "mismatches": 63,
   "ok": true,
   "samples": [
     {
@@ -70,19 +70,19 @@
       "reason": "no-author-source"
     },
     {
-      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
-      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy et Shivantika Shegar",
-      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
-      "reason": "page-byline-overrides-rss"
-    },
-    {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
       "source": "Quartier Libre",
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Embracing Uncertainty",
+      "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     },
     {
@@ -166,5 +166,5 @@
       "reason": "no-author-source"
     }
   ],
-  "fixed": 64
+  "fixed": 63
 }

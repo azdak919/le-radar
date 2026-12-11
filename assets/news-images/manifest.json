@@ -3350,18 +3350,18 @@
       "via": "resize-proxy",
       "nameKey": "image-1-1.jpg"
     },
-    "26a0456084d4dd32": {
-      "local": "assets/news-images/26a0456084d4dd32.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57-1024x680.png",
-      "host": "lecollectif.ca",
-      "bytes": 76758,
+    "d08b31cb1192ff72": {
+      "local": "assets/news-images/d08b31cb1192ff72.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2023/11/salonmetierdart.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 155155,
       "contentType": "image/jpeg",
-      "updatedAt": "2026-12-11T11:42:33.704Z",
-      "via": "resize-proxy",
-      "nameKey": "capture-decran-le-2026-11-30-a-16.54.57.png"
+      "updatedAt": "2026-12-11T13:09:50.705Z",
+      "via": "origin",
+      "nameKey": "salonmetierdart.jpg"
     }
   },
-  "updatedAt": "2026-12-11T11:42:33.712Z",
+  "updatedAt": "2026-12-11T13:10:40.139Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6872,6 +6872,14 @@
     "82908e839cf3403e": {
       "reason": "budget",
       "at": "2026-12-11T11:42:33.711Z"
+    },
+    "26912659f4bd5796": {
+      "reason": "failed",
+      "at": "2026-12-11T13:10:40.130Z"
+    },
+    "e5a40697558babc3": {
+      "reason": "budget",
+      "at": "2026-12-11T13:10:40.136Z"
     }
   }
 }
