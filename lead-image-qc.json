@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-11T14:08:28.083Z",
+  "updated": "2026-12-11T15:38:42.763Z",
   "total": 1366,
   "withPhoto": 1228,
   "withStock": 123,
-  "withCampusBank": 109,
+  "withCampusBank": 108,
   "fullyCovered": 1326,
-  "leadReadyPhotos": 1283,
+  "leadReadyPhotos": 1285,
   "pageScraped": 9,
   "photosRecovered": 9,
   "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "stockSearches": 8,
+  "stockFound": 19,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -41,6 +47,12 @@
     {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
       "reason": "no-stock-match",
       "image": null
     },
