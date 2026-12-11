@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:08:04.394Z",
+  "updatedAt": "2026-12-11T01:07:45.087Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -30,7 +30,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T00:07:23.744Z"
+      "checkedAt": "2026-12-11T01:07:04.528Z"
     },
     "cism": {
       "id": "cism",
@@ -57,25 +57,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T00:07:37.032Z"
+      "checkedAt": "2026-12-11T01:07:17.897Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Grey Matters",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
-      },
-      "next": {
         "title": "Other Worlds on Earth/Dromostexte",
         "source": "api-live",
         "start": "20:00",
         "end": "21:00"
       },
+      "next": {
+        "title": "Chaud Pour/Francis",
+        "source": "api-live",
+        "start": "21:00",
+        "end": "23:00"
+      },
       "track": "",
-      "showTitle": "Grey Matters",
+      "showTitle": "Other Worlds on Earth/Dromostexte",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -83,34 +83,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T00:07:40.432Z"
+      "checkedAt": "2026-12-11T01:07:21.446Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Electric Messiah",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/electric-messiah"
-      },
-      "next": {
         "title": "Maiden Voyage",
         "source": "schedule-live",
         "start": "20:00",
         "end": "21:00",
         "url": "http://www.cjlo.com/shows/maiden-voyage"
       },
+      "next": {
+        "title": "The 514",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/the-514"
+      },
       "track": "",
-      "showTitle": "Electric Messiah",
+      "showTitle": "Maiden Voyage",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T00:07:54.445Z"
+      "checkedAt": "2026-12-11T01:07:35.489Z"
     },
     "cfak": {
       "id": "cfak",
@@ -131,27 +131,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T00:07:55.847Z"
+      "checkedAt": "2026-12-11T01:07:36.479Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Les Apatrides Anonymes",
-        "source": "api-live",
-        "start": "18:30",
-        "end": "19:45",
-        "slug": "apatrides-anonymes"
-      },
-      "next": {
         "title": "La nouvelle école des surdoués",
         "source": "api-live",
         "start": "20:00",
         "end": "21:10",
         "slug": "la-nouvelle-ecole-des-surdoues"
       },
-      "track": "03 MARQUEUR ANACHNID WARRIOR WOMAN 2",
-      "showTitle": "Les Apatrides Anonymes",
+      "next": {
+        "title": "Le grand maître des jeux",
+        "source": "api-live",
+        "start": "21:10",
+        "end": "22:40",
+        "slug": "le-maitre-des-jeux"
+      },
+      "track": "nosg27",
+      "showTitle": "La nouvelle école des surdoués",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -161,7 +161,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-11T00:08:04.044Z"
+      "checkedAt": "2026-12-11T01:07:44.736Z"
     }
   }
 }
