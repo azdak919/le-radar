@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T15:07:17.757Z",
+  "updatedAt": "2026-12-11T16:09:42.295Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Palmarès CHYZ",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "10:30",
-        "url": "https://chyz.ca/emission/palmares-chyz/"
-      },
-      "next": {
         "title": "Punk-o-rama",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "11:00",
         "end": "12:00",
         "url": "https://chyz.ca/emission/punk-o-rama/"
       },
+      "next": {
+        "title": "Conduite Antisportive",
+        "source": "schedule-live",
+        "start": "13:30",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/conduite-antisportive/"
+      },
       "track": "",
-      "showTitle": "Palmarès CHYZ",
+      "showTitle": "Punk-o-rama",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T15:06:50.324Z"
+      "checkedAt": "2026-12-11T16:09:13.228Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Accents ouverts",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://cism893.ca/emissions/accents-ouverts"
-      },
-      "next": {
         "title": "Rebelles soniques",
         "source": "schedule",
         "start": "11:00",
         "end": "13:00",
         "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
+      "next": {
+        "title": "Le palmarès",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "https://cism893.ca/emissions/palmares-de-cism"
+      },
       "track": "",
-      "showTitle": "Accents ouverts",
+      "showTitle": "Rebelles soniques",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T15:06:51.788Z"
+      "checkedAt": "2026-12-11T16:09:14.561Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Jazz Amuck",
-        "source": "api-live",
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "next": {
         "title": "electronic intifada/Jewish Heretics/Radio AlHara/Alright, Now What?",
         "source": "api-live",
         "start": "11:00",
         "end": "12:00"
       },
+      "next": {
+        "title": "Butcher T's Noontime Cuts",
+        "source": "api-live",
+        "start": "12:00",
+        "end": "14:00"
+      },
       "track": "",
-      "showTitle": "Jazz Amuck",
+      "showTitle": "electronic intifada/Jewish Heretics/Radio AlHara/Alright, Now What?",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,55 +81,62 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T15:06:54.750Z"
+      "checkedAt": "2026-12-11T16:09:17.219Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Democracy Now",
-        "source": "schedule-live",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "http://www.cjlo.com/shows/democracy-now"
-      },
-      "next": {
         "title": "Booked",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "11:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/booked"
       },
+      "next": {
+        "title": "Charts & Crafts",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/charts-and-crafts"
+      },
       "track": "",
-      "showTitle": "Democracy Now",
+      "showTitle": "Booked",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule-live",
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-11T16:09:31.275Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Le Ré-Show : Deuxième service",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "11:59",
+        "url": "https://www.cfak.ca/balados/le-re-show-deuxieme-service"
+      },
+      "next": {
+        "title": "Ciné-Histoire",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:59",
+        "url": "https://www.cfak.ca/balados/cine-histoire"
+      },
+      "track": "",
+      "showTitle": "Le Ré-Show : Deuxième service",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T15:07:08.204Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": null,
-      "next": {
-        "title": "Le Ré-Show : Deuxième service",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "11:59",
-        "url": "https://www.cfak.ca/balados/le-re-show-deuxieme-service"
-      },
-      "track": "",
-      "showTitle": "",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-11T15:07:09.309Z"
+      "checkedAt": "2026-12-11T16:09:32.499Z"
     },
     "choq": {
       "id": "choq",
@@ -137,23 +144,24 @@
       "current": null,
       "next": {
         "title": "Opération beurre de cinoche",
-        "source": "api-live",
+        "source": "schedule",
         "start": "11:30",
         "end": "12:30",
-        "slug": "box-sophisme"
+        "url": "https://www.choq.ca/balados/box-sophisme"
       },
-      "track": "The Vaselines - Son of a Gun",
+      "track": "Girls - Hellhole Ratrace",
       "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-11T15:07:17.407Z"
+      "checkedAt": "2026-12-11T16:09:41.944Z"
     }
   }
 }
