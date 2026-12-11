@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-11T19:08:42.719Z",
+  "updated": "2026-12-11T20:37:53.209Z",
   "total": 1368,
-  "withPhoto": 1256,
-  "withStock": 123,
-  "withCampusBank": 108,
+  "withPhoto": 1254,
+  "withStock": 124,
+  "withCampusBank": 109,
   "fullyCovered": 1353,
   "leadReadyPhotos": 1328,
-  "pageScraped": 12,
-  "photosRecovered": 12,
+  "pageScraped": 9,
+  "photosRecovered": 9,
   "imagesCleared": 0,
-  "stockSearches": 8,
+  "stockSearches": 7,
   "stockFound": 17,
-  "campusBankFound": 13,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -27,12 +27,6 @@
       "image": null
     },
     {
-      "title": "Belonging is not something we have to earn",
-      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
-    },
-    {
       "title": "Blackface at McGill",
       "link": "https://thetribune.ca/features/blackface-at-mcgill/",
       "reason": "stock-too-small",
@@ -41,6 +35,12 @@
     {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Bishop’s Pre-Law Society looks ahead to an exciting year of opportunities",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-pre-law-society-looks-ahead-to-an-exciting-year-of-opportunities/",
       "reason": "no-stock-match",
       "image": null
     },
