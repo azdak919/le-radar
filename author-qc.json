@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T18:07:57.713Z",
+  "updated": "2026-12-11T18:18:41.646Z",
   "total": 1367,
   "withAuthor": 1367,
-  "mismatches": 64,
+  "mismatches": 63,
   "ok": true,
   "samples": [
     {
@@ -12,14 +12,6 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Bishop’s University music students take the stage for an evening of jazz and pop",
-      "link": "https://thebucampus.ca/2026/12/07/bishops-university-music-students-take-the-stage-for-an-evening-of-jazz-and-pop/",
-      "source": "The Campus",
-      "fieldAuthor": "Olivia Norby",
-      "canonicalAuthor": "Olivia Norby – Editor-in-Chief",
-      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Creative Writing December 2026",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "“You do not have to be Good”: On the Nature of Being",
+      "link": "https://theplantnews.com/2026/11/14/you-do-not-have-to-be-good-on-the-nature-of-being/",
+      "source": "The Plant",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 64
+  "fixed": 63
 }
