@@ -1,32 +1,14 @@
 {
-  "updated": "2026-12-11T04:10:17.329Z",
+  "updated": "2026-12-11T06:09:58.648Z",
   "total": 1366,
   "pool": 67,
-  "incomplete": 26,
+  "incomplete": 25,
   "withLeadExcerpt": 470,
-  "candidates": 26,
-  "enriched": 1,
+  "candidates": 25,
+  "enriched": 0,
   "failed": 1,
   "ok": true,
   "samples": [
-    {
-      "title": "Étudier, sans savoir de quoi demain sera fait",
-      "link": "https://www.delitfrancais.com/2026/11/25/etudier-sans-savoir-de-quoi-demain-sera-fait/",
-      "ok": true,
-      "score": 100,
-      "chars": 474,
-      "sample": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un aveni",
-      "changed": false
-    },
-    {
-      "title": "Deux mois de Parti québécois",
-      "link": "https://www.delitfrancais.com/2026/11/25/deux-mois-de-parti-quebecois/",
-      "ok": true,
-      "score": 100,
-      "chars": 324,
-      "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
-      "changed": false
-    },
     {
       "title": "« Ceci n’est pas un jeu »",
       "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
@@ -43,6 +25,24 @@
       "score": 96,
       "chars": 291,
       "sample": "Cette décision était attendue depuis le mois dernier, lorsque les membres de la Faculté des arts, de",
+      "changed": false
+    },
+    {
+      "title": "Étudier, sans savoir de quoi demain sera fait",
+      "link": "https://www.delitfrancais.com/2026/11/25/etudier-sans-savoir-de-quoi-demain-sera-fait/",
+      "ok": true,
+      "score": 100,
+      "chars": 474,
+      "sample": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un aveni",
+      "changed": false
+    },
+    {
+      "title": "Deux mois de Parti québécois",
+      "link": "https://www.delitfrancais.com/2026/11/25/deux-mois-de-parti-quebecois/",
+      "ok": true,
+      "score": 100,
+      "chars": 324,
+      "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
       "changed": false
     },
     {
