@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-11T16:00:27.898Z",
-  "total": 1366,
-  "withImage": 1226,
-  "withCredit": 1226,
-  "cited": 856,
+  "updated": "2026-12-11T16:39:32.725Z",
+  "total": 1367,
+  "withImage": 1227,
+  "withCredit": 1227,
+  "cited": 857,
   "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Jeunes et philanthropie : Faut-il être riche pour donner?",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Maud Amoretti",
+      "cited": true,
+      "method": "figcaption-mention"
+    }
+  ]
 }

@@ -3340,29 +3340,19 @@
       "via": "disk",
       "nameKey": "capture-decran-le-2026-12-01-a-07.55.40-edited.png"
     },
-    "939d8bd90e007bb7": {
-      "local": "assets/news-images/939d8bd90e007bb7.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-1-1-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 123763,
+    "f151650a5b017283": {
+      "local": "assets/news-images/f151650a5b017283.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/PhiLANTROPIE-MaudAmoretti.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 207651,
       "contentType": "image/jpeg",
-      "updatedAt": "2026-12-11T11:42:33.098Z",
-      "via": "resize-proxy",
-      "nameKey": "image-1-1.jpg"
-    },
-    "d08b31cb1192ff72": {
-      "local": "assets/news-images/d08b31cb1192ff72.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2023/11/salonmetierdart.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 155155,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-11T13:09:50.705Z",
+      "updatedAt": "2026-12-11T16:38:55.944Z",
       "via": "origin",
-      "nameKey": "salonmetierdart.jpg"
+      "nameKey": "philantropie-maudamoretti.jpg"
     }
   },
-  "updatedAt": "2026-12-11T15:59:41.538Z",
-  "count": 346,
+  "updatedAt": "2026-12-11T16:38:55.968Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6908,6 +6898,14 @@
     "3cb2d9351d2c2d7a": {
       "reason": "budget",
       "at": "2026-12-11T15:59:41.537Z"
+    },
+    "d08b31cb1192ff72": {
+      "reason": "budget",
+      "at": "2026-12-11T16:38:55.956Z"
+    },
+    "939d8bd90e007bb7": {
+      "reason": "budget",
+      "at": "2026-12-11T16:38:55.962Z"
     }
   }
 }
