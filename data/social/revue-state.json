@@ -771,10 +771,25 @@
  "2026-12-11-matin": {
   "at": "2026-12-11T12:00:34.251Z",
   "nets": {
-   "facebook": {},
-   "x": {},
+   "facebook": {
+    "at": "2026-12-11T12:37:01.144Z",
+    "id": "6b1bee6c43afa77c53392108",
+    "failed": false,
+    "dueAt": "2026-12-11T17:00:00.000Z"
+   },
+   "x": {
+    "at": "2026-12-11T12:37:01.962Z",
+    "id": "6b1bee6d43afa77c53392155",
+    "failed": false,
+    "dueAt": "2026-12-11T17:00:00.000Z"
+   },
    "mastodon": {},
-   "linkedin": {}
+   "linkedin": {
+    "at": "2026-12-11T12:37:02.330Z",
+    "id": "6b1bee6e536eec105bca4f0c",
+    "failed": false,
+    "dueAt": "2026-12-11T17:30:00.000Z"
+   }
   }
  }
 }
