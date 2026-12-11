@@ -1,32 +1,24 @@
 {
-  "checkedAt": "2026-12-10T11:15:13.799Z",
+  "checkedAt": "2026-12-11T12:00:23.509Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 4,
-    "drift": [
-      "chyz",
-      "choq"
-    ],
+    "stable": 6,
+    "drift": [],
     "overhaul": [],
     "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
-      "published": 46,
+      "published": 47,
       "fresh": 47,
-      "added": [
-        "jeu 18:45–21:30 Remparts de Québec",
-        "ven 18:45–21:30 Remparts de Québec"
-      ],
-      "removed": [
-        "sam 16:00–18:30 Remparts de Québec"
-      ],
-      "changed": 3,
-      "ratio": 0.065,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cism",
@@ -70,25 +62,13 @@
     },
     {
       "id": "choq",
-      "published": 29,
+      "published": 33,
       "fresh": 33,
-      "added": [
-        "mer 17:00–18:00 J'men niche les babines",
-        "jeu 15:00–15:45 Les rois de l'arène",
-        "jeu 20:00–21:10 La nouvelle école des surdoués",
-        "jeu 21:10–22:40 Le grand maître des jeux",
-        "sam 16:00–16:30 Les fleurs du tapis",
-        "sam 17:00–17:30 Les fleurs du tapis",
-        "sam 18:00–18:30 Les fleurs du tapis"
-      ],
-      "removed": [
-        "mer 17:00–18:00 J'm'en niche les babines",
-        "jeu 20:00–21:00 La nouvelle école des surdoués",
-        "jeu 21:00–22:30 Le grand maître des jeux"
-      ],
-      "changed": 10,
-      "ratio": 0.345,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     }
   ]
 }
