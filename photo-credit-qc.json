@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-11T10:10:10.477Z",
+  "updated": "2026-12-11T11:43:33.759Z",
   "total": 1366,
-  "withImage": 1212,
-  "withCredit": 1212,
-  "cited": 847,
+  "withImage": 1217,
+  "withCredit": 1217,
+  "cited": 851,
   "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Les Griffons reprennent où ils avaient laissé !",
+      "source": "La Griffe",
+      "credit": "Photo : Nicolas Doire",
+      "cited": true,
+      "method": "json-ld"
+    }
+  ]
 }
