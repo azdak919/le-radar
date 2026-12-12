@@ -1,23 +1,35 @@
 {
-  "updated": "2026-12-12T21:07:40.195Z",
-  "total": 1384,
-  "withPhoto": 1232,
-  "withStock": 134,
+  "updated": "2026-12-12T22:38:15.503Z",
+  "total": 1385,
+  "withPhoto": 1242,
+  "withStock": 132,
   "withCampusBank": 119,
-  "fullyCovered": 1342,
-  "leadReadyPhotos": 1312,
-  "pageScraped": 1,
-  "photosRecovered": 1,
+  "fullyCovered": 1350,
+  "leadReadyPhotos": 1320,
+  "pageScraped": 10,
+  "photosRecovered": 10,
   "imagesCleared": 0,
-  "stockSearches": 4,
-  "stockFound": 23,
+  "stockSearches": 6,
+  "stockFound": 25,
   "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
     {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
       "image": null
     },
     {
