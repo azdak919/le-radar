@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:07:12.952Z",
+  "updatedAt": "2026-12-12T19:07:34.787Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T18:06:42.388Z"
+      "checkedAt": "2026-12-12T19:06:58.844Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T18:06:43.833Z"
+      "checkedAt": "2026-12-12T19:06:59.949Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Samedi Midi",
-        "source": "api-live",
-        "start": "10:30",
-        "end": "14:00"
-      },
-      "next": {
         "title": "Funky Revolutions",
         "source": "api-live",
         "start": "14:00",
         "end": "16:00"
       },
-      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
-      "showTitle": "Samedi Midi",
+      "next": {
+        "title": "West Indian Rhythms",
+        "source": "api-live",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "track": "",
+      "showTitle": "Funky Revolutions",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T18:06:46.646Z"
+      "checkedAt": "2026-12-12T19:07:02.449Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Anatomy of Caribbean Music",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
-      },
-      "next": {
         "title": "Caribbean Callaloo",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "14:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/caribbean-callaloo"
       },
+      "next": {
+        "title": "Mi Dun Talk",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/mi-dun-talk"
+      },
       "track": "",
-      "showTitle": "Anatomy of Caribbean Music",
+      "showTitle": "Caribbean Callaloo",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T18:07:01.064Z"
+      "checkedAt": "2026-12-12T19:07:26.262Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T18:07:02.379Z"
+      "checkedAt": "2026-12-12T19:07:27.296Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Yuki B - Nouveau tableau",
+      "track": "Grizzly Bear - Yet Again",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T18:07:12.603Z"
+      "checkedAt": "2026-12-12T19:07:34.436Z"
     }
   }
 }
