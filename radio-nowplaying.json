@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:37:30.009Z",
+  "updatedAt": "2026-12-12T23:37:27.384Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T22:36:41.302Z"
+      "checkedAt": "2026-12-12T23:36:58.899Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Disconomique",
-        "source": "schedule",
-        "start": "16:30",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/disconomique"
-      },
-      "next": {
         "title": "Solénoïde",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/solenoide"
       },
+      "next": {
+        "title": "InfiniBIT!",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:30",
+        "url": "https://cism893.ca/emissions/infinibit"
+      },
       "track": "",
-      "showTitle": "Disconomique",
+      "showTitle": "Solénoïde",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T22:36:42.702Z"
+      "checkedAt": "2026-12-12T23:37:00.104Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T22:36:45.672Z"
+      "checkedAt": "2026-12-12T23:37:02.670Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
-      },
-      "next": {
         "title": "The Limelight",
         "source": "schedule-live",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/the-limelight"
       },
+      "next": {
+        "title": "Screamers",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/screamers"
+      },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "The Limelight",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T22:37:00.379Z"
+      "checkedAt": "2026-12-12T23:37:17.273Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,31 +128,31 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T22:37:01.402Z"
+      "checkedAt": "2026-12-12T23:37:18.284Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Les fleurs du tapis",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "18:30",
-        "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+        "title": "D'amour et de sexe",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "00:00",
+        "slug": "damour-et-de-sexe"
       },
-      "track": "The Vaselines - Son of a Gun",
+      "track": "Raccoon - Fayolle",
       "showTitle": "",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T22:37:29.658Z"
+      "checkedAt": "2026-12-12T23:37:27.034Z"
     }
   }
 }
