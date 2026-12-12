@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T23:07:51.758Z",
+  "updatedAt": "2026-12-12T00:07:34.134Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
-      },
-      "next": {
         "title": "Remparts de Québec",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "18:45",
         "end": "21:30",
         "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
       },
+      "next": {
+        "title": "Au delà du geste",
+        "source": "schedule-live",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/au-dela-du-geste/"
+      },
       "track": "",
-      "showTitle": "Les Arshitechs du Son",
+      "showTitle": "Remparts de Québec",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,59 +28,60 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T23:07:23.395Z"
+      "checkedAt": "2026-12-12T00:06:51.119Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix électro",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/mix-electro"
-      },
-      "next": {
         "title": "Rave de nuit",
         "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "https://cism893.ca/emissions/rave-de-nuit"
       },
+      "next": {
+        "title": "Le 120e parallèle (reprise)",
+        "source": "schedule",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
+      },
       "track": "",
-      "showTitle": "Mix électro",
+      "showTitle": "Rave de nuit",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T23:07:24.671Z"
+      "checkedAt": "2026-12-12T00:07:04.197Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Café",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "Listening to Latin America: Blanca-Victoria",
         "source": "api-live",
         "start": "19:00",
         "end": "20:00"
       },
+      "next": {
+        "title": "Macondo",
+        "source": "api-live",
+        "start": "20:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Café",
+      "showTitle": "Listening to Latin America: Blanca-Victoria",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T23:07:27.842Z"
+      "checkedAt": "2026-12-12T00:07:11.019Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -107,45 +108,39 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T23:07:41.913Z"
+      "checkedAt": "2026-12-12T00:07:24.525Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "La Récréation",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/la-recreation"
-      },
-      "next": {
         "title": "Enfin vendredi",
         "source": "schedule-live",
         "start": "19:00",
         "end": "20:59",
         "url": "https://www.cfak.ca/balados/enfin-vendredi"
       },
+      "next": {
+        "title": "Mangue, Goyave et Reggae",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+      },
       "track": "",
-      "showTitle": "La Récréation",
+      "showTitle": "Enfin vendredi",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-11T23:07:42.977Z"
+      "checkedAt": "2026-12-12T00:07:25.638Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "La Niche",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "slug": "la-niche"
-      },
+      "current": null,
       "next": {
         "title": "OPUS",
         "source": "api-live",
@@ -153,8 +148,8 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "lanicheep16",
-      "showTitle": "La Niche",
+      "track": "Birds of Prrrey - Training Wheels II",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -164,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-11T23:07:51.408Z"
+      "checkedAt": "2026-12-12T00:07:33.784Z"
     }
   }
 }
