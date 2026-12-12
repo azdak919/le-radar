@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:36:47.416Z",
+  "updatedAt": "2026-12-12T05:07:27.577Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,127 +21,126 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:35:58.506Z"
+      "checkedAt": "2026-12-12T05:06:47.139Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "Rebelles soniques (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "04:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "Rebelles soniques (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:36:11.602Z"
+      "checkedAt": "2026-12-12T05:07:00.396Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Weekend Groove",
-        "source": "api-live",
-        "start": "22:00",
-        "end": "00:00"
-      },
-      "next": {
         "title": "WEFUNK",
         "source": "api-live",
         "start": "00:00",
         "end": "02:00"
       },
+      "next": {
+        "title": "Soca Sessions",
+        "source": "api-live",
+        "start": "02:00",
+        "end": "04:00"
+      },
       "track": "",
-      "showTitle": "Weekend Groove",
+      "showTitle": "WEFUNK",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:36:13.816Z"
+      "checkedAt": "2026-12-12T05:07:03.847Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule",
-        "start": "22:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
-      },
-      "next": {
         "title": "Jazz Boulevard",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "00:00",
         "end": "02:00",
         "url": "http://www.cjlo.com/shows/jazz-boulevard"
       },
-      "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-12T03:36:37.860Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Entre ciel et terre",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "23:59",
-        "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
-      },
       "next": {
-        "title": "Les nuits CFAK",
+        "title": "World-Up'",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "start": "06:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/world-up"
       },
       "track": "",
-      "showTitle": "Entre ciel et terre",
+      "showTitle": "Jazz Boulevard",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:36:38.821Z"
+      "checkedAt": "2026-12-12T05:07:17.951Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "04:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
+      "next": {
+        "title": "À nous le futur (En rediffusion)",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
+      },
+      "track": "",
+      "showTitle": "Les nuits CFAK",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-12T05:07:18.962Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "OPUS",
+        "title": "Palmarès CHOQ.ca",
         "source": "api-live",
-        "start": "12:00",
-        "end": "13:00",
-        "slug": "opus"
+        "start": "15:00",
+        "end": "16:00",
+        "slug": "palmareschoq"
       },
-      "track": "Les Shirley - Rings of Saturn",
+      "track": "Chat Pile - Family Funeral",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T03:36:47.065Z"
+      "checkedAt": "2026-12-12T05:07:27.226Z"
     }
   }
 }
