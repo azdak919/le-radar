@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-11T15:01:47.342Z",
+  "checkedAt": "2026-12-12T09:32:20.612Z",
   "total": 6,
   "stations": {
     "chyz": {
       "url": "https://ecoutez.chyz.ca/proxy/chyz/stream",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://ecoutez.chyz.ca/proxy/chyz/stream"
       ],
@@ -41,17 +41,17 @@
       "expiry": "ok",
       "audio": {
         "decoded": true,
-        "meanDb": -19,
+        "meanDb": -18.6,
         "silent": false,
         "url": "https://ecoutez.chyz.ca/proxy/chyz/stream",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://ecoutez.chyz.ca/proxy/chyz/stream|working||ok|",
       "lastSuccessEvidence": {
         "url": "https://ecoutez.chyz.ca/proxy/chyz/stream",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://ecoutez.chyz.ca/proxy/chyz/stream",
@@ -81,13 +81,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -19,
+          "meanDb": -18.6,
           "silent": false,
           "url": "https://ecoutez.chyz.ca/proxy/chyz/stream",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
@@ -99,7 +99,7 @@
     },
     "cism": {
       "url": "https://stream.cism893.ca/",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://stream.cism893.ca/"
       ],
@@ -126,17 +126,17 @@
       "expiry": "ok",
       "audio": {
         "decoded": true,
-        "meanDb": -10.7,
+        "meanDb": -16.3,
         "silent": false,
         "url": "https://stream.cism893.ca/",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://stream.cism893.ca/|working||ok|",
       "lastSuccessEvidence": {
         "url": "https://stream.cism893.ca/",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://stream.cism893.ca/",
@@ -156,13 +156,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -10.7,
+          "meanDb": -16.3,
           "silent": false,
           "url": "https://stream.cism893.ca/",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
@@ -174,7 +174,7 @@
     },
     "ckut": {
       "url": "https://ckut.out.airtime.pro/ckut_a",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://ckut.out.airtime.pro/ckut_a"
       ],
@@ -201,17 +201,17 @@
       "expiry": "7d",
       "audio": {
         "decoded": true,
-        "meanDb": -31.9,
+        "meanDb": -20.8,
         "silent": false,
         "url": "https://ckut.out.airtime.pro/ckut_a",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://ckut.out.airtime.pro/ckut_a|working||7d|",
       "lastSuccessEvidence": {
         "url": "https://ckut.out.airtime.pro/ckut_a",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://ckut.out.airtime.pro/ckut_a",
@@ -231,13 +231,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -31.9,
+          "meanDb": -20.8,
           "silent": false,
           "url": "https://ckut.out.airtime.pro/ckut_a",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
@@ -259,7 +259,7 @@
     },
     "cjlo": {
       "url": "https://cjlo.radioca.st/stream",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://cjlo.radioca.st/stream"
       ],
@@ -296,17 +296,17 @@
       "expiry": "ok",
       "audio": {
         "decoded": true,
-        "meanDb": -11.5,
+        "meanDb": -17.2,
         "silent": false,
         "url": "https://cjlo.radioca.st/stream",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://cjlo.radioca.st/stream|working||ok|",
       "lastSuccessEvidence": {
         "url": "https://cjlo.radioca.st/stream",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://cjlo.radioca.st/stream",
@@ -336,13 +336,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -11.5,
+          "meanDb": -17.2,
           "silent": false,
           "url": "https://cjlo.radioca.st/stream",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
@@ -364,7 +364,7 @@
     },
     "cfak": {
       "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
         "https://audio-edge-qse4n.yyz.g.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a"
@@ -372,7 +372,7 @@
       "certificates": [
         {
           "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-          "address": "107.181.235.130",
+          "address": "64.62.163.150",
           "expiresAt": "2027-02-17T23:59:59.000Z"
         },
         {
@@ -417,21 +417,21 @@
       "expiry": "ok",
       "audio": {
         "decoded": true,
-        "meanDb": -22.4,
+        "meanDb": -17.8,
         "silent": false,
         "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a|working||ok|",
       "lastSuccessEvidence": {
         "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-            "address": "107.181.235.130",
+            "address": "64.62.163.150",
             "expiresAt": "2027-02-17T23:59:59.000Z"
           },
           {
@@ -472,13 +472,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -22.4,
+          "meanDb": -17.8,
           "silent": false,
           "url": "https://streams.radiomast.io/a372c74f-6c78-48b9-9933-81a8fc50b54a",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
@@ -490,7 +490,7 @@
     },
     "choq": {
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-      "checkedAt": "2026-12-11T15:01:47.342Z",
+      "checkedAt": "2026-12-12T09:32:20.612Z",
       "redirects": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
         "https://18303.live.streamtheworld.com/SP_R4799664_SC"
@@ -498,7 +498,7 @@
       "certificates": [
         {
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-          "address": "192.173.28.17",
+          "address": "208.80.55.240",
           "expiresAt": "2027-04-03T14:38:53.000Z"
         },
         {
@@ -543,21 +543,21 @@
       "expiry": "ok",
       "audio": {
         "decoded": true,
-        "meanDb": -16.9,
+        "meanDb": -16.2,
         "silent": false,
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-        "checkedAt": "2026-12-10T22:38:02.082Z"
+        "checkedAt": "2026-12-12T09:32:20.612Z"
       },
       "state": "working",
       "error": "",
       "fingerprint": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC|working||ok|",
       "lastSuccessEvidence": {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-        "checkedAt": "2026-12-11T15:01:47.342Z",
+        "checkedAt": "2026-12-12T09:32:20.612Z",
         "certificates": [
           {
             "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-            "address": "192.173.28.17",
+            "address": "208.80.55.240",
             "expiresAt": "2027-04-03T14:38:53.000Z"
           },
           {
@@ -598,13 +598,13 @@
         ],
         "audio": {
           "decoded": true,
-          "meanDb": -16.9,
+          "meanDb": -16.2,
           "silent": false,
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4799664_SC",
-          "checkedAt": "2026-12-10T22:38:02.082Z"
+          "checkedAt": "2026-12-12T09:32:20.612Z"
         }
       },
-      "lastSuccess": "2026-12-11T15:01:47.342Z",
+      "lastSuccess": "2026-12-12T09:32:20.612Z",
       "failures": 0,
       "history": [
         {
