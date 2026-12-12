@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-12T17:07:16.065Z",
+  "updatedAt": "2026-12-12T18:07:12.952Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Un Monde de Couleurs et de Son",
-        "source": "api-live",
-        "start": "12:00",
-        "end": "12:30",
-        "url": "https://chyz.ca/emission/un-monde-de-couleurs-et-de-son/"
-      },
-      "next": {
         "title": "Radio Futura",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "13:00",
         "end": "16:00",
         "url": "https://chyz.ca/emission/radio-futura/"
       },
+      "next": {
+        "title": "Palmarès CHYZ",
+        "source": "schedule-live",
+        "start": "10:00",
+        "end": "10:30",
+        "url": "https://chyz.ca/emission/palmares-chyz/"
+      },
       "track": "",
-      "showTitle": "Un Monde de Couleurs et de Son",
+      "showTitle": "Radio Futura",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T17:06:48.902Z"
+      "checkedAt": "2026-12-12T18:06:42.388Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Change le beat",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/change-le-beat"
-      },
-      "next": {
         "title": "Basses fréquences",
         "source": "schedule",
         "start": "13:00",
         "end": "15:00",
         "url": "https://cism893.ca/emissions/basses-frequences"
       },
+      "next": {
+        "title": "Contenu explicite",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/contenu-explicite"
+      },
       "track": "",
-      "showTitle": "Change le beat",
+      "showTitle": "Basses fréquences",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T17:06:49.988Z"
+      "checkedAt": "2026-12-12T18:06:43.833Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,7 +81,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T17:06:52.573Z"
+      "checkedAt": "2026-12-12T18:06:46.646Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -108,34 +108,28 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T17:07:06.569Z"
+      "checkedAt": "2026-12-12T18:07:01.064Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "L'Aut'Rock (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "17:30",
         "end": "18:59",
         "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
       },
       "track": "",
-      "showTitle": "À nous le futur (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T17:07:07.510Z"
+      "checkedAt": "2026-12-12T18:07:02.379Z"
     },
     "choq": {
       "id": "choq",
@@ -148,7 +142,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Moindre Mal - Effigie",
+      "track": "Yuki B - Nouveau tableau",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -159,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T17:07:15.715Z"
+      "checkedAt": "2026-12-12T18:07:12.603Z"
     }
   }
 }
