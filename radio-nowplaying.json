@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:07:17.719Z",
+  "updatedAt": "2026-12-12T03:36:47.416Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:06:38.963Z"
+      "checkedAt": "2026-12-12T03:35:58.506Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:06:52.006Z"
+      "checkedAt": "2026-12-12T03:36:11.602Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,21 +74,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:06:54.314Z"
+      "checkedAt": "2026-12-12T03:36:13.816Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "22:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
         "title": "Jazz Boulevard",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "00:00",
         "end": "02:00",
         "url": "http://www.cjlo.com/shows/jazz-boulevard"
@@ -96,12 +96,12 @@
       "track": "",
       "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:07:08.216Z"
+      "checkedAt": "2026-12-12T03:36:37.860Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T03:07:09.275Z"
+      "checkedAt": "2026-12-12T03:36:38.821Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "June McDoom - Searching To Find",
+      "track": "Les Shirley - Rings of Saturn",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T03:07:17.368Z"
+      "checkedAt": "2026-12-12T03:36:47.065Z"
     }
   }
 }
