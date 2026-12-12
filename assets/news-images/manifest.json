@@ -2971,16 +2971,6 @@
       "via": "disk",
       "nameKey": "book-review-ops-12-.jpg"
     },
-    "def50563e0e920d9": {
-      "local": "assets/news-images/def50563e0e920d9.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IMG_7420_2._Courtesy_Raphael_Nikiema_900_675_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 151533,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-07T21:08:59.377Z",
-      "via": "origin",
-      "nameKey": "img_7420_2._courtesy_raphael_nikiema.jpg"
-    },
     "db8ed0bda0ae3f8a": {
       "local": "assets/news-images/db8ed0bda0ae3f8a.png",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Intercity_travel_Mira_de_Koven_690_521.png",
@@ -3349,10 +3339,30 @@
       "updatedAt": "2026-12-11T19:09:20.909Z",
       "via": "resize-proxy",
       "nameKey": "fecteau.away_.jpg"
+    },
+    "a91f19183acb0fd4": {
+      "local": "assets/news-images/a91f19183acb0fd4.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IMG_7420_2._Courtesy_Raphael_Nikiema_690_518_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 98822,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-12T02:39:26.479Z",
+      "via": "origin",
+      "nameKey": "img_7420_2._courtesy_raphael_nikiema.jpg"
+    },
+    "7af9ad8ca3d2f944": {
+      "local": "assets/news-images/7af9ad8ca3d2f944.jpg",
+      "remote": "https://leclubecole.com/wp-content/uploads/2026/12/HZOaSonaUAA813i-1-scaled.jpeg",
+      "host": "leclubecole.com",
+      "bytes": 141249,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-12T02:39:29.979Z",
+      "via": "resize-proxy",
+      "nameKey": "hzoasonauaa813i-1.jpeg"
     }
   },
-  "updatedAt": "2026-12-12T01:19:04.786Z",
-  "count": 345,
+  "updatedAt": "2026-12-12T02:39:29.983Z",
+  "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
