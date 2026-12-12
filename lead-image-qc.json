@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-12T14:17:43.606Z",
+  "updated": "2026-12-12T14:38:10.135Z",
   "total": 1384,
   "withPhoto": 1241,
   "withStock": 131,
   "withCampusBank": 119,
   "fullyCovered": 1349,
   "leadReadyPhotos": 1324,
-  "pageScraped": 11,
-  "photosRecovered": 11,
+  "pageScraped": 10,
+  "photosRecovered": 10,
   "imagesCleared": 0,
   "stockSearches": 7,
   "stockFound": 25,
   "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "La femme parfaite est un objet",
-      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -55,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
