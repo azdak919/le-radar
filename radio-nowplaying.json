@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:37:48.077Z",
+  "updatedAt": "2026-12-12T22:37:30.009Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T21:37:11.896Z"
+      "checkedAt": "2026-12-12T22:36:41.302Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T21:37:13.387Z"
+      "checkedAt": "2026-12-12T22:36:42.702Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,55 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T21:37:16.718Z"
+      "checkedAt": "2026-12-12T22:36:45.672Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Mi Dun Talk",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/mi-dun-talk"
-      },
-      "next": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
+      "next": {
+        "title": "The Limelight",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-limelight"
+      },
       "track": "",
-      "showTitle": "Mi Dun Talk",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T21:37:30.815Z"
+      "checkedAt": "2026-12-12T22:37:00.379Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "L'Aut'Rock (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "17:30",
         "end": "18:59",
         "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "04:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "L'Aut'Rock (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T21:37:31.849Z"
+      "checkedAt": "2026-12-12T22:37:01.402Z"
     },
     "choq": {
       "id": "choq",
@@ -130,23 +136,23 @@
       "current": null,
       "next": {
         "title": "Les fleurs du tapis",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "17:30",
-        "slug": "les-fleurs-du-tapis"
+        "source": "schedule",
+        "start": "18:00",
+        "end": "18:30",
+        "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
       },
-      "track": "Anachnid; R.o; Konoba; Gabriel Moar; Kenny Verreault - Vent du nord",
+      "track": "The Vaselines - Son of a Gun",
       "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T21:37:47.728Z"
+      "checkedAt": "2026-12-12T22:37:29.658Z"
     }
   }
 }
