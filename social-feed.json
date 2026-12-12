@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T20:42:02.417Z",
-  "count": 24,
+  "updated": "2026-12-12T20:51:22.486Z",
+  "count": 25,
   "items": [
     {
       "name": "Quartier Libre",
@@ -371,6 +371,28 @@
           "handle": "WordPresscom",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "",
+          "label": "X"
         }
       ]
     },
