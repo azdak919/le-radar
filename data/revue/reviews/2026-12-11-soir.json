@@ -14,7 +14,7 @@
   "end": 1797035820549
  },
  "datePublished": "2026-12-12T00:37:00.549Z",
- "dateModified": "2026-12-12T00:37:00.549Z",
+ "dateModified": "2026-12-12T04:03:34.780Z",
  "items": [
   {
    "id": "db01254d89030151",
@@ -84,7 +84,37 @@
   }
  ],
  "sports": {
-  "results": [],
+  "results": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "3a5f4874-68ca-498f-a572-b747ef48c0b0",
+    "date": "2026-12-11",
+    "when": "Final · ven. 11 déc.",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "score": 99
+     },
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "score": 35
+     }
+    ],
+    "tie": false,
+    "key": "2026-12-11|Basketball (F)|Diablos (Trois-Rivières):99|L’Indigo (Granby):35",
+    "text": "Diablos (Trois-Rivières) 99-35 L’Indigo (Granby)"
+   }
+  ],
   "next": []
  },
  "radio": [
@@ -176,13 +206,15 @@
  },
  "headline": "La revue du soir du vendredi 11 décembre 2026",
  "description": "La revue du soir du vendredi 11 décembre 2026. En tête de cette revue du soir, Quartier Libre publie « Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ? », sous la plume de…",
- "intro": "Quartier Libre explore la désobéissance civile, tandis que Montréal Campus examine la philanthropie chez les jeunes, alors que The Concordian rapporte la libération d'Emmy Fecteau par les New York Sirens. À l’antenne, CJLO 1690AM propose « El Encuentro Latino », de 20 h à 21 h.",
+ "intro": "Quartier Libre explore la désobéissance civile, tandis que Montréal Campus examine la philanthropie chez les jeunes, alors que The Concordian rapporte la libération d'Emmy Fecteau par les New York Sirens. Sur les terrains, en basketball féminin : Diablos (Trois-Rivières) 99, L’Indigo (Granby) 35.",
  "articleIds": [
   "db01254d89030151",
   "b50b33d73f6978ee",
   "c635166d34c17ff5"
  ],
- "sportKeys": [],
+ "sportKeys": [
+  "2026-12-11|Basketball (F)|Diablos (Trois-Rivières):99|L’Indigo (Granby):35"
+ ],
  "categories": [
   "Revue de presse",
   "Médias étudiants",
@@ -749,5 +781,6 @@
     ]
    }
   ]
- }
+ },
+ "refreshedAt": "2026-12-12T04:03:34.780Z"
 }
