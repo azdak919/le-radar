@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:07:14.472Z",
+  "updatedAt": "2026-12-12T10:07:22.950Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T09:06:33.571Z"
+      "checkedAt": "2026-12-12T10:06:42.186Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T09:06:46.757Z"
+      "checkedAt": "2026-12-12T10:06:55.463Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T09:06:49.232Z"
+      "checkedAt": "2026-12-12T10:06:58.060Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,34 +101,28 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T09:07:03.513Z"
+      "checkedAt": "2026-12-12T10:07:12.689Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T09:07:04.834Z"
+      "checkedAt": "2026-12-12T10:07:13.703Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Bonace - Papillons (Feat. Laura Schembri)",
+      "track": "oui merci - Silence",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T09:07:14.121Z"
+      "checkedAt": "2026-12-12T10:07:22.600Z"
     }
   }
 }
