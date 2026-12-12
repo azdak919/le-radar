@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-12T15:07:06.237Z",
+  "updatedAt": "2026-12-12T16:07:09.791Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Palmarès CHYZ",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "10:30",
-        "url": "https://chyz.ca/emission/palmares-chyz/"
-      },
-      "next": {
         "title": "Le Ré-Show : Deuxième Service",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "11:00",
         "end": "12:00",
         "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
       },
+      "next": {
+        "title": "Un Monde de Couleurs et de Son",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:30",
+        "url": "https://chyz.ca/emission/un-monde-de-couleurs-et-de-son/"
+      },
       "track": "",
-      "showTitle": "Palmarès CHYZ",
+      "showTitle": "Le Ré-Show : Deuxième Service",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T15:06:35.849Z"
+      "checkedAt": "2026-12-12T16:06:37.834Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T15:06:37.179Z"
+      "checkedAt": "2026-12-12T16:06:39.230Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Making Contact/Anything Goes",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "10:30"
-      },
-      "next": {
         "title": "Samedi Midi",
         "source": "api-live",
         "start": "10:30",
         "end": "14:00"
       },
-      "track": "",
-      "showTitle": "Making Contact/Anything Goes",
+      "next": {
+        "title": "Funky Revolutions",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "16:00"
+      },
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Samedi Midi",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,7 +81,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T15:06:40.164Z"
+      "checkedAt": "2026-12-12T16:06:43.936Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -108,7 +108,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T15:06:55.101Z"
+      "checkedAt": "2026-12-12T16:06:58.629Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T15:06:56.591Z"
+      "checkedAt": "2026-12-12T16:07:00.032Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Marco Ema - Soleil mache (version papier)",
+      "track": "Qualiasonic - La rage au coeur",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T15:07:05.886Z"
+      "checkedAt": "2026-12-12T16:07:09.440Z"
     }
   }
 }
