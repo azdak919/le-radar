@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-12T12:39:15.066Z",
+  "updated": "2026-12-12T14:08:34.490Z",
   "total": 1384,
-  "withPhoto": 1241,
+  "withPhoto": 1242,
   "withStock": 131,
   "withCampusBank": 119,
-  "fullyCovered": 1349,
-  "leadReadyPhotos": 1324,
-  "pageScraped": 10,
-  "photosRecovered": 10,
+  "fullyCovered": 1350,
+  "leadReadyPhotos": 1323,
+  "pageScraped": 12,
+  "photosRecovered": 12,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 27,
-  "campusBankFound": 23,
+  "stockSearches": 10,
+  "stockFound": 30,
+  "campusBankFound": 27,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -27,10 +27,16 @@
       "image": null
     },
     {
-      "title": "Queer Language is Queer Resistance",
-      "link": "https://www.mcgilldaily.com/2026/10/queer-language-is-queer-resistance",
-      "reason": "campus-bank",
-      "image": null
+      "title": "Reportages radio du 19 octobre 2026",
+      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
+    },
+    {
+      "title": "Un changement d’aile qui pourrait faire s’envoler les Griffons du Cégep de l’Outaouais",
+      "link": "https://journallagriffe.ca/2026/10/un-changement-daile-qui-pourrait-faire-senvoler-les-griffons-du-cegep-de-loutaouais/",
+      "reason": "no-stock-match",
+      "image": "https://journallagriffe.ca/wp-content/uploads/2026/10/Image1-1.png"
     },
     {
       "title": "Blackface at McGill",
@@ -55,6 +61,18 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins de nouvelles La Pige Radio",
+      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "Grabuge au Minotaure avec Have No Heroes et Fair Do’S",
+      "link": "https://journallagriffe.ca/2026/10/grabuge-au-minotaure-avec-have-no-heroes-et-fair-dos/",
+      "reason": "no-stock-match",
+      "image": "https://journallagriffe.ca/wp-content/uploads/2026/10/Thomas1.jpg"
     }
   ]
 }
