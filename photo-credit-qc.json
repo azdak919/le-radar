@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-12T10:09:17.308Z",
+  "updated": "2026-12-12T11:10:24.844Z",
   "total": 1384,
-  "withImage": 1226,
-  "withCredit": 1226,
-  "cited": 855,
-  "pending": 252,
+  "withImage": 1231,
+  "withCredit": 1231,
+  "cited": 859,
+  "pending": 253,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 3,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Off-road engineering",
+      "title": "Un exercice militaire du GCIA-E dans la région des Passes-Dangereuses",
+      "source": "La Pige",
+      "credit": "Photo : Alex Loiselle",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
       "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Saguenay vers des infrastructures durables",
+      "source": "La Pige",
+      "credit": "Photo : Elena Simet",
+      "cited": true,
+      "method": "body-line"
     }
   ]
 }
