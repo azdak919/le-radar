@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-12T08:11:17.792Z",
-  "total": 1370,
-  "withImage": 1246,
-  "withCredit": 1246,
-  "cited": 873,
-  "pending": 254,
+  "updated": "2026-12-12T10:09:17.308Z",
+  "total": 1384,
+  "withImage": 1226,
+  "withCredit": 1226,
+  "cited": 855,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
+  "updatedCount": 1,
   "citedNew": 0,
   "fallbackNew": 60,
-  "samples": []
+  "samples": [
+    {
+      "title": "Off-road engineering",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
