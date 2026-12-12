@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:07:24.114Z",
+  "updatedAt": "2026-12-12T07:07:29.467Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T06:06:42.840Z"
+      "checkedAt": "2026-12-12T07:06:49.620Z"
     },
     "cism": {
       "id": "cism",
@@ -48,42 +48,43 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T06:06:55.853Z"
+      "checkedAt": "2026-12-12T07:07:02.938Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "WEFUNK",
-        "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
-      },
-      "next": {
         "title": "Soca Sessions",
         "source": "api-live",
         "start": "02:00",
         "end": "04:00"
       },
+      "next": {
+        "title": "The Mash Time Show",
+        "source": "api-live",
+        "start": "04:00",
+        "end": "06:00"
+      },
       "track": "",
-      "showTitle": "WEFUNK",
+      "showTitle": "Soca Sessions",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T06:07:00.879Z"
+      "checkedAt": "2026-12-12T07:07:06.310Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Jazz Boulevard",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
         "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/jazz-boulevard"
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "World-Up'",
@@ -93,14 +94,14 @@
         "url": "http://www.cjlo.com/shows/world-up"
       },
       "track": "",
-      "showTitle": "Jazz Boulevard",
+      "showTitle": "CJLO Late Night",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T06:07:14.380Z"
+      "checkedAt": "2026-12-12T07:07:20.355Z"
     },
     "cfak": {
       "id": "cfak",
@@ -127,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-12T06:07:15.435Z"
+      "checkedAt": "2026-12-12T07:07:21.227Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +141,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "GOREWORM - Amor Vincit Omnia",
+      "track": "PUST - Le monde est pas la",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-12T06:07:23.763Z"
+      "checkedAt": "2026-12-12T07:07:29.116Z"
     }
   }
 }
