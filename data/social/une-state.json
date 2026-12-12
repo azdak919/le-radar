@@ -1,149 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-20:matin": {
-  "key": "2026-11-20:matin",
-  "at": "2026-11-20T12:50:38.086Z",
-  "ids": [
-   "6b2aad6f19e0c7ac",
-   "5833923c5ffe358f",
-   "df4c32e1a455d8f9",
-   "f0e6d31f137d8db0"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n▪️ Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés — Sabina Bellisario Giglio · The Concordian\n\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n1. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n2. Parkour – L’art de repousser ses limites\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/5833923c5ffe358f/\n\n3. Rencontre Carney-PSPP au Cambodge\n✍️ Médéric Dens · Le Collectif\nhttps://le-radar.ca/article/df4c32e1a455d8f9/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #UdeM #Québec",
-   "x": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n▪️ Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés — Sabina Bellisario Giglio · The Concordian\n\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n1. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n2. Parkour – L’art de repousser ses limites\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/5833923c5ffe358f/\n\n3. Rencontre Carney-PSPP au Cambodge\n✍️ Médéric Dens · Le Collectif\nhttps://le-radar.ca/article/df4c32e1a455d8f9/\n\n4. Le Canada dans les médias : une critique tardive de Sterling Point - The McGill Daily\n✍️ Olivia Epstein · The McGill Daily\nhttps://le-radar.ca/article/f0e6d31f137d8db0/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n1. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n2. Parkour – L’art de repousser ses limites\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/5833923c5ffe358f/\n\n3. Rencontre Carney-PSPP au Cambodge\n✍️ Médéric Dens · Le Collectif\nhttps://le-radar.ca/article/df4c32e1a455d8f9/\n\n4. Le Canada dans les médias : une critique tardive de Sterling Point - The McGill Daily\n✍️ Olivia Epstein · The McGill Daily\nhttps://le-radar.ca/article/f0e6d31f137d8db0/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Vert & Or (UdeS) · ven. 20 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nDemocracy Now · CJLO 1690AM · ven. 20 nov. · 10 h\nAccents ouverts · CISM 89,3 · ven. 20 nov. · 10 h\nOnde de CHOQ · CHOQ.ca · ven. 20 nov. · 13 h\nChéri.e, j’arrive! · CHYZ 94,3 · ven. 20 nov. · 16 h\nRemix ta console · CFAK 88,3 · ven. 20 nov. · 16 h 30\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n1. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n2. Parkour – L’art de repousser ses limites\n✍️ Josephine Dao Devenyns · Quartier Libre\nhttps://le-radar.ca/article/5833923c5ffe358f/\n\n3. Rencontre Carney-PSPP au Cambodge\n✍️ Médéric Dens · Le Collectif\nhttps://le-radar.ca/article/df4c32e1a455d8f9/\n\n4. Le Canada dans les médias : une critique tardive de Sterling Point - The McGill Daily\n✍️ Olivia Epstein · The McGill Daily\nhttps://le-radar.ca/article/f0e6d31f137d8db0/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Vert & Or (UdeS) · ven. 20 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nDemocracy Now · CJLO 1690AM · ven. 20 nov. · 10 h\nAccents ouverts · CISM 89,3 · ven. 20 nov. · 10 h\nOnde de CHOQ · CHOQ.ca · ven. 20 nov. · 13 h\nChéri.e, j’arrive! · CHYZ 94,3 · ven. 20 nov. · 16 h\nRemix ta console · CFAK 88,3 · ven. 20 nov. · 16 h 30\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #Québec",
-   "instagram": "☀️ La une du matin du Radar · vendredi 20 novembre\n\n1. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\n\n2. Parkour – L’art de repousser ses limites\n✍️ Josephine Dao Devenyns · Quartier Libre\n\n3. Rencontre Carney-PSPP au Cambodge\n✍️ Médéric Dens · Le Collectif\n\n4. Le Canada dans les médias : une critique tardive de Sterling Point - The McGill Daily\n✍️ Olivia Epstein · The McGill Daily\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏒 Hockey (F) · Rouge et Or (ULaval) reçoit Carabins (UdeM) · ven. 20 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Vert & Or (UdeS) · ven. 20 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nDemocracy Now · CJLO 1690AM · ven. 20 nov. · 10 h\nAccents ouverts · CISM 89,3 · ven. 20 nov. · 10 h\nOnde de CHOQ · CHOQ.ca · ven. 20 nov. · 13 h\nChéri.e, j’arrive! · CHYZ 94,3 · ven. 20 nov. · 16 h\nRemix ta console · CFAK 88,3 · ven. 20 nov. · 16 h 30\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #Concordia #UdeM #UdeS #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the concordian",
-   "concordia",
-   "quartier libre",
-   "udem",
-   "le collectif"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, vendredi 20 novembre. À la une : Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés, par Sabina Bellisario Giglio, The Concordian. Aussi : Parkour – L’art de repousser ses limites (Josephine Dao Devenyns, Quartier Libre) ; Rencontre Carney-PSPP au Cambodge (Médéric Dens, Le Collectif) ; Le Canada dans les médias : une critique tardive de Sterling Point - The McGill Daily (Olivia Epstein, The McGill Daily). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b4dfcc715316d9a018e34dcfcdc8dd4a91e1a119/une/2026-11-20/matin-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-20T12:50:41.032Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2qmsk5ygu2d",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2qmsk5ygu2d"
-   },
-   "mastodon": {
-    "at": "2026-11-20T12:50:43.467Z",
-    "url": "https://piaille.fr/@leradar/117648853784612147",
-    "id": "117648853784612147"
-   },
-   "x": {
-    "at": "2026-11-20T12:50:46.343Z",
-    "id": "6b004224234b6bb6ee9685e2",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-20T12:50:47.188Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833805664305430528",
-    "id": "833805664305430528"
-   },
-   "facebook": {
-    "at": "2026-11-20T12:50:48.828Z",
-    "id": "6b004227234b6bb6ee9687b8",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-20T12:50:59.539Z",
-    "id": "6b0042295d9549971ca6208b",
-    "status": ""
-   }
-  }
- },
- "2026-11-20:soir": {
-  "key": "2026-11-20:soir",
-  "at": "2026-11-21T00:37:26.460Z",
-  "ids": [
-   "46713dc6d779cee5",
-   "a96f8c63ec1c3e50",
-   "bd16e9f24703ae34",
-   "1eaca5ccd07e1da3"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n▪️ La vie lors d’une régate d’aviron — Charles-David Desrochers · Quartier Libre\n▪️ Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications — Juliette Pain · La Pige\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Des étudiants du Cégep de Jonquière à « la COP qui chie »\n✍️ Zachary Rivard · La Pige\nhttps://le-radar.ca/article/bd16e9f24703ae34/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
-   "x": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n▪️ La vie lors d’une régate d’aviron — Charles-David Desrochers · Quartier Libre\n\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Des étudiants du Cégep de Jonquière à « la COP qui chie »\n✍️ Zachary Rivard · La Pige\nhttps://le-radar.ca/article/bd16e9f24703ae34/\n\n4. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Des étudiants du Cégep de Jonquière à « la COP qui chie »\n✍️ Zachary Rivard · La Pige\nhttps://le-radar.ca/article/bd16e9f24703ae34/\n\n4. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏐 Volleyball (F) · Patriotes (UQTR) visite Inuk (UQAC) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 · ven. 20 nov. · 18 h 45\nRave de nuit · CISM 89,3 · ven. 20 nov. · 19 h\nLLA/Macondo · CKUT 90,3 · ven. 20 nov. · 19 h\nEnfin vendredi · CFAK 88,3 · ven. 20 nov. · 19 h\nEl Encuentro Latino · CJLO 1690AM · ven. 20 nov. · 20 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Des étudiants du Cégep de Jonquière à « la COP qui chie »\n✍️ Zachary Rivard · La Pige\nhttps://le-radar.ca/article/bd16e9f24703ae34/\n\n4. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏐 Volleyball (F) · Patriotes (UQTR) visite Inuk (UQAC) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 · ven. 20 nov. · 18 h 45\nRave de nuit · CISM 89,3 · ven. 20 nov. · 19 h\nLLA/Macondo · CKUT 90,3 · ven. 20 nov. · 19 h\nEnfin vendredi · CFAK 88,3 · ven. 20 nov. · 19 h\nEl Encuentro Latino · CJLO 1690AM · ven. 20 nov. · 20 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "instagram": "🌙 La une du soir du Radar · vendredi 20 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\n\n3. Des étudiants du Cégep de Jonquière à « la COP qui chie »\n✍️ Zachary Rivard · La Pige\n\n4. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏀 Basketball (H) · Redbirds (McGill) 71-66 Citadins (UQAM) · Final · jeu. 19 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 57-56 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏐 Volleyball (F) · Patriotes (UQTR) visite Inuk (UQAC) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 · ven. 20 nov. · 18 h 45\nRave de nuit · CISM 89,3 · ven. 20 nov. · 19 h\nLLA/Macondo · CKUT 90,3 · ven. 20 nov. · 19 h\nEnfin vendredi · CFAK 88,3 · ven. 20 nov. · 19 h\nEl Encuentro Latino · CJLO 1690AM · ven. 20 nov. · 20 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #UdeS #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem",
-   "la pige",
-   "cégepdejonquière",
-   "le collectif"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, vendredi 20 novembre. À la une : La vie lors d’une régate d’aviron, par Charles-David Desrochers, Quartier Libre. Aussi : Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications (Juliette Pain, La Pige) ; Des étudiants du Cégep de Jonquière à « la COP qui chie » (Zachary Rivard, La Pige) ; Analyse : la communication politique du Parti québécois (Nicolas Hamel, Le Collectif). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/3514529e9b678d544ffc4a74cdfd0fa019913ee2/une/2026-11-20/soir-portrait.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-21T00:37:28.955Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2rucfiyk52o",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2rucfiyk52o"
-   },
-   "mastodon": {
-    "at": "2026-11-21T00:37:31.109Z",
-    "url": "https://piaille.fr/@leradar/117651633008931657",
-    "id": "117651633008931657"
-   },
-   "x": {
-    "at": "2026-11-21T00:37:33.811Z",
-    "id": "6b00e7cb9ffbc8503ce88104",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-21T00:37:34.606Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833850131710361600",
-    "id": "833850131710361600"
-   },
-   "facebook": {
-    "at": "2026-11-21T00:37:36.056Z",
-    "id": "6b00e7ce20a2d09a0ac0bc54",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-21T00:37:46.555Z",
-    "id": "6b00e7d05102766245e50633",
-    "status": ""
-   }
-  }
- },
  "2026-11-21:matin": {
   "key": "2026-11-21:matin",
   "at": "2026-11-21T12:38:29.209Z",
@@ -1689,7 +1545,10 @@
   "927b9d70ba7b03d9",
   "e912351769f9284f",
   "d544d2ea3454d26d",
-  "08fc6ae781961d38"
+  "08fc6ae781961d38",
+  "db01254d89030151",
+  "b50b33d73f6978ee",
+  "c635166d34c17ff5"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3305,6 +3164,80 @@
    "instagram-story": {
     "at": "2026-12-11T13:21:06.886Z",
     "id": "6b1bf8bbc6488d6d5d86b310",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-11:soir": {
+  "key": "2026-12-11:soir",
+  "at": "2026-12-12T01:06:51.826Z",
+  "ids": [
+   "db01254d89030151",
+   "b50b33d73f6978ee",
+   "c635166d34c17ff5"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\n▪️ Désobéissance civile : Quand… — Cassie Bertrand · Quartier Libre\n\nhttps://le-radar.ca/article/db01254d89030151/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\n1. Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\nhttps://le-radar.ca/article/db01254d89030151/\n\n2. Emmy Fecteau libérée par les New York Sirens\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/b50b33d73f6978ee/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Concordia #Québec",
+   "x": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\nDésobéissance civile : Quand la loi ne…\n✍️ Cassie Bertrand · Quartier Libre\n\n+ 2 autres à la une\n\nhttps://le-radar.ca/\n\n#UdeM",
+   "tumblr": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\n1. Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\nhttps://le-radar.ca/article/db01254d89030151/\n\n2. Emmy Fecteau libérée par les New York Sirens\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/b50b33d73f6978ee/\n\n3. Jeunes et philanthropie : Faut-il être riche pour donner ?\n✍️ François Imbeau-Dulac · Montréal Campus\nhttps://le-radar.ca/article/c635166d34c17ff5/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 FM · ven. 11 déc. · 18 h 45\nRave de nuit · CISM 89,3 FM · ven. 11 déc. · 19 h\nEnfin vendredi · CFAK 88,3 FM · ven. 11 déc. · 19 h\nMacondo · CKUT 90,3 FM · ven. 11 déc. · 20 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\n1. Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\nhttps://le-radar.ca/article/db01254d89030151/\n\n2. Emmy Fecteau libérée par les New York Sirens\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/b50b33d73f6978ee/\n\n3. Jeunes et philanthropie : Faut-il être riche pour donner ?\n✍️ François Imbeau-Dulac · Montréal Campus\nhttps://le-radar.ca/article/c635166d34c17ff5/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 FM · ven. 11 déc. · 18 h 45\nRave de nuit · CISM 89,3 FM · ven. 11 déc. · 19 h\nEnfin vendredi · CFAK 88,3 FM · ven. 11 déc. · 19 h\nMacondo · CKUT 90,3 FM · ven. 11 déc. · 20 h\nThe Come Up · CJLO 1690AM · ven. 11 déc. · 21 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\nhttps://le-radar.ca/article/db01254d89030151/\n\n2. Emmy Fecteau libérée par les New York Sirens\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/b50b33d73f6978ee/\n\n3. Jeunes et philanthropie : Faut-il être riche pour donner ?\n✍️ François Imbeau-Dulac · Montréal Campus\nhttps://le-radar.ca/article/c635166d34c17ff5/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nRemparts de Québec · CHYZ 94,3 FM · ven. 11 déc. · 18 h 45\nRave de nuit · CISM 89,3 FM · ven. 11 déc. · 19 h\nEnfin vendredi · CFAK 88,3 FM · ven. 11 déc. · 19 h\nMacondo · CKUT 90,3 FM · ven. 11 déc. · 20 h\nThe Come Up · CJLO 1690AM · ven. 11 déc. · 21 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-11-soir/\n\nDésobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\n\nAussi à la une : Emmy Fecteau libérée par les New York Sirens · Jeunes et philanthropie : Faut-il être riche pour donner ?\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · vendredi 11 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?\n✍️ Cassie Bertrand · Quartier Libre\n\n2. Emmy Fecteau libérée par les New York Sirens\n✍️ Florence Hamel · The Concordian\n\n3. Jeunes et philanthropie : Faut-il être riche pour donner ?\n✍️ François Imbeau-Dulac · Montréal Campus\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\n\nRemparts de Québec · CHYZ 94,3 FM · 18 h 45\nRave de nuit · CISM 89,3 FM · 19 h\nEnfin vendredi · CFAK 88,3 FM · 19 h\nMacondo · CKUT 90,3 FM · 20 h\nThe Come Up · CJLO 1690AM · 21 h\n\nToute la une : le-radar.ca\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #Concordia #UQAM #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem",
+   "the concordian",
+   "concordia",
+   "montréal campus"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, vendredi 11 décembre. À la une : Désobéissance civile : Quand la loi ne suffit plus, que reste-t-il ?, par Cassie Bertrand, Quartier Libre. Aussi : Emmy Fecteau libérée par les New York Sirens (Florence Hamel, The Concordian) ; Jeunes et philanthropie : Faut-il être riche pour donner ? (François Imbeau-Dulac, Montréal Campus). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/2d63072354595800c296e4256a5b25bf30396ecb/une/2026-12-11/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/2d63072354595800c296e4256a5b25bf30396ecb/une/2026-12-11/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/2d63072354595800c296e4256a5b25bf30396ecb/une/2026-12-11/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-12T01:06:53.971Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4gpqdk7fs2x",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4gpqdk7fs2x"
+   },
+   "mastodon": {
+    "at": "2026-12-12T01:06:56.059Z",
+    "url": "https://piaille.fr/@leradar/117770657198167064",
+    "id": "117770657198167064"
+   },
+   "x": {
+    "at": "2026-12-12T01:06:58.827Z",
+    "id": "6b1c9e30f30f22d7069b6d7d",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-12T01:07:08.341Z",
+    "id": "6b1c9e33f30f22d7069b6d8f",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-12T01:07:24.717Z",
+    "id": "6b1c9e47f30f22d7069b7750",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-12T01:07:32.194Z",
+    "id": "6b1c9e4c669944ad5fa89c28",
     "status": "sent"
    }
   }
