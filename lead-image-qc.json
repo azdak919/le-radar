@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-12T14:08:34.490Z",
+  "updated": "2026-12-12T14:17:43.606Z",
   "total": 1384,
-  "withPhoto": 1242,
+  "withPhoto": 1241,
   "withStock": 131,
   "withCampusBank": 119,
-  "fullyCovered": 1350,
-  "leadReadyPhotos": 1323,
-  "pageScraped": 12,
-  "photosRecovered": 12,
+  "fullyCovered": 1349,
+  "leadReadyPhotos": 1324,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 0,
-  "stockSearches": 10,
-  "stockFound": 30,
-  "campusBankFound": 27,
+  "stockSearches": 7,
+  "stockFound": 25,
+  "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -25,18 +31,6 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "Reportages radio du 19 octobre 2026",
-      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
-    },
-    {
-      "title": "Un changement d’aile qui pourrait faire s’envoler les Griffons du Cégep de l’Outaouais",
-      "link": "https://journallagriffe.ca/2026/10/un-changement-daile-qui-pourrait-faire-senvoler-les-griffons-du-cegep-de-loutaouais/",
-      "reason": "no-stock-match",
-      "image": "https://journallagriffe.ca/wp-content/uploads/2026/10/Image1-1.png"
     },
     {
       "title": "Blackface at McGill",
@@ -61,18 +55,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletins de nouvelles La Pige Radio",
-      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
-      "title": "Grabuge au Minotaure avec Have No Heroes et Fair Do’S",
-      "link": "https://journallagriffe.ca/2026/10/grabuge-au-minotaure-avec-have-no-heroes-et-fair-dos/",
-      "reason": "no-stock-match",
-      "image": "https://journallagriffe.ca/wp-content/uploads/2026/10/Thomas1.jpg"
     }
   ]
 }
