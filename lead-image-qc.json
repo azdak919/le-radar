@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-12T04:08:51.109Z",
+  "updated": "2026-12-12T06:09:45.972Z",
   "total": 1370,
-  "withPhoto": 1256,
+  "withPhoto": 1257,
   "withStock": 124,
   "withCampusBank": 109,
   "fullyCovered": 1355,
-  "leadReadyPhotos": 1330,
-  "pageScraped": 10,
-  "photosRecovered": 10,
-  "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 17,
-  "campusBankFound": 14,
+  "leadReadyPhotos": 1328,
+  "pageScraped": 13,
+  "photosRecovered": 13,
+  "imagesCleared": 1,
+  "stockSearches": 9,
+  "stockFound": 22,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -49,6 +55,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Saguenay vers des infrastructures durables",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
+      "reason": "stock-too-small",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/photo-dejarin-.avif"
     }
   ]
 }
