@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:07:50.609Z",
+  "updatedAt": "2026-12-13T19:07:11.883Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T18:07:08.359Z"
+      "checkedAt": "2026-12-13T19:06:31.860Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T18:07:21.673Z"
+      "checkedAt": "2026-12-13T19:06:45.011Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Modular Systems/Future Classics",
-        "source": "api-live",
-        "start": "13:00",
-        "end": "14:00"
-      },
-      "next": {
         "title": "The Magic Roundabout",
         "source": "api-live",
         "start": "14:00",
         "end": "16:00"
       },
+      "next": {
+        "title": "Bhum Bhum Time",
+        "source": "api-live",
+        "start": "16:00",
+        "end": "18:00"
+      },
       "track": "",
-      "showTitle": "Modular Systems/Future Classics",
+      "showTitle": "The Magic Roundabout",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,69 +81,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T18:07:24.513Z"
+      "checkedAt": "2026-12-13T19:06:47.533Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Northern Stagelights",
-        "source": "schedule-live",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/northern-stagelights"
-      },
-      "next": {
         "title": "Methods and Madness",
         "source": "schedule-live",
         "start": "14:00",
         "end": "15:00",
         "url": "http://www.cjlo.com/shows/methods-and-madness"
       },
+      "next": {
+        "title": "Fukubukuro",
+        "source": "schedule-live",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/fukubukuro"
+      },
       "track": "",
-      "showTitle": "Northern Stagelights",
+      "showTitle": "Methods and Madness",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T18:07:39.385Z"
+      "checkedAt": "2026-12-13T19:07:01.829Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "La Souterraine (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "14:00",
         "end": "14:59",
         "url": "https://www.cfak.ca/balados/souterraine-rediffusion"
       },
+      "next": {
+        "title": "Dichotomie 88.3 (En rediffusion)",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "La Souterraine (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T18:07:40.443Z"
+      "checkedAt": "2026-12-13T19:07:03.281Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Pôle hip-hop",
         "source": "api-live",
         "start": "14:00",
         "end": "16:00",
         "slug": "pole-hip-hop"
       },
-      "track": "Static Dress - Adult Diamond",
-      "showTitle": "",
+      "next": {
+        "title": "Mutations",
+        "source": "api-live",
+        "start": "17:00",
+        "end": "18:00",
+        "slug": "mutations"
+      },
+      "track": "Maja - tell me why",
+      "showTitle": "Pôle hip-hop",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -153,7 +165,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T18:07:50.258Z"
+      "checkedAt": "2026-12-13T19:07:11.533Z"
     }
   }
 }
