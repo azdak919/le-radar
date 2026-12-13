@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:07:49.202Z",
+  "updatedAt": "2026-12-13T22:07:21.405Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T21:07:02.222Z"
+      "checkedAt": "2026-12-13T22:06:51.500Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le grand repos",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://cism893.ca/emissions/le-grand-repos"
-      },
-      "next": {
         "title": "Symbiose",
         "source": "schedule",
         "start": "17:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/symbiose"
       },
+      "next": {
+        "title": "London café (reprise)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:30",
+        "url": "https://cism893.ca/emissions/london-cafe"
+      },
       "track": "",
-      "showTitle": "Le grand repos",
+      "showTitle": "Symbiose",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T21:07:03.398Z"
+      "checkedAt": "2026-12-13T22:06:52.884Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,7 +81,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T21:07:06.058Z"
+      "checkedAt": "2026-12-13T22:06:56.081Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -108,7 +108,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T21:07:19.960Z"
+      "checkedAt": "2026-12-13T22:07:10.632Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,31 +129,37 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T21:07:20.976Z"
+      "checkedAt": "2026-12-13T22:07:11.541Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Mutations",
-        "source": "schedule",
+        "source": "api-live",
         "start": "17:00",
         "end": "18:00",
-        "url": "https://www.choq.ca/balados/mutations"
+        "slug": "mutations"
       },
-      "track": "Aysanabee - Here and Now",
-      "showTitle": "",
+      "next": {
+        "title": "Les rois de l'arène",
+        "source": "api-live",
+        "start": "05:00",
+        "end": "07:00",
+        "slug": "les-rois-de-larene"
+      },
+      "track": "Bauhaus - Bela Lugosi",
+      "showTitle": "Mutations",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T21:07:48.852Z"
+      "checkedAt": "2026-12-13T22:07:21.055Z"
     }
   }
 }
