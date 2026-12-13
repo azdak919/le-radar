@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:07:29.582Z",
+  "updatedAt": "2026-12-13T07:07:10.914Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T06:06:48.368Z"
+      "checkedAt": "2026-12-13T07:06:32.706Z"
     },
     "cism": {
       "id": "cism",
@@ -48,33 +48,32 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T06:07:01.637Z"
+      "checkedAt": "2026-12-13T07:06:45.766Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "stereOphobic",
-        "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
-      },
-      "next": {
         "title": "Utopia's Paradise",
         "source": "api-live",
         "start": "02:00",
         "end": "06:00"
       },
-      "track": "",
-      "showTitle": "stereOphobic",
+      "next": {
+        "title": "Mind, Soul, & Spirit",
+        "source": "api-live",
+        "start": "06:00",
+        "end": "09:00"
+      },
+      "track": "Utopia",
+      "showTitle": "Utopia's Paradise",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T06:07:05.111Z"
+      "checkedAt": "2026-12-13T07:06:48.127Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +100,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T06:07:19.349Z"
+      "checkedAt": "2026-12-13T07:07:02.092Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +127,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T06:07:20.327Z"
+      "checkedAt": "2026-12-13T07:07:03.155Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +140,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Gilla Band - At The Gallop",
+      "track": "Big Brave - the ineptitude for mutual discernment",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T06:07:29.231Z"
+      "checkedAt": "2026-12-13T07:07:10.563Z"
     }
   }
 }
