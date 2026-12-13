@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:07:31.164Z",
+  "updatedAt": "2026-12-13T12:07:22.945Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T11:06:50.142Z"
+      "checkedAt": "2026-12-13T12:06:42.334Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Genre de bleu",
-        "source": "schedule",
-        "start": "06:00",
-        "end": "07:00",
-        "url": "https://cism893.ca/emissions/genre-de-bleu"
-      },
-      "next": {
         "title": "Par mots et par vaux",
         "source": "schedule",
         "start": "07:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/par-mots-et-par-vaux"
       },
+      "next": {
+        "title": "Le 120e parallèle",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
+      },
       "track": "",
-      "showTitle": "Genre de bleu",
+      "showTitle": "Par mots et par vaux",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T11:07:03.366Z"
+      "checkedAt": "2026-12-13T12:06:55.585Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T11:07:06.810Z"
+      "checkedAt": "2026-12-13T12:06:58.151Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T11:07:20.827Z"
+      "checkedAt": "2026-12-13T12:07:12.488Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T11:07:22.284Z"
+      "checkedAt": "2026-12-13T12:07:13.595Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Shygirl - Submit",
+      "track": "John Errol - Like it like that",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T11:07:30.813Z"
+      "checkedAt": "2026-12-13T12:07:22.595Z"
     }
   }
 }
