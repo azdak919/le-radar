@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-13T09:02:27.125Z",
+  "updated": "2026-12-13T10:11:03.861Z",
   "total": 1372,
-  "withImage": 1232,
-  "withCredit": 1232,
-  "cited": 859,
-  "pending": 253,
+  "withImage": 1248,
+  "withCredit": 1248,
+  "cited": 872,
+  "pending": 256,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "La Fondation du Domaine-du-Roy célèbre 40 ans d’impact sur les soins de santé de proximité",
+      "source": "La Pige",
+      "credit": "Photo : Fondation du Domaine-du-Roy",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }

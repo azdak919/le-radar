@@ -1,12 +1,24 @@
 {
-  "at": "2026-12-13T09:01:24.476Z",
+  "at": "2026-12-13T10:10:24.549Z",
   "cards": 1372,
-  "probedCards": 148,
+  "probedCards": 117,
   "queueDeferred": 0,
-  "urls": 132,
-  "broken": 1,
-  "repaired": 1,
+  "urls": 113,
+  "broken": 2,
+  "repaired": 2,
   "items": [
+    {
+      "source": "La Pige",
+      "title": "Bulletins La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
+      "field": "stockImage",
+      "variant": "",
+      "url": "https://live.staticflickr.com/8197/28541561483_fa2e96b0b7_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "The Campus",
       "title": "Battling Adversity",
