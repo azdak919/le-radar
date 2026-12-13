@@ -1,23 +1,29 @@
 {
-  "updated": "2026-12-13T03:08:01.975Z",
-  "total": 1385,
-  "withPhoto": 1233,
-  "withStock": 134,
-  "withCampusBank": 119,
-  "fullyCovered": 1343,
-  "leadReadyPhotos": 1313,
-  "pageScraped": 1,
-  "photosRecovered": 1,
+  "updated": "2026-12-13T05:04:23.509Z",
+  "total": 1372,
+  "withPhoto": 1242,
+  "withStock": 123,
+  "withCampusBank": 110,
+  "fullyCovered": 1341,
+  "leadReadyPhotos": 1312,
+  "pageScraped": 10,
+  "photosRecovered": 10,
   "imagesCleared": 0,
-  "stockSearches": 4,
-  "stockFound": 23,
-  "campusBankFound": 22,
+  "stockSearches": 6,
+  "stockFound": 19,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
       "image": null
     },
     {

@@ -1662,24 +1662,6 @@
       "via": "disk",
       "nameKey": "10-11_sensations-fortes_josephine.jpg"
     },
-    "50dccc3f99bee4a1": {
-      "local": "assets/news-images/50dccc3f99bee4a1.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_SimonJolinBarrette_ProtectionDuConsommateur_SourceCoalitionAvenirQuebec.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 78584,
-      "updatedAt": "2026-11-29T19:09:45.749Z",
-      "via": "disk",
-      "nameKey": "campus_simonjolinbarrette_protectionduconsommateur_sourcecoalitionavenirquebec.jpg"
-    },
-    "dfa87a6c98ec0c16": {
-      "local": "assets/news-images/dfa87a6c98ec0c16.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_femme-en-science-udes_Source-UdeS.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 79775,
-      "updatedAt": "2026-11-29T19:09:45.749Z",
-      "via": "disk",
-      "nameKey": "campus_femme-en-science-udes_source-udes.jpg"
-    },
     "65b8163047cd85f0": {
       "local": "assets/news-images/65b8163047cd85f0.jpg",
       "remote": "https://leclubecole.com/wp-content/uploads/2026/11/Mbappeclassico.jpg",
@@ -2043,15 +2025,6 @@
       "via": "disk",
       "nameKey": "environnement_saumonatlantique_credit-martyn-unsworth.jpg"
     },
-    "1e78e0572a7ed5c7": {
-      "local": "assets/news-images/1e78e0572a7ed5c7.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Media-1.jpeg",
-      "host": "lecollectif.ca",
-      "bytes": 91405,
-      "updatedAt": "2026-12-01T22:08:31.663Z",
-      "via": "disk",
-      "nameKey": "media-1.jpeg"
-    },
     "0b2a0b8c44e77f4f": {
       "local": "assets/news-images/0b2a0b8c44e77f4f.webp",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/12/BrendanSchwartz_291126_WHockeyvsMTL_VOL44-19.jpg",
@@ -2061,15 +2034,6 @@
       "updatedAt": "2026-12-01T22:08:32.422Z",
       "via": "photon-resize",
       "nameKey": "brendanschwartz_291126_whockeyvsmtl_vol44-19.jpg"
-    },
-    "a256dfdcd2bf3fb3": {
-      "local": "assets/news-images/a256dfdcd2bf3fb3.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_Colocataires_SourceLocataire.png",
-      "host": "lecollectif.ca",
-      "bytes": 75277,
-      "updatedAt": "2026-12-01T22:08:32.423Z",
-      "via": "disk",
-      "nameKey": "campus_colocataires_sourcelocataire.png"
     },
     "fc30ce659d78d035": {
       "local": "assets/news-images/fc30ce659d78d035.webp",
@@ -3367,10 +3331,20 @@
       "updatedAt": "2026-12-12T22:38:48.472Z",
       "via": "resize-proxy",
       "nameKey": "8-9_boycott.jpg"
+    },
+    "9f32f0180886c31d": {
+      "local": "assets/news-images/9f32f0180886c31d.jpg",
+      "remote": "https://cdn.impactcampus.ca/wp-content/uploads/2026/12/12231036/9782925114741_large-copie-scaled.jpg",
+      "host": "cdn.impactcampus.ca",
+      "bytes": 265711,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-13T05:05:01.047Z",
+      "via": "origin",
+      "nameKey": "9782925114741_large-copie.jpg"
     }
   },
-  "updatedAt": "2026-12-13T03:08:29.012Z",
-  "count": 347,
+  "updatedAt": "2026-12-13T05:05:01.062Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6901,10 +6875,6 @@
       "reason": "budget",
       "at": "2026-12-11T19:09:20.915Z"
     },
-    "108ee859316cad14": {
-      "reason": "failed",
-      "at": "2026-12-12T10:07:47.025Z"
-    },
     "d20e9f77b2f85d5b": {
       "reason": "budget",
       "at": "2026-12-12T11:09:49.426Z"
@@ -6936,6 +6906,22 @@
     "d6a2490d4d7abc7d": {
       "reason": "budget",
       "at": "2026-12-12T22:38:48.477Z"
+    },
+    "1e78e0572a7ed5c7": {
+      "reason": "budget",
+      "at": "2026-12-13T05:05:01.053Z"
+    },
+    "dfa87a6c98ec0c16": {
+      "reason": "budget",
+      "at": "2026-12-13T05:05:01.056Z"
+    },
+    "50dccc3f99bee4a1": {
+      "reason": "budget",
+      "at": "2026-12-13T05:05:01.058Z"
+    },
+    "a256dfdcd2bf3fb3": {
+      "reason": "budget",
+      "at": "2026-12-13T05:05:01.060Z"
     }
   }
 }
