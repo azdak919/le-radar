@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:50:52.649Z",
+  "updated": "2026-12-13T01:33:39.216Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7973,14 +7973,20 @@
       "at": "2026-12-10T00:31:24.000Z",
       "via": "existant",
       "source": "La Pige"
+    },
+    "https://leclubecole.com/marc-marquez-quitte-la-motogp-en-grand-champion/": {
+      "at": "2026-12-13T01:32:50.597Z",
+      "via": "save-page-now",
+      "source": "Le Club-École",
+      "snapshot": "https://web.archive.org/web/20261213013229/https://leclubecole.com/marc-marquez-quitte-la-motogp-en-grand-champion/"
     }
   },
   "stats": {
-    "total": 1393,
+    "total": 1394,
     "lastRun": {
-      "saved": 0,
+      "saved": 1,
       "skipped": 0,
-      "failed": 3,
+      "failed": 4,
       "stoppedEarly": true
     }
   },
@@ -7998,7 +8004,8 @@
     "The Link": {
       "host": "thelinknewspaper.ca",
       "pages": 138,
-      "checkedAt": "2026-12-05T22:27:48.241Z"
+      "checkedAt": "2026-12-05T22:27:48.241Z",
+      "stale": true
     },
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
@@ -8008,7 +8015,7 @@
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
       "pages": 9,
-      "checkedAt": "2026-12-05T22:27:49.603Z"
+      "checkedAt": "2026-12-13T01:32:18.659Z"
     },
     "L'Exemplaire": {
       "host": "www.exemplaire.com.ulaval.ca",
@@ -8023,7 +8030,7 @@
     "The Plant": {
       "host": "theplantnews.com",
       "pages": 3,
-      "checkedAt": "2026-12-05T22:27:50.879Z"
+      "checkedAt": "2026-12-13T01:32:24.779Z"
     },
     "Montréal Campus": {
       "host": "montrealcampus.ca",
