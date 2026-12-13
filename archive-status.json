@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:33:39.216Z",
+  "updated": "2026-12-13T18:25:43.375Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7984,9 +7984,9 @@
   "stats": {
     "total": 1394,
     "lastRun": {
-      "saved": 1,
+      "saved": 0,
       "skipped": 0,
-      "failed": 4,
+      "failed": 5,
       "stoppedEarly": true
     }
   },
@@ -8004,8 +8004,7 @@
     "The Link": {
       "host": "thelinknewspaper.ca",
       "pages": 138,
-      "checkedAt": "2026-12-05T22:27:48.241Z",
-      "stale": true
+      "checkedAt": "2026-12-13T18:24:26.378Z"
     },
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
@@ -8035,7 +8034,8 @@
     "Montréal Campus": {
       "host": "montrealcampus.ca",
       "pages": 38,
-      "checkedAt": "2026-12-06T12:34:28.908Z"
+      "checkedAt": "2026-12-06T12:34:28.908Z",
+      "stale": true
     },
     "Zone Campus": {
       "host": "zonecampus.ca",
@@ -8060,7 +8060,7 @@
     "Le Polyscope": {
       "host": "www.polyscope.qc.ca",
       "pages": 36,
-      "checkedAt": "2026-12-06T12:34:30.224Z"
+      "checkedAt": "2026-12-13T18:24:39.934Z"
     },
     "Impact Campus": {
       "host": "impactcampus.ca",
