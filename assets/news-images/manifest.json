@@ -3256,15 +3256,6 @@
       "via": "origin",
       "nameKey": "9782925114741_large-copie.jpg"
     },
-    "dfd2523b96125260": {
-      "local": "assets/news-images/dfd2523b96125260.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/Fecteau.Home_-1-819x1024.jpg",
-      "host": "theconcordian.com",
-      "bytes": 167403,
-      "updatedAt": "2026-12-13T19:11:18.853Z",
-      "via": "disk",
-      "nameKey": "fecteau.home_-1.jpg"
-    },
     "a5efef422ef03fec": {
       "local": "assets/news-images/a5efef422ef03fec.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/20261119_193136238_iOS-scaled-e1795205754147.jpg",
@@ -3314,16 +3305,6 @@
       "via": "resize-proxy",
       "nameKey": "img_7725.jpeg"
     },
-    "70d779abf4792bc3": {
-      "local": "assets/news-images/70d779abf4792bc3.png",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
-      "host": "quartierlibre.ca",
-      "bytes": 247221,
-      "contentType": "image/png",
-      "updatedAt": "2026-12-13T19:11:20.484Z",
-      "via": "origin",
-      "nameKey": "5infos_ql-e1769792962990.png"
-    },
     "d5cc1419b593521a": {
       "local": "assets/news-images/d5cc1419b593521a.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_0497-2.jpg",
@@ -3333,9 +3314,27 @@
       "updatedAt": "2026-12-13T19:11:20.645Z",
       "via": "resize-proxy",
       "nameKey": "img_0497-2.jpg"
+    },
+    "75752fa391d81e92": {
+      "local": "assets/news-images/75752fa391d81e92.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/Fecteau.Away_.jpg",
+      "host": "theconcordian.com",
+      "bytes": 114407,
+      "updatedAt": "2026-12-13T19:39:26.251Z",
+      "via": "disk",
+      "nameKey": "fecteau.away_.jpg"
+    },
+    "95d1c982cd32b09e": {
+      "local": "assets/news-images/95d1c982cd32b09e.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990.png",
+      "host": "quartierlibre.ca",
+      "bytes": 198136,
+      "updatedAt": "2026-12-13T19:39:26.263Z",
+      "via": "disk",
+      "nameKey": "5infos_ql-e1769792962990.png"
     }
   },
-  "updatedAt": "2026-12-13T19:11:20.666Z",
+  "updatedAt": "2026-12-13T19:39:26.285Z",
   "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
