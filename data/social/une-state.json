@@ -1,148 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-21:matin": {
-  "key": "2026-11-21:matin",
-  "at": "2026-11-21T12:38:29.209Z",
-  "ids": [
-   "044a906ff7972672",
-   "b0cb8719d66bcd4f",
-   "aa9f16be6a64e9f6",
-   "dac64fa8d6a7b3df"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n▪️ Montréal va-t-elle apprendre… — Nicolas Tremblay · The Link\n\nhttps://le-radar.ca/article/044a906ff7972672/\n\n#MédiasÉtudiants",
-   "mastodon": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n1. Montréal va-t-elle apprendre de New York en matière de protestation et de police ?\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/044a906ff7972672/\n\n2. Alliance Cheerleading : un départ au-delà des attentes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/b0cb8719d66bcd4f/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #CégepDeJonquière #Québec",
-   "x": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n▪️ Montréal va-t-elle apprendre de New York en matiè… — Nicolas Tremblay · The Link\n\nhttps://le-radar.ca/article/044a906ff7972672/\n\n#MédiasÉtudiants",
-   "tumblr": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n1. Montréal va-t-elle apprendre de New York en matière de protestation et de police ?\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/044a906ff7972672/\n\n2. Alliance Cheerleading : un départ au-delà des attentes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/b0cb8719d66bcd4f/\n\n3. S’unir pour contrer l’insécurité alimentaire\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/aa9f16be6a64e9f6/\n\n4. En France, la colère lycéenne gagne tout le pays\n✍️ Elise Miara · Quartier Libre\nhttps://le-radar.ca/article/dac64fa8d6a7b3df/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Rouge et Or (ULaval) 3-0 Piranhas (ÉTS) · Final · ven. 20 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n1. Montréal va-t-elle apprendre de New York en matière de protestation et de police ?\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/044a906ff7972672/\n\n2. Alliance Cheerleading : un départ au-delà des attentes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/b0cb8719d66bcd4f/\n\n3. S’unir pour contrer l’insécurité alimentaire\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/aa9f16be6a64e9f6/\n\n4. En France, la colère lycéenne gagne tout le pays\n✍️ Elise Miara · Quartier Libre\nhttps://le-radar.ca/article/dac64fa8d6a7b3df/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Rouge et Or (ULaval) 3-0 Piranhas (ÉTS) · Final · ven. 20 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏈 Football (H) · Titans (Limoilou) 39-21 Géants (Saint-Jean-sur-Richelieu) · Final · ven. 20 nov.\n🏐 Volleyball (F) · Inuk (UQAC) reçoit Patriotes (UQTR) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nThe Live Wire Show · CJLO 1690AM · sam. 21 nov. · 9 h\nMaking Contact/Anything Goes · CKUT 90,3 · sam. 21 nov. · 10 h\nUn Samedi d'Ici · CHYZ 94,3 · sam. 21 nov. · 12 h\nPalmarès CHOQ.ca · CHOQ.ca · sam. 21 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · samedi 21 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-matin/\n\n1. Montréal va-t-elle apprendre de New York en matière de protestation et de police ?\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/044a906ff7972672/\n\n2. Alliance Cheerleading : un départ au-delà des attentes\n✍️ Laury-Ann Savard · La Pige\nhttps://le-radar.ca/article/b0cb8719d66bcd4f/\n\n3. S’unir pour contrer l’insécurité alimentaire\n✍️ Sarah Gendreau Simoneau · Le Collectif\nhttps://le-radar.ca/article/aa9f16be6a64e9f6/\n\n4. En France, la colère lycéenne gagne tout le pays\n✍️ Elise Miara · Quartier Libre\nhttps://le-radar.ca/article/dac64fa8d6a7b3df/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Rouge et Or (ULaval) 3-0 Piranhas (ÉTS) · Final · ven. 20 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏈 Football (H) · Titans (Limoilou) 39-21 Géants (Saint-Jean-sur-Richelieu) · Final · ven. 20 nov.\n🏐 Volleyball (F) · Inuk (UQAC) reçoit Patriotes (UQTR) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nThe Live Wire Show · CJLO 1690AM · sam. 21 nov. · 9 h\nMaking Contact/Anything Goes · CKUT 90,3 · sam. 21 nov. · 10 h\nUn Samedi d'Ici · CHYZ 94,3 · sam. 21 nov. · 12 h\nPalmarès CHOQ.ca · CHOQ.ca · sam. 21 nov. · 15 h\nDisconomique · CISM 89,3 · sam. 21 nov. · 16 h 30\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #Québec",
-   "instagram": "☀️ La une du matin du Radar · samedi 21 novembre\n\n1. Montréal va-t-elle apprendre de New York en matière de protestation et de police ?\n✍️ Nicolas Tremblay · The Link\n\n2. Alliance Cheerleading : un départ au-delà des attentes\n✍️ Laury-Ann Savard · La Pige\n\n3. S’unir pour contrer l’insécurité alimentaire\n✍️ Sarah Gendreau Simoneau · Le Collectif\n\n4. En France, la colère lycéenne gagne tout le pays\n✍️ Elise Miara · Quartier Libre\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Rouge et Or (ULaval) 3-0 Piranhas (ÉTS) · Final · ven. 20 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 88-85 Rouge et Or (ULaval) · Final · jeu. 19 nov.\n🏈 Football (H) · Titans (Limoilou) 39-21 Géants (Saint-Jean-sur-Richelieu) · Final · ven. 20 nov.\n🏐 Volleyball (F) · Inuk (UQAC) reçoit Patriotes (UQTR) · sam. 21 nov. · 13 h\n🏀 Basketball (H) · Citadins (UQAM) reçoit Stingers (Concordia) · sam. 21 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nThe Live Wire Show · CJLO 1690AM · sam. 21 nov. · 9 h\nMaking Contact/Anything Goes · CKUT 90,3 · sam. 21 nov. · 10 h\nUn Samedi d'Ici · CHYZ 94,3 · sam. 21 nov. · 12 h\nPalmarès CHOQ.ca · CHOQ.ca · sam. 21 nov. · 15 h\nDisconomique · CISM 89,3 · sam. 21 nov. · 16 h 30\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Yann Rifflard\n\n#MédiasÉtudiants #Concordia #CégepDeJonquière #UdeS #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the link",
-   "concordia",
-   "la pige",
-   "cégepdejonquière",
-   "le collectif"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, samedi 21 novembre. À la une : Montréal va-t-elle apprendre de New York en matière de protestation et de police ?, par Nicolas Tremblay, The Link. Aussi : Alliance Cheerleading : un départ au-delà des attentes (Laury-Ann Savard, La Pige) ; S’unir pour contrer l’insécurité alimentaire (Sarah Gendreau Simoneau, Le Collectif) ; En France, la colère lycéenne gagne tout le pays (Elise Miara, Quartier Libre). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/00860c479aca3f8503e55bc92eea223b95dc4c3e/une/2026-11-21/matin-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/00860c479aca3f8503e55bc92eea223b95dc4c3e/une/2026-11-21/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-21T12:38:32.328Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2t4lqk6cp2v",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2t4lqk6cp2v"
-   },
-   "mastodon": {
-    "at": "2026-11-21T12:38:34.928Z",
-    "url": "https://piaille.fr/@leradar/117654468348563112",
-    "id": "117654468348563112"
-   },
-   "x": {
-    "at": "2026-11-21T12:38:37.828Z",
-    "id": "6b0190cb0247969092cf9880",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-21T12:38:39.152Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833895497447178240",
-    "id": "833895497447178240"
-   },
-   "facebook": {
-    "at": "2026-11-21T12:38:44.811Z",
-    "id": "6b0190cf846b0ee9070916e8",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-21T12:38:55.396Z",
-    "id": "6b0190d5846b0ee9070919bd",
-    "status": ""
-   }
-  }
- },
- "2026-11-21:soir": {
-  "key": "2026-11-21:soir",
-  "at": "2026-11-22T00:15:47.394Z",
-  "ids": [
-   "7d286ce6138b61f9",
-   "3679e4b0d3ff8fd9"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n▪️ Cinq nouvelles de la semaine — Samuel Girard · Quartier Libre\n\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n2. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #ULaval #Québec",
-   "x": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n▪️ Cinq nouvelles de la semaine — Samuel Girard · Quartier Libre\n\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n#MédiasÉtudiants #Québec",
-   "tumblr": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n2. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Stingers (Concordia) 54-46 Citadins (UQAM) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nScreamers · CJLO 1690AM · sam. 21 nov. · 19 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n2. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Stingers (Concordia) 54-46 Citadins (UQAM) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nScreamers · CJLO 1690AM · sam. 21 nov. · 19 h\nMasters At Work · CKUT 90,3 · sam. 21 nov. · 19 h\nInfiniBIT! · CISM 89,3 · sam. 21 nov. · 19 h\nD'amour et de sexe · CHOQ.ca · sam. 21 nov. · 22 h\nPalmarès CHYZ · CHYZ 94,3 · dim. 22 nov. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · samedi 21 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-21-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n2. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Stingers (Concordia) 54-46 Citadins (UQAM) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nScreamers · CJLO 1690AM · sam. 21 nov. · 19 h\nMasters At Work · CKUT 90,3 · sam. 21 nov. · 19 h\nInfiniBIT! · CISM 89,3 · sam. 21 nov. · 19 h\nD'amour et de sexe · CHOQ.ca · sam. 21 nov. · 22 h\nPalmarès CHYZ · CHYZ 94,3 · dim. 22 nov. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "instagram": "🌙 La une du soir du Radar · samedi 21 novembre\n\n1. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\n\n2. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Stingers (Concordia) 54-46 Citadins (UQAM) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nScreamers · CJLO 1690AM · sam. 21 nov. · 19 h\nMasters At Work · CKUT 90,3 · sam. 21 nov. · 19 h\nInfiniBIT! · CISM 89,3 · sam. 21 nov. · 19 h\nD'amour et de sexe · CHOQ.ca · sam. 21 nov. · 22 h\nPalmarès CHYZ · CHYZ 94,3 · dim. 22 nov. · 10 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Mathilde Ségar\n\n#MédiasÉtudiants #UdeM #ULaval #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem",
-   "impact campus",
-   "ulaval"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, samedi 21 novembre. À la une : Cinq nouvelles de la semaine, par Samuel Girard, Quartier Libre. Aussi : Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale (Léann Laquerre, Impact Campus). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/dab90f22be75f63e81280c0ed46546fb5813e617/une/2026-11-21/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/dab90f22be75f63e81280c0ed46546fb5813e617/une/2026-11-21/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-22T00:15:49.911Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2udkm2nso22",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2udkm2nso22"
-   },
-   "mastodon": {
-    "at": "2026-11-22T00:15:51.882Z",
-    "url": "https://piaille.fr/@leradar/117657210177072161",
-    "id": "117657210177072161"
-   },
-   "x": {
-    "at": "2026-11-22T00:15:54.614Z",
-    "id": "6b023438d864a011058541b1",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-22T00:15:55.591Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833939366506348544",
-    "id": "833939366506348544"
-   },
-   "facebook": {
-    "at": "2026-11-22T00:16:00.004Z",
-    "id": "6b02343bd864a011058542ae",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-22T00:16:11.509Z",
-    "id": "6b023441cc364169c115c791",
-    "status": ""
-   }
-  }
- },
  "2026-11-22:matin": {
   "key": "2026-11-22:matin",
   "at": "2026-11-22T12:38:09.719Z",
@@ -1552,7 +1409,8 @@
   "02dfb134b744e956",
   "c4d8dd3d15383e66",
   "3ddd6e3b52b5ecf7",
-  "fcf4e86ff3cfdb4c"
+  "fcf4e86ff3cfdb4c",
+  "6a3aee2c01429be8"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3324,6 +3182,75 @@
    "instagram-story": {
     "at": "2026-12-12T13:54:13.818Z",
     "id": "6b1d51fc6424bceeb21dac3c",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-12:soir": {
+  "key": "2026-12-12:soir",
+  "at": "2026-12-13T01:07:45.978Z",
+  "ids": [
+   "6a3aee2c01429be8"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\n▪️ Le boycottage comme acte militant — Bertrand Duquenne · Quartier Libre\n\nhttps://le-radar.ca/article/6a3aee2c01429be8/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\n1. Le boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\nhttps://le-radar.ca/article/6a3aee2c01429be8/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
+   "x": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\nLe boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\n\nhttps://le-radar.ca/\n\n#UdeM #Montréal",
+   "tumblr": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\n1. Le boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\nhttps://le-radar.ca/article/6a3aee2c01429be8/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nMasters At Work · CKUT 90,3 FM · sam. 12 déc. · 19 h\nMix Anglo · CISM 89,3 FM · sam. 12 déc. · 20 h 30\nThe Spacious Astrology Playlist · CJLO 1690AM · sam. 12 déc. · 21 h\nD'amour et de sexe · CHOQ.ca · sam. 12 déc. · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 13 déc. · 10 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\n1. Le boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\nhttps://le-radar.ca/article/6a3aee2c01429be8/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nMasters At Work · CKUT 90,3 FM · sam. 12 déc. · 19 h\nMix Anglo · CISM 89,3 FM · sam. 12 déc. · 20 h 30\nThe Spacious Astrology Playlist · CJLO 1690AM · sam. 12 déc. · 21 h\nD'amour et de sexe · CHOQ.ca · sam. 12 déc. · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 13 déc. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Le boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\nhttps://le-radar.ca/article/6a3aee2c01429be8/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\nMasters At Work · CKUT 90,3 FM · sam. 12 déc. · 19 h\nMix Anglo · CISM 89,3 FM · sam. 12 déc. · 20 h 30\nThe Spacious Astrology Playlist · CJLO 1690AM · sam. 12 déc. · 21 h\nD'amour et de sexe · CHOQ.ca · sam. 12 déc. · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 13 déc. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-12-soir/\n\nLe boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · samedi 12 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Le boycottage comme acte militant\n✍️ Bertrand Duquenne · Quartier Libre\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n🏀 Basketball (F) · Spartiates (Cégep Vieux-Montréal) 20-0 Gauloises (Rosemont) · Final · jeu. 10 déc.\n\n📻 À l’écoute (radio étudiante) :\n\nMasters At Work · CKUT 90,3 FM · 19 h\nMix Anglo · CISM 89,3 FM · 20 h 30\nThe Spacious Astrology Playlist · CJLO 1690AM · 21 h\nD'amour et de sexe · CHOQ.ca · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 13 déc. · 10 h\n\nToute la une : le-radar.ca\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, samedi 12 décembre. À la une : Le boycottage comme acte militant, par Bertrand Duquenne, Quartier Libre. Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b96cdd6c80a1e22581fb443c2797709e07a3de16/une/2026-12-12/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/b96cdd6c80a1e22581fb443c2797709e07a3de16/une/2026-12-12/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b96cdd6c80a1e22581fb443c2797709e07a3de16/une/2026-12-12/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-13T01:07:47.985Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4jaaujxoy2h",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4jaaujxoy2h"
+   },
+   "mastodon": {
+    "at": "2026-12-13T01:07:50.520Z",
+    "url": "https://piaille.fr/@leradar/117776323076612942",
+    "id": "117776323076612942"
+   },
+   "x": {
+    "at": "2026-12-13T01:07:52.777Z",
+    "id": "6b1defe7cc218f1d9777c97a",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-13T01:08:02.352Z",
+    "id": "6b1defe9bee0e9daaeb0ad13",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-13T01:08:20.342Z",
+    "id": "6b1deffe2efac0defceaffb9",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-13T01:08:29.176Z",
+    "id": "6b1df004bee0e9daaeb0b459",
     "status": "sent"
    }
   }
