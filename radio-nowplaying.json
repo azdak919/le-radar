@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:05:34.441Z",
+  "updatedAt": "2026-12-13T10:07:31.964Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T08:04:51.401Z"
+      "checkedAt": "2026-12-13T10:06:39.675Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T08:05:04.806Z"
+      "checkedAt": "2026-12-13T10:06:53.062Z"
     },
     "ckut": {
       "id": "ckut",
@@ -73,21 +73,21 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T08:05:07.601Z"
+      "checkedAt": "2026-12-13T10:06:56.111Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "CJLO Late Night",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "01:00",
         "end": "06:00",
         "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "Sun Ra, Sun Rise",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/sun-ra-sun-rise"
@@ -95,39 +95,33 @@
       "track": "",
       "showTitle": "CJLO Late Night",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T08:05:22.490Z"
+      "checkedAt": "2026-12-13T10:07:20.553Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "Remix ta console (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "10:00",
         "end": "11:30",
         "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T08:05:23.525Z"
+      "checkedAt": "2026-12-13T10:07:21.510Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +134,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Saidan - Beat To Death",
+      "track": "Zéa Calla - Fol-Phoenix",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +145,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T08:05:34.091Z"
+      "checkedAt": "2026-12-13T10:07:31.613Z"
     }
   }
 }
