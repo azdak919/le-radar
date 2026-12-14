@@ -946,8 +946,11 @@
   "nets": {
    "facebook": {
     "attempts": 1,
-    "failed": true,
-    "error": "Buffer createPost refusé : Invalid post: Image could not be read from its URL."
+    "failed": false,
+    "error": "Buffer createPost refusé : Invalid post: Image could not be read from its URL.",
+    "at": "2026-12-14T12:54:42.489Z",
+    "id": "6b1fe712b61c0e45aefe1eba",
+    "dueAt": "2026-12-14T17:00:00.000Z"
    },
    "x": {
     "at": "2026-12-14T12:38:30.778Z",
