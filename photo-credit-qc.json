@@ -1,17 +1,52 @@
 {
-  "updated": "2026-12-14T16:10:50.339Z",
-  "total": 1380,
-  "withImage": 1237,
-  "withCredit": 1237,
-  "cited": 866,
+  "updated": "2026-12-14T16:40:25.454Z",
+  "total": 1385,
+  "withImage": 1242,
+  "withCredit": 1242,
+  "cited": 871,
   "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 6,
+  "citedNew": 4,
+  "fallbackNew": 56,
   "samples": [
+    {
+      "title": "De la lecture pendant les vacances des Fêtes",
+      "source": "Le Collectif",
+      "credit": "Photo : Éditions XYZ – Éditions marchand de feuilles – Éditions Fides",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Fanny revient en format série juste à temps pour les Fêtes",
+      "source": "Le Collectif",
+      "credit": "Photo : Fanny",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Les manèges militaires de Sherbrooke : un patrimoine à préserver",
+      "source": "Le Collectif",
+      "credit": "Photo : Ville de Sherbrooke",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Après la COP31, Québec et l’UdeS débattent de l’action climatique",
+      "source": "Le Collectif",
+      "credit": "Photo : Wikimedia Commons",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
     {
       "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
       "source": "Quartier Libre",
