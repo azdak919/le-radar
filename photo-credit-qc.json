@@ -1,15 +1,44 @@
 {
-  "updated": "2026-12-14T08:13:09.972Z",
-  "total": 1375,
-  "withImage": 1194,
-  "withCredit": 1194,
-  "cited": 835,
-  "pending": 237,
+  "updated": "2026-12-14T10:11:25.598Z",
+  "total": 1379,
+  "withImage": 1217,
+  "withCredit": 1217,
+  "cited": 849,
+  "pending": 246,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 4,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "De l’UdeS à la Cour suprême, le parcours d’Anne-Frédérique Girard",
+      "source": "Le Collectif",
+      "credit": "Photo : Gracieuseté Cliche Avocats",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "La diffamation et le droit d’auteur sur les réseaux sociaux",
+      "source": "Le Collectif",
+      "credit": "Photo : Unsplash",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Noël à travers le monde",
+      "source": "Le Collectif",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
