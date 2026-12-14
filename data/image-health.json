@@ -1,12 +1,24 @@
 {
-  "at": "2026-12-14T01:08:56.078Z",
+  "at": "2026-12-14T02:39:39.027Z",
   "cards": 1375,
-  "probedCards": 4,
+  "probedCards": 147,
   "queueDeferred": 0,
-  "urls": 4,
-  "broken": 1,
+  "urls": 136,
+  "broken": 2,
   "repaired": 1,
   "items": [
+    {
+      "source": "Impact Campus",
+      "title": "STEP : vers une grève pour la fin de session?",
+      "link": "https://impactcampus.ca/actualites/step-vers-une-greve-pour-la-fin-de-session/",
+      "field": "image",
+      "variant": "",
+      "url": "http://impactcampus.ca/wp-content/uploads/2026/11/step.png",
+      "status": 403,
+      "type": "text/html; charset=utf-8",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "The Campus",
       "title": "Battling Adversity",
