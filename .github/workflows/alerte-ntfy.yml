@@ -1,0 +1,88 @@
+name: Alerte ntfy
+
+# Envoie une notification ntfy quand un workflow échoue sur main.
+# « Alerte ntfy » n'est pas dans la liste : ce workflow ne se déclenche pas lui-même.
+# Un seul curl, au plus 2 minutes, pour économiser les minutes Actions.
+on:
+  workflow_run:
+    workflows:
+      - "Android version prep"
+      - "Archive Student Journalism"
+      - "Bluesky — supprimer une publication"
+      - "Claude Code Review"
+      - "Claude Code"
+      - "Dependabot auto-merge"
+      - "Déploiement — Worker news-trigger (Cloudflare)"
+      - "Detect Radio Schedule Drift"
+      - "Discover & Maintain News Sources"
+      - "Guard Harvest Freshness"
+      - "Weekly Maintenance (full pipeline)"
+      - "Mastodon — mettre à jour bannière et avatar"
+      - "Mobile release"
+      - "Mobile"
+      - "Pages deploy (artifact)"
+      - "Platform Health"
+      - "Probe Indigenous MT engines"
+      - "Retro-crawl Historical Metadata"
+      - "Revue — aperçu (PR, sans publication)"
+      - "Revue — semaine"
+      - "Revue — aperçu des huit textes"
+      - "Revue — matin et soir"
+      - "Social — essai des accroches anglophones (aucune publication)"
+      - "Social — Bluesky abonnements"
+      - "Social — Bluesky (@le-radar.ca)"
+      - "Social — contrôle Buffer Instagram (lecture seule)"
+      - "Social — Buffer (X @le_radar_ca, Pages Facebook et LinkedIn)"
+      - "Social — supprimer UNE publication contenant du CDATA"
+      - "Social — Interactions (Bluesky, Tumblr, Mastodon)"
+      - "Social — Formats natifs (résultats de la fin de semaine, À écouter ce soir)"
+      - "Social — Envoi Instagram ponctuel (unes 20-21 nov.)"
+      - "Social — Mastodon (@leradar@piaille.fr)"
+      - "Social — Story match du jour"
+      - "Social — purge complète (toutes les publications)"
+      - "Social — remplacer les résultats (fin de semaine)"
+      - "Social — correction de crédit (supprimer et republier)"
+      - "Social — La revue (carrousel)"
+      - "Social — Logo d'équipe depuis Commons"
+      - "Social — Tumblr (le-radar-ca.tumblr.com)"
+      - "Social — Aperçu de la une (PR, sans envoi)"
+      - "Social — La une du matin et du soir"
+      - "Social — Bilan hebdomadaire des interactions"
+      - "Update Institutions Catalogue"
+      - "Update kit-media examples"
+      - "Update Student News"
+      - "Update Radio Now Playing"
+      - "Update Radio Schedules"
+      - "Update Student Sports (live)"
+      - "Update Student Sports (RSEQ)"
+      - "Update Radio Streams"
+      - "Vérification"
+      - "Verify Historical Article Links"
+      - "Verify Live Article Links"
+    types: [completed]
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  alerte:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Envoyer la notification ntfy
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DEPOT: ${{ github.event.repository.name }}
+          WORKFLOW: ${{ github.event.workflow_run.name }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          TITRE_COMMIT: ${{ github.event.workflow_run.display_title }}
+          LIEN: ${{ github.event.workflow_run.html_url }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "Secret NTFY_TOPIC absent."; exit 1; fi
+          curl -fsS --max-time 30 --retry 2 \
+            -H "Title: Échec CI : $DEPOT — $WORKFLOW" \
+            -H "Click: $LIEN" \
+            -H "Tags: x" \
+            --data "Commit ${SHA:0:7} : $TITRE_COMMIT" \
+            "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
