@@ -75,7 +75,10 @@ for (const it of items) {
   const src = pick(it, 'source').replace(/&amp;/g, '&');
   if (!src) continue;
   assert.ok(title.startsWith(src), `titre sans média en tête : ${title}`);
-  assert.ok(!title.slice(src.length).toLowerCase().includes(`: ${src.toLowerCase()}`), `média en double : ${title}`);
+  // « The Campus’ top five… » : le titre commence par le possessif du média, ce n'est
+  // pas un doublon « Média : Média : Titre » (10 déc. 2026).
+  const esc = src.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  assert.ok(!new RegExp(`:\\s${esc}(?![’'\\w])`, 'u').test(title.slice(src.length).toLowerCase()), `média en double : ${title}`);
   assert.ok(!/ – (\u00A0)?:|– –|:\s*$/.test(title), `séparateur vide : ${title}`);
   assert.match(title, /^[^:]+?( – [^:]+)?(\u00A0: |: )\S/u, `format : ${title}`);
 }

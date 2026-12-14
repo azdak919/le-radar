@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-01T06:07:56.683Z",
-  "total": 1215,
-  "withPhoto": 1093,
-  "withStock": 118,
-  "withCampusBank": 105,
-  "fullyCovered": 1187,
-  "leadReadyPhotos": 1170,
-  "pageScraped": 7,
-  "photosRecovered": 7,
-  "imagesCleared": 0,
-  "stockSearches": 3,
-  "stockFound": 17,
+  "updated": "2026-12-14T16:09:32.872Z",
+  "total": 1380,
+  "withPhoto": 1247,
+  "withStock": 124,
+  "withCampusBank": 110,
+  "fullyCovered": 1347,
+  "leadReadyPhotos": 1314,
+  "pageScraped": 13,
+  "photosRecovered": 13,
+  "imagesCleared": 1,
+  "stockSearches": 7,
+  "stockFound": 15,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -21,9 +27,21 @@
       "image": null
     },
     {
-      "title": "Blackface at McGill",
-      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
-      "reason": "stock-too-small",
+      "title": "Are university athletes students first, or employees?",
+      "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "One more year in purple for Gabrielle Santerre",
+      "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Bishop’s at the John Molson Sports Marketing Conference",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
+      "reason": "no-stock-match",
       "image": null
     },
     {

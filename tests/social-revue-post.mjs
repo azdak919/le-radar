@@ -92,6 +92,23 @@ assert.match(t.instagram.text, /📸 /, 'crédit photo');
 const igTags = t.instagram.text.match(/#[\p{L}\p{N}_]+/gu) || [];
 assert.ok(igTags.length >= 3 && igTags.length <= 5, `Instagram : 3 à 5 mots-clics (${igTags.length})`);
 assert.match(R.revueText('facebook', quiet, { limit: 1500 }).text, /Pas de nouvel article/);
+assert.match(R.revueText('facebook', quiet, { limit: 1500 }).text, /horaire des prochains matchs et radios étudiantes/);
+assert.doesNotMatch(R.revueText('x', quiet, { limit: 280 }).text, /0 article/);
+assert.match(R.revueText('x', quiet, { limit: 280 }).text, /Horaire des prochains matchs et radios étudiantes/);
+assert.doesNotMatch(R.revueText('tiktok', quiet, { limit: 2000, hashtags: 5 }).text, /week-end|0 article/i);
+{
+  const onlyRadio = { edition: model.edition, items: [], sports: { results: [], next: [] }, radio: model.radio, url: model.url, path: model.path };
+  const onlyGames = { edition: model.edition, items: [], sports: { results: [], next: model.sports.next }, radio: [], url: model.url, path: model.path };
+  assert.match(R.revueText('mastodon', onlyRadio, { limit: 500 }).text, /Horaires des radios étudiantes|horaires des radios étudiantes/);
+  assert.doesNotMatch(R.revueText('mastodon', onlyRadio, { limit: 500 }).text, /prochains matchs|0 article/);
+  assert.match(R.revueText('bluesky', onlyGames, { limit: 290 }).text, /Horaire des prochains matchs/);
+  assert.doesNotMatch(R.revueText('bluesky', onlyGames, { limit: 290 }).text, /radios étudiantes|0 article/);
+  assert.equal(R.videoForNet('x', { model: quiet, video: { url: 'https://le-radar.ca/v.mp4', file: '/tmp/v.mp4' } }), null);
+  assert.equal(R.videoForNet('x', { model: { items: model.items.slice(0, 1) }, video: { url: 'https://le-radar.ca/v.mp4' } }), null, '1 article : images');
+  const two = { items: model.items.slice(0, 2) };
+  assert.equal(R.videoForNet('x', { model: two, video: { url: 'https://le-radar.ca/v.mp4' } })?.url, 'https://le-radar.ca/v.mp4');
+  assert.equal(R.videoForNet('instagram', { model: { items: model.items }, video: { url: 'https://le-radar.ca/v.mp4' } }), null);
+}
 // Trop long : les dernières lignes d'articles tombent, le reste demeure.
 const short = R.revueText('facebook', model, { limit: 700 });
 assert.ok(short.len <= 700 && short.problems.length === 0 && /revues\/2026-11-25-soir/.test(short.text));
