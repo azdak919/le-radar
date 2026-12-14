@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:07:44.313Z",
+  "updatedAt": "2026-12-14T00:00:32.498Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T23:07:12.949Z"
+      "checkedAt": "2026-12-13T23:59:48.800Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T23:07:14.424Z"
+      "checkedAt": "2026-12-13T23:59:49.965Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T23:07:17.801Z"
+      "checkedAt": "2026-12-13T23:59:54.067Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Bills Country and Western Favourites",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/bills-country-and-western-favourites"
-      },
-      "next": {
         "title": "No Boundaries",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/no-boundaries"
       },
+      "next": {
+        "title": "Eastern Promises",
+        "source": "schedule",
+        "start": "20:00",
+        "end": "20:30",
+        "url": "http://www.cjlo.com/shows/eastern-promises"
+      },
       "track": "",
-      "showTitle": "Bills Country and Western Favourites",
+      "showTitle": "No Boundaries",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T23:07:31.875Z"
+      "checkedAt": "2026-12-14T00:00:22.952Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-13T23:07:33.211Z"
+      "checkedAt": "2026-12-14T00:00:24.014Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Shygirl - Mantra",
+      "track": "CDS2026",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-13T23:07:43.963Z"
+      "checkedAt": "2026-12-14T00:00:32.148Z"
     }
   }
 }
