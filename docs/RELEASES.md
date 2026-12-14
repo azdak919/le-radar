@@ -3,17 +3,20 @@
 Ce fichier suit l'état des trois canaux de diffusion du Radar. À mettre à jour à chaque
 déploiement notable, changement de cache du service worker ou étiquette Android.
 
-_Dernière mise à jour : 7 décembre 2026._
+_Dernière mise à jour : 14 décembre 2026._
 
 ## 1. Web (GitHub Pages, le-radar.ca)
 
 | Élément | Valeur |
 |---|---|
-| Dernier commit `main` déployé | `62ac249fb` — archive des articles étudiants dans la Wayback Machine (auto), 7 déc. 2026, 9 h 20 (HNE) |
-| Dernier changement de code déployé | `ccf05a973` — retrait des .md et de la documentation interne du site, #623, 3 déc. 2026, 21 h 13 (HNE) |
-| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `62ac249fb`) |
-| Date du déploiement | 7 décembre 2026, 9 h 28 (HNE) |
-| le-radar.ca | ✅ HTTP 200 (vérifié le 7 déc. 2026, 9 h 33 HNE) |
+| Dernier commit `main` déployé | `a11e18f39` — mise à jour des flux découverts (auto), 14 déc. 2026, 9 h 01 (HNE) |
+| Dernier changement de code déployé | `032463bec` — même photo en deux tailles WordPress n'est plus prise pour une bannière de rubrique, #633, 9 déc. 2026, 20 h 39 (HNE) |
+| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `a11e18f39`) |
+| Date du déploiement | 14 décembre 2026, 9 h 05 (HNE) |
+| le-radar.ca | ✅ HTTP 200 (vérifié le 14 déc. 2026, 9 h 33 HNE) |
+
+Un déploiement a échoué le 13 déc. 2026 à 14 h 20 (HNE), à l'étape `deploy-pages`
+(exécution sur `ec639ce1d`) ; le suivant a réussi à 14 h 46 (HNE), sur `760186236`.
 
 Le site se déploie automatiquement à chaque poussée sur `main`, par artefact depuis le 26 oct.
 (21 h 43 HAE, `41dc6e9bf`; retour arrière : `build_type=legacy`). Vérifier avec
@@ -122,10 +125,10 @@ Le cache hors ligne `radar-offline-v23` a été introduit par `330568e9e` (21 no
 | `android-v1.2.4` | 2026-10-25 | ✅ publiée (recette MR 54228 du 2026-10-26, saveur `fdroid` ; vue sur f-droid.org le 2026-11-02, après le 29 oct.) |
 | `android-v1.2.5` | 2026-11-01 (9 h 54 HNE, `82c39961e`) | ✅ publiée (recette `ef7a9107` du 2026-11-02, 1 h 33 HNE ; APK sur f-droid.org le 2026-11-04) |
 | `android-v1.2.6` | 2026-11-22 (14 h 27 HNE, `d57831334`) | ✅ publiée (recette `99fc6322` du 2026-11-23, 4 h 08 HNE, MR fdroiddata 58786 ; licence ajustée `c478f391` le 2026-11-23, 5 h 22 HNE ; APK sur f-droid.org le 2026-11-25) |
-| `android-v1.2.7` | 2026-12-02 (0 h 41 HNE, `71ec72fa9`) | ⏳ recette `0f31ea34` du 2026-12-03, 4 h 00 HNE ; pas encore sur f-droid.org |
+| `android-v1.2.7` | 2026-12-02 (0 h 41 HNE, `71ec72fa9`) | ✅ publiée (recette `0f31ea34` du 2026-12-03, 4 h 00 HNE ; ajoutée sur f-droid.org le 2026-12-07) |
 
-Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-12-07) :
-**1.2.6 (versionCode 11)** (suggérée ; 1.2.5 / 10 et 1.2.4 / 9 encore listées). Recette fdroiddata : CurrentVersion **1.2.7 (12)**. `main` est à **1.2.7 (versionCode 12)**.
+Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-12-14) :
+**1.2.7 (versionCode 12)** (suggérée ; 1.2.6 / 11 et 1.2.5 / 10 encore listées). Recette fdroiddata : CurrentVersion **1.2.7 (12)**. `main` est à **1.2.7 (versionCode 12)**.
 
 F-Droid construit par lots ; compter quelques jours à une semaine après l'étiquette.
 L'APK embarque son propre code (pas de `server.url`) ; seules les données viennent de
@@ -133,10 +136,11 @@ le-radar.ca en direct.
 
 ### Changements pas encore dans l'APK (après `android-v1.2.7`)
 
-Aucun changement dans `mobile/` depuis l'étiquette.
+Aucun changement dans `android/` ni dans `mobile/` depuis l'étiquette.
 
 Côté site :
 
+- `032463bec` — même photo en deux tailles WordPress n'est plus prise pour une bannière de rubrique (#633) ; le détecteur sert à la collecte des images, pas au code embarqué.
 - `ccf05a973` — retrait des .md et de la documentation interne du site (#623).
 - `7e868c83a` — un test rouge ne retient plus jamais les articles à la collecte (#627).
 - `9506daa51`, `b4b4ab7fa` — cache de traduction en lecture seule, plus d'auto-fusion des majeures, actions GitHub épinglées sur un SHA (#624, #625).
