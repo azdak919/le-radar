@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T03:35:23.828Z",
+  "updated": "2026-12-05T15:56:57.991Z",
   "sources": {
     "la-pige": {
       "strategy": "wordpress-rest",
@@ -160,14 +160,15 @@
     },
     "the-plant": {
       "strategy": "unsupported",
-      "lastAttemptAt": "2026-12-02T03:35:22.299Z",
+      "lastAttemptAt": "2026-12-05T15:56:57.395Z",
       "error": null,
       "retryAt": null,
-      "windowStart": "2023-12-02T09:35:16.491Z",
+      "windowStart": "2023-12-05T21:56:52.186Z",
       "windowYears": 3,
-      "nextPage": 5,
+      "nextPage": null,
       "totalPages": 8,
-      "lastSuccessAt": "2026-12-02T03:35:22.299Z"
+      "lastSuccessAt": "2026-12-05T15:56:57.395Z",
+      "completedAt": "2026-12-05T15:56:57.395Z"
     },
     "the-tribune": {
       "strategy": "wordpress-rest",

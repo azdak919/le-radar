@@ -1,45 +1,43 @@
 {
-  "updatedAt": "2026-12-03T16:18:16.327Z",
+  "updatedAt": "2026-12-14T16:37:20.110Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Sons de Cloches",
-        "source": "api-live",
-        "start": "10:00",
+        "title": "APRIORI",
+        "source": "schedule",
+        "start": "11:00",
         "end": "12:00",
-        "url": "https://chyz.ca/emission/sons-de-cloches/"
+        "url": "https://chyz.ca/emission/apriori/"
       },
       "next": {
-        "title": "Chéri.e, j’arrive!",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+        "title": "Little Songs On The Prairie",
+        "source": "schedule",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/little-songs-on-the-prairie/"
       },
       "track": "",
-      "showTitle": "Sons de Cloches",
+      "showTitle": "APRIORI",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live",
-        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:17:53.367Z"
+      "checkedAt": "2026-12-14T16:36:40.261Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La grande ludothèque",
+        "title": "L'alter ego",
         "source": "schedule",
         "start": "11:00",
         "end": "13:00",
-        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
+        "url": "https://cism893.ca/emissions/lalter-ego"
       },
       "next": {
         "title": "Le palmarès",
@@ -49,32 +47,32 @@
         "url": "https://cism893.ca/emissions/palmares-de-cism"
       },
       "track": "",
-      "showTitle": "La grande ludothèque",
+      "showTitle": "L'alter ego",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:06.616Z"
+      "checkedAt": "2026-12-14T16:36:53.677Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Under The Olive Tree",
+        "title": "All Things Campus",
         "source": "api-live",
         "start": "11:00",
         "end": "12:00"
       },
       "next": {
-        "title": "Venus Radio",
+        "title": "World Skip The Beat",
         "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
       "track": "",
-      "showTitle": "Under The Olive Tree",
+      "showTitle": "All Things Campus",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,72 +80,60 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:10.329Z"
+      "checkedAt": "2026-12-14T16:36:55.989Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Chi and Ri",
+        "title": "I Think You Might Like This",
         "source": "schedule-live",
         "start": "11:00",
         "end": "12:00",
-        "url": "http://www.cjlo.com/shows/chi-and-ri"
+        "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
       },
       "next": {
-        "title": "The Power Hour",
+        "title": "Twang City",
         "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
-        "url": "http://www.cjlo.com/shows/the-power-hour"
+        "url": "http://www.cjlo.com/shows/twang-city"
       },
       "track": "",
-      "showTitle": "Chi and Ri",
+      "showTitle": "I Think You Might Like This",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:12.314Z"
+      "checkedAt": "2026-12-14T16:37:09.805Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "À nous le futur",
-        "source": "schedule-live",
-        "start": "11:00",
-        "end": "11:59",
-        "url": "https://www.cfak.ca/balados/a-nous-le-futur"
-      },
+      "current": null,
       "next": {
-        "title": "Le DOUZE",
-        "source": "schedule-live",
+        "title": "Le Ré-show : Deuxième service (En rediffusion)",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
-        "url": "https://www.cfak.ca/balados/le-douze"
+        "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
       },
       "track": "",
-      "showTitle": "À nous le futur",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-03T16:18:13.713Z"
+      "checkedAt": "2026-12-14T16:37:11.130Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Altitude",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "slug": "altitude"
-      },
+      "current": null,
       "next": {
         "title": "Onde de CHOQ",
         "source": "api-live",
@@ -155,8 +141,8 @@
         "end": "13:45",
         "slug": "onde-de-choq"
       },
-      "track": "episode1Altitudevf",
-      "showTitle": "Altitude",
+      "track": "GAYANCE - Kind Silence feat. funkywhat",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -166,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-03T16:18:15.976Z"
+      "checkedAt": "2026-12-14T16:37:19.760Z"
     }
   }
 }

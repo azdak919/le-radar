@@ -39,6 +39,15 @@ hits = await L.findRubricBanners([a, b, c], { store: s2, fingerprint: async () =
 assert.ok(hits.has(a) && hits.has(b) && !hits.has(c));
 assert.equal(s2.generic.length, 1);
 
+// Même fichier en deux tailles WordPress sur deux billets (Quartier Libre, 9 déc. 2026) :
+// photo reprise, pas une bannière → gardée, rien d'appris.
+const s3 = { generic: [], cache: {} };
+const q1 = { source: 'Quartier Libre', image: 'https://quartierlibre.ca/wp-content/uploads/2026/11/21_mouvement-lyceenjpeg.jpeg' };
+const q2 = { source: 'Quartier Libre', image: 'https://quartierlibre.ca/wp-content/uploads/2026/11/21_mouvement-lyceenjpeg-1024x683.jpeg' };
+hits = await L.findRubricBanners([q1, q2], { store: s3, fingerprint: async () => '1234567890abcdef' });
+assert.equal(hits.size, 0, 'photo reprise prise pour une bannière');
+assert.equal(s3.generic.length, 0);
+
 // Données publiées : aucune image du fil n'est une bannière connue ; l'article signalé n'a plus la bannière.
 const news = JSON.parse(fs.readFileSync(new URL('../news.json', import.meta.url)));
 const real = L.loadStore();

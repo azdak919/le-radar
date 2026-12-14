@@ -101,3 +101,12 @@ jobs:
           fi
           git commit -m "chore(ops): harvest freshness catch-up"
           bash scripts/bot-push.sh --regen "node scripts/generate-seo.js --update --sports-only"
+
+      # Relancer ne répare pas un bot qui récolte mais ne pousse plus
+      # (contrôle avant push rouge, runs verts). Au-delà de l'alarme, le
+      # gardien passe au rouge : courriel d'échec au lieu du silence.
+      - name: Alarm on stuck harvest
+        if: steps.eval.outputs.stuck != ''
+        run: |
+          echo "::error::Récolte bloquée (${{ steps.eval.outputs.stuck }}) : aucune publication depuis plus de 4 h malgré les relances. Voir le journal d'Update Student News (bot-prepush-check)."
+          exit 1
