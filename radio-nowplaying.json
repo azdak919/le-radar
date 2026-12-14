@@ -1,79 +1,78 @@
 {
-  "updatedAt": "2026-12-07T01:37:19.508Z",
+  "updatedAt": "2026-12-14T16:37:20.110Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Le Monde d'Erik Arsenault - 10 ans",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
+        "title": "APRIORI",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/apriori/"
       },
       "next": {
-        "title": "Kurdistan, Ici et là-bas",
-        "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "https://chyz.ca/emission/kurdistan-ici-et-la-bas/"
+        "title": "Little Songs On The Prairie",
+        "source": "schedule",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/little-songs-on-the-prairie/"
       },
       "track": "",
-      "showTitle": "Le Monde d'Erik Arsenault - 10 ans",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-07T01:36:38.189Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "20:30",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
-        "title": "Basses fréquences (reprise)",
-        "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/basses-frequences"
-      },
-      "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "APRIORI",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T01:36:51.571Z"
+      "checkedAt": "2026-12-14T16:36:40.261Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "L'alter ego",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/lalter-ego"
+      },
+      "next": {
+        "title": "Le palmarès",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "https://cism893.ca/emissions/palmares-de-cism"
+      },
+      "track": "",
+      "showTitle": "L'alter ego",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-14T16:36:53.677Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Country Classics",
+        "title": "All Things Campus",
         "source": "api-live",
-        "start": "20:00",
-        "end": "21:00"
+        "start": "11:00",
+        "end": "12:00"
       },
       "next": {
-        "title": "Cha Cha In Blue",
+        "title": "World Skip The Beat",
         "source": "api-live",
-        "start": "21:00",
-        "end": "23:00"
+        "start": "12:00",
+        "end": "14:00"
       },
       "track": "",
-      "showTitle": "Country Classics",
+      "showTitle": "All Things Campus",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,74 +80,68 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T01:36:54.458Z"
+      "checkedAt": "2026-12-14T16:36:55.989Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Towards A Common Horizon",
+        "title": "I Think You Might Like This",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/towards-a-common-horizon"
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
       },
       "next": {
-        "title": "Afro Archives",
+        "title": "Twang City",
         "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/afro-archives"
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/twang-city"
       },
       "track": "",
-      "showTitle": "Towards A Common Horizon",
+      "showTitle": "I Think You Might Like This",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T01:37:08.609Z"
+      "checkedAt": "2026-12-14T16:37:09.805Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Dichotomie 88.3 (En rediffusion)",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion"
-      },
+      "current": null,
       "next": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:01",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "title": "Le Ré-show : Deuxième service (En rediffusion)",
+        "source": "schedule",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Dichotomie 88.3 (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-07T01:37:10.133Z"
+      "checkedAt": "2026-12-14T16:37:11.130Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Les rois de l'arène",
+        "title": "Onde de CHOQ",
         "source": "api-live",
-        "start": "05:00",
-        "end": "07:00",
-        "slug": "les-rois-de-larene"
+        "start": "13:00",
+        "end": "13:45",
+        "slug": "onde-de-choq"
       },
-      "track": "Loïc Lafrance - 400 CROIX",
+      "track": "GAYANCE - Kind Silence feat. funkywhat",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -159,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-07T01:37:19.158Z"
+      "checkedAt": "2026-12-14T16:37:19.760Z"
     }
   }
 }
