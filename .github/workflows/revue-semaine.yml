@@ -1,0 +1,98 @@
+name: Revue — semaine
+
+# « La revue de la semaine », le samedi matin (≈ 8 h, heure de Montréal) : le meilleur des revues quotidiennes
+# du samedi au vendredi précédents (scripts/revue/revue-semaine.mjs), page /revues/AAAA-MM-JJ-semaine/, PDF, flux RSS.
+# Aucun appel à l'IA : articles et résumés viennent de data/revue/reviews/*.json (déjà vérifiés, revérifiés au rendu).
+# INTERRUPTEUR : data/revue/config.json `publish`, comme les revues quotidiennes.
+# Crons en UTC : 12 h 47 = 7 h 47 HNE / 8 h 47 HAE ; secours si le premier passage est en retard ou abandonné.
+# La porte ne republie pas une revue de la semaine déjà dans l'index.
+on:
+  schedule:
+    - cron: '47 12 * * 6'
+    - cron: '17,47 13 * * 6'
+    - cron: '17 15 * * 6'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Samedi AAAA-MM-JJ à (re)publier (vide = samedi courant, selon la porte)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+env:
+  FORBIDDEN_NAMES: ${{ secrets.FORBIDDEN_NAMES }}
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.g.outputs.due || (inputs.day != '' && 'true') || 'false' }}
+      id: ${{ steps.g.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            data
+            mobile/app/js
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - id: g
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.day != '') }}
+        run: node scripts/revue/revue-semaine.mjs --gate
+
+  revue:
+    needs: gate
+    if: needs.gate.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: data-writers-site
+      cancel-in-progress: false
+      queue: max
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install chromium --with-deps
+      - name: Revue de la semaine (sélection, pages)
+        id: revue
+        env:
+          REVUE_DAY: ${{ inputs.day || '' }}
+        run: |
+          if [ -n "${REVUE_DAY}" ]; then
+            node scripts/revue/revue-semaine.mjs --day "$REVUE_DAY"
+          else
+            node scripts/revue/revue-semaine.mjs
+          fi
+      - name: Flux RSS
+        if: steps.revue.outcome == 'success'
+        continue-on-error: true
+        run: node scripts/generate-feed.js --update
+      - name: PDF
+        if: steps.revue.outcome == 'success' && env.REVUE_PUBLISHED_ID != ''
+        run: |
+          node scripts/revue/revue-pdfs.mjs --id "$REVUE_PUBLISHED_ID" || echo "::warning::PDF de ${REVUE_PUBLISHED_ID} non générés ; la page sera tout de même publiée."
+          node scripts/revue/revue-pdfs.mjs --sync-only --id "$REVUE_PUBLISHED_ID"
+      - name: Commit et publication
+        if: steps.revue.outcome == 'success' && env.REVUE_PUBLISHED_ID != ''
+        run: |
+          git add revues revue data/revue sitemap-news.xml robots.txt feed.xml
+          git diff --cached --quiet && { echo "Rien à publier."; exit 0; }
+          git config user.name "Azdak"
+          git config user.email "azdak-qc@proton.me"
+          git commit -s -m "bot(revue): ${REVUE_PUBLISHED_ID}"
+          GITHUB_REF_NAME=main bash scripts/bot-push.sh --verify "node -e 'JSON.parse(require(\"fs\").readFileSync(\"data/revue/index.json\"))'" --regen "node scripts/generate-feed.js --update && node scripts/revue/revue-run.mjs --rebuild && node scripts/revue/revue-pdfs.mjs --id \"${REVUE_PUBLISHED_ID}\"; node scripts/revue/revue-pdfs.mjs --sync-only --id \"${REVUE_PUBLISHED_ID}\""

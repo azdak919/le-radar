@@ -19,10 +19,12 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
-import { socialModel, withVenues } from './revue-social-pick.mjs';
+import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
+import { publishRevueVideo } from './revue-video-encode.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, carouselAlts, W: LI_W, H: LI_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, dropBrokenCoverCards, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { revueWantsVideo } = createRequire(import.meta.url)('./revue-video.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
@@ -70,15 +72,91 @@ async function printEdition(browser, id) {
     let n = 0;
     for (const f of document.querySelectorAll('figure')) {
       const im = f.querySelector('img');
-      if (im && !im.naturalWidth) { f.remove(); n++; }
+      if (im && !im.naturalWidth) { f.remove(); n++; continue; }
+      // Photo en bande (plus de 2,2 fois plus large que haute) : imprimée sur toute la colonne (revue.css, .is-strip).
+      if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight > 2.2) f.classList.add('is-strip');
     }
     return n;
   });
   if (dropped) console.log(`   ${dropped} figure(s) sans image retirée(s) de l'impression`);
   await page.emulateMedia({ media: 'print' });
+  // Calibrage : si une version resserrée (revue.css, html.revue-fit-1 / -2) tient sur moins de pages, on la garde.
+  // Sans lui, quelques lignes de météo débordaient seules sur une dernière page (revue du soir du 30 nov. 2026).
+  const pagesOf = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+  const setFit = (n) => page.evaluate((k) => { const c = document.documentElement.classList; c.remove('revue-fit-1', 'revue-fit-2', 'revue-fit-3', 'revue-fit-air-1', 'revue-fit-air-2'); if (k === 3) c.add('revue-fit-2'); if (k) c.add(`revue-fit-${k}`); }, n);
+  // Remplissage de la dernière page : hauteur imprimée (dernière rangée de pixels non blancs au-dessus du pied de page)
+  // rapportée à la hauteur utile, sur un rendu en gris à 20 ppp (pdftoppm). Compter les lignes de texte trompait :
+  // une grille de jeux compte beaucoup de lignes courtes pour peu de hauteur.
+  const pageFills = (buf) => {
+    const f = join(outDir, '.fill-probe.pdf');
+    writeFileSync(f, buf);
+    try {
+      const out = [];
+      for (let n = 1; n <= pagesOf(buf); n++) {
+        const pgm = execFileSync('pdftoppm', ['-r', '20', '-gray', '-f', String(n), '-l', String(n), f], { maxBuffer: 16 << 20 });
+        const head = pgm.toString('latin1', 0, 40).match(/^P5\s+(\d+)\s+(\d+)\s+(\d+)\s/);
+        if (!head) { out.push(1); continue; }
+        const [w, h] = [Number(head[1]), Number(head[2])], off = head[0].length;
+        const top = Math.round(h * 0.05), foot = Math.round(h * 0.92);
+        let last = top;
+        for (let y = top; y < foot; y++) for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) { last = y; break; }
+        // Une page « pleine » : au moins une colonne descend jusqu'en bas ; on mesure aussi le plus grand trou
+        // vertical (rangées blanches consécutives), pour refuser une page coupée en deux (Légal p. 1, 30 nov. 2026).
+        let gap = 0, run = 0;
+        // Rangée « vide » : moins de 2 % de pixels foncés (les filets entre colonnes la traversent sans la remplir).
+        for (let y = top; y <= last; y++) { let dark = 0; for (let x = 0; x < w; x++) if (pgm[off + y * w + x] < 200) dark++; run = dark < w * 0.02 ? run + 1 : 0; gap = Math.max(gap, run); }
+        out.push({ fill: (last - top) / (foot - top), gap: gap / (foot - top) });
+      }
+      return out;
+    } catch { return []; } finally { rmSync(f, { force: true }); }
+  };
+  const lastPageFill = (buf) => { const p = pageFills(buf); return p.length ? p.at(-1).fill : 1; };
+  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.).
+  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85));
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
-    await page.pdf({ path: dest, format: fmt.format, printBackground: false, preferCSSPageSize: true });
+    const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
+    await setFit(0);
+    let best = await page.pdf(opts), fit = 0;
+    for (const k of [1, 2, 3]) {
+      if (pagesOf(best) <= 1) break;
+      await setFit(k);
+      const buf = await page.pdf(opts);
+      if (pagesOf(buf) < pagesOf(best) && layoutOk(buf)) { best = buf; fit = k; break; }
+    }
+    // Dernière page remplie à moins de la moitié sans pouvoir la supprimer : version plus aérée (photos, texte) si elle
+    // garde le même nombre de pages, pour répartir le contenu au lieu de laisser une fin de journal presque vide.
+    if (!fit && pagesOf(best) > 1 && lastPageFill(best) < 0.5) {
+      for (const k of [2, 1]) {
+        await setFit(`air-${k}`);
+        const buf = await page.pdf(opts);
+        if (pagesOf(buf) === pagesOf(best) && lastPageFill(buf) > lastPageFill(best) && layoutOk(buf)) { best = buf; fit = `air-${k}`; break; }
+      }
+    }
+    // Suite des articles (texte original, 450 caractères au plus) : on en dévoile le plus possible, dans l'ordre des
+    // articles, tant que le nombre de pages ne change pas et que la mise en page reste pleine et sans trou.
+    const nSuite = await page.evaluate(() => document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)').length);
+    let shown = 0;
+    if (nSuite) {
+      const keepFit = fit;
+      await setFit(keepFit || 0);
+      // Article par article, en partant de la fin (près des vides) : on garde chaque suite qui ne coûte ni page ni
+      // trou ; allonger un article de la page 1 pouvait renvoyer toute la revue de presse en page 2.
+      const set = (on) => page.evaluate((ids) => { const list = [...document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)')]; list.forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, on);
+      const on = [];
+      for (let i = nSuite - 1; i >= 0; i--) {
+        await set([...on, i]);
+        const buf = await page.pdf(opts);
+        if (pagesOf(buf) === pagesOf(best) && layoutOk(buf)) { on.push(i); best = buf; }
+      }
+      shown = on.length;
+      await set([]);
+    }
+    if (shown) console.log(`   ${fmt.file} : suite de ${shown} article(s) sur ${nSuite}`);
+    await setFit(0);
+    if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
+    writeFileSync(dest, best);
+    if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);
@@ -94,7 +172,16 @@ async function printLinkedIn(browser, id) {
   const file = join(root, 'data/revue/reviews', `${id}.json`);
   if (!existsSync(file)) { console.log(`   (carrousel LinkedIn sauté : ${file} absent)`); return; }
   // Réseaux seulement : les meilleurs articles (note sociale). La page et les PDF d'impression restent complets.
-  const model = await withVenues(socialModel(JSON.parse(readFileSync(file, 'utf8')), { root }));
+  // Pages sport : jamais un match déjà commencé à la dernière publication prévue (formats.revue), et « Prochains matchs »
+  // complété par les matchs réels de sports-masthead.json quand la fenêtre de la revue (3 jours) en donne moins de 5.
+  const raw = JSON.parse(readFileSync(file, 'utf8'));
+  const { CFG: REVUE_CFG } = await import('../social/revue-post.mjs');
+  const notBefore = latestPostTime(REVUE_CFG.slots, raw.edition?.id);
+  let masthead = null;
+  try { masthead = JSON.parse(readFileSync(join(root, 'sports-masthead.json'), 'utf8')); } catch { /* sans complément */ }
+  const extra = extraSports(masthead, raw.edition?.day);
+  const model = await withVenues(socialModel(raw, { root, notBefore, extra }));
+  console.log(`   sport : matchs annoncés à partir de ${notBefore || '—'} le ${raw.edition?.day}`);
   const html = renderLinkedInCarousel(model);
   const page = await browser.newPage({ viewport: { width: LI_W, height: LI_H } });
   // Servi depuis la même origine que le site local : sinon (about:blank) les polices du site sont refusées.
@@ -111,6 +198,10 @@ async function printLinkedIn(browser, id) {
     } catch { await route.continue(); }
   });
   await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  // Pages sport : police mesurée, aucun chevauchement (revue-linkedin.js → fitSportsLists, 30 nov. 2026) ; avant le
+  // retrait des lignes de radio de la page de fin, qui dépend de la place laissée par le sport.
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (4:5)', JSON.stringify(await page.evaluate(fitSportsLists)));
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
@@ -129,6 +220,7 @@ async function printLinkedIn(browser, id) {
       }
     }
   });
+  console.log('   photos entières (4:5)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });
   const dest = join(outDir, 'linkedin.pdf');
@@ -146,6 +238,85 @@ async function printLinkedIn(browser, id) {
   }
   writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files }, null, 1) + '\n');
   console.log(`   carrousel-1..${n}.jpg carrousel.json`);
+  await page.close();
+  await printTikTok(browser, id, model);
+  // Vidéo muette 1:1 (X, Bluesky, Mastodon) seulement à partir de 2 articles.
+  // En dessous, les images fixes restent plus confortables à lire (horaires, édition courte).
+  // Un échec d'encodage ne bloque pas les carrousels : la publication retombe sur les images.
+  if (!revueWantsVideo(raw)) {
+    for (const name of ['revue.mp4', 'revue-video.json']) rmSync(join(outDir, name), { force: true });
+    console.log(`   revue.mp4 non générée (${(raw.items || []).length} article) : X, Bluesky et Mastodon restent sur les images.`);
+  } else {
+    try {
+      const ranked = socialModel(raw, { root, notBefore, extra, max: 40 }).items;
+      const dayMedia = [...new Set((raw.items || []).map((it) => it?.source).filter(Boolean))];
+      await publishRevueVideo(browser, {
+        id, root, port: PORT,
+        model: { ...model, items: ranked.length ? ranked : model.items, dayMedia },
+        routeImages: async (route) => {
+          if (/icon-512|favicon/i.test(route.request().url())) { await route.continue(); return; }
+          try {
+            const res = await route.fetch();
+            const buf = await res.body();
+            let out = buf;
+            try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', '1080x1080>', '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+            await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
+          } catch { await route.continue(); }
+        },
+      });
+    } catch (e) {
+      console.log(`::warning::vidéo muette de ${id} non générée (${e.message || e}) ; X, Bluesky et Mastodon resteront sur les images.`);
+    }
+  }
+}
+
+
+/**
+ * Carrousel TikTok 9:16 (1080×1920) dans les zones sûres mesurées (28 nov. 2026).
+ * Fichiers : revues/<id>/tiktok-<n>.jpg et tiktok.json, lus par revue-post.
+ */
+async function printTikTok(browser, id, model) {
+  const html = renderTikTokCarousel(model);
+  const page = await browser.newPage({ viewport: { width: TT_W, height: TT_H } });
+  const at = `http://127.0.0.1:${PORT}/revues/${id}/__tiktok.html`;
+  await page.route(at, (route) => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: html }));
+  await page.route(/\.(jpe?g|png|webp|avif)(\?.*)?$/i, async (route) => {
+    try {
+      const res = await route.fetch();
+      const buf = await res.body();
+      let out = buf;
+      try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', `${TT_W}x${TT_H}>`, '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+      await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
+    } catch { await route.continue(); }
+  });
+  await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  console.log('   sport (TikTok)', JSON.stringify(await page.evaluate(fitSportsLists)));
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
+    for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
+    for (const body of document.querySelectorAll('.li-end__body')) {
+      for (let guard = 0; body.scrollHeight > body.clientHeight + 1 && guard < 30; guard++) {
+        const lists = [...body.querySelectorAll('.li-list')].sort((a, b) => b.children.length - a.children.length);
+        const drop = (x) => [...x.children].reverse().find((li) => !li.dataset.keep);
+        const l = lists.find((x) => x.children.length > 1 && drop(x));
+        if (l) drop(l).remove(); else { const last = lists.find((x) => drop(x)); if (!last) break; last.previousElementSibling?.remove(); last.remove(); }
+      }
+    }
+  });
+  console.log('   vignettes couverture (TikTok)', await page.evaluate(dropBrokenCoverCards));
+  console.log('   photos entières (TikTok)', await page.evaluate(fitPhotos));
+  const outDir = join(root, 'revues', id);
+  for (const f of readdirSync(outDir)) if (/^tiktok-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
+  const alts = carouselAlts(model), shots = page.locator('.li-page'), n = await shots.count(), files = [];
+  for (let i = 0; i < n; i++) {
+    const f = `tiktok-${i + 1}.jpg`;
+    await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
+    files.push({ file: f, alt: alts[i] || '' });
+  }
+  writeFileSync(join(outDir, 'tiktok.json'), JSON.stringify({ id, width: TT_W, height: TT_H, pages: files }, null, 1) + '\n');
+  console.log(`   tiktok-1..${n}.jpg tiktok.json`);
   await page.close();
 }
 

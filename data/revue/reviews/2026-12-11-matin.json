@@ -1,0 +1,877 @@
+{
+ "version": 1,
+ "id": "2026-12-11-matin",
+ "edition": {
+  "id": "matin",
+  "label": "La revue du matin",
+  "emoji": "☀️",
+  "day": "2026-12-11"
+ },
+ "path": "revues/2026-12-11-matin/",
+ "url": "https://le-radar.ca/revues/2026-12-11-matin/",
+ "period": {
+  "start": 1796947803639,
+  "end": 1796989881474
+ },
+ "datePublished": "2026-12-11T11:51:21.474Z",
+ "dateModified": "2026-12-11T11:51:21.474Z",
+ "items": [
+  {
+   "id": "927b9d70ba7b03d9",
+   "title": "Marc Márquez quitte la Moto GP en grand champion",
+   "link": "https://leclubecole.com/marc-marquez-quitte-la-motogp-en-grand-champion/?utm_source=rss&utm_medium=rss&utm_campaign=marc-marquez-quitte-la-motogp-en-grand-champion",
+   "source": "Le Club-École",
+   "authors": [
+    "Marc Olivier Edoine"
+   ],
+   "date": "2026-12-11T04:05:16.000Z",
+   "lang": "fr",
+   "institution": "UQAM",
+   "sport": "",
+   "excerpt": "Son début de saison était pourtant en deçà des attentes. À la suite d’une blessure, à l’épaule subie durant la saison 2025, il était toujours incommodé par celle-ci au début de 2026.",
+   "body": "Son début de saison était pourtant en deçà des attentes. À la suite d’une blessure, à l’épaule subie durant la saison 2025, il était toujours incommodé par celle-ci au début de 2026. Il est ensuite tombé de sa moto lors de la course « sprint » du Grand Prix (GP) du Mans, se blessant cette fois au pied. Une double opération et deux GP manqués plus tard, il a effectué son retour en piste, mais accusait un retard de 102 points sur le meneur du classement général après le GP d’Italie.",
+   "image": "https://le-radar.ca/assets/news-images/715366a7df971556.jpg",
+   "imageStock": false,
+   "credit": "Photo : Le Club-École",
+   "pageUrl": "https://le-radar.ca/article/927b9d70ba7b03d9/",
+   "theme": "Sport",
+   "resume": "Son début de saison était pourtant en deçà des attentes. À la suite d’une blessure, à l’épaule subie durant la saison 2025, il était toujours incommodé par celle-ci au début de 2026. Il est ensuite tombé de sa moto lors de la course « sprint » du Grand Prix (GP) du Mans, se blessant cette fois au pied.",
+   "resumeBy": "chapo"
+  }
+ ],
+ "sports": {
+  "results": [],
+  "next": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "3a5f4874-68ca-498f-a572-b747ef48c0b0",
+    "date": "2026-12-11",
+    "when": "ven. 11 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     },
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "reg": "granby"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-11|19:00|Basketball (F)||Diablos (Trois-Rivières)|L’Indigo (Granby)",
+    "text": "Diablos (Trois-Rivières) visite L’Indigo (Granby)"
+   }
+  ]
+ },
+ "radio": [
+  {
+   "id": "cfak",
+   "station": "CFAK 88,3",
+   "page": "https://le-radar.ca/radios/cfak/",
+   "shows": [
+    {
+     "title": "Folkswagen",
+     "start": "07:00",
+     "end": "07:59",
+     "when": "7 h à 8 h",
+     "url": "https://www.cfak.ca/balados/Folkswagen"
+    },
+    {
+     "title": "Palmarès CFAK",
+     "start": "08:00",
+     "end": "08:59",
+     "when": "8 h à 9 h",
+     "url": "https://www.cfak.ca/balados/palmares-cfak"
+    },
+    {
+     "title": "Le Ré-Show : Deuxième service",
+     "start": "11:00",
+     "end": "11:59",
+     "when": "11 h à 12 h",
+     "url": "https://www.cfak.ca/balados/le-re-show-deuxieme-service"
+    },
+    {
+     "title": "Ciné-Histoire",
+     "start": "12:00",
+     "end": "13:59",
+     "when": "12 h à 14 h",
+     "url": "https://www.cfak.ca/balados/cine-histoire"
+    }
+   ]
+  },
+  {
+   "id": "cism",
+   "station": "CISM 89,3",
+   "page": "https://le-radar.ca/radios/cism/",
+   "shows": [
+    {
+     "title": "Quartier libre",
+     "start": "07:00",
+     "end": "08:00",
+     "when": "7 h à 8 h",
+     "url": "https://cism893.ca/emissions/quartier-libre"
+    },
+    {
+     "title": "La collation",
+     "start": "08:00",
+     "end": "09:00",
+     "when": "8 h à 9 h",
+     "url": "https://cism893.ca/emissions/mix-collation"
+    },
+    {
+     "title": "En-quêtes artistiques",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": "https://cism893.ca/emissions/en-quetes-artistiques"
+    },
+    {
+     "title": "Accents ouverts",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": "https://cism893.ca/emissions/accents-ouverts"
+    }
+   ]
+  },
+  {
+   "id": "ckut",
+   "station": "CKUT 90,3",
+   "page": "https://le-radar.ca/radios/ckut/",
+   "shows": [
+    {
+     "title": "Morning Detour",
+     "start": "07:00",
+     "end": "09:00",
+     "when": "7 h à 9 h",
+     "url": ""
+    },
+    {
+     "title": "Jazz Amuck",
+     "start": "09:00",
+     "end": "11:00",
+     "when": "9 h à 11 h",
+     "url": ""
+    },
+    {
+     "title": "electronic intifada/Jewish Heretics/Radio AlHara/Alright, Now What?",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": ""
+    },
+    {
+     "title": "Butcher T's Noontime Cuts",
+     "start": "12:00",
+     "end": "14:00",
+     "when": "12 h à 14 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "chyz",
+   "station": "CHYZ 94,3",
+   "page": "https://le-radar.ca/radios/chyz/",
+   "shows": [
+    {
+     "title": "Vendredi Nostalgie",
+     "start": "08:00",
+     "end": "10:00",
+     "when": "8 h à 10 h",
+     "url": "https://chyz.ca/emission/vendredi-nostalgie/"
+    },
+    {
+     "title": "Palmarès CHYZ",
+     "start": "10:00",
+     "end": "10:30",
+     "when": "10 h à 10 h 30",
+     "url": "https://chyz.ca/emission/palmares-chyz/"
+    },
+    {
+     "title": "Punk-o-rama",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": "https://chyz.ca/emission/punk-o-rama/"
+    },
+    {
+     "title": "Conduite Antisportive",
+     "start": "13:30",
+     "end": "15:00",
+     "when": "13 h 30 à 15 h",
+     "url": "https://chyz.ca/emission/conduite-antisportive/"
+    }
+   ]
+  },
+  {
+   "id": "cjlo",
+   "station": "CJLO 1690AM",
+   "page": "https://le-radar.ca/radios/cjlo/",
+   "shows": [
+    {
+     "title": "CJLO News Hour",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": ""
+    },
+    {
+     "title": "Democracy Now",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": ""
+    },
+    {
+     "title": "Booked",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": ""
+    },
+    {
+     "title": "Charts & Crafts",
+     "start": "12:00",
+     "end": "13:00",
+     "when": "12 h à 13 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "choq",
+   "station": "CHOQ.ca",
+   "page": "https://le-radar.ca/radios/choq/",
+   "shows": [
+    {
+     "title": "Opération beurre de cinoche",
+     "start": "11:30",
+     "end": "12:30",
+     "when": "11 h 30 à 12 h 30",
+     "url": "https://www.choq.ca/balados/box-sophisme"
+    },
+    {
+     "title": "Montréal au courant",
+     "start": "12:45",
+     "end": "12:55",
+     "when": "12 h 45 à 12 h 55",
+     "url": "https://www.choq.ca/balados/montreal-au-courant"
+    },
+    {
+     "title": "Onde de CHOQ",
+     "start": "13:00",
+     "end": "13:45",
+     "when": "13 h à 13 h 45",
+     "url": "https://www.choq.ca/balados/onde-de-choq"
+    },
+    {
+     "title": "Les fleurs du tapis",
+     "start": "14:00",
+     "end": "16:00",
+     "when": "14 h à 16 h",
+     "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+    }
+   ]
+  }
+ ],
+ "image": {
+  "url": "https://le-radar.ca/assets/news-images/715366a7df971556.jpg",
+  "credit": "Photo : Le Club-École",
+  "source": "Le Club-École",
+  "title": "Marc Márquez quitte la Moto GP en grand champion",
+  "stock": false,
+  "length": 238106
+ },
+ "chapeau": "",
+ "generator": "gabarit",
+ "previous": {
+  "id": "2026-12-10-soir",
+  "path": "revues/2026-12-10-soir/",
+  "headline": "La revue du soir du jeudi 10 décembre 2026"
+ },
+ "headline": "La revue du matin du vendredi 11 décembre 2026",
+ "description": "La revue du matin du vendredi 11 décembre 2026. Pour ouvrir la journée, Le Club-École publie « Marc Márquez quitte la Moto GP en grand champion », sous la plume de Marc Olivier Edoine.",
+ "intro": "Pour ouvrir la journée, Le Club-École publie « Marc Márquez quitte la Moto GP en grand champion », sous la plume de Marc Olivier Edoine. Côté sport étudiant, prochain rendez-vous en basketball féminin le vendredi 11 décembre à 19 h : Diablos (Trois-Rivières) visite L’Indigo (Granby).",
+ "articleIds": [
+  "927b9d70ba7b03d9"
+ ],
+ "sportKeys": [],
+ "categories": [
+  "Revue de presse",
+  "Médias étudiants",
+  "Québec",
+  "Sport",
+  "Sport étudiant",
+  "Radio étudiante"
+ ],
+ "weather": {
+  "source": "Environnement et Changement climatique Canada",
+  "fetchedAt": "2026-12-11T11:51:25.107Z",
+  "cities": [
+   {
+    "code": "s0000620",
+    "name": "Québec",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": 1,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -7,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000635",
+    "name": "Montréal",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Généralement nuageux",
+      "kind": "high",
+      "temp": 2,
+      "icon": 3,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -2,
+      "icon": 16,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000681",
+    "name": "Sherbrooke",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": 1,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques averses de neige",
+      "kind": "low",
+      "temp": -5,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000346",
+    "name": "Trois-Rivières",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": 1,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -3,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000393",
+    "name": "Rimouski",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": 0,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 38,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000211",
+    "name": "Saguenay",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Généralement nuageux",
+      "kind": "high",
+      "temp": -2,
+      "icon": 3,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques averses de neige",
+      "kind": "low",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000611",
+    "name": "Gatineau",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de pluie ou de neige",
+      "kind": "high",
+      "temp": 3,
+      "icon": 15,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de pluie ou de neige",
+      "kind": "low",
+      "temp": -4,
+      "icon": 15,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000353",
+    "name": "Rouyn-Noranda",
+    "group": "campus",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -3,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Faible neige intermittente",
+      "kind": "low",
+      "temp": -7,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000591",
+    "name": "Kangiqsualujjuaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Averses de neige",
+      "kind": "high",
+      "temp": -2,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Averses de neige",
+      "kind": "low",
+      "temp": -6,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000719",
+    "name": "Kuujjuaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Faible neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -12,
+      "icon": 16,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000699",
+    "name": "Tasiujaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Faible neige",
+      "kind": "high",
+      "temp": -5,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -16,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000586",
+    "name": "Aupaluk",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Faible neige",
+      "kind": "high",
+      "temp": -5,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques nuages",
+      "kind": "low",
+      "temp": -15,
+      "icon": 31,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000480",
+    "name": "Kangirsuk",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Faible neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques nuages",
+      "kind": "low",
+      "temp": -15,
+      "icon": 31,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000544",
+    "name": "Quaqtaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Faible neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -6,
+      "icon": 38,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000574",
+    "name": "Kangiqsujuaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige intermittente et poudrerie",
+      "kind": "high",
+      "temp": -8,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -10,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000793",
+    "name": "Salluit",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -13,
+      "icon": 8,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -17,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000563",
+    "name": "Ivujivik",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -10,
+      "icon": 8,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -12,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000578",
+    "name": "Akulivik",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Généralement nuageux",
+      "kind": "high",
+      "temp": -9,
+      "icon": 3,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -14,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000711",
+    "name": "Puvirnituq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": -16,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -19,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000627",
+    "name": "Inukjuak",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": -13,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques nuages",
+      "kind": "low",
+      "temp": -20,
+      "icon": 31,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000599",
+    "name": "Umiujaq",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -8,
+      "icon": 8,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques nuages",
+      "kind": "low",
+      "temp": -14,
+      "icon": 31,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000542",
+    "name": "Kuujjuarapik",
+    "group": "nunavik",
+    "issued": "20261211093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 8,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -12,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000579",
+    "name": "Waskaganish",
+    "group": "eeyou",
+    "issued": "20261211100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -2,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques averses de neige",
+      "kind": "low",
+      "temp": -13,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   }
+  ]
+ }
+}

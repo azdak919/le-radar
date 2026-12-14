@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Bot social du Radar : feed.xml → file Buffer (X). Sans BUFFER_API_KEY : mode essai, sortie 0.
 // Usage : node scripts/social/buffer-post.mjs [--dry-run] [--feed fichier.xml]
-import { loadFrontRanks, scorer, recentUneKeys, articleKey, bestFirst, bestSlotsFirst } from './selection.mjs';
+import { loadFrontRanks, scorer, recentPublishedKeys, articleKey, bestFirst, bestSlotsFirst } from './selection.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseFeed, markImages, buildText, buildXText, selectItems, selectDaily, freeSlots, DAILY_SLOTS, xlen, slotsToday, refreshPhotoLine, QUEUE_MAX, articlePlaces, blockedMessage, reconcileSent, MAX_AGE_H, stripUtm, siteLink } from './lib.mjs';
@@ -13,13 +13,13 @@ import { createXBuffer, AuthError } from './channels/x-buffer.mjs';
 import { withHook } from './ai-hook.mjs';
 import { withEnAccroche } from './accroche-en.mjs';
 import { gateArticleImage } from './ai-image.mjs';
-import { volumeFor, torontoDay, mentionLedger, accountsForPost, mentionedIn, noteMention, POLICY } from './policy.mjs';
+import { volumeFor, torontoDay, mentionLedger, accountsForPost, mentionedIn, noteMention, POLICY, articleSeulRefuse } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const STATE = path.join(ROOT, 'data/buffer-sent.json');
-// Sélection commune (selection.mjs) : note par article et pas de doublon avec La une sur X depuis 24 h.
+// Sélection commune (selection.mjs) : note par article et pas de doublon avec La une ni La revue sur X depuis 48 h.
 const SCORE = scorer({ ranks: loadFrontRanks(path.join(ROOT, 'news.json')) });
-const IN_UNE = (() => { try { return recentUneKeys(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social/une-state.json'), 'utf8')), 'x'); } catch { return new Set(); } })();
+const IN_UNE = recentPublishedKeys(ROOT, 'x');
 const ACCOUNTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social/x-accounts.json'), 'utf8')).accounts;
 const args = process.argv.slice(2);
 const key = process.env.BUFFER_API_KEY || '';
@@ -63,6 +63,13 @@ if (channel) { const gone = reconcileSent(state.sent, queued.map(p => p.id)); if
 const byPost = new Map(Object.values(state.sent).filter(s => s.postId).map(s => [s.postId, s.source]));
 const queuedSources = queued.map(p => byPost.get(p.id) || items.find(i => inText(p.text, i))?.source).filter(Boolean);
 const maxNew = parseInt(process.env.MAX_NEW || '', 10);
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('x');
+if (volSeul && volSeul.perDay === 0) {
+  console.log('Articles un à un arrêtés sur x (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 // Publication immédiate : n'occupe pas la file. Sinon, X_RESERVE places restent pour La une, La revue et les formats.
 const slots = Math.min(shareNow ? QUEUE_MAX : articlePlaces(queued.length, errored.length), maxNew > 0 ? maxNew : QUEUE_MAX);
@@ -95,9 +102,9 @@ const sentIds = new Set(Object.keys(state.sent));
 // SHARE_URL : cet article précis (même article sur tous les réseaux), avec SHARE_NOW.
 const shareUrl = (process.env.SHARE_URL || '').trim();
 const pickUrl = () => { const it = items.find(i => (i.link || '').replace(/\/+$/, '') === stripUtm(shareUrl).replace(/\/+$/, '') || i.id === shareUrl); if (!it) throw new Error(`SHARE_URL absent du flux : ${shareUrl}`); return it; };
-// Articles parus dans La une sur X depuis 24 h : identifiants du flux à écarter (pas de doublon le même jour).
+// Articles parus dans La une ou La revue sur X depuis 48 h : identifiants du flux à écarter (pas de doublon).
 const uneIds = items.filter(i => IN_UNE.has(articleKey(i))).map(i => i.id);
-if (uneIds.length) console.log(`X : ${uneIds.length} article(s) parus dans La une depuis 24 h, écartés`);
+if (uneIds.length) console.log(`X : ${uneIds.length} article(s) parus en une ou en revue depuis 48 h, écartés`);
 const sel = shareNow && shareUrl ? [pickUrl()] : shareNow ? (() => {
   const qs = new Set(queuedSources), qt = queued.map(p => p.text || '');
   const pool = items.filter(i => !sentIds.has(i.id) && Date.now() - i.date <= maxAgeH * 3600e3 && !qt.some(t => inText(t, i)));

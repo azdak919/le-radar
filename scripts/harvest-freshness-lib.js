@@ -10,6 +10,11 @@
  *   sports : 90 min dès 12 h QC ; 6 h le matin
  *   radio  : 45 min toute la journée
  *   ligues : 21 jours
+ *
+ * Alarme (news seulement) : 4 h sans publication, jour ou nuit. Le bot publie
+ * un battement au moins toutes les 60 min même sans article neuf ; au-delà de
+ * 4 h, relancer ne suffit plus (ex. 2–4 déc. 2026 : bot-prepush-check rouge,
+ * runs verts, rien de poussé pendant 2 jours). Le gardien échoue alors.
  */
 
 'use strict';
@@ -21,6 +26,7 @@ const FEEDS = {
     id: 'news',
     slaDayMin: 75,
     slaNightMin: 720,
+    alarmMin: 240,
     dayStartHour: 6,
     dayEndHour: 22,
   },
@@ -95,6 +101,7 @@ function feedState(feed, stamp, hour, now) {
     ageMin: Number.isFinite(age) ? age : null,
     slaMin: sla,
     stale: age > sla,
+    stuck: Number.isFinite(feed.alarmMin) ? age > feed.alarmMin : false,
   };
 }
 
@@ -138,7 +145,8 @@ function evaluateHarvest(input = {}) {
   }
   if (byId.radio.stale) actions.push('radio');
   if (byId.news.stale) actions.push('news');
-  return { hour, feeds, actions };
+  const stuck = feeds.filter((f) => f.stuck).map((f) => f.id);
+  return { hour, feeds, actions, stuck };
 }
 
 const CATALOG_KEYS = [

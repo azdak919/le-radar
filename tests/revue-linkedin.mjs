@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
-const { renderLinkedInCarousel, MAX_ARTICLES, W, H } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, sportLabelFr, MAX_ARTICLES, W, H, TT_W, TT_H } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
 
 const model = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-25-soir.json', import.meta.url), 'utf8'));
 const html = renderLinkedInCarousel(model);
@@ -24,15 +24,27 @@ assert.doesNotMatch(html, /undefined|NaN|\[object/);
 assert.equal((html.match(/class="li-brand(-sm)?"><img src="\/assets\/icon-512\.png"/g) || []).length, pages.length, 'logo sur chaque page');
 assert.doesNotMatch(html, /<span class="li-brand-sm">LE-RADAR/, 'pas de marque en texte simple');
 // Radios : « FM » après la fréquence, comme La une ; AM inchangé.
-// Sport : sport et équipes, puis date, heure et lieu sur une 2e ligne ; sans salle connue : « Chez les … » (équipe locale).
+// Sport (30 nov. 2026) : pages « Résultats récents » / « Prochains matchs » (revue-linkedin.js → sportsPlan), une équipe
+// par ligne, heure en colonne, « reçoit » / « visite » devant l'équipe hôte ou visitée ; jamais de « Chez les … » deviné.
+// Disposition et chevauchements : tests/revue-sports-pages.spec.mjs.
 {
-  const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
-  const h1 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [g] } });
-  assert.match(h1, /<span class="li-l1">🏀 Basketball \(F\) · Citadins \(UQAM\) vs Gaiters \(Bishop’s\)<\/span><span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters<\/span>/);
+  const g = { emoji: '🏀', sport: 'Basketball (F)', kind: 'avenir', verb: 'visite', date: '2026-11-26', time: '18:00', when: 'jeu. 26 nov. · 18 h', teams: [{ name: 'Citadins', inst: 'UQAM' }, { name: 'Gaiters', inst: 'Bishop’s' }] };
+  const one = { ...model, items: model.items.slice(0, 1) };
+  const h1 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [g] } });
+  // Un seul match : sur la page de fin (jamais seul sur une page), l'en-tête du jour dit la liste.
+  assert.match(h1, /<h4 class="li-sp-day">À venir · Jeudi 26 novembre<\/h4>/);
+  assert.match(h1, /<b class="li-sp-t">18 h<\/b><div class="li-sp-body"><p class="li-sp-tl"><span class="li-sp-tn">Citadins \(UQAM\)<\/span><\/p><p class="li-sp-tl"><span class="li-sp-vb">visite<\/span><span class="li-sp-tn">Gaiters \(Bishop’s\)<\/span><\/p><small class="li-sp-sp">🏀 Basketball féminin<\/small>/);
+  assert.doesNotMatch(h1, /Chez les/);
   assert.match(h1, /Calendrier : RSEQ\./);
-  const h2 = renderLinkedInCarousel({ ...model, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });
-  assert.match(h2, /<span class="li-l2">jeu\. 26 nov\. · 18 h · Chez les Gaiters · Centre sportif Bishop’s<\/span>/);
+  const h2 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });
+  assert.match(h2, /<small class="li-sp-sp">🏀 Basketball féminin · Centre sportif Bishop’s<\/small>/);
   assert.match(h2, /Calendrier et salles : RSEQ\./);
+  // Résultat : pointage en colonne, gagnant en gras, perdant atténué ; jamais « Chez les » pour un résultat.
+  const r = { emoji: '🏀', sport: 'Basketball (F)', kind: 'resultat', date: '2026-11-29', venue: 'Cégep Garneau', teams: [{ name: 'Lions', inst: 'Champlain St. Lawrence', score: 84 }, { name: 'Élans', inst: 'Garneau', score: 51 }] };
+  const h3 = renderLinkedInCarousel({ ...one, sports: { results: [r], next: [] } });
+  assert.match(h3, /<p class="li-sp-tl win"><span class="li-sp-tn">Lions \(Champlain St\. Lawrence\)<\/span><b class="li-sp-sc">84<\/b><\/p><p class="li-sp-tl lose"><span class="li-sp-tn">Élans \(Garneau\)<\/span><b class="li-sp-sc">51<\/b><\/p>/);
+  assert.doesNotMatch(h3, /Chez les/);
+  assert.match(h3, /Résultats et salles : RSEQ\./);
   const { withVenues } = await import('../scripts/revue/revue-social-pick.mjs');
   const id = '91669338-645a-4ef0-8c47-d678db17ce23';
   const v = await withVenues({ sports: { results: [], next: [{ ...g, gameId: id }, { ...g }] } }, { fetchImpl: async (u) => ({ ok: true, json: async () => ({ SportFacilityDescription: u.includes(id) ? 'Gymnase  Bishop’s' : '' }) }) });
@@ -152,10 +164,15 @@ assert.match(noimg, /li-article--noimg/);
   const sail = { emoji: '⛵', sport: 'Voile', sportKey: 'sailing', kind: 'avenir', date: '2026-11-28', event: 'Régate', text: 'voile', teams: [{ name: 'Rouge et Or', inst: 'ULaval' }] };
   const picked = P.pickSports({ sports: { results: [], next: [coll, uni, derby, hockey, sail] } });
   assert.equal(picked.next[0].text, 'voile', 'voile en tête malgré une note plus basse');
-  const many = Array.from({ length: 8 }, (_, i) => g({ text: `m${i}` }));
-  const html = renderLinkedInCarousel({ ...model, sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
-  assert.equal((html.match(/<span class="li-l1">/g) || []).length, 6, 'voile + 5 matchs (hors plafond)');
-  assert.match(html, /<li data-keep="1"><span class="li-l1">⛵ Voile/, 'voile protégée de l’ajustement de la page');
+  const many = Array.from({ length: 8 }, (_, i) => g({ text: `m${i}`, teams: [{ name: `A${i}`, inst: 'X' }, { name: `B${i}`, inst: 'Y' }] }));
+  const html = renderLinkedInCarousel({ ...model, items: model.items.slice(0, 1), sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
+  assert.equal((html.match(/<div class="li-sp-row"/g) || []).length, 6, 'voile + 5 matchs (hors plafond)');
+  assert.match(html, /<div class="li-sp-row" data-date="2026-11-28" data-keep="1">/, 'voile protégée de l’ajustement de la page');
+  assert.match(html, /Et 3\u00a0autres sur le\u2011radar\.ca\/sports/, 'le reste annoncé, jamais retiré en silence');
+  // Carrousel plein (8 articles) : 3 rencontres au plus sur la page de fin (+ la voile).
+  const full = renderLinkedInCarousel({ ...model, sports: { results: [], next: P.pickSports({ sports: { next: [...many, sail] } }).next } });
+  assert.equal((full.match(/<div class="li-sp-row"/g) || []).length, 4, 'voile + 3 matchs sur la page de fin');
+  assert.equal((full.match(/<section class="li-page/g) || []).length, 10, '10 images au plus');
   // Radio : FM > AM > web ; en ondes ou bientôt ; grande écoute ; une émission par station, stations par note.
   const at = (h) => h * 60;
   assert.ok(P.showScore('CHYZ 94,3', { start: '19:30', end: '21:30' }, at(19.5)) > P.showScore('CJLO 1690AM', { start: '19:30', end: '21:30' }, at(19.5)), 'FM avant AM');
@@ -169,3 +186,165 @@ assert.match(noimg, /li-article--noimg/);
 }
 assert.doesNotMatch(html, /class="li-count">\d+ \/ \d+/, 'pas de compteur « 1 / 7 » : chaque réseau affiche sa position dans le carrousel');
 console.log('revue-linkedin : OK');
+
+
+assert.equal(sportLabelFr('Basketball (F)'), 'Basketball féminin');
+assert.equal(sportLabelFr('Volleyball (H)'), 'Volleyball masculin');
+assert.equal(sportLabelFr('Volleyball (M)'), 'Volleyball masculin');
+const hH = renderLinkedInCarousel({ ...model, sports: { results: [], next: [{ emoji: '🏐', sport: 'Volleyball (H)', sportKey: 'volleyball', kind: 'resultat', teams: [{ name: 'A', inst: 'X', score: 3 }, { name: 'B', inst: 'Y', score: 1 }] }] } });
+assert.match(hH, /Volleyball masculin/);
+assert.doesNotMatch(hH, /Volleyball \(H\)/);
+const tt = renderTikTokCarousel(model);
+assert.match(tt, new RegExp(`size: ${TT_W}px ${TT_H}px`), 'pages TikTok 9:16 1080 × 1920');
+assert.equal(TT_W, 1080); assert.equal(TT_H, 1920);
+assert.match(tt, /colonne d’actions x ≥ 934/);
+assert.match(tt, /bottom: 220px/, 'pied hors de la zone basse y ≥ 1736');
+const ttPages = tt.split(/<section class="li-page/).slice(1);
+assert.ok(ttPages.length >= 3);
+const articlePages = ttPages.filter((p) => p.includes('li-article'));
+for (const [i, p] of articlePages.entries()) {
+  const hasImg = p.includes('li-photo');
+  if (hasImg) assert.match(p, /li-credit/, `crédit photo sur la page d’article ${i + 1}`);
+  assert.match(p, /li-credits/, `crédits de pied sur la page d’article ${i + 1}`);
+  assert.doesNotMatch(p, /li-credits--cover/);
+  assert.doesNotMatch(p, /li-sommaire/, `page d’article ${i + 1} : pas le sommaire de couverture`);
+}
+console.log('revue-linkedin (genre et TikTok 9:16) : ok');
+
+// Couverture TikTok : sommaire sombre. Le 4:5 reste la photo pleine de l’article en tête.
+{
+  const { coverPhotos, coverHighlights, mediaInk } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  const long = 'Un titre beaucoup trop long pour deux lignes de couverture, qui doit être coupé proprement sans déborder du cadre ni recouvrir le décompte. '.repeat(4);
+  const art = (i, image, extra = {}) => ({ title: i === 0 ? long : `Titre ${i}`, source: `Média ${i}`, image, ...extra });
+  const edition = { emoji: '🌙', label: 'La revue du soir', day: '2026-11-30' };
+  const photosOf = (html) => [...html.matchAll(/<figure class="li-card"><img src="([^"]+)"/g)].map((m) => m[1]);
+  const coverOf = (html) => html.split(/<section class="li-page/).slice(1)[0];
+  const render = renderTikTokCarousel;
+  {
+    const full = render({ edition, totalItems: 9, items: [art(0, 'https://img/a.jpg'), art(1, 'https://img/a.jpg'), art(2, 'https://img/b.jpg'), art(3, 'https://img/logo.png'), art(4, 'https://img/c.jpg', { imageStock: true }), art(5, 'https://img/d.jpg'), art(6, 'https://img/e.jpg')] });
+    const cover = coverOf(full);
+    assert.match(cover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/, 'titre d’édition, pas le titre de l’article');
+    assert.doesNotMatch(cover, /li-lead|li-cover__img|li-cover__shade|À la une/, 'plus de photo pleine ni de manchette d’article');
+    assert.match(cover, /li-cover/, 'couverture sommaire');
+    assert.match(full, /background-color: #0c0d10/);
+    assert.match(full, /-webkit-line-clamp: 2/, 'titre coupé à deux lignes');
+    assert.match(cover, /class="li-sommaire"/);
+    assert.match(cover, /Glissez\u00A0→/);
+    assert.match(cover, /7 articles choisis parmi les 9 de la revue/);
+    assert.match(cover, /Média 0/);
+    const srcs = photosOf(cover);
+    assert.deepEqual(srcs, ['https://img/a.jpg', 'https://img/b.jpg'], 'photos des lignes du sommaire, sans doublon, logo ni banque');
+    assert.equal(new Set(srcs).size, srcs.length);
+    assert.match(cover, /data-n="2"/);
+    assert.match(full, /rgba\(255,255,255,\.12\)/, 'filet entre les lignes du sommaire');
+    const medias = [...cover.matchAll(/class="li-som-src"[^>]*>([^<]*)</g)].map((m) => m[1]);
+    assert.deepEqual(medias, ['Média 0', 'Média 1', 'Média 2', 'Média 3'], 'un média distinct avant d’en reprendre un');
+    assert.doesNotMatch(cover, /https:\/\/img\/logo\.png|https:\/\/img\/c\.jpg/);
+    const one = coverOf(render({ edition, items: [art(0, 'https://img/seul.jpg')] }));
+    assert.match(one, /data-n="1"/);
+    assert.equal(photosOf(one).length, 1);
+    assert.match(one, /1 article des médias étudiants/);
+    const chosen = coverOf(render({ edition, totalItems: 9, items: [art(0, 'https://img/seul.jpg')] }));
+    assert.match(chosen, /1 article choisi parmi les 9 de la revue/);
+    const two = coverOf(render({ edition, items: [art(0, 'https://img/p.jpg'), art(1, 'https://img/q.jpg'), art(2, '')] }));
+    assert.match(two, /data-n="2"/);
+    assert.equal(photosOf(two).length, 2);
+    const none = coverOf(render({ edition, items: [art(0, ''), art(1, 'https://cdn/logo-media.png', { imageStock: false })] }));
+    assert.match(none, /data-n="0"/);
+    assert.equal(photosOf(none).length, 0, 'sans photo d’article : pas de carte vide');
+    assert.match(none, /class="li-sommaire"/);
+    const three = coverOf(render({ edition, items: [art(0, 'https://img/1.jpg'), art(1, 'https://img/2.jpg'), art(2, 'https://img/3.jpg')] }));
+    assert.match(three, /data-n="3"/);
+  }
+  assert.deepEqual(coverPhotos([
+    { title: 'A', image: 'https://img/a.jpg?w=10' }, { title: 'B', image: 'https://img/a.jpg?w=20' }, { title: 'C', image: 'https://x/favicon.ico' }, { title: 'D', image: '' }, { title: 'E', image: 'https://img/b.jpg', imageStock: true },
+  ]), ['https://img/a.jpg?w=10']);
+  const same = [
+    { source: 'Le Collectif', title: 'A', image: 'https://i/a.jpg' },
+    { source: 'Le Collectif', title: 'B', image: 'https://i/b.jpg' },
+    { source: 'Le Collectif', title: 'C', image: 'https://i/c.jpg' },
+    { source: 'Le Collectif', title: 'D', image: 'https://i/d.jpg' },
+    { source: 'The McGill Daily', title: 'E', image: 'https://i/e.jpg' },
+  ];
+  assert.deepEqual(coverHighlights(same).map((x) => x.title), ['A', 'E', 'B', 'C'], 'un média d’abord, puis le suivant dans le rang');
+  assert.deepEqual(coverPhotos(same), ['https://i/a.jpg', 'https://i/e.jpg', 'https://i/b.jpg', 'https://i/c.jpg']);
+  const slide2 = ttPages.find((p) => p.includes('li-article'));
+  assert.match(slide2, /li-photo/, 'diapositive 2 : la photo d’article reste sur la page d’article');
+  assert.doesNotMatch(ttPages[0], /li-photo-full|li-cover__img/, 'diapositive 1 TikTok : plus la photo pleine');
+  assert.match(tt, /\.li-tt-cover \.li-brand \{[^}]*top: 256px/, 'marque sous la zone haute y 0–240');
+  assert.match(tt, /\.li-tt-cover \.li-cover-lower \{[^}]*right: 216px/, 'sommaire à gauche de la colonne d’actions (x < 934)');
+  assert.match(tt, /\.li-tt-cover \.li-foot \{[^}]*bottom: 220px/, 'pied au-dessus de y 1736');
+  const feed = renderLinkedInCarousel(model);
+  const feedCover = coverOf(feed);
+  assert.match(feedCover, /class="li-cover__img"/, '4:5 : photo pleine');
+  assert.match(feedCover, /li-cover__shade/, '4:5 : voile de la couverture magazine');
+  assert.match(feedCover, /À la une/);
+  assert.match(feedCover, /<h1 class="li-lead">/);
+  assert.doesNotMatch(feedCover, /li-sommaire|li-strip|li-tt-cover|Glissez/, '4:5 : pas le sommaire TikTok');
+  const soir = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
+  const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
+  const picked = socialModel(soir, { root: new URL('..', import.meta.url).pathname });
+  const soirCover = coverOf(renderTikTokCarousel(picked));
+  const soirMedias = [...soirCover.matchAll(/class="li-som-src" style="color:([^"]+)">([^<]*)</g)].map((m) => ({ color: m[1], name: m[2] }));
+  assert.deepEqual(soirMedias.map((x) => x.name), ['Le Collectif', 'The McGill Daily', 'Le Collectif', 'Le Collectif']);
+  assert.notEqual(soirMedias[0].color, soirMedias[1].color, 'Collectif et McGill Daily : couleurs distinctes');
+  assert.match(soirCover, /data-n="4"/);
+  const IC = createRequire(import.meta.url)('../scripts/institution-color-lib.js');
+  const rgb = (c) => c.match(/\d+/g).map(Number);
+  const bg = [12, 13, 16];
+  for (const it of [{ institution: 'UdeS', source: 'Le Collectif' }, { institution: 'McGill', source: 'The McGill Daily' }]) {
+    const ink = mediaInk(it);
+    assert.ok(IC.ratio(rgb(ink), bg) >= 4.5, `${it.source} : contraste sur #0c0d10 (${ink})`);
+  }
+  const alts = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js').carouselAlts(model);
+  assert.match(alts[0], /^Couverture : La revue du soir du Radar, mercredi 25 novembre 2026\. À la une :/);
+}
+console.log('revue-linkedin (couverture sommaire) : ok');
+
+// Sans article : jamais « 0 article ». La ligne nomme les matchs, les radios, ou les deux.
+{
+  const { carouselAlts, coverQuietLine } = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
+  const edition = { emoji: '🌙', label: 'La revue du soir', day: '2026-12-02' };
+  const next = [{ emoji: '🏀', sport: 'Basketball (F)', sportKey: 'basketball', kind: 'avenir', verb: 'reçoit', date: '2026-12-05', time: '19:00', teams: [{ name: 'Rouge et Or', inst: 'Université Laval' }, { name: 'Carabins', inst: 'UdeM' }] }];
+  const results = [{ emoji: '🏒', sport: 'Hockey (H)', sportKey: 'hockey', kind: 'resultat', date: '2026-12-01', teams: [{ name: 'Rouge et Or', inst: 'Université Laval', score: 3 }, { name: 'Carabins', inst: 'UdeM', score: 2 }] }];
+  const radio = [{ station: 'CHYZ 94,3', shows: [{ title: 'Funk Connection', when: '19 h 30 à 21 h 30' }] }];
+  const image = { url: '/assets/stock-images/3b4417fae26393d1.jpg', credit: 'Photo : campus' };
+  const coverOf = (html) => html.split(/<section class="li-page/).slice(1)[0];
+  const both = renderLinkedInCarousel({ edition, items: [], totalItems: 0, sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(both, /0 article/);
+  assert.match(coverOf(both), /Horaire des prochains matchs et radios étudiantes · glissez →/);
+  assert.match(coverOf(both), /li-cover--quiet/);
+  assert.match(coverOf(both), /li-swipe--quiet/, 'la ligne reste en bas de la photo, comme le décompte habituel');
+  assert.match(both, /li-cover--quiet \.li-credit--cover \{[^}]*bottom: 108px/, 'crédit de campus au-dessus du pied');
+  assert.match(both, /Basketball féminin/);
+  assert.doesNotMatch(both, /week-end|\([FHM]\)/i);
+  assert.ok((both.match(/<section class="li-page/g) || []).length >= 2, 'carrousel 4:5 : couverture et fin, inchangé');
+  const tt = renderTikTokCarousel({ edition, items: [], sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(tt, /0 article/);
+  assert.match(coverOf(tt), /Horaire des prochains matchs et radios étudiantes/);
+  assert.match(coverOf(tt), /Glissez\u00A0→/);
+  assert.doesNotMatch(coverOf(tt), /li-cover__img|À la une/, 'TikTok : sommaire, pas la photo pleine du 4:5');
+  const games = renderLinkedInCarousel({ edition, items: [], sports: { results: [], next }, radio: [], image });
+  assert.match(coverOf(games), /Horaire des prochains matchs · glissez →/);
+  assert.doesNotMatch(coverOf(games), /radios étudiantes/);
+  const radios = renderLinkedInCarousel({ edition, items: [], sports: { results: [], next: [] }, radio, image });
+  assert.match(coverOf(radios), /Horaires des radios étudiantes · glissez →/);
+  assert.doesNotMatch(coverOf(radios), /prochains matchs/);
+  const scored = renderLinkedInCarousel({ edition, items: [], sports: { results, next: [] }, radio: [], image });
+  assert.match(coverOf(scored), /Résultats du sport étudiant · glissez →/);
+  assert.match(scored, /Hockey masculin/);
+  const alts = carouselAlts({ edition, items: [], sports: { results: [], next }, radio, image });
+  assert.doesNotMatch(alts.join('\n'), /0 article/);
+  assert.match(alts[0], /Horaire des prochains matchs et radios étudiantes/);
+  assert.equal(coverQuietLine({ sports: { next }, radio }), 'Horaire des prochains matchs et radios étudiantes');
+  const one = renderLinkedInCarousel({ edition, items: [{ title: 'Un seul papier', source: 'Le Délit', image: '/assets/icon-512.png' }], sports: { results: [], next }, radio, image });
+  assert.match(coverOf(one), /1 article des médias étudiants du Québec · glissez →/);
+  assert.match(one, /À la une/);
+  assert.doesNotMatch(coverOf(one), /li-swipe--quiet/);
+  assert.doesNotMatch(one, /0 article/);
+  const many = renderLinkedInCarousel(model);
+  assert.match(many, /article/);
+  assert.doesNotMatch(many, /0 article/);
+  assert.match(many, /<section class="li-page/);
+}
+console.log('revue-linkedin (couverture sans article) : ok');

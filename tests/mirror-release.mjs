@@ -51,9 +51,9 @@ assert.ok(!isTransient('no assets to download'));
 assert.match(readFileSync('scripts/mirror-release.js', 'utf8'), /isTransient\(msg\)/);
 // Déploiement Pages : jusqu'à deux nouveaux essais (pause entre les essais), sans masquer un échec final.
 const wf = readFileSync('.github/workflows/pages-deploy.yml', 'utf8');
-assert.match(wf, /id: d\n\s+uses: actions\/deploy-pages@v5\n\s+continue-on-error: true/);
-assert.match(wf, /id: d2\n\s+if: steps\.d\.outcome == 'failure'\n\s+uses: actions\/deploy-pages@v5\n\s+continue-on-error: true/);
-assert.match(wf, /id: d3\n\s+if: steps\.d2\.outcome == 'failure'\n\s+uses: actions\/deploy-pages@v5\n(?![\s\S]*continue-on-error[\s\S]*id: d3)/);
+assert.match(wf, /id: d\n\s+uses: actions\/deploy-pages@[0-9a-f]{40} # v\d+\n\s+continue-on-error: true/);
+assert.match(wf, /id: d2\n\s+if: steps\.d\.outcome == 'failure'\n\s+uses: actions\/deploy-pages@[0-9a-f]{40} # v\d+\n\s+continue-on-error: true/);
+assert.match(wf, /id: d3\n\s+if: steps\.d2\.outcome == 'failure'\n\s+uses: actions\/deploy-pages@[0-9a-f]{40} # v\d+\n(?![\s\S]*continue-on-error[\s\S]*id: d3)/);
 assert.equal((wf.match(/continue-on-error/g) || []).length, 2);
 assert.equal((wf.match(/run: sleep 30/g) || []).length, 2);
 // Images des publications Buffer (file ou récentes) : gardées même si l'article a changé de photo.

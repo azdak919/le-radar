@@ -18,7 +18,7 @@ assert.equal(IC.institutionColor('Bishop’s', B), '#582C83', 'apostrophe typogr
 assert.equal(IC.institutionColor('Université de Montréal', B), '#0057AC');
 // ÉTS (t986u/t988u) : l'entrée manquait dans brand-colors.json et aucun alias ne couvrait « ÉTS »/« ETS ».
 for (const n of ['ÉTS', 'ETS', '(ÉTS)', 'École de technologie supérieure', 'Piranhas', 'ets']) assert.equal(IC.institutionColor(n, B), '#E40032', n);
-assert.equal(IC.institutionColor('Université du Québec à Montréal', B), '#0079BE', 'radio CHOQ');
+assert.equal(IC.institutionColor('Université du Québec à Montréal', B), '#0A55A0', 'radio CHOQ');
 assert.equal(IC.institutionColor('Établissement inconnu', B), '', 'inconnue : vide');
 assert.equal(IC.paint('Établissement inconnu', B, ['#F4F0E6'], '#6C2163'), '#6C2163', 'repli : accent');
 

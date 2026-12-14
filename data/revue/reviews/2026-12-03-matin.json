@@ -1,0 +1,1761 @@
+{
+ "version": 1,
+ "id": "2026-12-03-matin",
+ "edition": {
+  "id": "matin",
+  "label": "La revue du matin",
+  "emoji": "☀️",
+  "day": "2026-12-03"
+ },
+ "path": "revues/2026-12-03-matin/",
+ "url": "https://le-radar.ca/revues/2026-12-03-matin/",
+ "period": {
+  "start": 1796256900000,
+  "end": 1796299200000
+ },
+ "datePublished": "2026-12-03T12:00:00.000Z",
+ "dateModified": "2026-12-03T12:00:00.000Z",
+ "items": [],
+ "sports": {
+  "results": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "aef90988-29b8-4682-972c-9111eae4d7f2",
+    "date": "2026-12-03",
+    "when": "Final · jeu. 3 déc.",
+    "teams": [
+     {
+      "name": "Blues",
+      "inst": "Dawson",
+      "color": "#135CB2",
+      "score": 86
+     },
+     {
+      "name": "Islanders",
+      "inst": "John-Abbott",
+      "color": "#2E7D32",
+      "score": 68
+     }
+    ],
+    "tie": false,
+    "key": "2026-12-03|Basketball (H)|Blues (Dawson):86|Islanders (John-Abbott):68",
+    "text": "Blues (Dawson) 86-68 Islanders (John-Abbott)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "4a5831a8-3056-4d97-8dbd-2cbc93c85d99",
+    "date": "2026-12-03",
+    "when": "Final · jeu. 3 déc.",
+    "teams": [
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "score": 81
+     },
+     {
+      "name": "Cheminots",
+      "inst": "Saint-Jérôme",
+      "color": "",
+      "score": 36
+     }
+    ],
+    "tie": false,
+    "key": "2026-12-03|Basketball (H)|Cheminots (Saint-Jérôme):36|Nomades (Montmorency):81",
+    "text": "Nomades (Montmorency) 81-36 Cheminots (Saint-Jérôme)"
+   }
+  ],
+  "next": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "2f04788c-1007-468e-b1d0-930d8099a681",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 18 h 30",
+    "teams": [
+     {
+      "name": "Cavaliers",
+      "inst": "Champlain Saint-Lambert",
+      "color": "",
+      "reg": "champlain-st-lambert"
+     },
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "18:30",
+    "key": "2026-12-04|18:30|Basketball (F)||Cavaliers (Champlain Saint-Lambert)|Diablos (Trois-Rivières)",
+    "text": "Cavaliers (Champlain Saint-Lambert) reçoit Diablos (Trois-Rivières)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "05caa302-5452-4557-8e0e-d10366ab2da1",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 18 h 30",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "reg": "ahuntsic"
+     },
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "reg": "montmorency"
+     }
+    ],
+    "verb": "visite",
+    "time": "18:30",
+    "key": "2026-12-04|18:30|Basketball (F)||Aigles (Ahuntsic)|Nomades (Montmorency)",
+    "text": "Aigles (Ahuntsic) visite Nomades (Montmorency)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "5d113721-41bd-44d6-a2e3-d3284d206129",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 18 h 30",
+    "teams": [
+     {
+      "name": "Géants",
+      "inst": "Saint-Jean-sur-Richelieu",
+      "color": "",
+      "reg": "saint-jean-sur-richelieu"
+     },
+     {
+      "name": "Blues",
+      "inst": "Dawson",
+      "color": "#135CB2",
+      "reg": "dawson"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "18:30",
+    "key": "2026-12-04|18:30|Basketball (F)||Blues (Dawson)|Géants (Saint-Jean-sur-Richelieu)",
+    "text": "Géants (Saint-Jean-sur-Richelieu) reçoit Blues (Dawson)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "34c9a403-b192-4647-839e-5de19d41347b",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Lions",
+      "inst": "Champlain St. Lawrence",
+      "color": "",
+      "reg": "ch-st-lawrence"
+     },
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "reg": "levis"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Faucons (Lévis)|Lions (Champlain St. Lawrence)",
+    "text": "Lions (Champlain St. Lawrence) reçoit Faucons (Lévis)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "0a205c01-8e5d-4a88-8ac6-868a7d61e264",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "reg": "garneau"
+     },
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "reg": "limoilou"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Titans (Limoilou)|Élans (Garneau)",
+    "text": "Élans (Garneau) reçoit Titans (Limoilou)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "18a61156-d31b-4a2d-b4fe-85fe05a19326",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Gauloises",
+      "inst": "Rosemont",
+      "color": "",
+      "reg": "rosemont"
+     },
+     {
+      "name": "Spartiates",
+      "inst": "Cégep Vieux-Montréal",
+      "color": "#CF1F1F",
+      "reg": "vieux-montreal"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Gauloises (Rosemont)|Spartiates (Cégep Vieux-Montréal)",
+    "text": "Gauloises (Rosemont) reçoit Spartiates (Cégep Vieux-Montréal)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "8e1ee013-5b46-4e88-8342-9ed70f8b1c97",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "reg": "sainte-foy"
+     },
+     {
+      "name": "Cheetahs",
+      "inst": "Vanier",
+      "color": "",
+      "reg": "vanier"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Cheetahs (Vanier)|Dynamiques (Sainte-Foy)",
+    "text": "Dynamiques (Sainte-Foy) reçoit Cheetahs (Vanier)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "fe844d05-1cde-4718-827e-91c54d77382c",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "reg": "victoriaville"
+     },
+     {
+      "name": "Volontaires",
+      "inst": "Sherbrooke",
+      "color": "#00A759",
+      "reg": "cegep-sherbrooke"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Volontaires (Sherbrooke)|Vulkins (Victoriaville)",
+    "text": "Vulkins (Victoriaville) visite Volontaires (Sherbrooke)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "63172c38-ef8a-4b37-a777-0b4dbe6d2aff",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "reg": "granby"
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan, équipe Blanc",
+      "color": "",
+      "reg": "shawinigan"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||L’Indigo (Granby)|Électriks (Shawinigan, équipe Blanc)",
+    "text": "L’Indigo (Granby) visite Électriks (Shawinigan, équipe Blanc)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "ff48e89a-4cc9-4660-ab44-06d2ccc76a31",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Dragons",
+      "inst": "Laflèche",
+      "color": "",
+      "reg": "lafleche"
+     },
+     {
+      "name": "Rebelles",
+      "inst": "Sorel-Tracy",
+      "color": "",
+      "reg": "sorel-tracy"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Dragons (Laflèche)|Rebelles (Sorel-Tracy)",
+    "text": "Dragons (Laflèche) reçoit Rebelles (Sorel-Tracy)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "8287eafb-56f1-4961-b2f9-8019dadf2360",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "reg": "ahuntsic"
+     },
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "reg": "montmorency"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Aigles (Ahuntsic)|Nomades (Montmorency)",
+    "text": "Aigles (Ahuntsic) reçoit Nomades (Montmorency)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "8a0ef5f0-b1b8-4305-9d2e-3ebc780c39a5",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Blues",
+      "inst": "Dawson",
+      "color": "#135CB2",
+      "reg": "dawson"
+     },
+     {
+      "name": "Cheminots",
+      "inst": "Saint-Jérôme",
+      "color": "",
+      "reg": "saint-jerome"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Blues (Dawson)|Cheminots (Saint-Jérôme)",
+    "text": "Blues (Dawson) reçoit Cheminots (Saint-Jérôme)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "4cca1708-8b65-489c-a75b-424a40b29d3c",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "reg": "saint-hyacinthe"
+     },
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (F)||Diablos (Trois-Rivières)|Lauréats (Saint-Hyacinthe)",
+    "text": "Lauréats (Saint-Hyacinthe) visite Diablos (Trois-Rivières)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "8752fc74-205f-4ea0-a04c-9a9aba30f880",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "reg": "terrebonne"
+     },
+     {
+      "name": "Boomerang",
+      "inst": "André-Laurendeau",
+      "color": "",
+      "reg": "andre-laurendeau"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (H)||Boomerang (André-Laurendeau)|Rafales (Lanaudière à Terrebonne)",
+    "text": "Rafales (Lanaudière à Terrebonne) visite Boomerang (André-Laurendeau)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "92c39c23-d530-43ac-b396-b2f82355dea8",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Lynx",
+      "inst": "Édouard-Montpetit",
+      "color": "",
+      "reg": "edouard-montpetit"
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "reg": "brebeuf"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (H)||Dynamiques (Jean-de-Brébeuf)|Lynx (Édouard-Montpetit)",
+    "text": "Lynx (Édouard-Montpetit) reçoit Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "02081185-9876-4206-829f-36161f75aa51",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Rebelles",
+      "inst": "Sorel-Tracy",
+      "color": "",
+      "reg": "sorel-tracy"
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "reg": "seminaire-de-sherbrooke"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:00",
+    "key": "2026-12-04|19:00|Basketball (H)||Barons (Séminaire de Sherbrooke)|Rebelles (Sorel-Tracy)",
+    "text": "Rebelles (Sorel-Tracy) reçoit Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "89ead070-8577-4b2d-8ec1-f9becc0d5d5c",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h 30",
+    "teams": [
+     {
+      "name": "Islanders",
+      "inst": "John-Abbott",
+      "color": "#2E7D32",
+      "reg": "john-abbott"
+     },
+     {
+      "name": "Hurricanes",
+      "inst": "Heritage",
+      "color": "",
+      "reg": "heritage"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:30",
+    "key": "2026-12-04|19:30|Basketball (F)||Hurricanes (Heritage)|Islanders (John-Abbott)",
+    "text": "Islanders (John-Abbott) visite Hurricanes (Heritage)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "c1910b9a-2fba-4d0d-b57f-7741fe2e3a17",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h 30",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "reg": "ahuntsic"
+     },
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "reg": "thetford"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:30",
+    "key": "2026-12-04|19:30|Basketball (H)||Aigles (Ahuntsic)|Filons (Thetford)",
+    "text": "Aigles (Ahuntsic) visite Filons (Thetford)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "43dad920-14d7-4334-847e-daf3aea2dd6d",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 19 h 30",
+    "teams": [
+     {
+      "name": "Kioki",
+      "inst": "Saint-Félicien",
+      "color": "",
+      "reg": "saint-felicien"
+     },
+     {
+      "name": "Couguars",
+      "inst": "Chicoutimi, équipe Blanc",
+      "color": "#00994C",
+      "reg": "chicoutimi"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "19:30",
+    "key": "2026-12-04|19:30|Basketball (H)||Couguars (Chicoutimi, équipe Blanc)|Kioki (Saint-Félicien)",
+    "text": "Kioki (Saint-Félicien) reçoit Couguars (Chicoutimi, équipe Blanc)"
+   },
+   {
+    "emoji": "🏒",
+    "sport": "Hockey (H)",
+    "sportKey": "hockey",
+    "league": "Hockey universitaire masculin D2",
+    "division": "D2",
+    "uni": true,
+    "kind": "avenir",
+    "gameId": "",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 20 h",
+    "teams": [
+     {
+      "name": "Vert & Or",
+      "inst": "UdeS",
+      "color": "#00A759",
+      "reg": "usherbrooke"
+     },
+     {
+      "name": "Torrents",
+      "inst": "UQO",
+      "color": "#005982",
+      "reg": "uqo"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "20:00",
+    "key": "2026-12-04|20:00|Hockey (H)||Torrents (UQO)|Vert & Or (UdeS)",
+    "text": "Vert & Or (UdeS) reçoit Torrents (UQO)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "0655e394-e106-44e2-aca1-a54aa26ca3e1",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 20 h 30",
+    "teams": [
+     {
+      "name": "Hurricanes",
+      "inst": "Heritage",
+      "color": "",
+      "reg": "heritage"
+     },
+     {
+      "name": "Géants",
+      "inst": "Saint-Jean-sur-Richelieu",
+      "color": "",
+      "reg": "saint-jean-sur-richelieu"
+     }
+    ],
+    "verb": "visite",
+    "time": "20:30",
+    "key": "2026-12-04|20:30|Basketball (H)||Géants (Saint-Jean-sur-Richelieu)|Hurricanes (Heritage)",
+    "text": "Hurricanes (Heritage) visite Géants (Saint-Jean-sur-Richelieu)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "825957dd-ca3a-4a24-a969-2558accc2c17",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 20 h 30",
+    "teams": [
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "reg": "montmorency"
+     },
+     {
+      "name": "Cavaliers",
+      "inst": "Champlain Saint-Lambert",
+      "color": "",
+      "reg": "champlain-st-lambert"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "20:30",
+    "key": "2026-12-04|20:30|Basketball (H)||Cavaliers (Champlain Saint-Lambert)|Nomades (Montmorency)",
+    "text": "Nomades (Montmorency) reçoit Cavaliers (Champlain Saint-Lambert)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "c153b757-7b75-4852-abf8-4f4b089df08f",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Patriotes",
+      "inst": "Saint-Laurent",
+      "color": "",
+      "reg": "saint-laurent"
+     },
+     {
+      "name": "Lynx",
+      "inst": "Édouard-Montpetit",
+      "color": "",
+      "reg": "edouard-montpetit"
+     }
+    ],
+    "verb": "visite",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (F)||Lynx (Édouard-Montpetit)|Patriotes (Saint-Laurent)",
+    "text": "Patriotes (Saint-Laurent) visite Lynx (Édouard-Montpetit)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "68a207c7-c1cc-4636-b9a0-c8068b0353bb",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Cheetahs",
+      "inst": "Vanier",
+      "color": "",
+      "reg": "vanier"
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "reg": "sainte-foy"
+     }
+    ],
+    "verb": "visite",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||Cheetahs (Vanier)|Dynamiques (Sainte-Foy)",
+    "text": "Cheetahs (Vanier) visite Dynamiques (Sainte-Foy)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "68fa44d2-32a7-47a4-81f4-50164c8dff0f",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "reg": "garneau"
+     },
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "reg": "limoilou"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||Titans (Limoilou)|Élans (Garneau)",
+    "text": "Élans (Garneau) reçoit Titans (Limoilou)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "d8024a3a-123a-4f5c-a627-ff947273d79b",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "reg": "victoriaville"
+     },
+     {
+      "name": "Volontaires",
+      "inst": "Sherbrooke",
+      "color": "#00A759",
+      "reg": "cegep-sherbrooke"
+     }
+    ],
+    "verb": "visite",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||Volontaires (Sherbrooke)|Vulkins (Victoriaville)",
+    "text": "Vulkins (Victoriaville) visite Volontaires (Sherbrooke)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "8898a243-0cfa-4d92-abc0-955f5b2d6805",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "reg": "granby"
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan, équipe Blanc",
+      "color": "",
+      "reg": "shawinigan"
+     }
+    ],
+    "verb": "visite",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||L’Indigo (Granby)|Électriks (Shawinigan, équipe Blanc)",
+    "text": "L’Indigo (Granby) visite Électriks (Shawinigan, équipe Blanc)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "5b9825e1-9dd1-4474-a2d3-130e6ac3a261",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "reg": "brebeuf"
+     },
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "reg": "ahuntsic"
+     }
+    ],
+    "verb": "visite",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||Aigles (Ahuntsic)|Dynamiques (Jean-de-Brébeuf)",
+    "text": "Dynamiques (Jean-de-Brébeuf) visite Aigles (Ahuntsic)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "1374a1a9-6b28-4d26-8579-0879c77989ec",
+    "date": "2026-12-04",
+    "when": "ven. 4 déc. · 21 h",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     },
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "reg": "saint-hyacinthe"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "21:00",
+    "key": "2026-12-04|21:00|Basketball (H)||Diablos (Trois-Rivières)|Lauréats (Saint-Hyacinthe)",
+    "text": "Diablos (Trois-Rivières) reçoit Lauréats (Saint-Hyacinthe)"
+   },
+   {
+    "emoji": "🏸",
+    "sport": "Badminton (mixte)",
+    "sportKey": "badminton",
+    "league": "Badminton collégial mixte D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "4a4225ef-b926-4fca-b51b-6d8025ede7c9",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h",
+    "teams": [
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "reg": "montmorency"
+     },
+     {
+      "name": "Blues",
+      "inst": "Dawson",
+      "color": "#135CB2",
+      "reg": "dawson"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:00",
+    "key": "2026-12-05|10:00|Badminton (mixte)||Blues (Dawson)|Nomades (Montmorency)",
+    "text": "Nomades (Montmorency) visite Blues (Dawson)"
+   },
+   {
+    "emoji": "🏸",
+    "sport": "Badminton (mixte)",
+    "sportKey": "badminton",
+    "league": "Badminton collégial mixte D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "dc136273-f632-4e0d-90dd-5319c8028800",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h",
+    "teams": [
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "reg": "valleyfield"
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "reg": "brebeuf"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:00",
+    "key": "2026-12-05|10:00|Badminton (mixte)||Dynamiques (Jean-de-Brébeuf)|Noir et Or (Valleyfield)",
+    "text": "Noir et Or (Valleyfield) visite Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "db0bf4d6-dbf7-4b59-a91f-095b181aa4fc",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h",
+    "teams": [
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "reg": "limoilou"
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "reg": "sainte-foy"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:00",
+    "key": "2026-12-05|10:00|Basketball (F)||Dynamiques (Sainte-Foy)|Titans (Limoilou)",
+    "text": "Titans (Limoilou) visite Dynamiques (Sainte-Foy)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "728a06ad-cb04-462c-8bff-fb8afcb18818",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Lynx",
+      "inst": "Édouard-Montpetit",
+      "color": "",
+      "reg": "edouard-montpetit"
+     },
+     {
+      "name": "Blues",
+      "inst": "Dawson",
+      "color": "#135CB2",
+      "reg": "dawson"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||Blues (Dawson)|Lynx (Édouard-Montpetit)",
+    "text": "Lynx (Édouard-Montpetit) visite Blues (Dawson)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "7d777611-8430-413a-9295-d7e940a7aa31",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "reg": "valleyfield"
+     },
+     {
+      "name": "Cavaliers",
+      "inst": "Bois-de-Boulogne",
+      "color": "",
+      "reg": "bois-de-boulogne"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||Cavaliers (Bois-de-Boulogne)|Noir et Or (Valleyfield)",
+    "text": "Noir et Or (Valleyfield) visite Cavaliers (Bois-de-Boulogne)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "09ba188d-d6ea-42be-a1e7-f4b00ffa9d5b",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "reg": "victoriaville"
+     },
+     {
+      "name": "Volontaires",
+      "inst": "Sherbrooke",
+      "color": "#00A759",
+      "reg": "cegep-sherbrooke"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||Volontaires (Sherbrooke)|Vulkins (Victoriaville)",
+    "text": "Vulkins (Victoriaville) visite Volontaires (Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "b12810c3-c1e6-4f1d-bf9e-11ace95c7927",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Voltigeurs",
+      "inst": "Drummondville",
+      "color": "",
+      "reg": "drummondville"
+     },
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "reg": "granby"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||L’Indigo (Granby)|Voltigeurs (Drummondville)",
+    "text": "Voltigeurs (Drummondville) visite L’Indigo (Granby)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "e5e623b1-ed83-4a01-b6e5-2a744051bb55",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Rebelles",
+      "inst": "Sorel-Tracy",
+      "color": "",
+      "reg": "sorel-tracy"
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "reg": "seminaire-de-sherbrooke"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||Barons (Séminaire de Sherbrooke)|Rebelles (Sorel-Tracy)",
+    "text": "Rebelles (Sorel-Tracy) reçoit Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "63db65d8-25b4-4031-b7f7-dfa2ba907e4f",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 10 h 15",
+    "teams": [
+     {
+      "name": "Trappeurs",
+      "inst": "Baie-Comeau",
+      "color": "",
+      "reg": "baie-comeau"
+     },
+     {
+      "name": "Kioki",
+      "inst": "Saint-Félicien",
+      "color": "",
+      "reg": "saint-felicien"
+     }
+    ],
+    "verb": "visite",
+    "time": "10:15",
+    "key": "2026-12-05|10:15|Volleyball (F)||Kioki (Saint-Félicien)|Trappeurs (Baie-Comeau)",
+    "text": "Trappeurs (Baie-Comeau) visite Kioki (Saint-Félicien)"
+   },
+   {
+    "emoji": "🏸",
+    "sport": "Badminton (mixte)",
+    "sportKey": "badminton",
+    "league": "Badminton collégial mixte D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "28a4b381-9849-4817-b5c7-29c8e348a515",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Capitaines",
+      "inst": "Matane",
+      "color": "",
+      "reg": "matane"
+     },
+     {
+      "name": "Pionniers et Pionnières",
+      "inst": "Rimouski",
+      "color": "#1B4F8C",
+      "reg": "rimouski"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Badminton (mixte)||Capitaines (Matane)|Pionniers et Pionnières (Rimouski)",
+    "text": "Capitaines (Matane) reçoit Pionniers et Pionnières (Rimouski)"
+   },
+   {
+    "emoji": "🏸",
+    "sport": "Badminton (mixte)",
+    "sportKey": "badminton",
+    "league": "Badminton collégial mixte D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "c45c6f4b-77fb-4af1-8767-d23246881836",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "reg": "sainte-foy"
+     },
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "reg": "levis"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Badminton (mixte)||Dynamiques (Sainte-Foy)|Faucons (Lévis)",
+    "text": "Dynamiques (Sainte-Foy) reçoit Faucons (Lévis)"
+   },
+   {
+    "emoji": "🏸",
+    "sport": "Badminton (mixte)",
+    "sportKey": "badminton",
+    "league": "Badminton collégial mixte D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "ffcc4630-74bc-4c36-846e-e7d9791b8a9e",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "reg": "garneau"
+     },
+     {
+      "name": "Gaulois",
+      "inst": "La Pocatière",
+      "color": "",
+      "reg": "la-pocatiere"
+     }
+    ],
+    "verb": "visite",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Badminton (mixte)||Gaulois (La Pocatière)|Élans (Garneau)",
+    "text": "Élans (Garneau) visite Gaulois (La Pocatière)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "49238138-5c2b-4f93-943d-132bf939dd3d",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Lynx",
+      "inst": "Édouard-Montpetit",
+      "color": "",
+      "reg": "edouard-montpetit"
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "reg": "valleyfield"
+     }
+    ],
+    "verb": "visite",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Lynx (Édouard-Montpetit)|Noir et Or (Valleyfield)",
+    "text": "Lynx (Édouard-Montpetit) visite Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "3c9c3aea-244f-4ecd-b834-714790323eae",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Géants",
+      "inst": "Saint-Jean-sur-Richelieu",
+      "color": "",
+      "reg": "saint-jean-sur-richelieu"
+     },
+     {
+      "name": "Nomades",
+      "inst": "Montmorency",
+      "color": "#002768",
+      "reg": "montmorency"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Géants (Saint-Jean-sur-Richelieu)|Nomades (Montmorency)",
+    "text": "Géants (Saint-Jean-sur-Richelieu) reçoit Nomades (Montmorency)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "2b30f23c-7a58-4194-ae47-8244a89cb39c",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "reg": "victoriaville"
+     },
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     }
+    ],
+    "verb": "visite",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Diablos (Trois-Rivières)|Vulkins (Victoriaville)",
+    "text": "Vulkins (Victoriaville) visite Diablos (Trois-Rivières)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "ad4e1bd0-f68f-4ad7-93a8-6b4850f4a59c",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Dragons",
+      "inst": "Laflèche",
+      "color": "",
+      "reg": "lafleche"
+     },
+     {
+      "name": "Voltigeurs",
+      "inst": "Drummondville",
+      "color": "",
+      "reg": "drummondville"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Dragons (Laflèche)|Voltigeurs (Drummondville)",
+    "text": "Dragons (Laflèche) reçoit Voltigeurs (Drummondville)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "e7ed2b32-1059-47a4-b521-b7b582a454cc",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Rebelles",
+      "inst": "Sorel-Tracy",
+      "color": "",
+      "reg": "sorel-tracy"
+     },
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "reg": "saint-hyacinthe"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Lauréats (Saint-Hyacinthe)|Rebelles (Sorel-Tracy)",
+    "text": "Rebelles (Sorel-Tracy) reçoit Lauréats (Saint-Hyacinthe)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "77147acd-944d-4924-a403-ede7198c4b65",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Trappeurs",
+      "inst": "Baie-Comeau",
+      "color": "",
+      "reg": "baie-comeau"
+     },
+     {
+      "name": "Couguars",
+      "inst": "Chicoutimi, équipe Blanc",
+      "color": "#00994C",
+      "reg": "chicoutimi"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Couguars (Chicoutimi, équipe Blanc)|Trappeurs (Baie-Comeau)",
+    "text": "Trappeurs (Baie-Comeau) reçoit Couguars (Chicoutimi, équipe Blanc)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "a5a5a23f-05e7-4667-90f8-98b1971d6224",
+    "date": "2026-12-05",
+    "when": "sam. 5 déc. · 9 h",
+    "teams": [
+     {
+      "name": "Gaillards",
+      "inst": "Cégep de Jonquière",
+      "color": "#FF8B00",
+      "reg": "jonquiere"
+     },
+     {
+      "name": "Voyageurs",
+      "inst": "Sept-Îles",
+      "color": "",
+      "reg": "sept-iles"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "9:00",
+    "key": "2026-12-05|9:00|Volleyball (F)||Gaillards (Cégep de Jonquière)|Voyageurs (Sept-Îles)",
+    "text": "Gaillards (Cégep de Jonquière) reçoit Voyageurs (Sept-Îles)"
+   }
+  ]
+ },
+ "radio": [
+  {
+   "id": "cfak",
+   "station": "CFAK 88,3",
+   "page": "https://le-radar.ca/radios/cfak/",
+   "shows": [
+    {
+     "title": "Folkswagen",
+     "start": "07:00",
+     "end": "07:59",
+     "when": "7 h à 8 h",
+     "url": "https://www.cfak.ca/balados/Folkswagen"
+    },
+    {
+     "title": "Palmarès CFAK",
+     "start": "08:00",
+     "end": "08:59",
+     "when": "8 h à 9 h",
+     "url": "https://www.cfak.ca/balados/palmares-cfak"
+    },
+    {
+     "title": "Le NEUF",
+     "start": "09:00",
+     "end": "10:59",
+     "when": "9 h à 11 h",
+     "url": "https://www.cfak.ca/balados/le-neuf"
+    },
+    {
+     "title": "À nous le futur",
+     "start": "11:00",
+     "end": "11:59",
+     "when": "11 h à 12 h",
+     "url": "https://www.cfak.ca/balados/a-nous-le-futur"
+    }
+   ]
+  },
+  {
+   "id": "cism",
+   "station": "CISM 89,3",
+   "page": "https://le-radar.ca/radios/cism/",
+   "shows": [
+    {
+     "title": "Jimmy et Neutron",
+     "start": "07:00",
+     "end": "08:00",
+     "when": "7 h à 8 h",
+     "url": "https://cism893.ca/emissions/jimmy-et-neutron"
+    },
+    {
+     "title": "La collation",
+     "start": "08:00",
+     "end": "09:00",
+     "when": "8 h à 9 h",
+     "url": "https://cism893.ca/emissions/mix-collation"
+    },
+    {
+     "title": "Une fenêtre sur le monde",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": "https://cism893.ca/emissions/une-fenetre-sur-le-monde"
+    },
+    {
+     "title": "Présentement à l'écoute",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": "https://cism893.ca/emissions/presentement-a-lecoute-2"
+    }
+   ]
+  },
+  {
+   "id": "ckut",
+   "station": "CKUT 90,3",
+   "page": "https://le-radar.ca/radios/ckut/",
+   "shows": [
+    {
+     "title": "OFC Podcast Radio",
+     "start": "07:00",
+     "end": "09:00",
+     "when": "7 h à 9 h",
+     "url": ""
+    },
+    {
+     "title": "Folk Directions",
+     "start": "09:00",
+     "end": "11:00",
+     "when": "9 h à 11 h",
+     "url": ""
+    },
+    {
+     "title": "Under The Olive Tree",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": ""
+    },
+    {
+     "title": "Venus Radio",
+     "start": "12:00",
+     "end": "14:00",
+     "when": "12 h à 14 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "chyz",
+   "station": "CHYZ 94,3",
+   "page": "https://le-radar.ca/radios/chyz/",
+   "shows": [
+    {
+     "title": "Jeudi Révolte",
+     "start": "08:00",
+     "end": "10:00",
+     "when": "8 h à 10 h",
+     "url": "https://chyz.ca/emission/jeudi-revolte/"
+    },
+    {
+     "title": "Sons de Cloches",
+     "start": "10:00",
+     "end": "12:00",
+     "when": "10 h à 12 h",
+     "url": "https://chyz.ca/emission/sons-de-cloches/"
+    },
+    {
+     "title": "Conduite Antisportive",
+     "start": "11:30",
+     "end": "12:30",
+     "when": "11 h 30 à 12 h 30",
+     "url": "https://chyz.ca/emission/conduite-antisportive/"
+    },
+    {
+     "title": "Chéri.e, j’arrive!",
+     "start": "16:00",
+     "end": "17:00",
+     "when": "16 h à 17 h",
+     "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+    }
+   ]
+  },
+  {
+   "id": "cjlo",
+   "station": "CJLO 1690AM",
+   "page": "https://le-radar.ca/radios/cjlo/",
+   "shows": [
+    {
+     "title": "Free City Radio",
+     "start": "08:00",
+     "end": "09:00",
+     "when": "8 h à 9 h",
+     "url": ""
+    },
+    {
+     "title": "Everything Everywhere",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": ""
+    },
+    {
+     "title": "Democracy Now",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": ""
+    },
+    {
+     "title": "Chi and Ri",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "choq",
+   "station": "CHOQ.ca",
+   "page": "https://le-radar.ca/radios/choq/",
+   "shows": [
+    {
+     "title": "Altitude",
+     "start": "11:00",
+     "end": "12:00",
+     "when": "11 h à 12 h",
+     "url": "https://www.choq.ca/balados/altitude"
+    },
+    {
+     "title": "Onde de CHOQ",
+     "start": "13:00",
+     "end": "13:45",
+     "when": "13 h à 13 h 45",
+     "url": "https://www.choq.ca/balados/onde-de-choq"
+    },
+    {
+     "title": "Palmarès CHOQ.ca",
+     "start": "15:30",
+     "end": "16:30",
+     "when": "15 h 30 à 16 h 30",
+     "url": "https://www.choq.ca/balados/palmareschoq"
+    }
+   ]
+  }
+ ],
+ "image": {
+  "url": "https://le-radar.ca/assets/stock-images/d321dd65ee99f2d2.jpg",
+  "commons": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Edifice_quebec_INRS.jpg/1280px-Edifice_quebec_INRS.jpg",
+  "credit": "Photo : Hélène Simard / CC BY-SA 3.0 · Wikimedia Commons",
+  "source": "",
+  "title": "Edifice quebec INRS",
+  "link": "https://commons.wikimedia.org/wiki/File:Edifice_quebec_INRS.jpg",
+  "stock": false,
+  "campus": true,
+  "length": 79645
+ },
+ "chapeau": "",
+ "generator": "gabarit",
+ "previous": {
+  "id": "2026-12-02-soir",
+  "path": "revues/2026-12-02-soir/",
+  "headline": "La revue du soir du mercredi 2 décembre 2026"
+ },
+ "headline": "La revue du matin du jeudi 3 décembre 2026",
+ "description": "La revue du matin du jeudi 3 décembre 2026. Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant le sport et la radio étudiante.",
+ "intro": "Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant le sport et la radio étudiante. Sur les terrains, en basketball masculin : Blues (Dawson) 86, Islanders (John-Abbott) 68.",
+ "articleIds": [],
+ "sportKeys": [
+  "2026-12-03|Basketball (H)|Blues (Dawson):86|Islanders (John-Abbott):68",
+  "2026-12-03|Basketball (H)|Cheminots (Saint-Jérôme):36|Nomades (Montmorency):81"
+ ],
+ "categories": [
+  "Revue de presse",
+  "Médias étudiants",
+  "Québec",
+  "Sport étudiant",
+  "Radio étudiante"
+ ]
+}

@@ -1,0 +1,863 @@
+{
+ "version": 1,
+ "id": "2026-12-09-matin",
+ "edition": {
+  "id": "matin",
+  "label": "La revue du matin",
+  "emoji": "☀️",
+  "day": "2026-12-09"
+ },
+ "path": "revues/2026-12-09-matin/",
+ "url": "https://le-radar.ca/revues/2026-12-09-matin/",
+ "period": {
+  "start": 1796775300000,
+  "end": 1796817471403
+ },
+ "datePublished": "2026-12-09T11:57:51.403Z",
+ "dateModified": "2026-12-09T11:57:51.403Z",
+ "items": [],
+ "sports": {
+  "results": [],
+  "next": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "f99efa66-919a-45e2-ad26-02ea4c9dab6a",
+    "date": "2026-12-10",
+    "when": "jeu. 10 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Gauloises",
+      "inst": "Rosemont",
+      "color": "",
+      "reg": "rosemont"
+     },
+     {
+      "name": "Spartiates",
+      "inst": "Cégep Vieux-Montréal",
+      "color": "#CF1F1F",
+      "reg": "vieux-montreal"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-10|19:00|Basketball (F)||Gauloises (Rosemont)|Spartiates (Cégep Vieux-Montréal)",
+    "text": "Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "avenir",
+    "gameId": "3a5f4874-68ca-498f-a572-b747ef48c0b0",
+    "date": "2026-12-11",
+    "when": "ven. 11 déc. · 19 h",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "reg": "trois-rivieres"
+     },
+     {
+      "name": "L’Indigo",
+      "inst": "Granby",
+      "color": "",
+      "reg": "granby"
+     }
+    ],
+    "verb": "visite",
+    "time": "19:00",
+    "key": "2026-12-11|19:00|Basketball (F)||Diablos (Trois-Rivières)|L’Indigo (Granby)",
+    "text": "Diablos (Trois-Rivières) visite L’Indigo (Granby)"
+   }
+  ]
+ },
+ "radio": [
+  {
+   "id": "cfak",
+   "station": "CFAK 88,3",
+   "page": "https://le-radar.ca/radios/cfak/",
+   "shows": [
+    {
+     "title": "Folkswagen",
+     "start": "07:00",
+     "end": "07:59",
+     "when": "7 h à 8 h",
+     "url": "https://www.cfak.ca/balados/Folkswagen"
+    },
+    {
+     "title": "Palmarès CFAK",
+     "start": "08:00",
+     "end": "08:59",
+     "when": "8 h à 9 h",
+     "url": "https://www.cfak.ca/balados/palmares-cfak"
+    },
+    {
+     "title": "Le NEUF",
+     "start": "09:00",
+     "end": "10:59",
+     "when": "9 h à 11 h",
+     "url": "https://www.cfak.ca/balados/le-neuf"
+    },
+    {
+     "title": "Le DOUZE",
+     "start": "12:00",
+     "end": "12:59",
+     "when": "12 h à 13 h",
+     "url": "https://www.cfak.ca/balados/le-douze"
+    }
+   ]
+  },
+  {
+   "id": "ckut",
+   "station": "CKUT 90,3",
+   "page": "https://le-radar.ca/radios/ckut/",
+   "shows": [
+    {
+     "title": "The Wednesday Morning After",
+     "start": "07:00",
+     "end": "09:00",
+     "when": "7 h à 9 h",
+     "url": ""
+    },
+    {
+     "title": "The Sleepy King/Terminal 5",
+     "start": "09:00",
+     "end": "11:00",
+     "when": "9 h à 11 h",
+     "url": ""
+    },
+    {
+     "title": "Free City Radio",
+     "start": "11:00",
+     "end": "11:30",
+     "when": "11 h à 11 h 30",
+     "url": ""
+    },
+    {
+     "title": "If You Got Ears",
+     "start": "12:00",
+     "end": "14:00",
+     "when": "12 h à 14 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "cjlo",
+   "station": "CJLO 1690AM",
+   "page": "https://le-radar.ca/radios/cjlo/",
+   "shows": [
+    {
+     "title": "Words and Culture",
+     "start": "07:30",
+     "end": "08:00",
+     "when": "7 h 30 à 8 h",
+     "url": ""
+    },
+    {
+     "title": "CJLO's Alternative Mega Mix",
+     "start": "08:00",
+     "end": "09:00",
+     "when": "8 h à 9 h",
+     "url": ""
+    },
+    {
+     "title": "Are We There Yet?",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": ""
+    },
+    {
+     "title": "Democracy Now",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "chyz",
+   "station": "CHYZ 94,3",
+   "page": "https://le-radar.ca/radios/chyz/",
+   "shows": [
+    {
+     "title": "Mercredi Bonbon",
+     "start": "08:00",
+     "end": "10:00",
+     "when": "8 h à 10 h",
+     "url": "https://chyz.ca/emission/mercredi-bonbon/"
+    },
+    {
+     "title": "Conduite Antisportive",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": "https://chyz.ca/emission/conduite-antisportive/"
+    },
+    {
+     "title": "Question de savoir",
+     "start": "11:00",
+     "end": "11:30",
+     "when": "11 h à 11 h 30",
+     "url": "https://chyz.ca/emission/question-de-savoir/"
+    },
+    {
+     "title": "Radio-Ciné",
+     "start": "14:00",
+     "end": "14:30",
+     "when": "14 h à 14 h 30",
+     "url": "https://chyz.ca/emission/radio-cine/"
+    }
+   ]
+  },
+  {
+   "id": "cism",
+   "station": "CISM 89,3",
+   "page": "https://le-radar.ca/radios/cism/",
+   "shows": [
+    {
+     "title": "La collation",
+     "start": "08:00",
+     "end": "09:00",
+     "when": "8 h à 9 h",
+     "url": "https://cism893.ca/emissions/mix-collation"
+    },
+    {
+     "title": "La 13",
+     "start": "09:00",
+     "end": "10:00",
+     "when": "9 h à 10 h",
+     "url": "https://cism893.ca/emissions/la-13e"
+    },
+    {
+     "title": "À la loupe du droit",
+     "start": "10:00",
+     "end": "11:00",
+     "when": "10 h à 11 h",
+     "url": "https://cism893.ca/emissions/a-la-loupe-du-droit"
+    },
+    {
+     "title": "La carte cadeau",
+     "start": "11:00",
+     "end": "13:00",
+     "when": "11 h à 13 h",
+     "url": "https://cism893.ca/emissions/la-carte-cadeau"
+    }
+   ]
+  },
+  {
+   "id": "choq",
+   "station": "CHOQ.ca",
+   "page": "https://le-radar.ca/radios/choq/",
+   "shows": [
+    {
+     "title": "Palmarès CHOQ.ca",
+     "start": "15:00",
+     "end": "16:00",
+     "when": "15 h à 16 h",
+     "url": "https://www.choq.ca/balados/palmareschoq"
+    }
+   ]
+  }
+ ],
+ "image": {
+  "url": "https://le-radar.ca/assets/stock-images/4242d9aea59f4d8b.jpg",
+  "commons": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Henry_F._Hall_Building_10.jpg/1280px-Henry_F._Hall_Building_10.jpg",
+  "credit": "Photo : Jean Gagnon / CC BY-SA 4.0 · Wikimedia Commons",
+  "source": "",
+  "title": "Henry F. Hall Building 10, Concordia University",
+  "link": "https://commons.wikimedia.org/wiki/File:Henry_F._Hall_Building_10.jpg",
+  "stock": false,
+  "campus": true,
+  "length": 70774
+ },
+ "chapeau": "",
+ "generator": "gabarit",
+ "previous": {
+  "id": "2026-12-08-soir",
+  "path": "revues/2026-12-08-soir/",
+  "headline": "La revue du soir du mardi 8 décembre 2026"
+ },
+ "headline": "La revue du matin du mercredi 9 décembre 2026",
+ "description": "La revue du matin du mercredi 9 décembre 2026. Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant le sport et la radio étudiante.",
+ "intro": "Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant le sport et la radio étudiante. Côté sport étudiant, prochain rendez-vous en basketball féminin le jeudi 10 décembre à 19 h : Gauloises (Rosemont) visite Spartiates (Cégep Vieux-Montréal).",
+ "articleIds": [],
+ "sportKeys": [],
+ "categories": [
+  "Revue de presse",
+  "Médias étudiants",
+  "Québec",
+  "Sport étudiant",
+  "Radio étudiante"
+ ],
+ "weather": {
+  "source": "Environnement et Changement climatique Canada",
+  "fetchedAt": "2026-12-09T11:57:51.457Z",
+  "cities": [
+   {
+    "code": "s0000620",
+    "name": "Québec",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 8,
+      "pop": 40
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -8,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000635",
+    "name": "Montréal",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Averses de neige",
+      "kind": "high",
+      "temp": 3,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -1,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000681",
+    "name": "Sherbrooke",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Averses de neige",
+      "kind": "high",
+      "temp": 1,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": -6,
+      "icon": 33,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000346",
+    "name": "Trois-Rivières",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Averses de neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Partiellement nuageux",
+      "kind": "low",
+      "temp": -4,
+      "icon": 32,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000393",
+    "name": "Rimouski",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Alternance de soleil et de nuages",
+      "kind": "high",
+      "temp": -5,
+      "icon": 2,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques nuages",
+      "kind": "low",
+      "temp": -4,
+      "icon": 31,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000211",
+    "name": "Saguenay",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 8,
+      "pop": 40
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -9,
+      "icon": 38,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000611",
+    "name": "Gatineau",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": 3,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Ennuagement",
+      "kind": "low",
+      "temp": -4,
+      "icon": 34,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000353",
+    "name": "Rouyn-Noranda",
+    "group": "campus",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 8,
+      "pop": 30
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": 0,
+      "icon": 38,
+      "pop": 60
+     }
+    ]
+   },
+   {
+    "code": "s0000591",
+    "name": "Kangiqsualujjuaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de pluie ou de neige",
+      "kind": "high",
+      "temp": 1,
+      "icon": 15,
+      "pop": 60
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -3,
+      "icon": 38,
+      "pop": 60
+     }
+    ]
+   },
+   {
+    "code": "s0000719",
+    "name": "Kuujjuaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000699",
+    "name": "Tasiujaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000586",
+    "name": "Aupaluk",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000480",
+    "name": "Kangirsuk",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -2,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000544",
+    "name": "Quaqtaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000574",
+    "name": "Kangiqsujuaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Neige et poudrerie",
+      "kind": "high",
+      "temp": -3,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige intermittente et poudrerie",
+      "kind": "low",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000793",
+    "name": "Salluit",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -7,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Quelques averses de neige",
+      "kind": "low",
+      "temp": -7,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000563",
+    "name": "Ivujivik",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 16,
+      "pop": 60
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -6,
+      "icon": 38,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000578",
+    "name": "Akulivik",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -7,
+      "icon": 16,
+      "pop": 60
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -7,
+      "icon": 38,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000711",
+    "name": "Puvirnituq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -7,
+      "icon": 16,
+      "pop": 60
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -8,
+      "icon": 38,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000627",
+    "name": "Inukjuak",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 16,
+      "pop": 60
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -7,
+      "icon": 38,
+      "pop": 30
+     }
+    ]
+   },
+   {
+    "code": "s0000599",
+    "name": "Umiujaq",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -8,
+      "icon": 38,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000542",
+    "name": "Kuujjuarapik",
+    "group": "nunavik",
+    "issued": "20261209093000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -10,
+      "icon": 38,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000579",
+    "name": "Waskaganish",
+    "group": "eeyou",
+    "issued": "20261209100000",
+    "periods": [
+     {
+      "name": "Aujourd’hui",
+      "sky": "Généralement nuageux",
+      "kind": "high",
+      "temp": -4,
+      "icon": 3,
+      "pop": null
+     },
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -2,
+      "icon": 16,
+      "pop": 40
+     }
+    ]
+   }
+  ]
+ }
+}
