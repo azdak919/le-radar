@@ -3222,16 +3222,6 @@
       "via": "disk",
       "nameKey": "photo-gstp-1.jpg"
     },
-    "b257119e33105803": {
-      "local": "assets/news-images/b257119e33105803.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/10-11_sensations-fortes_josephine-1024x683.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 97504,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-14T11:40:22.915Z",
-      "via": "origin",
-      "nameKey": "10-11_sensations-fortes_josephine.jpg"
-    },
     "e96fa1175fb3ee83": {
       "local": "assets/news-images/e96fa1175fb3ee83.png",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Capture-decran-2026-11-16-113452.png",
@@ -3301,10 +3291,30 @@
       "updatedAt": "2026-12-14T11:40:33.121Z",
       "via": "resize-proxy",
       "nameKey": "ani-20261101101913-1.jpg"
+    },
+    "1477266ce236d071": {
+      "local": "assets/news-images/1477266ce236d071.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/10-11_sensations-fortes_josephine.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 134849,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T13:10:12.143Z",
+      "via": "resize-proxy",
+      "nameKey": "10-11_sensations-fortes_josephine.jpg"
+    },
+    "510ce09d8142e4b4": {
+      "local": "assets/news-images/510ce09d8142e4b4.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-16-a-08.06.31.png",
+      "host": "lecollectif.ca",
+      "bytes": 130125,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T13:10:15.115Z",
+      "via": "resize-proxy",
+      "nameKey": "capture-decran-le-2026-11-16-a-08.06.31.png"
     }
   },
-  "updatedAt": "2026-12-14T11:40:35.932Z",
-  "count": 339,
+  "updatedAt": "2026-12-14T13:10:15.136Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6891,13 +6901,41 @@
       "reason": "budget",
       "at": "2026-12-14T11:40:35.926Z"
     },
-    "8fe0aed048b02ede": {
-      "reason": "budget",
-      "at": "2026-12-14T11:40:35.928Z"
-    },
     "70229afd5dd48921": {
       "reason": "budget",
       "at": "2026-12-14T11:40:35.931Z"
+    },
+    "c84d225eacf01e81": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.119Z"
+    },
+    "c799f42dc83a4431": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.121Z"
+    },
+    "c1bb94a2949277ba": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.123Z"
+    },
+    "fafdf0a33ef79228": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.125Z"
+    },
+    "87949e689661a9f5": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.129Z"
+    },
+    "ff2a027f77211631": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.131Z"
+    },
+    "2719afd9c3e402ca": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.133Z"
+    },
+    "b68f228ae6b1ce1d": {
+      "reason": "budget",
+      "at": "2026-12-14T13:10:15.135Z"
     }
   }
 }
