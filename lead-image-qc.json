@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-14T06:10:52.517Z",
+  "updated": "2026-12-14T07:30:13.106Z",
   "total": 1375,
-  "withPhoto": 1195,
-  "withStock": 133,
+  "withPhoto": 1218,
+  "withStock": 130,
   "withCampusBank": 113,
-  "fullyCovered": 1305,
-  "leadReadyPhotos": 1281,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 16,
-  "campusBankFound": 13,
+  "fullyCovered": 1325,
+  "leadReadyPhotos": 1300,
+  "pageScraped": 25,
+  "photosRecovered": 25,
+  "imagesCleared": 1,
+  "stockSearches": 6,
+  "stockFound": 18,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
