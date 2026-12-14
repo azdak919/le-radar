@@ -31,7 +31,12 @@ const { chromium } = await import('@playwright/test');
 fs.mkdirSync(OUT, { recursive: true });
 const index = JSON.parse(fs.readFileSync(path.join(SAMPLE, 'data/revue/index.json'), 'utf8'));
 const server = await serve(), port = server.address().port, browser = await chromium.launch({ args: ['--host-resolver-rules=MAP revue.test 127.0.0.1'] }); // hôte ≠ localhost : pas de barre de labo dev/
-const pages = [...index.map(r => ({ name: r.id, url: `/${r.path}` })), { name: 'index-des-revues', url: '/revue/' }];
+// Seulement les éditions écrites par l'exemple (les autres de l'index viennent du dépôt) : avec toutes les éditions des
+// 14 derniers jours, l'aperçu dépassait 20 min (captures et 5 PDF par édition, 14 déc. 2026). Aucune : les 2 plus récentes.
+const own = index.filter(r => fs.existsSync(path.join(SAMPLE, r.path, 'index.html')));
+const editions = own.length ? own : index.slice(0, 2);
+const pages = [...editions.map(r => ({ name: r.id, url: `/${r.path}` })), { name: 'index-des-revues', url: '/revue/' }];
+console.log(`Captures : ${editions.map(r => r.id).join(', ')} et l'index (${index.length} édition(s) dans l'index).`);
 const shots = [];
 const PAPER = { Letter: [215.9, 279.4], Legal: [215.9, 355.6], Tabloid: [279.4, 431.8], A4: [210, 297], A3: [297, 420] }; // mm, portrait
 try {
