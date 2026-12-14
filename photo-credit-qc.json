@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T15:07:18.497Z",
+  "updated": "2026-12-14T15:39:38.266Z",
   "total": 1379,
-  "withImage": 1231,
-  "withCredit": 1231,
-  "cited": 860,
+  "withImage": 1236,
+  "withCredit": 1236,
+  "cited": 865,
   "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 6,
-  "citedNew": 4,
-  "fallbackNew": 56,
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
       "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
@@ -20,39 +20,11 @@
       "method": null
     },
     {
-      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
-      "source": "The Tribune",
-      "credit": "Photo : Holden Callif",
+      "title": "Les Saguenéens se souviennent à Arvida",
+      "source": "La Pige",
+      "credit": "Photo : Mathieu Bisson",
       "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "Meta’s $18 billion USD settlement is just loose change",
-      "source": "The Tribune",
-      "credit": "Photo : Gwen Heffernan",
-      "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "HIV care informed by social determinants of health",
-      "source": "The Tribune",
-      "credit": "Photo : Gwen Heffernan",
-      "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "What we liked this summer break",
-      "source": "The Tribune",
-      "credit": "Photo : Sophie Schuyler",
-      "cited": true,
-      "method": "figcaption-attribution"
-    },
-    {
-      "title": "The five stages of back-to-school grief: How to be cheap while you grieve",
-      "source": "The Tribune",
-      "credit": "Photo: The Tribune",
-      "cited": false,
-      "method": null
+      "method": "body-line"
     }
   ]
 }
