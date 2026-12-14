@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-09T11:46:50.656Z",
-  "total": 1357,
-  "withPhoto": 1224,
-  "withStock": 122,
-  "withCampusBank": 107,
-  "fullyCovered": 1322,
-  "leadReadyPhotos": 1307,
-  "pageScraped": 8,
-  "photosRecovered": 8,
-  "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 19,
-  "campusBankFound": 15,
+  "updated": "2026-12-14T16:09:32.872Z",
+  "total": 1380,
+  "withPhoto": 1247,
+  "withStock": 124,
+  "withCampusBank": 110,
+  "fullyCovered": 1347,
+  "leadReadyPhotos": 1314,
+  "pageScraped": 13,
+  "photosRecovered": 13,
+  "imagesCleared": 1,
+  "stockSearches": 7,
+  "stockFound": 15,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -24,12 +30,6 @@
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Blackface at McGill",
-      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
-      "reason": "stock-too-small",
       "image": null
     },
     {

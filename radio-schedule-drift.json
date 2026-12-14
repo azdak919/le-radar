@@ -1,52 +1,74 @@
 {
-  "checkedAt": "2026-12-09T07:38:41.194Z",
+  "checkedAt": "2026-12-14T10:40:23.903Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 4,
+    "stable": 3,
     "drift": [
-      "chyz",
+      "cism",
+      "ckut"
+    ],
+    "overhaul": [
       "choq"
     ],
-    "overhaul": [],
     "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
-      "published": 46,
+      "published": 47,
       "fresh": 47,
-      "added": [
-        "jeu 18:45–21:30 Remparts de Québec",
-        "ven 18:45–21:30 Remparts de Québec"
-      ],
-      "removed": [
-        "sam 16:00–18:30 Remparts de Québec"
-      ],
-      "changed": 3,
-      "ratio": 0.065,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cism",
       "published": 110,
-      "fresh": 110,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 108,
+      "added": [
+        "ven 11:00–15:00 Top 50"
+      ],
+      "removed": [
+        "ven 11:00–13:00 Rebelles soniques",
+        "ven 13:00–14:00 Le palmarès",
+        "ven 14:00–15:00 Salsa et Bembê"
+      ],
+      "changed": 4,
+      "ratio": 0.036,
+      "status": "drift"
     },
     {
       "id": "ckut",
       "published": 101,
-      "fresh": 101,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 100,
+      "added": [
+        "lun 19:00–20:00 Dykes on Mykes",
+        "mar 18:00–19:00 Prison Radio",
+        "mer 00:00–02:00 WarpCor / Out of the Void",
+        "mer 02:00–04:00 Space Plane",
+        "mer 22:00–00:00 Lo Signal - 3rd Wed Of The Week",
+        "jeu 17:00–18:00 Off the Hour: Labour Radio",
+        "jeu 23:00–01:00 L'aire du Diable",
+        "ven 19:00–22:00 LLA/Macondo"
+      ],
+      "removed": [
+        "lun 19:00–20:00 Lesbo-sons",
+        "mar 18:00–19:00 Rez Rock Radio",
+        "mer 00:00–02:00 Space Plane",
+        "mer 02:00–04:00 WarpCor / Out of the Void",
+        "mer 22:00–00:00 Untethered",
+        "jeu 17:00–18:00 Off The Hour: La Voix des Immigrants",
+        "jeu 23:00–01:00 You Need A Heart To Live 2",
+        "ven 19:00–20:00 Listening to Latin America: Blanca-Victoria",
+        "ven 20:00–22:00 Macondo"
+      ],
+      "changed": 17,
+      "ratio": 0.168,
+      "status": "drift"
     },
     {
       "id": "cjlo",
@@ -70,18 +92,46 @@
     },
     {
       "id": "choq",
-      "published": 29,
-      "fresh": 30,
+      "published": 32,
+      "fresh": 27,
       "added": [
-        "mer 17:00–18:00 J'men niche les babines",
-        "jeu 15:00–15:45 Les rois de l'arène"
+        "dim 18:00–19:00 CUCH CAST",
+        "lun 13:30–14:30 Opération beurre de cinoche",
+        "lun 17:30–18:30 Faire avec",
+        "lun 19:00–20:00 Bitume",
+        "mar 16:00–17:30 Passion Psy",
+        "mer 11:00–12:00 Miroirs d’Orient",
+        "mer 17:00–18:00 Effet Philo",
+        "mer 19:00–20:00 Les Amazones",
+        "jeu 21:00–22:30 Le grand maître des jeux",
+        "ven 11:30–12:30 Opération beurre de cinoche",
+        "ven 16:00–17:00 Histoire de passer le temps",
+        "sam 00:00–01:00 Palmarès CHOQ.ca",
+        "sam 10:00–11:00 Podcast Nomade: L'art de se rencontrer"
       ],
       "removed": [
-        "mer 17:00–18:00 J'm'en niche les babines"
+        "dim 14:00–16:00 Pôle hip-hop",
+        "lun 10:00–11:00 Kongossa na UQAM",
+        "mar 11:00–12:00 Le Monde Dans Mes Oreilles",
+        "mar 20:30–22:30 10 sur 10 : un podcast 100% rap",
+        "mer 15:00–16:00 Palmarès CHOQ.ca",
+        "mer 17:00–18:00 J'men niche les babines",
+        "mer 18:00–19:00 Les chroniques atmosphériques",
+        "jeu 15:00–15:45 Les rois de l'arène",
+        "jeu 18:30–19:45 Les Apatrides Anonymes",
+        "jeu 20:00–21:10 La nouvelle école des surdoués",
+        "jeu 21:10–22:40 Le grand maître des jeux",
+        "ven 14:00–16:00 Les fleurs du tapis",
+        "ven 16:10–17:10 Histoire de passer le temps",
+        "ven 17:30–18:30 La Niche",
+        "sam 16:00–16:30 Les fleurs du tapis",
+        "sam 17:00–17:30 Les fleurs du tapis",
+        "sam 18:00–18:30 Les fleurs du tapis",
+        "sam 22:00–00:00 D'amour et de sexe"
       ],
-      "changed": 3,
-      "ratio": 0.103,
-      "status": "drift"
+      "changed": 31,
+      "ratio": 0.969,
+      "status": "overhaul"
     }
   ]
 }
