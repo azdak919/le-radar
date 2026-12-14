@@ -1,79 +1,78 @@
 {
-  "updatedAt": "2026-12-14T15:07:42.374Z",
+  "updatedAt": "2026-12-14T16:37:20.110Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "K-C'EST ÇA ?",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://chyz.ca/emission/k-cest-ca/"
-      },
-      "next": {
         "title": "APRIORI",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "11:00",
         "end": "12:00",
         "url": "https://chyz.ca/emission/apriori/"
       },
-      "track": "",
-      "showTitle": "K-C'EST ÇA ?",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-14T15:07:00.830Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "o'keb",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://cism893.ca/emissions/okeb"
-      },
       "next": {
-        "title": "L'alter ego",
+        "title": "Little Songs On The Prairie",
         "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/lalter-ego"
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/little-songs-on-the-prairie/"
       },
       "track": "",
-      "showTitle": "o'keb",
+      "showTitle": "APRIORI",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T15:07:14.205Z"
+      "checkedAt": "2026-12-14T16:36:40.261Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "L'alter ego",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/lalter-ego"
+      },
+      "next": {
+        "title": "Le palmarès",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "https://cism893.ca/emissions/palmares-de-cism"
+      },
+      "track": "",
+      "showTitle": "L'alter ego",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-14T16:36:53.677Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Latin Music Mondays",
-        "source": "api-live",
-        "start": "09:00",
-        "end": "11:00"
-      },
-      "next": {
         "title": "All Things Campus",
         "source": "api-live",
         "start": "11:00",
         "end": "12:00"
       },
+      "next": {
+        "title": "World Skip The Beat",
+        "source": "api-live",
+        "start": "12:00",
+        "end": "14:00"
+      },
       "track": "",
-      "showTitle": "Latin Music Mondays",
+      "showTitle": "All Things Campus",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,72 +80,60 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T15:07:17.542Z"
+      "checkedAt": "2026-12-14T16:36:55.989Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Democracy Now",
-        "source": "schedule-live",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "http://www.cjlo.com/shows/democracy-now"
-      },
-      "next": {
         "title": "I Think You Might Like This",
         "source": "schedule-live",
         "start": "11:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
       },
+      "next": {
+        "title": "Twang City",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "http://www.cjlo.com/shows/twang-city"
+      },
       "track": "",
-      "showTitle": "Democracy Now",
+      "showTitle": "I Think You Might Like This",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T15:07:31.649Z"
+      "checkedAt": "2026-12-14T16:37:09.805Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Le NEUF",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:59",
-        "url": "https://www.cfak.ca/balados/le-neuf"
-      },
+      "current": null,
       "next": {
         "title": "Le Ré-show : Deuxième service (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Le NEUF",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T15:07:33.041Z"
+      "checkedAt": "2026-12-14T16:37:11.130Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Kongossa na UQAM",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://www.choq.ca/balados/kongossa-na-uqam"
-      },
+      "current": null,
       "next": {
         "title": "Onde de CHOQ",
         "source": "api-live",
@@ -154,19 +141,18 @@
         "end": "13:45",
         "slug": "onde-de-choq"
       },
-      "track": "John Errol - Like it like that",
-      "showTitle": "Kongossa na UQAM",
+      "track": "GAYANCE - Kind Silence feat. funkywhat",
+      "showTitle": "",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "api-live",
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-14T15:07:42.023Z"
+      "checkedAt": "2026-12-14T16:37:19.760Z"
     }
   }
 }
