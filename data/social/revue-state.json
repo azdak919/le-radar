@@ -958,7 +958,13 @@
     "failed": false,
     "dueAt": "2026-12-14T17:00:00.000Z"
    },
-   "mastodon": {},
+   "mastodon": {
+    "attempts": 1,
+    "failed": false,
+    "error": "fetch failed",
+    "at": "2026-12-14T17:50:47.717Z",
+    "id": "117785929161120015"
+   },
    "linkedin": {
     "at": "2026-12-14T12:38:31.123Z",
     "id": "6b1fe347b5aee90a581fa5b9",

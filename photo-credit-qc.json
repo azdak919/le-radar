@@ -1,17 +1,38 @@
 {
-  "updated": "2026-12-14T16:10:50.339Z",
-  "total": 1380,
-  "withImage": 1237,
-  "withCredit": 1237,
-  "cited": 866,
+  "updated": "2026-12-14T17:40:21.585Z",
+  "total": 1394,
+  "withImage": 1251,
+  "withCredit": 1251,
+  "cited": 876,
   "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 4,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
+    {
+      "title": "Le NPD gagne deux circonscriptions : un recul pour Carney ?",
+      "source": "Le Collectif",
+      "credit": "Photo : Lars Hagberg dans la galerie photo du premier ministre du Canada",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "D’une licorne éborgnée à la démission d’un dirigeant syndical : que s’est-il passé ?",
+      "source": "L'Exemplaire",
+      "credit": "Photo : L'Exemplaire",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
     {
       "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
       "source": "Quartier Libre",
