@@ -23,7 +23,7 @@ import { socialModel, withVenues, latestPostTime, extraSports } from './revue-so
 import { publishRevueVideo } from './revue-video-encode.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
-const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, dropBrokenCoverCards, W: LI_W, H: LI_H, TT_W, TT_H } = createRequire(import.meta.url)('./revue-linkedin.js');
+const { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, fitSportsLists, fitPhotos, dropBrokenCoverCards, W: LI_W, H: LI_H, TT_W, TT_H, IG_W, IG_H } = createRequire(import.meta.url)('./revue-linkedin.js');
 const { revueWantsVideo } = createRequire(import.meta.url)('./revue-video.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -202,24 +202,7 @@ async function printLinkedIn(browser, id) {
   // retrait des lignes de radio de la page de fin, qui dépend de la place laissée par le sport.
   await page.evaluate(() => document.fonts.ready.then(() => true));
   console.log('   sport (4:5)', JSON.stringify(await page.evaluate(fitSportsLists)));
-  await page.evaluate(async () => {
-    await document.fonts.ready;
-    await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
-    // Image d'article introuvable : la page passe en mise en page sans photo plutôt qu'un cadre vide.
-    for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
-    for (const im of document.querySelectorAll('.li-cover__img')) if (!im.naturalWidth) im.remove();
-    // Page finale : tant que sport et radio débordent au-dessus de l'encadré du lien, retirer la dernière ligne de la
-    // liste la plus longue (jamais sous une ligne par liste) ; une liste vidée emporte son titre.
-    for (const body of document.querySelectorAll('.li-end__body')) {
-      for (let guard = 0; body.scrollHeight > body.clientHeight + 1 && guard < 30; guard++) {
-        const lists = [...body.querySelectorAll('.li-list')].sort((a, b) => b.children.length - a.children.length);
-        // Voile (data-keep) : jamais retirée.
-        const drop = (x) => [...x.children].reverse().find((li) => !li.dataset.keep);
-        const l = lists.find((x) => x.children.length > 1 && drop(x));
-        if (l) drop(l).remove(); else { const last = lists.find((x) => drop(x)); if (!last) break; last.previousElementSibling?.remove(); last.remove(); }
-      }
-    }
-  });
+  await settleCarousel(page);
   console.log('   photos entières (4:5)', await page.evaluate(fitPhotos));
   const outDir = join(root, 'revues', id);
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });
@@ -227,7 +210,7 @@ async function printLinkedIn(browser, id) {
   await page.pdf({ path: dest, width: `${LI_W}px`, height: `${LI_H}px`, printBackground: true, preferCSSPageSize: true });
   copyFileSync(dest, join(outDir, `le-radar-revue-${id}-linkedin.pdf`));
   console.log('   linkedin.pdf', `le-radar-revue-${id}-linkedin.pdf`, 'linkedin-cover.jpg');
-  // Mêmes pages en images 4:5 (carrousel Facebook et Instagram, qui n'acceptent pas de PDF) + carrousel.json
+  // Mêmes pages en images 4:5 (Facebook et les autres réseaux, qui n'acceptent pas de PDF) + carrousel.json
   // (fichiers et textes alternatifs), lu par scripts/social/une-run.mjs → revueCarousel.
   for (const f of readdirSync(outDir)) if (/^carrousel-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
   const alts = carouselAlts(model), shots = page.locator('.li-page'), n = await shots.count(), files = [];
@@ -236,9 +219,13 @@ async function printLinkedIn(browser, id) {
     await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
     files.push({ file: f, alt: alts[i] || '' });
   }
-  writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files }, null, 1) + '\n');
-  console.log(`   carrousel-1..${n}.jpg carrousel.json`);
   await page.close();
+  // Instagram : mêmes pages en 3:4 1080 × 1440 (29 nov. 2026). Échec : pas de clé instagram, Instagram reprend les pages 4:5.
+  let instagram = null;
+  try { instagram = { width: IG_W, height: IG_H, pages: await printInstagram(browser, id, model, alts) }; }
+  catch (e) { console.log(`::warning::pages Instagram 3:4 de ${id} non générées (${e.message || e}) ; Instagram prendra les pages 4:5.`); }
+  writeFileSync(join(outDir, 'carrousel.json'), JSON.stringify({ id, width: LI_W, height: LI_H, pages: files, ...(instagram ? { instagram } : {}) }, null, 1) + '\n');
+  console.log(`   carrousel-1..${n}.jpg${instagram ? ` instagram-1..${instagram.pages.length}.jpg` : ''} carrousel.json`);
   await printTikTok(browser, id, model);
   // Vidéo muette 1:1 (X, Bluesky, Mastodon) seulement à partir de 2 articles.
   // En dessous, les images fixes restent plus confortables à lire (horaires, édition courte).
@@ -270,6 +257,64 @@ async function printLinkedIn(browser, id) {
   }
 }
 
+
+/** Photos chargées ; article sans photo en mise en page sans photo ; page finale ramenée au-dessus de l'encadré du lien. */
+async function settleCarousel(page) {
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.images].map((i) => (i.complete ? null : new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 15000); }))));
+    // Image d'article introuvable : la page passe en mise en page sans photo plutôt qu'un cadre vide.
+    for (const im of document.querySelectorAll('.li-photo img')) if (!im.naturalWidth) { const p = im.closest('.li-page'); im.closest('.li-photo').remove(); p.classList.add('li-article--noimg'); }
+    for (const im of document.querySelectorAll('.li-cover__img')) if (!im.naturalWidth) im.remove();
+    // Page finale : tant que sport et radio débordent au-dessus de l'encadré du lien, retirer la dernière ligne de la
+    // liste la plus longue (jamais sous une ligne par liste) ; une liste vidée emporte son titre.
+    for (const body of document.querySelectorAll('.li-end__body')) {
+      for (let guard = 0; body.scrollHeight > body.clientHeight + 1 && guard < 30; guard++) {
+        const lists = [...body.querySelectorAll('.li-list')].sort((a, b) => b.children.length - a.children.length);
+        // Voile (data-keep) : jamais retirée.
+        const drop = (x) => [...x.children].reverse().find((li) => !li.dataset.keep);
+        const l = lists.find((x) => x.children.length > 1 && drop(x));
+        if (l) drop(l).remove(); else { const last = lists.find((x) => drop(x)); if (!last) break; last.previousElementSibling?.remove(); last.remove(); }
+      }
+    }
+  });
+}
+
+/**
+ * Carrousel Instagram 3:4 (1080 × 1440, 29 nov. 2026) : les pages du carrousel 4:5, la hauteur en plus à la photo.
+ * Fichiers : revues/<id>/instagram-<n>.jpg, listés dans carrousel.json (clé instagram) par printLinkedIn.
+ */
+async function printInstagram(browser, id, model, alts) {
+  const html = renderLinkedInCarousel(model, { instagram: true });
+  const page = await browser.newPage({ viewport: { width: IG_W, height: IG_H } });
+  try {
+    const at = `http://127.0.0.1:${PORT}/revues/${id}/__instagram.html`;
+    await page.route(at, (route) => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: html }));
+    await page.route(/\.(jpe?g|png|webp|avif)(\?.*)?$/i, async (route) => {
+      try {
+        const res = await route.fetch();
+        const buf = await res.body();
+        let out = buf;
+        try { out = execFileSync('convert', ['-', '-auto-orient', '-resize', `${IG_W}x${IG_H}>`, '-strip', '-quality', '80', 'jpg:-'], { input: buf, maxBuffer: 64 << 20 }); } catch { /* ImageMagick absent : original */ }
+        await route.fulfill({ status: res.status(), contentType: 'image/jpeg', body: out });
+      } catch { await route.continue(); }
+    });
+    await page.goto(at, { waitUntil: 'load', timeout: 60_000 });
+    await page.evaluate(() => document.fonts.ready.then(() => true));
+    console.log('   sport (Instagram 3:4)', JSON.stringify(await page.evaluate(fitSportsLists)));
+    await settleCarousel(page);
+    console.log('   photos entières (Instagram 3:4)', await page.evaluate(fitPhotos));
+    const outDir = join(root, 'revues', id);
+    for (const f of readdirSync(outDir)) if (/^instagram-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
+    const shots = page.locator('.li-page'), n = await shots.count(), files = [];
+    for (let i = 0; i < n; i++) {
+      const f = `instagram-${i + 1}.jpg`;
+      await shots.nth(i).screenshot({ path: join(outDir, f), type: 'jpeg', quality: 85 });
+      files.push({ file: f, alt: alts[i] || '' });
+    }
+    return files;
+  } finally { await page.close(); }
+}
 
 /**
  * Carrousel TikTok 9:16 (1080×1920) dans les zones sûres mesurées (28 nov. 2026).
