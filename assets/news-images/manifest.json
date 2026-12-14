@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "7eff94fd7e63e4ac": {
-      "local": "assets/news-images/7eff94fd7e63e4ac.jpg",
-      "remote": "https://thelinknewspaper.ca/images/articles/_resized/NSL-11142026-109.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 285313,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:23.341Z",
-      "via": "resize-proxy",
-      "nameKey": "nsl-11142026-109.jpg"
-    },
     "95cb5f1c34731527": {
       "local": "assets/news-images/95cb5f1c34731527.jpg",
       "remote": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-16-a-17.27.57.png",
@@ -170,16 +160,6 @@
       "updatedAt": "2026-11-20T17:57:14.879Z",
       "via": "resize-proxy",
       "nameKey": "img_0876.jpeg"
-    },
-    "4aadce85d3ba3205": {
-      "local": "assets/news-images/4aadce85d3ba3205.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_OPS_I_m_just_saying__generations_Lola_McCarthy_690_493_90.jpeg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 61171,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:20.920Z",
-      "via": "origin",
-      "nameKey": "05_ops_i_m_just_saying__generations_lola_mccarthy.jpeg"
     },
     "28c9110a5a1f5364": {
       "local": "assets/news-images/28c9110a5a1f5364.webp",
@@ -3351,9 +3331,29 @@
       "updatedAt": "2026-12-14T17:10:58.610Z",
       "via": "resize-proxy",
       "nameKey": "e-pdf.jpg"
+    },
+    "fbf3e6471694e1f9": {
+      "local": "assets/news-images/fbf3e6471694e1f9.jpg",
+      "remote": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/t_2416bc1549a0460eb52edb91efbf6188_name_2026_11_16_8d51542e_824a_4ceb_9401_a661da515471_png_1920x1080.jpg",
+      "host": "www.exemplaire.com.ulaval.ca",
+      "bytes": 209761,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T17:39:39.325Z",
+      "via": "origin",
+      "nameKey": "t_2416bc1549a0460eb52edb91efbf6188_name_2026_11_16_8d51542e_824a_4ceb_9401_a661da515471_png_1920x1080.jpg"
+    },
+    "a6c3845a5e9b41ca": {
+      "local": "assets/news-images/a6c3845a5e9b41ca.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_Le-NPD-gagne-deux-circonscriptions-un-recul-pour-Carney_Credit-Lars-Hagberg-dans-la-galerie-photo-du-premier-ministre-du-Canada-scaled.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 228424,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T17:39:39.608Z",
+      "via": "origin",
+      "nameKey": "societe_le-npd-gagne-deux-circonscriptions-un-recul-pour-carney_credit-lars-hagberg-dans-la-galerie-photo-du-premier-ministre-du-canada.jpg"
     }
   },
-  "updatedAt": "2026-12-14T17:10:58.628Z",
+  "updatedAt": "2026-12-14T17:39:39.620Z",
   "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -7000,6 +7000,14 @@
     "f0a9910a03d186e0": {
       "reason": "budget",
       "at": "2026-12-14T17:10:58.626Z"
+    },
+    "7eff94fd7e63e4ac": {
+      "reason": "budget",
+      "at": "2026-12-14T17:39:39.615Z"
+    },
+    "4aadce85d3ba3205": {
+      "reason": "budget",
+      "at": "2026-12-14T17:39:39.618Z"
     }
   }
 }
