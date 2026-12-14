@@ -48,8 +48,11 @@ const UPCOMING_3_4_DEC = [
 ];
 // Carrousels réels : [nom, revue, options de socialModel, pages sport attendues, rencontres sur la page de fin].
 const CASES = [
-  // 82 résultats, 1 match à venir (20 h) : page « Résultats récents », le match à venir sur la page de fin…
-  ['29 nov. soir', rd('2026-11-29-soir'), {}, 1, 1],
+  // 82 résultats, 1 match à venir (20 h) : page « Résultats récents », le match à venir sur la page de fin si la revue
+  // sort assez tôt (publication réelle à 18 h : le match commence plus d'une heure après)…
+  ['29 nov. soir', rd('2026-11-29-soir'), { at: 18 * 60 }, 1, 1],
+  // … mais pas à la première publication prévue de l'édition du soir : moins d'une heure avant le match (règle de #599).
+  ['29 nov. soir, moins d’une heure avant le match', rd('2026-11-29-soir'), {}, 1, 0],
   // … sauf qu'il commence avant la dernière publication prévue (21 h 30) : il n'est plus annoncé.
   ['29 nov. soir, matchs déjà commencés écartés', rd('2026-11-29-soir'), { notBefore: '21:30' }, 1, 0],
   // 2 résultats et 2 matchs à venir : une page commune pleine plutôt que deux pages vides aux deux tiers.
@@ -58,7 +61,8 @@ const CASES = [
   ['30 nov. matin, complété', rd('2026-11-30-matin'), { notBefore: '12:30', extra: { next: UPCOMING_3_4_DEC } }, 1, 2],
   ['26 nov. soir (7 articles)', rd('2026-11-26-soir'), {}, 1, 0],
   ['24 nov. soir (8 articles)', rd('2026-11-24-soir'), {}, 0, 3],
-  ['noms longs du 29 nov.', LONGS, {}, 2, 0],
+  // Publication réelle à 7 h : tous ses matchs du jour (10 h 15 et plus) restent annoncés (règle d'une heure de #599).
+  ['noms longs du 29 nov.', LONGS, { at: 7 * 60 }, 2, 0],
 ];
 
 function audit(tiktok) {

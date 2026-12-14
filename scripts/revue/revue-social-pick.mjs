@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { frontRanks, scoreItem } from '../social/selection.mjs';
 import { rseqVenue, popularity } from '../social/match-story-lib.mjs';
-import { pickSports as pickMasthead } from '../social/une-lib.mjs';
+import { announceable, pickSports as pickMasthead } from '../social/une-lib.mjs';
 
 /** Couverture + 8 articles + page finale = 10 pages, le maximum d'un carrousel Instagram ou Facebook. */
 export const SOCIAL_MAX = 8;
@@ -35,15 +35,44 @@ export function pickSocialItems(items = [], { ranks = new Map(), now = Date.now(
 }
 
 /**
+ * Minute (Montréal) de la PREMIÈRE publication réelle de la revue sur un réseau : la plus tôt des heures de
+ * formats.revue.slots.<édition>.networks (data/social/policy.json), jamais avant la sortie de la revue.
+ * NaN : inconnue (aucun filtre).
+ */
+export function firstPostMinute(model, { root = process.cwd() } = {}) {
+  const pub = mtlMinutes(model?.datePublished);
+  let times = [];
+  try {
+    const slots = JSON.parse(fs.readFileSync(path.join(root, 'data/social/policy.json'), 'utf8')).formats?.revue?.slots || {};
+    times = Object.values(slots[model?.edition?.id]?.networks || {}).map(hm).filter(Number.isFinite);
+  } catch { /* sans politique : heure de sortie de la revue */ }
+  const first = times.length ? Math.min(...times) : NaN;
+  return Number.isFinite(first) ? Math.max(first, Number.isFinite(pub) ? pub : -1) : pub;
+}
+/**
+ * Règle « rien de passé » (29 nov. 2026, Charles) pour la page finale du carrousel et les textes : aucune émission ni aucun
+ * match du jour qui commence moins d'une heure après `at` (minute réelle de publication, Montréal).
+ */
+export function upcomingOnly(model, at) {
+  if (!Number.isFinite(at)) return model;
+  const day = model?.edition?.day;
+  const radio = (model.radio || []).map((r) => ({ ...r, shows: (r.shows || []).filter((s) => announceable(s.start, at)) })).filter((r) => r.shows.length);
+  const sp = model.sports || {};
+  const next = (sp.next || []).filter((g) => !g?.time || (day && g.date && g.date !== day) || isSail(g) || announceable(g.time, at));
+  return { ...model, radio, sports: { ...sp, next } };
+}
+
+/**
  * Modèle de la revue pour le carrousel : mêmes données, articles choisis (rangs de l'accueil lus dans news.json).
  * `notBefore` (« HH:MM », Montréal) : heure de publication la plus tardive prévue pour ce carrousel ; un match du jour même
  * qui commence avant (ou sans heure connue) n'est pas annoncé — il serait déjà commencé (revue du soir du 29 nov. :
  * « Torrents reçoit Piranhas, 20 h » publié à 20 h 45 et 21 h 15). `extra` ({ next }) : matchs à venir réels de
  * sports-masthead.json (extraSports) pour compléter « Prochains matchs » jusqu'à 5 quand la fenêtre de la revue
  * (3 jours) en donne moins (revue du 30 nov. matin : 2 matchs le 3 déc., alors que la story du même matin en listait
- * 9 les 3 et 4 déc.).
+ * 9 les 3 et 4 déc.). `at` (minute de Montréal, PR #599) : publication réelle ; aucune émission ni aucun match du jour qui
+ * commence moins d'une heure après. Par défaut, la première publication prévue de l'édition (firstPostMinute).
  */
-export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, notBefore = '', extra = null } = {}) {
+export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, notBefore = '', extra = null, at } = {}) {
   const now = Date.parse(model.datePublished || '') || Date.now();
   let ranks = new Map();
   try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
@@ -51,10 +80,15 @@ export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, not
   // Couverture : la photo de l'article en tête du carrousel (pas celle de la revue complète), sinon celle de la revue.
   const lead = items.find((it) => it.image && !it.imageStock);
   const image = items[0] && lead === items[0] ? { url: lead.image, credit: lead.credit, source: lead.source, title: lead.title } : model.image;
+  // Deux filtres : « rien de passé » à la publication réelle (+1 h, radio et matchs du jour) et pas commencé à la
+  // dernière publication prévue (notBefore). Le complément (extra) passe par les deux.
+  const at0 = Number.isFinite(at) ? at : firstPostMinute(model, { root });
+  const live = upcomingOnly(model, at0);
   const day = model.edition?.day || '';
-  const sp = model.sports || {};
-  const next = topUpNext((sp.next || []).filter((g) => notStarted(g, day, notBefore)), (extra?.next || []).filter((g) => notStarted(g, day, notBefore)));
-  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports({ sports: { ...sp, next } }), radio: pickRadio(model) };
+  const sp = live.sports || {};
+  const extraNext = upcomingOnly({ edition: model.edition, sports: { next: extra?.next || [] } }, at0).sports.next;
+  const next = topUpNext((sp.next || []).filter((g) => notStarted(g, day, notBefore)), extraNext.filter((g) => notStarted(g, day, notBefore)));
+  return { ...model, items, image, totalItems: (model.items || []).length, sports: pickSports({ sports: { ...sp, next } }), radio: pickRadio(live) };
 }
 
 /** Pas encore commencé à `notBefore` (« HH:MM ») le jour `day` : les jours suivants, ou le jour même à une heure connue ≥ notBefore. */
