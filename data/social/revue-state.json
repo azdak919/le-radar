@@ -940,5 +940,28 @@
     "dueAt": "2026-12-14T02:30:00.000Z"
    }
   }
+ },
+ "2026-12-14-matin": {
+  "at": "2026-12-14T12:38:13.560Z",
+  "nets": {
+   "facebook": {
+    "attempts": 1,
+    "failed": true,
+    "error": "Buffer createPost refusé : Invalid post: Image could not be read from its URL."
+   },
+   "x": {
+    "at": "2026-12-14T12:38:30.778Z",
+    "id": "6b1fe3461ffd38b1246bc647",
+    "failed": false,
+    "dueAt": "2026-12-14T17:00:00.000Z"
+   },
+   "mastodon": {},
+   "linkedin": {
+    "at": "2026-12-14T12:38:31.123Z",
+    "id": "6b1fe347b5aee90a581fa5b9",
+    "failed": false,
+    "dueAt": "2026-12-14T17:30:00.000Z"
+   }
+  }
  }
 }
