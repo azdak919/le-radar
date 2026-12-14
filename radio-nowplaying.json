@@ -1,33 +1,35 @@
 {
-  "updatedAt": "2026-12-14T21:37:37.884Z",
+  "updatedAt": "2026-12-14T22:37:58.435Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, Jme Mobilise!",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://chyz.ca/emission/cheri-e-jmorganise/"
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Femmes de l'ombre",
+        "source": "schedule",
+        "start": "18:30",
+        "end": "19:30",
+        "url": "https://chyz.ca/emission/femmes-de-lombre/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, Jme Mobilise!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T21:36:57.468Z"
+      "checkedAt": "2026-12-14T22:37:17.826Z"
     },
     "cism": {
       "id": "cism",
@@ -54,25 +56,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T21:37:11.060Z"
+      "checkedAt": "2026-12-14T22:37:31.157Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Whose Vibe Is It Anyway",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
-      },
-      "next": {
         "title": "En Profondeur",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00"
       },
+      "next": {
+        "title": "Queercorps",
+        "source": "api-live",
+        "start": "18:00",
+        "end": "19:00"
+      },
       "track": "",
-      "showTitle": "Whose Vibe Is It Anyway",
+      "showTitle": "En Profondeur",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,34 +82,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T21:37:13.514Z"
+      "checkedAt": "2026-12-14T22:37:34.456Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Dreamscapes",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/dreamscapes"
-      },
-      "next": {
         "title": "The Pressure Drop",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/the-pressure-drop"
       },
+      "next": {
+        "title": "Voice of the Voiceless",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/voice-of-the-voiceless"
+      },
       "track": "",
-      "showTitle": "Dreamscapes",
+      "showTitle": "The Pressure Drop",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T21:37:27.816Z"
+      "checkedAt": "2026-12-14T22:37:48.218Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,21 +130,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T21:37:28.956Z"
+      "checkedAt": "2026-12-14T22:37:49.341Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Faire avec",
         "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "slug": "faire-avec"
       },
-      "track": "TVOD - Meetings",
-      "showTitle": "",
+      "next": {
+        "title": "Bitume",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:00",
+        "slug": "bitume"
+      },
+      "track": "faire_avec",
+      "showTitle": "Faire avec",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -152,7 +160,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-14T21:37:37.533Z"
+      "checkedAt": "2026-12-14T22:37:58.085Z"
     }
   }
 }
