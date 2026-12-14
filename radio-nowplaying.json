@@ -1,72 +1,79 @@
 {
-  "updatedAt": "2026-11-28T03:36:45.789Z",
+  "updatedAt": "2026-12-14T15:07:42.374Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "K-C'EST ÇA ?",
+        "source": "api-live",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://chyz.ca/emission/k-cest-ca/"
+      },
       "next": {
-        "title": "Au delà du geste",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/au-dela-du-geste/"
+        "title": "APRIORI",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/apriori/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "K-C'EST ÇA ?",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T03:36:26.918Z"
+      "checkedAt": "2026-12-14T15:07:00.830Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
+        "title": "o'keb",
         "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/okeb"
       },
       "next": {
-        "title": "Rebelles soniques (reprise)",
+        "title": "L'alter ego",
         "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/rebelles-soniques"
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/lalter-ego"
       },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "o'keb",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T03:36:27.995Z"
+      "checkedAt": "2026-12-14T15:07:14.205Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Weekend Groove",
+        "title": "Latin Music Mondays",
         "source": "api-live",
-        "start": "22:00",
-        "end": "00:00"
+        "start": "09:00",
+        "end": "11:00"
       },
       "next": {
-        "title": "WEFUNK",
+        "title": "All Things Campus",
         "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
+        "start": "11:00",
+        "end": "12:00"
       },
       "track": "",
-      "showTitle": "Weekend Groove",
+      "showTitle": "Latin Music Mondays",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,85 +81,92 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T03:36:35.434Z"
+      "checkedAt": "2026-12-14T15:07:17.542Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
+        "title": "Democracy Now",
         "source": "schedule-live",
-        "start": "22:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+        "start": "10:00",
+        "end": "11:00",
+        "url": "http://www.cjlo.com/shows/democracy-now"
       },
       "next": {
-        "title": "Jazz Boulevard",
+        "title": "I Think You Might Like This",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/jazz-boulevard"
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
       },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T03:36:36.938Z"
+      "checkedAt": "2026-12-14T15:07:31.649Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Entre ciel et terre",
+        "title": "Le NEUF",
         "source": "schedule-live",
-        "start": "22:00",
-        "end": "23:59",
-        "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
+        "start": "09:00",
+        "end": "10:59",
+        "url": "https://www.cfak.ca/balados/le-neuf"
       },
       "next": {
-        "title": "Les nuits CFAK",
+        "title": "Le Ré-show : Deuxième service (En rediffusion)",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Entre ciel et terre",
+      "showTitle": "Le NEUF",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-11-28T03:36:37.819Z"
+      "checkedAt": "2026-12-14T15:07:33.041Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
-        "title": "OPUS",
-        "source": "api-live",
-        "start": "12:00",
-        "end": "13:00",
-        "slug": "opus"
+      "current": {
+        "title": "Kongossa na UQAM",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://www.choq.ca/balados/kongossa-na-uqam"
       },
-      "track": "- Bloc Pub 21 juillet.mp3",
-      "showTitle": "",
+      "next": {
+        "title": "Onde de CHOQ",
+        "source": "api-live",
+        "start": "13:00",
+        "end": "13:45",
+        "slug": "onde-de-choq"
+      },
+      "track": "John Errol - Like it like that",
+      "showTitle": "Kongossa na UQAM",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-11-28T03:36:45.438Z"
+      "checkedAt": "2026-12-14T15:07:42.023Z"
     }
   }
 }

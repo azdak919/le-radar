@@ -37,7 +37,7 @@ function sportModel() {
     sport: `${SPORT_FR[g.sport] || g.sport} ${SEX[g.sex] || ''}`.trim(),
     a: g.A.name, as: String(g.A.score), b: g.B.name, bs: String(g.B.score),
   }));
-  return { poster: 'sport', slot: { label: 'Résultats de la fin de semaine', dayLabel: model.window.label }, media: 'U SPORTS', results };
+  return { poster: 'sport', slot: { label: 'Résultats de la semaine', dayLabel: model.window.label }, media: 'U SPORTS', results };
 }
 
 function startServer(port) {

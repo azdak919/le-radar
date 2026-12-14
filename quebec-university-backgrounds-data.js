@@ -1832,5 +1832,17 @@ const QUEBEC_UNIVERSITY_BACKGROUNDS = [
     campus: true,
     season: "ete",
     tags: ["mat", "campus"],
+  },
+  {
+    url: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    credit: "Wilfredor",
+    link: "https://commons.wikimedia.org/wiki/File:Pavillon%20Palasis-Prince%2C%20Universit%C3%A9%20Laval.jpg",
+    license: "CC BY-SA 4.0",
+    title: "Pavillon Palasis-Prince, Université Laval",
+    width: 7194,
+    height: 7744,
+    place: "Université Laval",
+    campus: true,
+    tags: ["mat", "campus"],
   }
 ];

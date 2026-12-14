@@ -1,5 +1,5 @@
 // Sélection commune des publications sociales : une note par article, réutilisée par tous les réseaux,
-// la règle « pas en double avec La une », et l'attribution des places (meilleur article → meilleure heure).
+// la règle « pas en double avec La une ni La revue (48 h) », et l'attribution des places (meilleur article → meilleure heure).
 //
 // Note (0 à ~19) :
 //  - rang sur la page d'accueil du site (magazine-front-page-lib.js, période « jour ») : jusqu'à 10 points
@@ -10,6 +10,8 @@
 //  - fraîcheur : 3 (< 12 h), 2 (< 24 h), 1 (< 48 h).
 // Les réseaux gardent leur tour de table par média (variété) : la note départage à l'intérieur.
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { photoRank, excerpt, MIN_EXCERPT } from './lib.mjs';
 import { weightAt } from './schedule.mjs';
@@ -47,11 +49,15 @@ export function scoreItem(it, { ranks = new Map(), now = Date.now() } = {}) {
 /** Fonction de note prête à passer aux sélecteurs (selectItems, selectDaily, selectForPage, rankLikeX). */
 export const scorer = (opts = {}) => it => scoreItem(it, opts);
 
+/** Fenêtre anti-doublon commune (29 nov. 2026) : un article paru sur un réseau n'y repart pas avant 48 h. */
+export const DEDUP_HOURS = 48;
+const pubAt = (n, e) => Date.parse(n?.dueAt || n?.at || e?.at || '');
+
 /**
  * Articles parus dans La une sur `network` depuis `hours` heures (data/social/une-state.json).
- * Ils ne repartent pas seuls sur ce réseau dans ce délai : pas de doublon le même jour.
+ * Ils ne repartent pas seuls sur ce réseau dans ce délai.
  */
-export function recentUneKeys(uneState = {}, network = '', { now = Date.now(), hours = 24 } = {}) {
+export function recentUneKeys(uneState = {}, network = '', { now = Date.now(), hours = DEDUP_HOURS } = {}) {
   const out = new Set();
   for (const [k, e] of Object.entries(uneState || {})) {
     if (k.startsWith('_') || !e || !Array.isArray(e.ids)) continue;
@@ -62,6 +68,37 @@ export function recentUneKeys(uneState = {}, network = '', { now = Date.now(), h
     for (const id of e.ids) out.add(id);
   }
   return out;
+}
+
+/**
+ * Articles parus dans La revue sur `network` depuis `hours` heures : data/social/revue-state.json (réseaux publiés ou
+ * programmés, heure de publication = dueAt, sinon at) et les articles de chaque édition (`review(id)` → data/revue/reviews/<id>.json).
+ */
+export function recentRevueKeys(revueState = {}, network = '', { now = Date.now(), hours = DEDUP_HOURS, review = () => null } = {}) {
+  const out = new Set(), win = hours * 3600e3;
+  for (const [id, e] of Object.entries(revueState || {})) {
+    if (id.startsWith('_') || !e?.nets) continue;
+    const hit = Object.entries(e.nets).some(([n, d]) => {
+      if ((network && n !== network) || !d?.at || d.failed) return false;
+      const t = pubAt(d, e);
+      return Number.isFinite(t) && Math.abs(now - t) <= win; // parue depuis 48 h, ou programmée dans les 48 h
+    });
+    if (!hit) continue;
+    let rv = null; try { rv = review(id); } catch { rv = null; }
+    for (const it of rv?.items || []) { const k = articleKey(it); if (k) out.add(k); }
+    for (const k of rv?.articleIds || []) if (k) out.add(k);
+  }
+  return out;
+}
+
+/** Articles déjà parus (ou programmés) sur `network` dans les 48 h, en une ou en revue. `root` : racine du dépôt (chemin ou URL file:). */
+export function recentPublishedKeys(root, network, { now = Date.now(), hours = DEDUP_HOURS } = {}) {
+  const dir = root instanceof URL ? fileURLToPath(root) : String(root);
+  const rd = (f) => { try { return JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch { return {}; } };
+  return new Set([
+    ...recentUneKeys(rd('data/social/une-state.json'), network, { now, hours }),
+    ...recentRevueKeys(rd('data/social/revue-state.json'), network, { now, hours, review: (id) => (/^[\w-]+$/.test(id) ? rd(`data/revue/reviews/${id}.json`) : null) }),
+  ]);
 }
 
 /** Articles du meilleur au moins bon (la note départage ; à note égale le plus récent). */

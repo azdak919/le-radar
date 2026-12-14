@@ -13,14 +13,6 @@ on:
         description: 'Essai seulement (aucune publication)'
         type: boolean
         default: false
-      share_now:
-        description: 'Publier tout de suite UN article récent au hasard (hors choix X)'
-        type: boolean
-        default: false
-      share_url:
-        description: 'Avec share_now : URL de l’article précis à publier (même article sur tous les réseaux)'
-        type: string
-        default: ''
       ai_test:
         description: 'Un seul appel de test à Workers AI (jeton jamais affiché), sans publier'
         type: boolean
@@ -89,8 +81,6 @@ jobs:
           BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
-          SHARE_NOW: ${{ inputs.share_now && 'true' || 'false' }}
-          SHARE_URL: ${{ inputs.share_url }}
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/social/bluesky-post.mjs

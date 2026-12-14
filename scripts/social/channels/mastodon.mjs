@@ -49,6 +49,31 @@ export function createMastodon({ instance, token, acct = 'leradar', fetchImpl = 
       for (let i = 0; !j.url && i < 10; i++) { await sleep(2000); ({ j } = await call('GET', `/api/v1/media/${j.id}`)); } // 202 : traitement
       return j.url ? j.id : null;
     },
+    /**
+     * Vidéo MP4 (POST /api/v2/media). Le traitement est asynchrone : on attend `url`
+     * (jusqu'à ~1 min). null si le fichier est refusé ou encore en traitement — l'appelant
+     * publie alors les images fixes. `input` : Buffer, ou URL http(s).
+     */
+    async uploadVideo(input, description = '') {
+      let buf = Buffer.isBuffer(input) ? input : null;
+      let type = 'video/mp4';
+      if (!buf && typeof input === 'string') {
+        const r = await fetchImpl(input, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(60000) });
+        if (!r.ok) return null;
+        buf = Buffer.from(await r.arrayBuffer());
+        type = (r.headers.get('content-type') || 'video/mp4').split(';')[0];
+      }
+      if (!buf || buf.length > 40 * 1024 * 1024 || !/^video\//.test(type)) return null;
+      const form = new FormData();
+      form.append('file', new Blob([buf], { type }), 'revue.mp4');
+      if (description) form.append('description', String(description).slice(0, 1500));
+      let { j } = await call('POST', '/api/v2/media', { form });
+      for (let i = 0; !j.url && j.id && i < 20; i++) {
+        await sleep(3000);
+        ({ j } = await call('GET', `/api/v1/media/${j.id}`));
+      }
+      return j.url ? j.id : null;
+    },
     async listStatuses(limit = 40) { const a = await this.lookup(); return (await call('GET', `/api/v1/accounts/${a.id}/statuses?limit=${limit}`, { auth: false })).j; },
     deleteStatus: id => call('DELETE', `/api/v1/statuses/${id}`),
     // mediaIds : plusieurs images (4 au plus, carrousel de la revue) ; mediaId : une seule (articles, une).

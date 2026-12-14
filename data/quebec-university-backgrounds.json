@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "universities",
-  "lastFaceDetect": "2026-11-23T19:01:13.070Z",
+  "lastFaceDetect": "2026-11-30T19:55:07.939Z",
   "maxBank": 200,
   "seasonInventory": {
     "floors": {
@@ -15,14 +15,14 @@
       "ete": 24,
       "automne": 20,
       "hiver": 22,
-      "untagged": 64
+      "untagged": 65
     },
     "gaps": [],
-    "updated": "2026-11-23T18:49:40.829Z"
+    "updated": "2026-11-30T19:42:04.641Z"
   },
   "lastSessionCleanup": "2026-09-01",
   "lastSessionId": "automne",
-  "updated": "2026-11-23T19:09:43.820Z",
+  "updated": "2026-11-30T20:02:24.586Z",
   "photos": [
     {
       "id": "186769a5aeb5",
@@ -3589,6 +3589,28 @@
       "sessionId": "automne",
       "bank": "universities",
       "season": "ete",
+      "tags": [
+        "mat",
+        "campus"
+      ],
+      "campus": true
+    },
+    {
+      "id": "b6b90d319061",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "link": "https://commons.wikimedia.org/wiki/File:Pavillon%20Palasis-Prince%2C%20Universit%C3%A9%20Laval.jpg",
+      "title": "Pavillon Palasis-Prince, Université Laval",
+      "credit": "Wilfredor",
+      "license": "CC BY-SA 4.0",
+      "description": "The Pavillon Palasis-Prince, home of the Faculté des sciences de l'administration of Université Laval, Quebec City.",
+      "categories": "Pavillon Palasis-Prince|Self-published work|FoP-Canada|Files with coordinates missing SDC location of creation",
+      "width": 7194,
+      "height": 7744,
+      "aspect": 0.929,
+      "mime": "image/jpeg",
+      "addedAt": "2026-11-30T19:41:03.629Z",
+      "sessionId": "automne",
+      "bank": "universities",
       "tags": [
         "mat",
         "campus"

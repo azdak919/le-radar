@@ -328,7 +328,7 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .art-emo { letter-spacing: 0; }
 .art-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4cqw; width: 100%; }
 .art-team { display: flex; flex-direction: column; gap: .3em; min-width: 0; }
-.art-team b { font-family: 'Source Serif 4', Georgia, serif; font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: clamp(22px, min(7.4cqw, 17cqh), 92px); text-shadow: 0 3px 18px rgba(0,0,0,.45); overflow-wrap: anywhere; }
+.art-team b { font-family: 'Source Serif 4', Georgia, serif; font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: clamp(22px, min(7.4cqw, 17cqh), 92px); text-shadow: 0 3px 18px rgba(0,0,0,.45); overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .art-team span { font-weight: 700; font-size: clamp(11px, min(2.6cqw, 5.4cqh), 28px); opacity: .9; letter-spacing: .06em; text-transform: uppercase; }
 .art-mid b { display: grid; place-items: center; font-weight: 900; line-height: 1; }
 .art-vs { width: clamp(40px, min(11cqw, 22cqh), 130px); aspect-ratio: 1; border-radius: 50%; background: #fff; color: #14161b; font-size: clamp(16px, min(4.2cqw, 8.5cqh), 50px); box-shadow: 0 6px 24px rgba(0,0,0,.35); }
@@ -354,6 +354,51 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .grille.une-b.quiet-art .ig-photo-full { bottom: 36%; top: 210px; }
 .grille.une-b.quiet-art .ig-photo-full .art { border-radius: 0; }
 .grille.une-b.quiet-art .ig { background: #14161b; }
+
+/* ── La une, modèle B sur chaque réseau (28 nov. 2026) : mêmes éléments que la grille Instagram, ajustés au format. ── */
+.card.grille.une-b.fmt-portrait { width: 1080px; height: 1350px; }
+.card.grille.une-b.fmt-story { width: 1080px; height: 1920px; }
+.card.grille.une-b.fmt-paysage { width: 1200px; height: 675px; }
+/* Portrait 4:5 (X, Bluesky, Mastodon, Tumblr, Facebook, LinkedIn) : 90 px de moins que la grille. */
+.grille.une-b.fmt-portrait.lead-illustration .ig-photo-well { bottom: 540px; }
+.grille.une-b.fmt-portrait.lead-photo .ig-veil-bot { height: 740px; }
+/* Story 9:16 (Instagram, Facebook) : rien d'essentiel dans les 250 px du haut (barre de progression, compte) ni les 330 px
+   du bas (champ de réponse) ; la photo garde le haut du cadre, le texte se lit sur le fond sombre. */
+.grille.une-b.fmt-story .ig-top { padding-top: 250px; }
+.grille.une-b.fmt-story .ig-bottom { padding-bottom: 330px; }
+.grille.une-b.fmt-story.lead-photo .ig-photo-full { bottom: 620px; }
+.grille.une-b.fmt-story.lead-photo .ig-veil-top { height: 560px; background: linear-gradient(180deg, rgba(14,15,18,.97) 0%, rgba(14,15,18,.92) 45%, rgba(14,15,18,.55) 75%, rgba(14,15,18,0) 100%); }
+.grille.une-b.fmt-story.lead-photo .ig-veil-bot { height: 1180px; background: linear-gradient(180deg, rgba(14,15,18,0) 0%, rgba(14,15,18,.55) 14%, rgba(14,15,18,.9) 28%, #0E0F12 44%); }
+.grille.une-b.fmt-story.lead-illustration .ig-veil-top { height: 450px; }
+.grille.une-b.fmt-story.lead-illustration .ig-photo-well { top: 450px; bottom: 960px; }
+.grille.une-b.fmt-story.lead-illustration .ig-veil-bot { height: 960px; }
+.grille.une-b.fmt-story.quiet-art .ig-photo-full { top: 430px; bottom: 50%; }
+.grille.une-b.fmt-story .ig-title { font-size: 64px; -webkit-line-clamp: 4; }
+.grille.une-b.fmt-story .ig-also-item h3 { font-size: 32px; }
+/* Paysage 16:9 (aperçu) : marque compacte, titre sur deux lignes, sans liste. */
+.grille.une-b.fmt-paysage .ig-top { padding: 28px 40px 0; }
+.grille.une-b.fmt-paysage .ig-brand img { width: 52px; height: 52px; }
+.grille.une-b.fmt-paysage .ig-brand .wm { font-size: 52px; }
+.grille.une-b.fmt-paysage .ig-motto { display: none; }
+.grille.une-b.fmt-paysage .ig-bottom { padding: 0 40px 28px; }
+.grille.une-b.fmt-paysage .ig-kicker-row { margin-bottom: 10px; gap: 10px 12px; }
+.grille.une-b.fmt-paysage .ig-pill, .grille.une-b.fmt-paysage .ig-date { font-size: 20px; }
+.grille.une-b.fmt-paysage .ig-pill { padding: 7px 13px; }
+.grille.une-b.fmt-paysage .ig-title { font-size: 44px; -webkit-line-clamp: 2; max-width: 1000px; }
+.grille.une-b.fmt-paysage .ig-by, .grille.une-b.fmt-paysage .ig-media { font-size: 20px; margin-top: 6px; }
+.grille.une-b.fmt-paysage .ig-credit { font-size: 18px; margin-top: 4px; }
+.grille.une-b.fmt-paysage.lead-photo .ig-veil-top { height: 180px; }
+.grille.une-b.fmt-paysage.lead-photo .ig-veil-bot { height: 430px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-veil-top { height: 120px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-photo-well { top: 120px; bottom: 260px; }
+.grille.une-b.fmt-paysage.lead-illustration .ig-veil-bot { height: 260px; }
+.grille.une-b.fmt-paysage.quiet-art .ig-photo-full { top: 110px; bottom: 45%; }
+.grille.une-b.fmt-paysage .ig-also.quiet { margin-top: 12px; padding-top: 10px; }
+.grille.une-b.fmt-paysage .ig-also.quiet h2 { font-size: 15px; margin-bottom: 6px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .ig-also-item { grid-template-columns: 90px 1fr; margin-top: 6px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .num { width: 90px; height: 36px; font-size: 18px; }
+.grille.une-b.fmt-paysage .ig-also.quiet h3 { font-size: 19px; }
+.grille.une-b.fmt-paysage .ig-also.quiet .oby { font-size: 15px; }
 
 /* Radio groupée par station (aucun autre article) : deux colonnes équilibrées, texte agrandi pour la lecture sur téléphone. */
 .sbody.radio-wide .radio.grouped { display: flex; flex-direction: column; gap: 10px; }
@@ -390,7 +435,7 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .ms-team.home { top: 960px; height: 450px; justify-content: center; }
 .ms-logo { top: 795px; left: 150px; right: auto; width: 200px; height: 200px; display: grid; place-items: center; background: rgba(255,255,255,.94); border-radius: 50%; box-shadow: 0 10px 34px rgba(0,0,0,.35); padding: 30px; }
 .ms-logo img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
-.ms-name { display: block; width: 100%; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: 156px; text-shadow: 0 4px 24px rgba(0,0,0,.45); overflow-wrap: anywhere; }
+.ms-name { display: block; width: 100%; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; font-size: 156px; text-shadow: 0 4px 24px rgba(0,0,0,.45); overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .ms-inst { font-weight: 700; font-size: 40px; letter-spacing: .1em; text-transform: uppercase; opacity: .92; text-shadow: 0 2px 10px rgba(0,0,0,.4); }
 .ms-vs { top: 820px; left: 50%; right: auto; width: 150px; height: 150px; margin-left: -75px; border-radius: 50%; background: #fff; color: #14161b; display: grid; place-items: center; font-size: 60px; font-weight: 900; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
 .ms-when { display: flex; flex-direction: column; align-items: center; gap: 4px; top: 1395px; text-align: center; padding: 0 56px; }
@@ -400,7 +445,6 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .ms-foot { bottom: 0; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0 56px; text-align: center; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
 .ms-foot .full { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 24px; line-height: 1.25; }
 .ms-foot .ind { font-size: 17px; line-height: 1.3; opacity: .9; }
-.ms-count { margin-bottom: 4px; font-weight: 700; font-size: 22px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
 .ms-logo.home { left: auto; right: 150px; }
 /* Régate (voile, classement par place) : pas de face-à-face ; l'épreuve en titre, les clubs québécois inscrits en dessous. */
 .ms-regatta .ms-event { top: 380px; padding: 0 64px; text-align: center; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 104px; line-height: 1; letter-spacing: -.01em; text-shadow: 0 4px 24px rgba(0,0,0,.45); }
@@ -430,15 +474,46 @@ h2 { font-size: 15px; line-height: 1.2; letter-spacing: .1em; text-transform: up
 .ms-fmark .wm { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 30px; letter-spacing: -.02em; color: #fff; }
 .ms-foot { height: 260px; gap: 4px; }
 /* « Aussi aujourd'hui » : liste compacte (heure, rencontre, sport), jusqu'à 9 lignes. */
-.ms-more .ms-clubs { top: 575px; height: 850px; gap: 8px; justify-content: flex-start; }
-.ms-more .ms-line { padding-top: 4px; padding-bottom: 4px; }
-.ms-more .ms-event { top: 390px; }
-.ms-more .ms-format { top: 515px; }
-.ms-line { padding: 8px 20px 8px 12px; border-left-color: rgba(255,255,255,.5); }
-.ms-line .ms-place { width: 132px; height: 64px; }
-.ms-line .ms-place b { font-size: 38px; }
-.ms-line .ms-nm b { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 32px; text-transform: none; white-space: nowrap; }
-.ms-line .ms-nm small { font-size: 18px; margin-top: 2px; }
-.ms-more .ms-when { top: 1440px; }
+/* Listes de matchs (30 nov. 2026) : en-tête par jour, colonne d'heure mesurée (--tw), une équipe par ligne, pointage en colonne.
+   Tout est dans le flux de .ms-list : un nom long allonge sa ligne, il ne passe jamais par-dessus. --fs : taille fixée par la mesure. */
+.ms-more .ms-event { top: 380px; font-size: 96px; white-space: nowrap; }
+.ms-more .ms-format { top: 498px; font-size: 34px; letter-spacing: .1em; }
+.ms-list { --fs: 44px; --tw: 0px; top: 580px; height: 1050px; display: flex; flex-direction: column; justify-content: center; gap: calc(var(--fs) * .55); padding: 0 64px; box-sizing: border-box; overflow: hidden; }
+.ms-grp { display: flex; flex-direction: column; gap: calc(var(--fs) * .26); min-width: 0; }
+.ms-gday { margin: 0 0 calc(var(--fs) * .06); display: flex; align-items: center; gap: 16px; font-family: 'Inter', sans-serif; font-weight: 800; font-size: max(24px, calc(var(--fs) * .62)); letter-spacing: .08em; text-transform: uppercase; color: #FFD8A8; text-shadow: 0 2px 10px rgba(0,0,0,.45); white-space: nowrap; }
+.ms-gday::after { content: ''; flex: 1; height: 3px; border-radius: 2px; background: rgba(255,216,168,.45); }
+.ms-row { display: grid; grid-template-columns: var(--tw) minmax(0, 1fr); column-gap: calc(var(--fs) * .5); align-items: start; background: rgba(0,0,0,.32); border-left: 10px solid #F28C28; border-radius: 14px; padding: calc(var(--fs) * .3) calc(var(--fs) * .5) calc(var(--fs) * .32) calc(var(--fs) * .4); min-width: 0; }
+.ms-res .ms-row { grid-template-columns: minmax(0, 1fr); }
+.ms-t { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: var(--fs); line-height: 1.12; white-space: nowrap; text-align: right; }
+.ms-body { display: flex; flex-direction: column; min-width: 0; }
+.ms-tl { margin: 0; display: flex; align-items: baseline; gap: calc(var(--fs) * .3); min-width: 0; font-family: 'Inter', sans-serif; font-weight: 700; font-size: var(--fs); line-height: 1.12; white-space: nowrap; }
+.ms-tl.wrap { white-space: normal; }
+.ms-tn { min-width: 0; }
+.ms-tl.wrap .ms-tn { overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.ms-vb { flex: none; font-weight: 600; font-size: .7em; opacity: .85; }
+.ms-sc { flex: none; margin-left: auto; padding-left: calc(var(--fs) * .4); font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 1.08em; font-variant-numeric: tabular-nums; }
+.ms-tl.lose { opacity: .72; }
+.ms-sp { margin-top: calc(var(--fs) * .12); font-weight: 700; font-size: max(22px, calc(var(--fs) * .56)); letter-spacing: .07em; text-transform: uppercase; opacity: .88; white-space: nowrap; }
+.ms-extra { margin: 0; text-align: center; font-weight: 700; font-size: max(24px, calc(var(--fs) * .66)); opacity: .95; }
+/* Variante TikTok (format match-tiktok) : zones cachées par l'interface, mesurées sur un Pixel le 28 nov. 2026 —
+   haut 0–240 (barre d'état, recherche), bas dès 1736 (compte, légende), droite dès x 934 à partir de y 1104 (actions).
+   Bandeau sous la recherche, heure et lieu remontés, marque au-dessus de la légende, marge droite pour le bas. */
+.ms-tiktok .ms-top { top: 252px; }
+.ms-tiktok .ms-kick { top: 356px; }
+.ms-tiktok .ms-circuit { top: 428px; }
+.ms-tiktok .ms-team.away { top: 470px; height: 340px; }
+.ms-tiktok .ms-team.home { top: 975px; height: 350px; padding: 0 150px; }
+.ms-tiktok .ms-when { top: 1335px; padding: 0 150px; }
+.ms-tiktok .ms-foot { top: 1652px; bottom: auto; height: auto; justify-content: flex-start; }
+.ms-tiktok.ms-regatta .ms-event { top: 478px; }
+.ms-tiktok.ms-regatta .ms-format { top: 712px; }
+.ms-tiktok .ms-clubs { top: 766px; height: auto; justify-content: flex-start; gap: 8px; padding: 0 150px 0 100px; }
+.ms-tiktok .ms-club:not(.ms-line) { padding-top: 6px; padding-bottom: 6px; }
+.ms-tiktok .ms-club:not(.ms-line) img { width: 72px; height: 72px; }
+.ms-tiktok.ms-regatta .ms-when { top: 1335px; }
+.ms-tiktok.ms-more .ms-event { top: 440px; }
+.ms-tiktok.ms-more .ms-format { top: 562px; }
+.ms-tiktok.ms-more .ms-clubs { top: 614px; }
+.ms-tiktok .ms-list { padding: 0 150px 0 64px; }
 /* Copyleft dessiné avec un « © » retourné (🄯 absent des polices du rendu sans tête). */
 .cl { display: inline-block; transform: scaleX(-1); }

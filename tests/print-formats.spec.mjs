@@ -50,6 +50,12 @@ const revueModel = () => ({
     next: Array.from({ length: 8 }, (_, i) => ({ emoji: '🏐', sport: 'Volleyball (H)', uni: false, league: 'Volleyball collégial masculin D2', date: `2026-11-${18 + (i % 3)}`, time: '19:30', text: 'Lauréats (Saint-Hyacinthe) reçoit Diablos (Trois-Rivières)' })),
   },
 });
+const revuePaysage = () => {
+  const m = revueModel();
+  m.image = { ...m.image, url: 'https://le-radar.ca/assets/kit/affiches/affiche-ex-une-udem-ecran-paysage-semaine-preview.jpg' };
+  m.items = m.items.map((x, i) => ({ ...x, date: `2026-11-17T${String(14 + (i % 8)).padStart(2, '0')}:${String(31 + i).padStart(2, '0')}:00.000Z` }));
+  return m;
+};
 const articleRecord = { id: 'print-fixture', title: 'Une chercheuse du Saguenay récompensée pour son excellence en médecine familiale et en recherche clinique', source: 'La Pige', institution: 'Cégep de Jonquière', author: 'Emmaëlle Lacave-Jonneaux', date: '2026-11-16T21:52:00.000Z', lang: 'fr', link: 'https://lapige.ca/x', excerpt: 'Marie-Eve Poitras, infirmière et professeure, reçoit le Prix de chercheur de l’année en médecine de famille 2026. Une belle reconnaissance pour la recherche régionale.', image: POSTER, credit: 'Poitraslab' };
 
 const PAGES = {
@@ -57,6 +63,9 @@ const PAGES = {
   'fiche statique': { url: '/article/print-fixture/', margins: SITE_MARGINS, html: () => AP.renderPage(AP.loadTemplate(), articleRecord), onePageFrom: 'Letter' },
   'fiche /article/?id=': { url: '/article/', margins: FICHE_MARGINS, fiche: true },
   revue: { url: '/revues/2026-11-17-soir/', margins: SITE_MARGINS, html: () => R.renderReviewPage(revueModel()), titles: revueModel().items.map(x => x.title) },
+  // Photo de une en paysage (16:9) et heures avec minutes : cas de la revue du soir du 30 nov. 2026 (trou sous la photo,
+  // « 12 h » / « 34 » coupé en fin de ligne).
+  'revue paysage': { url: '/revues/2026-11-17-soir/', margins: SITE_MARGINS, html: () => R.renderReviewPage(revuePaysage()), titles: revuePaysage().items.map(x => x.title) },
 };
 
 const hasPdftotext = (() => { try { execFileSync('pdftotext', ['-v'], { stdio: 'ignore' }); return true; } catch { return false; } })();
@@ -110,6 +119,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
         }
         for (const h of document.querySelectorAll('main h1, main h2, main h3, main h4, article h1, article h2, article h3, article h4, .brief-rail-title')) {
           if (!vis(h)) continue;
+          // Première rubrique de la revue : collée sous « Revue de presse » (break-after: avoid), jamais seule en bas de page.
+          if (h.matches('#presse > h2 + h3.revue-theme')) continue;
           if (!/avoid/.test(getComputedStyle(h).breakAfter)) headings.push(label(h));
         }
         for (const c of document.querySelectorAll('.article, .revue-item, figure, .print-promo, .revue-results li, .revue-next li')) {
@@ -148,6 +159,27 @@ for (const [name, pg] of Object.entries(PAGES)) {
       const all = squeeze(pdfPages(pdf, '-raw').join('\n'));
       for (const t of pg.titles || []) expect(all.includes(squeeze(t)), `titre perdu à l’impression : ${t}`).toBe(true);
       if (pg.onePageFrom) expect(pages.length, 'fiche d’article sur une seule feuille').toBe(1);
+      if (name.startsWith('revue')) {
+        // Heure jamais coupée en fin de ligne (« 12 h » / « 34 », revue du soir du 30 nov. 2026).
+        const raw = pdfPages(pdf, '-raw').join('\n').split('\n');
+        const cut = raw.map((l, i) => [l, raw[i + 1] || '']).filter(([a, b]) => /\d h$/.test(a.trim()) && /^\d{2}\b/.test(b.trim()));
+        expect(cut.map(([a, b]) => `${a.trim()} / ${b.trim()}`), 'heure coupée entre deux lignes').toEqual([]);
+        // Une : le texte suit la photo, sans trou (la colonne de droite ne pousse plus le texte en bas).
+        const gap = await page.evaluate(() => {
+          const c = document.querySelector('.revue-top .revue-cover'), t = document.querySelector('.revue-top .revue-une__text');
+          return c && t ? Math.round(t.getBoundingClientRect().top - c.getBoundingClientRect().bottom) : 0; // sans photo : rien à mesurer
+        });
+        expect(gap, 'texte de la une sous la photo (pas à côté)').toBeGreaterThanOrEqual(-2);
+        expect(gap, 'trou entre la photo de une et son texte (px)').toBeLessThanOrEqual(16);
+        // L'article de une n'est pas répété dans la revue de presse (revue de la semaine du 28 nov. 2026).
+        const uneShown = await page.evaluate(() => [...document.querySelectorAll('.revue-cols .revue-item[data-une]')].filter((el) => getComputedStyle(el).display !== 'none').length);
+        expect(uneShown, 'article de une répété dans la revue de presse').toBe(0);
+        // La revue de presse commence en page 1, sous la une (pas de demi-page vide).
+        expect(/revuedepresse/i.test(pages[0].replace(/\s+/g, '')), 'revue de presse renvoyée en page 2').toBe(true);
+        // Les deux grilles de solution restent ensemble (même feuille).
+        const sol = await page.evaluate(() => getComputedStyle(document.querySelector('.revue-solutions__flip') || document.body).breakInside);
+        expect(sol, 'grilles de solution insécables').toBe('avoid');
+      }
     });
   }
 }

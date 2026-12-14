@@ -1,6 +1,8 @@
 name: Dependabot auto-merge
-# Fusionne les PR Dependabot (mineures et majeures) une fois Vérification verte
-# ET tous les autres contrôles (Mobile inclus) verts, smoke test Playwright compris. Sinon la PR reste ouverte (alerte platform-health après 30 j).
+# Fusionne les PR Dependabot mineures et correctives une fois Vérification verte
+# ET tous les autres contrôles (Mobile inclus) verts, smoke test Playwright compris.
+# Les majeures restent ouvertes pour relecture humaine (alerte platform-health après 30 j) :
+# une majeure peut changer le comportement d’un paquet sans casser les tests.
 on:
   workflow_run:
     workflows: ["Vérification", "Mobile"]
@@ -18,6 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: .github/scripts
       - name: Fusionner si mineure ou corrective
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -38,6 +44,9 @@ jobs:
           # le smoke test Playwright du site construit (test:browser:ci).
           tested=$(gh pr view "$pr" -R "$REPO" --json statusCheckRollup --jq '[.statusCheckRollup[] | select(.name=="test" and .conclusion=="SUCCESS")] | length')
           [ "${tested:-0}" -ge 1 ] || { echo "Vérification pas encore verte : on attend."; exit 0; }
-          # Mineures ET majeures : tous les contrôles + smoke test verts = fusion.
-          # Sinon la PR reste ouverte et la veille plateforme ouvre l'alerte après 30 j.
+          # Majeure (ou version illisible) : relecture humaine, pas de fusion auto.
+          title=$(gh pr view "$pr" -R "$REPO" --json title --jq .title)
+          if ! printf '%s\n' "$title" | node .github/scripts/dependabot-semver.mjs; then
+            echo "Mise à jour majeure ou illisible (« $title ») : relecture humaine."; exit 0
+          fi
           gh pr merge "$pr" -R "$REPO" --squash --delete-branch

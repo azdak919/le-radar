@@ -26,6 +26,13 @@ export const EDITIONS = {
   matin: { id: 'matin', label: 'La revue du matin', emoji: '☀️', target: '07:00', from: '06:45', to: '10:30', periodStart: '19:15', periodStartDayOffset: -1 },
   soir: { id: 'soir', label: 'La revue du soir', emoji: '🌙', target: '19:15', from: '19:00', to: '22:30', periodStart: '07:00', periodStartDayOffset: 0 },
 };
+/**
+ * « La revue de la semaine » : le samedi matin, reprise des revues quotidiennes du samedi au vendredi précédents
+ * (scripts/revue/revue-semaine.mjs). Elle n'entre dans aucun calcul des éditions quotidiennes (période, rattrapage,
+ * anti-doublon) : ses articles sont déjà parus dans la semaine.
+ */
+export const WEEK = { id: 'semaine', label: 'La revue de la semaine', emoji: '🗞️', target: '08:00' };
+const isWeekly = r => r?.edition === WEEK.id || r?.edition?.id === WEEK.id || /-semaine$/.test(String(r?.id || ''));
 export const DEFAULT_CONFIG = {
   publish: false, editions: EDITIONS, refresh: { enabled: true, from: '23:00', to: '23:59' }, skipWithoutArticles: true, publishWithoutArticles: true,
   maxLookbackHours: 48, maxArticles: 40, radio: { maxPerStation: 4, windows: { matin: ['07:00', '17:00'], soir: ['19:15', '24:00'] } },
@@ -71,6 +78,7 @@ export const reviewPath = (day, ed) => `revues/${reviewId(day, ed)}/`;
 export const reviewUrl = (day, ed) => `${SITE}/${reviewPath(day, ed)}`;
 /** Fin connue d'une revue déjà dans l'index (periodEnd, sinon l'heure cible du créneau). */
 function publishedEnd(r) {
+  if (isWeekly(r)) return 0;
   const t = Date.parse(r?.periodEnd || r?.datePublished || '');
   if (Number.isFinite(t) && t > 0) return t;
   const m = String(r?.id || '').match(/^(\d{4}-\d{2}-\d{2})-(matin|soir)$/);
@@ -136,7 +144,7 @@ export function periodOf(edition, now, index = [], cfg = DEFAULT_CONFIG, { nomin
   // dans l’édition voisine qui sera publiée à part.
   if (nominal) return { start, end: now };
   const floor = now - (cfg.maxLookbackHours || 48) * 3600e3;
-  const prev = (index || []).filter(r => r.id !== edition.key && Date.parse(r.periodEnd) <= now).sort((a, b) => Date.parse(b.periodEnd) - Date.parse(a.periodEnd))[0];
+  const prev = (index || []).filter(r => !isWeekly(r) && r.id !== edition.key && Date.parse(r.periodEnd) <= now).sort((a, b) => Date.parse(b.periodEnd) - Date.parse(a.periodEnd))[0];
   if (prev && Date.parse(prev.periodEnd) < start) start = Math.max(Date.parse(prev.periodEnd), floor);
   return { start: Math.max(start, floor), end: now };
 }
@@ -144,6 +152,7 @@ export function periodOf(edition, now, index = [], cfg = DEFAULT_CONFIG, { nomin
 export function covered(index = [], exceptId = '', reviews = {}) {
   const ids = new Set(), sports = new Set();
   for (const r of index || []) {
+    if (isWeekly(r)) continue;
     if (r.id === exceptId) continue;
     for (const id of r.articleIds || []) ids.add(id);
     for (const k of r.sportKeys || reviews[r.id]?.sports?.results?.map(x => x.key) || []) sports.add(k);
@@ -389,6 +398,9 @@ export function titleNames(title, lang = 'fr') {
   }
   return out;
 }
+// Méta-discours et banalités (revue du soir du 30 nov. 2026 : « Cet article explore… », « Il s'agit de repenser… »,
+// « …est un problème important qui nécessite une attention particulière ») : on préfère alors le chapô de la source.
+const META = /\b(?:cet|l['’])\s*article\b|\b(?:explore|aborde|met(?:tent)? en lumière|se penche(?:nt)? sur)\b|\bil s['’]agit\b|\bil est temps de\b|\b(?:est|sont) un (?:problème|enjeu) (?:important|majeur)\b|\bnécessite(?:nt)? une attention\b|\btout en (?:encourageant|soulignant)\b/i;
 const FILLER = /cherche(?:nt|r)? à comprendre|mieux comprendre|souhaite(?:nt)? ainsi|vise(?:nt)? à (?:recueillir|comprendre)|tient(?:nent)? le plus à cœur|quel(?:le)?s?\s+(?:est|sont|était|étaient)|on peut se demander|force est de|il (?:est|serait) (?:important|essentiel|intéressant)|cela (?:montre|illustre|rappelle)\b/i;
 
 /**
@@ -400,6 +412,7 @@ export function itemReject(resume, x) {
   if (!h) return 'aucun résumé';
   if (!/[.!?…]$/.test(h)) return 'sans point final';
   if (/\?/.test(h) || FILLER.test(h)) return /\?/.test(h) ? 'question' : 'remplissage';
+  if (META.test(h)) return 'méta-discours ou banalité';
   const why = textReject(h, itemSource(x), { min: RESUME_MIN_CHARS, max: RESUME_MAX_CHARS });
   if (why) return why;
   const low = norm(h);

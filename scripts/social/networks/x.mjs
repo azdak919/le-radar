@@ -12,6 +12,7 @@ export default {
   limit: 280,
   hashtags: 2,
   image: true,
+  perDay: 0, // 29 nov. 2026 (Charles) : plus d’articles un à un — la une et la revue les remplacent.
   // Mode nocturne (buffer-post.mjs, DAILY=true) : 5 créneaux par jour au lieu de 10, heure de Montréal.
   dailySlots: ['08:30', '11:30', '14:30', '17:30', '21:00'],
   windows: {

@@ -120,7 +120,7 @@ assert.ok(!xl.includes('«') || xl.includes(`« ${a.enAccroche.quote} »`), 'cit
 const huge = { ...a, enAccroche: { quote: '', phrase: 'revient sur ' + 'la manifestation '.repeat(30) + '.', institutionFr: 'de l’Université Concordia' } };
 assert.equal(enAccrocheText(huge, acc, 280, { credit: '', photo: false }), '');
 const fb = buildXText(huge, acc, { credit: '', photo: false, ai: true });
-assert.ok(!fb.includes(EN_MARK) && fb.startsWith(it.bare), 'repli au format actuel');
+assert.ok(fb.includes(EN_MARK) && fb.startsWith(it.bare), 'repli au format actuel, « (En anglais) » toujours présent (28 nov. 2026)');
 // Sans `ai` (Mastodon, piaille.fr) : jamais l'accroche.
 assert.ok(!buildTagged(short, [], 500, { credit: 'Cléo Clamen', photo: true, link: true, ai: false }, '#Montréal', '\n\n').includes(EN_MARK), 'ai: false (Mastodon) → format actuel');
 
