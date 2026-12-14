@@ -1,21 +1,42 @@
 {
-  "updated": "2026-12-14T20:40:58.351Z",
-  "total": 1404,
-  "withImage": 1225,
-  "withCredit": 1225,
-  "cited": 855,
-  "pending": 242,
+  "updated": "2026-12-14T21:10:11.914Z",
+  "total": 1405,
+  "withImage": 1242,
+  "withCredit": 1242,
+  "cited": 866,
+  "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 4,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "Le budget 2026 en trois points : productivité, itinérance et exportations",
-      "source": "L'Exemplaire",
-      "credit": "Photo : L'Exemplaire",
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Les enfants influenceurs : un fléau sur le net",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
     }

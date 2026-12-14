@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-14T20:37:29.930Z",
-  "total": 1404,
-  "withAuthor": 1404,
-  "mismatches": 65,
+  "updated": "2026-12-14T21:07:44.046Z",
+  "total": 1405,
+  "withAuthor": 1405,
+  "mismatches": 66,
   "ok": true,
   "samples": [
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
+      "source": "Quartier Libre",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Clément Pirotte",
+      "reason": "page-byline"
+    },
     {
       "title": "Polytechnique : 37 ans plus tard, le combat continue",
       "link": "https://lecollectif.ca/societe/polytechnique-37-ans-plus-tard-le-combat-continue/",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Mark Carney dévoile ses ambitions économiques",
-      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 65
+  "fixed": 66
 }
