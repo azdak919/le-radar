@@ -1,44 +1,65 @@
 {
-  "updated": "2026-12-14T16:40:25.454Z",
-  "total": 1385,
-  "withImage": 1242,
-  "withCredit": 1242,
-  "cited": 871,
+  "updated": "2026-12-14T17:11:51.155Z",
+  "total": 1392,
+  "withImage": 1249,
+  "withCredit": 1249,
+  "cited": 875,
   "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 6,
+  "updatedCount": 9,
   "citedNew": 4,
   "fallbackNew": 56,
   "samples": [
     {
-      "title": "De la lecture pendant les vacances des Fêtes",
+      "title": "Le pari du tribunal spécialisé en violence conjugale et sexuelle",
       "source": "Le Collectif",
-      "credit": "Photo : Éditions XYZ – Éditions marchand de feuilles – Éditions Fides",
+      "credit": "Photo : protecteur du citoyen",
       "cited": true,
       "method": "body-tail"
     },
     {
-      "title": "Fanny revient en format série juste à temps pour les Fêtes",
+      "title": "Polytechnique : 37 ans plus tard, le combat continue",
       "source": "Le Collectif",
-      "credit": "Photo : Fanny",
+      "credit": "Photo : Facebook de Ruba Ghazal",
       "cited": true,
       "method": "body-tail"
     },
     {
-      "title": "Les manèges militaires de Sherbrooke : un patrimoine à préserver",
-      "source": "Le Collectif",
-      "credit": "Photo : Ville de Sherbrooke",
-      "cited": true,
-      "method": "body-tail"
-    },
-    {
-      "title": "Après la COP31, Québec et l’UdeS débattent de l’action climatique",
+      "title": "Afghanistan : des femmes effacées jusqu’à leur nom",
       "source": "Le Collectif",
       "credit": "Photo : Wikimedia Commons",
       "cited": true,
       "method": "body-tail"
+    },
+    {
+      "title": "Espagne : la droite l’emporte, mais l’extrême droite tient la clé",
+      "source": "Le Collectif",
+      "credit": "Photo : Cheng Min/Xinhua via Getty Images",
+      "cited": true,
+      "method": "json-ld"
+    },
+    {
+      "title": "Violence dans les établissements scolaires au Québec : un fléau ?",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Le Marché de Noël allemand arrive-t-il à faire face au commerce en ligne ?",
+      "source": "L'Exemplaire",
+      "credit": "Photo : L'Exemplaire",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Vos bonnes nouvelles environnementales #45",
+      "source": "Le Collectif",
+      "credit": "Photo : Le Collectif",
+      "cited": false,
+      "method": null
     },
     {
       "title": "Que faire à Montréal en décembre ?",
