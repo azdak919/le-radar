@@ -1,44 +1,30 @@
 {
-  "updated": "2026-12-14T10:11:25.598Z",
+  "updated": "2026-12-14T11:41:25.940Z",
   "total": 1379,
-  "withImage": 1217,
-  "withCredit": 1217,
-  "cited": 849,
-  "pending": 246,
+  "withImage": 1231,
+  "withCredit": 1231,
+  "cited": 860,
+  "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 4,
-  "citedNew": 3,
-  "fallbackNew": 57,
+  "updatedCount": 2,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
-    {
-      "title": "De l’UdeS à la Cour suprême, le parcours d’Anne-Frédérique Girard",
-      "source": "Le Collectif",
-      "credit": "Photo : Gracieuseté Cliche Avocats",
-      "cited": true,
-      "method": "body-tail"
-    },
-    {
-      "title": "La diffamation et le droit d’auteur sur les réseaux sociaux",
-      "source": "Le Collectif",
-      "credit": "Photo : Unsplash",
-      "cited": true,
-      "method": "body-tail"
-    },
-    {
-      "title": "Noël à travers le monde",
-      "source": "Le Collectif",
-      "credit": "Photo : Pixabay",
-      "cited": true,
-      "method": "body-tail"
-    },
     {
       "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
       "source": "Quartier Libre",
       "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
+    },
+    {
+      "title": "Peut-on encore posséder de la culture ?",
+      "source": "La Pige",
+      "credit": "Photo : Maxence Gibault-Renault",
+      "cited": true,
+      "method": "body-line"
     }
   ]
 }
