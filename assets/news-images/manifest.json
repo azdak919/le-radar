@@ -41,16 +41,6 @@
       "via": "resize-proxy",
       "nameKey": "capture-decran-le-2026-11-16-a-18.29.11.png"
     },
-    "58ba480b57588de8": {
-      "local": "assets/news-images/58ba480b57588de8.jpg",
-      "remote": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-16-a-18.08.13.png",
-      "host": "thebucampus.ca",
-      "bytes": 82943,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:17.512Z",
-      "via": "resize-proxy",
-      "nameKey": "capture-decran-le-2026-11-16-a-18.08.13.png"
-    },
     "878897b424819e7a": {
       "local": "assets/news-images/878897b424819e7a.jpg",
       "remote": "https://thebucampus.ca/wp-content/uploads/2026/11/capture-decran-le-2026-11-16-a-18.17.07.png",
@@ -3267,15 +3257,6 @@
       "via": "disk",
       "nameKey": "design-sans-titre.png"
     },
-    "0486cf6fda6e2ab7": {
-      "local": "assets/news-images/0486cf6fda6e2ab7.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214-1024x768.jpeg",
-      "host": "quartierlibre.ca",
-      "bytes": 106119,
-      "updatedAt": "2026-12-14T21:09:24.729Z",
-      "via": "disk",
-      "nameKey": "img_0214.jpeg"
-    },
     "15eff3d3eea9b1c8": {
       "local": "assets/news-images/15eff3d3eea9b1c8.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-14.jpg",
@@ -3284,15 +3265,6 @@
       "updatedAt": "2026-12-14T21:09:24.730Z",
       "via": "disk",
       "nameKey": "image-14.jpg"
-    },
-    "70d779abf4792bc3": {
-      "local": "assets/news-images/70d779abf4792bc3.png",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
-      "host": "quartierlibre.ca",
-      "bytes": 247221,
-      "updatedAt": "2026-12-14T21:09:24.735Z",
-      "via": "disk",
-      "nameKey": "5infos_ql-e1769792962990.png"
     },
     "1b80cccf2ffce19f": {
       "local": "assets/news-images/1b80cccf2ffce19f.jpg",
@@ -3312,16 +3284,6 @@
       "updatedAt": "2026-12-14T21:09:24.891Z",
       "via": "origin",
       "nameKey": "sans-titre.jpg"
-    },
-    "f1dbdfb3c35e77a3": {
-      "local": "assets/news-images/f1dbdfb3c35e77a3.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque-1024x1024.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 170142,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-14T21:09:24.901Z",
-      "via": "origin",
-      "nameKey": "22_propre-marque.jpg"
     },
     "6cb2c83c55c7d0f0": {
       "local": "assets/news-images/6cb2c83c55c7d0f0.jpg",
@@ -3372,10 +3334,39 @@
       "updatedAt": "2026-12-14T21:09:30.481Z",
       "via": "photon-resize",
       "nameKey": "14_faire-plaisir.avif"
+    },
+    "95d1c982cd32b09e": {
+      "local": "assets/news-images/95d1c982cd32b09e.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990.png",
+      "host": "quartierlibre.ca",
+      "bytes": 198136,
+      "updatedAt": "2026-12-14T22:10:23.286Z",
+      "via": "disk",
+      "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "b3d8217bf49ce950": {
+      "local": "assets/news-images/b3d8217bf49ce950.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 253293,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T22:10:30.320Z",
+      "via": "photon-resize",
+      "nameKey": "22_propre-marque.jpg"
+    },
+    "4fcbd247da8dd272": {
+      "local": "assets/news-images/4fcbd247da8dd272.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 144584,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-14T22:10:30.338Z",
+      "via": "photon-resize",
+      "nameKey": "img_0214.jpeg"
     }
   },
-  "updatedAt": "2026-12-14T21:09:30.497Z",
-  "count": 346,
+  "updatedAt": "2026-12-14T22:10:32.641Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6985,6 +6976,14 @@
     "b3e46a5a9568ebf2": {
       "reason": "budget",
       "at": "2026-12-14T21:09:30.495Z"
+    },
+    "86ad2301426c096f": {
+      "reason": "failed",
+      "at": "2026-12-14T22:10:32.635Z"
+    },
+    "58ba480b57588de8": {
+      "reason": "budget",
+      "at": "2026-12-14T22:10:32.640Z"
     }
   }
 }
