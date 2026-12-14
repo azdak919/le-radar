@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-14T13:09:38.864Z",
+  "updated": "2026-12-14T14:42:25.778Z",
   "total": 1379,
-  "withPhoto": 1247,
-  "withStock": 123,
-  "withCampusBank": 108,
-  "fullyCovered": 1347,
-  "leadReadyPhotos": 1322,
-  "pageScraped": 18,
-  "photosRecovered": 18,
-  "imagesCleared": 1,
-  "stockSearches": 6,
-  "stockFound": 15,
-  "campusBankFound": 13,
+  "withPhoto": 1219,
+  "withStock": 134,
+  "withCampusBank": 114,
+  "fullyCovered": 1329,
+  "leadReadyPhotos": 1297,
+  "pageScraped": 1,
+  "photosRecovered": 1,
+  "imagesCleared": 21,
+  "stockSearches": 35,
+  "stockFound": 23,
+  "campusBankFound": 18,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Virage improvisé : La Traversée fait vibrer Jonquière",
+      "link": "https://lapige.atmjonquiere.com/2026/11/14/virage-improvise-la-traversee-fait-vibrer-jonquiere/?utm_source=rss&utm_medium=rss&utm_campaign=virage-improvise-la-traversee-fait-vibrer-jonquiere",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Mal à l’épaule, mal au dos : et si c’était votre travail ?",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/mal-a-lepaule-mal-au-dos-et-si-cetait-votre-travail",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,14 +33,20 @@
       "image": null
     },
     {
-      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
-      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
-    },
-    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Après le sport, apprendre à se redéfinir",
+      "link": "https://quartierlibre.ca/apres-le-sport-apprendre-a-se-redefinir/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "La peur de vieillir de plus en plus répandue",
+      "link": "https://quartierlibre.ca/peur-de-vieillir/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,10 +57,34 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+      "title": "Élections : qu’en pense la communauté universitaire ?",
+      "link": "https://quartierlibre.ca/elections-quen-pense-la-communaute-universitaire/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "La Semaine québécoise des rencontres interculturelles bat son plein à Saguenay",
+      "link": "https://lapige.atmjonquiere.com/2026/11/06/la-semaine-quebecoise-des-rencontres-interculturelles-bat-son-plein-a-saguenay",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Guerre en Palestine : trois ans plus tard, Montréal manifeste encore",
+      "link": "https://quartierlibre.ca/guerre-en-palestine-montreal-manifeste",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Travailler dans le jeu vidéo : un rêve difficile à atteindre pour les étudiant·e·s",
+      "link": "https://quartierlibre.ca/travailler-jeu-video-difficile-etudiants",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Étudier en histoire, mais travailler dans un autre domaine ?",
+      "link": "https://quartierlibre.ca/etudier-en-histoire-travailler-ailleurs",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
