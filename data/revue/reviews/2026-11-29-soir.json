@@ -1,0 +1,3199 @@
+{
+ "version": 1,
+ "id": "2026-11-29-soir",
+ "edition": {
+  "id": "soir",
+  "label": "La revue du soir",
+  "emoji": "🌙",
+  "day": "2026-11-29"
+ },
+ "path": "revues/2026-11-29-soir/",
+ "url": "https://le-radar.ca/revues/2026-11-29-soir/",
+ "period": {
+  "start": 1795953600000,
+  "end": 1795997721493
+ },
+ "datePublished": "2026-11-30T00:15:21.493Z",
+ "dateModified": "2026-11-30T00:15:21.493Z",
+ "items": [
+  {
+   "id": "7d2875e6138b7144",
+   "title": "Cinq nouvelles de la semaine",
+   "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
+   "source": "Quartier Libre",
+   "authors": [
+    "la rédaction"
+   ],
+   "date": "2026-11-29T21:00:00.000Z",
+   "lang": "fr",
+   "institution": "UdeM",
+   "sport": "",
+   "excerpt": "La mairesse de Montréal, Soraya Martinez Ferrada, a annoncé une hausse historique des taxes foncières, de 9,8 % en moyenne, brisant ainsi sa promesse électorale de ne pas augmenter les taxes à un…",
+   "body": "La mairesse de Montréal, Soraya Martinez Ferrada, a annoncé une hausse historique des taxes foncières, de 9,8 % en moyenne, brisant ainsi sa promesse électorale de ne pas augmenter les taxes à un taux supérieur à celui de l’inflation. Lors d’une entrevue avec Urbania, elle a expliqué cette augmentation en comparant la gestion des finances publiques au fait de manger du Kraft Dinner au lieu d’un filet mignon dans le but d’économiser. À la suite de cette déclaration, de nombreux internautes ont critiqué Mme Ferrada sur les réseaux sociaux et un rassemblement baptisé « Soraya Dinner » a été organisé devant l’hôtel de ville de Montréal le jeudi 26 novembre.",
+   "image": "https://le-radar.ca/assets/news-images/70d779abf4792bc3.png",
+   "imageStock": false,
+   "credit": "Illustration : Mathilde Ségar",
+   "pageUrl": "https://le-radar.ca/article/7d2875e6138b7144/",
+   "theme": "Politique",
+   "resume": "La mairesse de Montréal, Soraya Martinez Ferrada, a annoncé une hausse historique des taxes foncières de 9,8 % en moyenne, brisant ainsi sa promesse électorale. Elle a expliqué cette augmentation en comparant la gestion des finances publiques au fait de manger du Kraft Dinner au lieu d’un filet mignon. De nombreux internautes ont critiqué Mme Ferrada sur les réseaux sociaux à la suite de cette déclaration.",
+   "resumeBy": "ia"
+  }
+ ],
+ "sports": {
+  "results": [
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball universitaire féminin",
+    "division": "",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "86bb6770-f8ef-4ebe-9c8d-a35a5b0aa656",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Rouge et Or",
+      "inst": "ULaval",
+      "color": "#E30513",
+      "score": 77
+     },
+     {
+      "name": "Citadins",
+      "inst": "UQAM",
+      "color": "#0079BE",
+      "score": 50
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (F)|Citadins (UQAM):50|Rouge et Or (ULaval):77",
+    "text": "Rouge et Or (ULaval) 77-50 Citadins (UQAM)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball universitaire masculin",
+    "division": "",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "62204320-1668-47a0-80fb-bf4c927afaef",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Rouge et Or",
+      "inst": "ULaval",
+      "color": "#E30513",
+      "score": 87
+     },
+     {
+      "name": "Citadins",
+      "inst": "UQAM",
+      "color": "#0079BE",
+      "score": 84
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Citadins (UQAM):84|Rouge et Or (ULaval):87",
+    "text": "Rouge et Or (ULaval) 87-84 Citadins (UQAM)"
+   },
+   {
+    "emoji": "🏒",
+    "sport": "Hockey (F)",
+    "sportKey": "hockey",
+    "league": "Hockey universitaire féminin D1",
+    "division": "D1",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Carabins",
+      "inst": "UdeM",
+      "color": "#0057AC",
+      "score": 2
+     },
+     {
+      "name": "Stingers",
+      "inst": "Concordia",
+      "color": "#912338",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Hockey (F)|Carabins (UdeM):2|Stingers (Concordia):1",
+    "text": "Carabins (UdeM) 2-1 Stingers (Concordia)"
+   },
+   {
+    "emoji": "🏒",
+    "sport": "Hockey (F)",
+    "sportKey": "hockey",
+    "league": "Hockey universitaire féminin D1",
+    "division": "D1",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Martlets",
+      "inst": "McGill",
+      "color": "#ED1B2F",
+      "score": 5
+     },
+     {
+      "name": "Rouge et Or",
+      "inst": "ULaval",
+      "color": "#E30513",
+      "score": 4
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Hockey (F)|Martlets (McGill):5|Rouge et Or (ULaval):4",
+    "text": "Martlets (McGill) 5-4 Rouge et Or (ULaval)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball universitaire féminin",
+    "division": "",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "d51e8d10-5868-4474-b975-778c9f7a126c",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Carabins",
+      "inst": "UdeM",
+      "color": "#0057AC",
+      "score": 3
+     },
+     {
+      "name": "Patriotes",
+      "inst": "UQTR",
+      "color": "#006534",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Carabins (UdeM):3|Patriotes (UQTR):1",
+    "text": "Carabins (UdeM) 3-1 Patriotes (UQTR)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball universitaire féminin",
+    "division": "",
+    "uni": true,
+    "kind": "resultat",
+    "gameId": "5aa71db1-5902-450b-b958-30c9e7121049",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Martlets",
+      "inst": "McGill",
+      "color": "#ED1B2F",
+      "score": 3
+     },
+     {
+      "name": "Piranhas",
+      "inst": "ÉTS",
+      "color": "#E40032",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Martlets (McGill):3|Piranhas (ÉTS):0",
+    "text": "Martlets (McGill) 3-0 Piranhas (ÉTS)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "0174ca21-27ce-4fef-9413-1ce97f9318fd",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Couguars",
+      "inst": "Chicoutimi",
+      "color": "#00994C",
+      "score": 66
+     },
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 47
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (F)|Couguars (Chicoutimi):66|Filons (Thetford):47",
+    "text": "Couguars (Chicoutimi) 66-47 Filons (Thetford)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "f9193e72-2a56-4393-9cfc-b4c0dc445493",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "score": 43
+     },
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 41
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (F)|Dynamiques (Sainte-Foy):43|Panthères (Mérici collégial privé):41",
+    "text": "Dynamiques (Sainte-Foy) 43-41 Panthères (Mérici collégial privé)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (F)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "e49d8dcc-8e20-4f80-abe4-97e9765eaeab",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 76
+     },
+     {
+      "name": "Atlas",
+      "inst": "Marie-Victorin",
+      "color": "",
+      "score": 46
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (F)|Astrelles (l’Abitibi-Témiscamingue):76|Atlas (Marie-Victorin):46",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 76-46 Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "e17ca76d-f62a-464c-9dcd-8d78830f24ba",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "score": 101
+     },
+     {
+      "name": "Griffons",
+      "inst": "l’Outaouais",
+      "color": "#1F6FB2",
+      "score": 73
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Aigles (Ahuntsic):101|Griffons (l’Outaouais):73",
+    "text": "Aigles (Ahuntsic) 101-73 Griffons (l’Outaouais)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "d8db7573-2e45-4071-a1a7-8c4d6be5fb7b",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 67
+     },
+     {
+      "name": "Cheetahs",
+      "inst": "Vanier",
+      "color": "",
+      "score": 58
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Cheetahs (Vanier):58|Filons (Thetford):67",
+    "text": "Filons (Thetford) 67-58 Cheetahs (Vanier)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "83a996b3-0641-4f45-853b-30fd7909e50c",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Élans",
+      "inst": "Garneau",
+      "color": "#006944",
+      "score": 92
+     },
+     {
+      "name": "Lions",
+      "inst": "Champlain St. Lawrence",
+      "color": "",
+      "score": 55
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Lions (Champlain St. Lawrence):55|Élans (Garneau):92",
+    "text": "Élans (Garneau) 92-55 Lions (Champlain St. Lawrence)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "e52e5805-08e6-4f1c-a892-6945e7000f8b",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Hurricanes",
+      "inst": "Heritage",
+      "color": "",
+      "score": 82
+     },
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "score": 62
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Hurricanes (Heritage):82|Rafales (Lanaudière à Terrebonne):62",
+    "text": "Hurricanes (Heritage) 82-62 Rafales (Lanaudière à Terrebonne)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D2",
+    "division": "D2",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "5b3f4781-9131-4ca9-9f3b-bf548845d974",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Boomerang",
+      "inst": "André-Laurendeau",
+      "color": "",
+      "score": 77
+     },
+     {
+      "name": "Cheetahs",
+      "inst": "Vanier",
+      "color": "",
+      "score": 61
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Boomerang (André-Laurendeau):77|Cheetahs (Vanier):61",
+    "text": "Boomerang (André-Laurendeau) 77-61 Cheetahs (Vanier)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "f500c4c7-c100-49b9-81ca-13207ed74bd4",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Sainte-Foy",
+      "color": "#002C77",
+      "score": 82
+     },
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 71
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Dynamiques (Sainte-Foy):82|Panthères (Mérici collégial privé):71",
+    "text": "Dynamiques (Sainte-Foy) 82-71 Panthères (Mérici collégial privé)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "88f571fd-81de-4773-8305-469910453791",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 77
+     },
+     {
+      "name": "Gaulois",
+      "inst": "La Pocatière",
+      "color": "",
+      "score": 63
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Gaulois (La Pocatière):63|Panthères (Mérici collégial privé):77",
+    "text": "Panthères (Mérici collégial privé) 77-63 Gaulois (La Pocatière)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "b3ffdb5f-d885-4c5e-a43d-01ee4a7686a3",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "score": 83
+     },
+     {
+      "name": "Condors",
+      "inst": "Beauce-Appalaches",
+      "color": "",
+      "score": 77
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Condors (Beauce-Appalaches):77|Titans (Limoilou):83",
+    "text": "Titans (Limoilou) 83-77 Condors (Beauce-Appalaches)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "acee0e28-9126-45e5-a8dd-a1a436ff2408",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "L’Universel",
+      "inst": "Universel",
+      "color": "",
+      "score": 71
+     },
+     {
+      "name": "Cyclones",
+      "inst": "Lanaudière à L’Assomption",
+      "color": "",
+      "score": 60
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Cyclones (Lanaudière à L’Assomption):60|L’Universel (Universel):71",
+    "text": "L’Universel (Universel) 71-60 Cyclones (Lanaudière à L’Assomption)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "a2e44608-2cab-48a2-9b91-b6b1c6fec287",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 71
+     },
+     {
+      "name": "Cavaliers",
+      "inst": "Bois-de-Boulogne",
+      "color": "",
+      "score": 60
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Cavaliers (Bois-de-Boulogne):60|Phénix (André-Grasset):71",
+    "text": "Phénix (André-Grasset) 71-60 Cavaliers (Bois-de-Boulogne)"
+   },
+   {
+    "emoji": "🏀",
+    "sport": "Basketball (H)",
+    "sportKey": "basketball",
+    "league": "Basketball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "d149b7ab-44d2-423e-9e0f-7922fb8c18ad",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Gaillards",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 94
+     },
+     {
+      "name": "Vikings",
+      "inst": "Maisonneuve",
+      "color": "#002768",
+      "score": 61
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Basketball (H)|Gaillards (l’Abitibi-Témiscamingue):94|Vikings (Maisonneuve):61",
+    "text": "Gaillards (l’Abitibi-Témiscamingue) 94-61 Vikings (Maisonneuve)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "41aab89a-0b33-4514-a47f-3f11db4fe857",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Trad",
+      "inst": "Lanaudière à Joliette",
+      "color": "",
+      "score": 5
+     },
+     {
+      "name": "Griffons",
+      "inst": "l’Outaouais",
+      "color": "#1F6FB2",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Griffons (l’Outaouais):1|Trad (Lanaudière à Joliette):5",
+    "text": "Trad (Lanaudière à Joliette) 5-1 Griffons (l’Outaouais)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "46cb0f11-d1c2-4571-8e0e-c9b1c47063d3",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Trad",
+      "inst": "Lanaudière à Joliette",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Noir et Or (Valleyfield):2|Trad (Lanaudière à Joliette):4",
+    "text": "Trad (Lanaudière à Joliette) 4-2 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "112a5817-5c12-4884-841c-1d5fb428267e",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 5
+     },
+     {
+      "name": "Griffons",
+      "inst": "l’Outaouais",
+      "color": "#1F6FB2",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Astrelles (l’Abitibi-Témiscamingue):5|Griffons (l’Outaouais):2",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 5-2 Griffons (l’Outaouais)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "0d494075-af1f-4942-bd2c-ea412ce7ea80",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "score": 5
+     },
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Aigles (Ahuntsic):5|Astrelles (l’Abitibi-Témiscamingue):2",
+    "text": "Aigles (Ahuntsic) 5-2 Astrelles (l’Abitibi-Témiscamingue)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "96eb4406-47b0-49ed-9978-547931f832da",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Aigles",
+      "inst": "Ahuntsic",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Atlas",
+      "inst": "Marie-Victorin",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Aigles (Ahuntsic):4|Atlas (Marie-Victorin):0",
+    "text": "Aigles (Ahuntsic) 4-0 Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "4cb93351-f41f-403d-96f9-9760e2edf876",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Atlas",
+      "inst": "Marie-Victorin",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Atlas (Marie-Victorin):0|Noir et Or (Valleyfield):4",
+    "text": "Noir et Or (Valleyfield) 4-0 Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "c7bd7d96-1b1f-43c2-8e17-dfbc5ae53f01",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Cheminots",
+      "inst": "Saint-Jérôme",
+      "color": "",
+      "score": 3
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Cheminots (Saint-Jérôme):3|Phénix (André-Grasset):4",
+    "text": "Phénix (André-Grasset) 4-3 Cheminots (Saint-Jérôme)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "77ec72ab-0b4d-4dbd-9d93-7f61de8a3710",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 5
+     },
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Phénix (André-Grasset):5|Rafales (Lanaudière à Terrebonne):2",
+    "text": "Phénix (André-Grasset) 5-2 Rafales (Lanaudière à Terrebonne)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "c07876da-07c5-406c-acd8-ebfa37cc2a6c",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Cheminots",
+      "inst": "Saint-Jérôme",
+      "color": "",
+      "score": 8
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Cheminots (Saint-Jérôme):8|Dynamiques (Jean-de-Brébeuf):1",
+    "text": "Cheminots (Saint-Jérôme) 8-1 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (F)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial féminin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "33ad1ec9-e349-4f80-8d95-aa76c36747c5",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "score": 3
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (F)|Dynamiques (Jean-de-Brébeuf):2|Rafales (Lanaudière à Terrebonne):3",
+    "text": "Rafales (Lanaudière à Terrebonne) 3-2 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "c957fc84-b0f7-4f76-bfb1-fa24b0ab1ae5",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "L’Universel",
+      "inst": "Universel",
+      "color": "",
+      "score": 3
+     },
+     {
+      "name": "Atlas",
+      "inst": "Marie-Victorin",
+      "color": "",
+      "score": 3
+     }
+    ],
+    "tie": true,
+    "key": "2026-11-29|Soccer intérieur (H)|Atlas (Marie-Victorin):3|L’Universel (Universel):3",
+    "text": "L’Universel (Universel) 3-3 Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "aadca4c5-91c4-44ad-8869-f802885e2349",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Gladiateurs",
+      "inst": "Gérald-Godin",
+      "color": "",
+      "score": 9
+     },
+     {
+      "name": "L’Universel",
+      "inst": "Universel",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (H)|Gladiateurs (Gérald-Godin):9|L’Universel (Universel):0",
+    "text": "Gladiateurs (Gérald-Godin) 9-0 L’Universel (Universel)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "3cdb14be-024f-4a1d-95ec-8fda0dd7e0ae",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Atlas",
+      "inst": "Marie-Victorin",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (H)|Atlas (Marie-Victorin):1|Noir et Or (Valleyfield):2",
+    "text": "Noir et Or (Valleyfield) 2-1 Atlas (Marie-Victorin)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "2d583943-f22f-4848-a70a-b9a7846b077b",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 3
+     },
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (H)|Dynamiques (Jean-de-Brébeuf):3|Phénix (André-Grasset):1",
+    "text": "Dynamiques (Jean-de-Brébeuf) 3-1 Phénix (André-Grasset)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "ccb3e9ef-7334-49a4-8316-4f261320325f",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Gaillards",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (H)|Gaillards (l’Abitibi-Témiscamingue):2|Phénix (André-Grasset):4",
+    "text": "Phénix (André-Grasset) 4-2 Gaillards (l’Abitibi-Témiscamingue)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "33c90fee-a464-4186-961f-e4a3d52d23c8",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "score": 2
+     }
+    ],
+    "tie": true,
+    "key": "2026-11-29|Soccer intérieur (H)|Dynamiques (Jean-de-Brébeuf):2|Rafales (Lanaudière à Terrebonne):2",
+    "text": "Dynamiques (Jean-de-Brébeuf) 2-2 Rafales (Lanaudière à Terrebonne)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "d3a5cb1f-9103-4f89-b1c9-dfa604d54a58",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Rafales",
+      "inst": "Lanaudière à Terrebonne",
+      "color": "",
+      "score": 6
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 3
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Soccer intérieur (H)|Noir et Or (Valleyfield):3|Rafales (Lanaudière à Terrebonne):6",
+    "text": "Rafales (Lanaudière à Terrebonne) 6-3 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "⚽",
+    "sport": "Soccer intérieur (H)",
+    "sportKey": "soccer-interieur",
+    "league": "Soccer intérieur collégial masculin",
+    "division": "",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "9e119166-e8b0-4493-9bc8-1fd3b6915583",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Gladiateurs",
+      "inst": "Gérald-Godin",
+      "color": "",
+      "score": 4
+     },
+     {
+      "name": "Gaillards",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 4
+     }
+    ],
+    "tie": true,
+    "key": "2026-11-29|Soccer intérieur (H)|Gaillards (l’Abitibi-Témiscamingue):4|Gladiateurs (Gérald-Godin):4",
+    "text": "Gladiateurs (Gérald-Godin) 4-4 Gaillards (l’Abitibi-Témiscamingue)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "18e47a3b-f2e7-4ea2-96b2-95072c925f8e",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Filons (Thetford):2|Électriks (Shawinigan):0",
+    "text": "Filons (Thetford) 2-0 Électriks (Shawinigan)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "85c2111b-a2d3-4222-b050-5a45098e78d9",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan, équipe Noir",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Électriks (Shawinigan):0|Électriks (Shawinigan, équipe Noir):2",
+    "text": "Électriks (Shawinigan, équipe Noir) 2-0 Électriks (Shawinigan)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "20a24319-2a8d-4cb9-a1c7-622b308e07ad",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Électriks (Shawinigan):0",
+    "text": "Diablos (Trois-Rivières) 2-0 Électriks (Shawinigan)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "d67b8874-b3c2-48ce-b51c-32f391b0bfcf",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dragons",
+      "inst": "Laflèche",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Dragons (Laflèche):0|Filons (Thetford):2",
+    "text": "Filons (Thetford) 2-0 Dragons (Laflèche)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "dd583d39-7a23-4b3b-89af-0bd8db941f78",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan, équipe Noir",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Filons (Thetford):2|Électriks (Shawinigan, équipe Noir):0",
+    "text": "Filons (Thetford) 2-0 Électriks (Shawinigan, équipe Noir)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "aa3fa325-deef-4da0-89c2-f0e91897c792",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Filons",
+      "inst": "Thetford",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Filons (Thetford):2",
+    "text": "Filons (Thetford) 2-0 Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "86e1d4e3-828a-40d4-8c9e-3b69b18a3fb4",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Capitaines",
+      "inst": "Matane",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Capitaines (Matane):1|Panthères (Mérici collégial privé):2",
+    "text": "Panthères (Mérici collégial privé) 2-1 Capitaines (Matane)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "4893250e-f1fe-4fb1-8620-d95c3d505dce",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Panthères (Mérici collégial privé):0",
+    "text": "Faucons (Lévis) 2-0 Panthères (Mérici collégial privé)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "a177f9da-1341-4cec-b897-139ad10912d1",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):2|Panthères (Mérici collégial privé):0",
+    "text": "Bleu Marin (la Gaspésie et des Îles) 2-0 Panthères (Mérici collégial privé)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "2f315727-c96e-4520-b83c-97049c900c90",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Panthères",
+      "inst": "Mérici collégial privé",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Portageuses",
+      "inst": "Rivière-du-Loup",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Panthères (Mérici collégial privé):2|Portageuses (Rivière-du-Loup):0",
+    "text": "Panthères (Mérici collégial privé) 2-0 Portageuses (Rivière-du-Loup)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "b3ad040c-b170-42aa-ad0f-a5a8f739b649",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Capitaines",
+      "inst": "Matane",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):2|Capitaines (Matane):0",
+    "text": "Bleu Marin (la Gaspésie et des Îles) 2-0 Capitaines (Matane)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "da071390-4727-47be-8c2a-5e9af3e1900a",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Capitaines",
+      "inst": "Matane",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):1|Capitaines (Matane):2",
+    "text": "Capitaines (Matane) 2-1 Bleu Marin (la Gaspésie et des Îles)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "08f49b12-b1d7-4ca7-92fc-8a74414dcfe2",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Capitaines",
+      "inst": "Matane",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Capitaines (Matane):0|Faucons (Lévis):2",
+    "text": "Faucons (Lévis) 2-0 Capitaines (Matane)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "69a1d485-2f6c-4db1-be70-7663e4c18e83",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Portageuses",
+      "inst": "Rivière-du-Loup",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Portageuses (Rivière-du-Loup):0|Titans (Limoilou):2",
+    "text": "Titans (Limoilou) 2-0 Portageuses (Rivière-du-Loup)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "da809ef7-bf5c-4dfe-a6fe-dd106dca29fd",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Titans (Limoilou):0",
+    "text": "Faucons (Lévis) 2-0 Titans (Limoilou)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "481744d2-f9af-4ca4-b07f-b3d97fe218a8",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Titans",
+      "inst": "Limoilou",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):0|Titans (Limoilou):2",
+    "text": "Titans (Limoilou) 2-0 Bleu Marin (la Gaspésie et des Îles)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "2353edb5-2258-427a-902a-e6547edfc742",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Portageuses",
+      "inst": "Rivière-du-Loup",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):0|Portageuses (Rivière-du-Loup):2",
+    "text": "Portageuses (Rivière-du-Loup) 2-0 Bleu Marin (la Gaspésie et des Îles)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "97e92862-225e-4033-ae04-7121e36b97a2",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Faucons",
+      "inst": "Lévis",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Portageuses",
+      "inst": "Rivière-du-Loup",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Portageuses (Rivière-du-Loup):0",
+    "text": "Faucons (Lévis) 2-0 Portageuses (Rivière-du-Loup)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "bd6e6b41-7763-4544-9b05-d0455805f9a2",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dragons",
+      "inst": "Laflèche",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Dragons (Laflèche):0|Lauréats (Saint-Hyacinthe):2",
+    "text": "Lauréats (Saint-Hyacinthe) 2-0 Dragons (Laflèche)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "829d5594-2431-4e2d-a337-09b4975e1048",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Lauréats (Saint-Hyacinthe):2",
+    "text": "Lauréats (Saint-Hyacinthe) 2-0 Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "322da88a-9e76-4d7b-9480-a5d798da4a25",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan, équipe Noir",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Lauréats (Saint-Hyacinthe):2|Électriks (Shawinigan, équipe Noir):1",
+    "text": "Lauréats (Saint-Hyacinthe) 2-1 Électriks (Shawinigan, équipe Noir)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "43895ec4-0c91-4f12-8af6-407f8bc4ddd9",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Lauréats",
+      "inst": "Saint-Hyacinthe",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Lauréats (Saint-Hyacinthe):2|Vulkins (Victoriaville):0",
+    "text": "Lauréats (Saint-Hyacinthe) 2-0 Vulkins (Victoriaville)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "4a3dadfb-a4bd-494b-9fd3-f6b280442577",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dragons",
+      "inst": "Laflèche",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Dragons (Laflèche):0",
+    "text": "Diablos (Trois-Rivières) 2-0 Dragons (Laflèche)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "2d66e9fb-9bcc-43fd-8bb2-448fb5e320b1",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):1|Diablos (Trois-Rivières):2",
+    "text": "Diablos (Trois-Rivières) 2-1 Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "67dc66cd-0dd8-4057-9a17-4fa2d21d9d59",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Barons",
+      "inst": "Séminaire de Sherbrooke",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Vulkins (Victoriaville):2",
+    "text": "Vulkins (Victoriaville) 2-0 Barons (Séminaire de Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "337bf9bb-fa53-452f-9a1e-47f71efc9b20",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Diablos",
+      "inst": "Trois-Rivières",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Vulkins (Victoriaville):1",
+    "text": "Diablos (Trois-Rivières) 2-1 Vulkins (Victoriaville)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "9630459e-4b19-41f7-90fa-97a9573b2be3",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Électriks",
+      "inst": "Shawinigan",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Vulkins",
+      "inst": "Victoriaville",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Vulkins (Victoriaville):0|Électriks (Shawinigan):2",
+    "text": "Électriks (Shawinigan) 2-0 Vulkins (Victoriaville)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "d39f36b3-0377-4481-bac2-76704c274228",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Bleu Marin",
+      "inst": "la Gaspésie et des Îles",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):1|Bleu Marin (la Gaspésie et des Îles):2",
+    "text": "Bleu Marin (la Gaspésie et des Îles) 2-1 Bleu Marin (la Gaspésie et des Îles)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "9b35ec22-d091-4c72-a235-e4778b79b84c",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Islanders",
+      "inst": "John-Abbott",
+      "color": "#2E7D32",
+      "score": 2
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Dynamiques (Jean-de-Brébeuf):0|Islanders (John-Abbott):2",
+    "text": "Islanders (John-Abbott) 2-0 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "96c9190f-5fb4-4cb9-8547-1979719321cb",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Islanders",
+      "inst": "John-Abbott",
+      "color": "#2E7D32",
+      "score": 2
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Islanders (John-Abbott):2|Noir et Or (Valleyfield):1",
+    "text": "Islanders (John-Abbott) 2-1 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "f40c0dc9-08d2-4e15-b4eb-c2b6d85a92f1",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Islanders",
+      "inst": "John-Abbott",
+      "color": "#2E7D32",
+      "score": 2
+     },
+     {
+      "name": "Vikings",
+      "inst": "Maisonneuve",
+      "color": "#002768",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Islanders (John-Abbott):2|Vikings (Maisonneuve):0",
+    "text": "Islanders (John-Abbott) 2-0 Vikings (Maisonneuve)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "e283f5f1-586e-4f6c-8906-46e886d504cb",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Dynamiques (Jean-de-Brébeuf):0",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 2-0 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "3a69def1-72ad-4699-a922-d2040c925bef",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Dynamiques (Jean-de-Brébeuf):1|Phénix (André-Grasset):2",
+    "text": "Phénix (André-Grasset) 2-1 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "88f58f47-0a6e-445b-835d-44b23c8b1b2c",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Vikings",
+      "inst": "Maisonneuve",
+      "color": "#002768",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Phénix (André-Grasset):2|Vikings (Maisonneuve):1",
+    "text": "Phénix (André-Grasset) 2-1 Vikings (Maisonneuve)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "84cb3936-73fa-4846-b13a-e9114c734fe1",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Vikings",
+      "inst": "Maisonneuve",
+      "color": "#002768",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Vikings (Maisonneuve):1",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 2-1 Vikings (Maisonneuve)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "9cfa2df5-8218-4458-8182-a62b47f203ea",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Phénix",
+      "inst": "André-Grasset",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Noir et Or (Valleyfield):0|Phénix (André-Grasset):2",
+    "text": "Phénix (André-Grasset) 2-0 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (F)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial féminin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "5d629e01-b208-43f1-b8c0-83bc603dc826",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Astrelles",
+      "inst": "l’Abitibi-Témiscamingue",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Noir et Or (Valleyfield):1",
+    "text": "Astrelles (l’Abitibi-Témiscamingue) 2-1 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D1",
+    "division": "D1",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "1740adf2-3fae-4264-990a-11ef527e6972",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Géants",
+      "inst": "Saint-Jean-sur-Richelieu",
+      "color": "",
+      "score": 3
+     },
+     {
+      "name": "Volontaires",
+      "inst": "Sherbrooke",
+      "color": "#00A759",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Géants (Saint-Jean-sur-Richelieu):3|Volontaires (Sherbrooke):1",
+    "text": "Géants (Saint-Jean-sur-Richelieu) 3-1 Volontaires (Sherbrooke)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "62cad664-ee3a-4c7b-924f-cf30c0665b14",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Cavaliers",
+      "inst": "Champlain Saint-Lambert",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Dynamiques (Jean-de-Brébeuf):1",
+    "text": "Cavaliers (Champlain Saint-Lambert) 2-1 Dynamiques (Jean-de-Brébeuf)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "966d74e3-43e5-4a9d-9a62-2731691dddf6",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Dynamiques (Jean-de-Brébeuf):2|Noir et Or (Valleyfield):1",
+    "text": "Dynamiques (Jean-de-Brébeuf) 2-1 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "744a8a43-24ef-48fc-b281-1e5d1e10c4e5",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Dynamiques",
+      "inst": "Jean-de-Brébeuf",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Cyclones",
+      "inst": "Lanaudière à L’Assomption",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Cyclones (Lanaudière à L’Assomption):0|Dynamiques (Jean-de-Brébeuf):2",
+    "text": "Dynamiques (Jean-de-Brébeuf) 2-0 Cyclones (Lanaudière à L’Assomption)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "a58e7a82-9539-4ab1-bdc2-17a9dac967b6",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Cavaliers",
+      "inst": "Champlain Saint-Lambert",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Cyclones",
+      "inst": "Lanaudière à L’Assomption",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Cyclones (Lanaudière à L’Assomption):0",
+    "text": "Cavaliers (Champlain Saint-Lambert) 2-0 Cyclones (Lanaudière à L’Assomption)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "07d40d65-e12b-41f6-a2cc-cc1a2515ff66",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Cavaliers",
+      "inst": "Champlain Saint-Lambert",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 1
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Noir et Or (Valleyfield):1",
+    "text": "Cavaliers (Champlain Saint-Lambert) 2-1 Noir et Or (Valleyfield)"
+   },
+   {
+    "emoji": "🏐",
+    "sport": "Volleyball (H)",
+    "sportKey": "volleyball",
+    "league": "Volleyball collégial masculin D3",
+    "division": "D3",
+    "uni": false,
+    "kind": "resultat",
+    "gameId": "9e9be2ec-be9c-401f-8131-d5fd3f2fc234",
+    "date": "2026-11-29",
+    "when": "Final · dim. 29 nov.",
+    "teams": [
+     {
+      "name": "Noir et Or",
+      "inst": "Valleyfield",
+      "color": "",
+      "score": 2
+     },
+     {
+      "name": "Cyclones",
+      "inst": "Lanaudière à L’Assomption",
+      "color": "",
+      "score": 0
+     }
+    ],
+    "tie": false,
+    "key": "2026-11-29|Volleyball (H)|Cyclones (Lanaudière à L’Assomption):0|Noir et Or (Valleyfield):2",
+    "text": "Noir et Or (Valleyfield) 2-0 Cyclones (Lanaudière à L’Assomption)"
+   }
+  ],
+  "next": [
+   {
+    "emoji": "🏒",
+    "sport": "Hockey (H)",
+    "sportKey": "hockey",
+    "league": "Hockey universitaire masculin D2",
+    "division": "D2",
+    "uni": true,
+    "kind": "avenir",
+    "gameId": "",
+    "date": "2026-11-29",
+    "when": "dim. 29 nov. · 20 h",
+    "teams": [
+     {
+      "name": "Torrents",
+      "inst": "UQO",
+      "color": "#005982",
+      "reg": "uqo"
+     },
+     {
+      "name": "Piranhas",
+      "inst": "ÉTS",
+      "color": "#E40032",
+      "reg": "ets"
+     }
+    ],
+    "verb": "reçoit",
+    "time": "20:00",
+    "key": "2026-11-29|20:00|Hockey (H)||Piranhas (ÉTS)|Torrents (UQO)",
+    "text": "Torrents (UQO) reçoit Piranhas (ÉTS)"
+   }
+  ]
+ },
+ "radio": [
+  {
+   "id": "cjlo",
+   "station": "CJLO 1690AM",
+   "page": "https://le-radar.ca/radios/cjlo/",
+   "shows": [
+    {
+     "title": "Eastern Promises",
+     "start": "20:00",
+     "end": "20:30",
+     "when": "20 h à 20 h 30",
+     "url": ""
+    },
+    {
+     "title": "Towards A Common Horizon",
+     "start": "20:00",
+     "end": "21:00",
+     "when": "20 h à 21 h",
+     "url": ""
+    },
+    {
+     "title": "Afro Archives",
+     "start": "21:00",
+     "end": "22:00",
+     "when": "21 h à 22 h",
+     "url": ""
+    },
+    {
+     "title": "CJLO's Alternative Mega Mix",
+     "start": "22:00",
+     "end": "00:00",
+     "when": "22 h à 0 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "ckut",
+   "station": "CKUT 90,3",
+   "page": "https://le-radar.ca/radios/ckut/",
+   "shows": [
+    {
+     "title": "Country Classics",
+     "start": "20:00",
+     "end": "21:00",
+     "when": "20 h à 21 h",
+     "url": ""
+    },
+    {
+     "title": "Cha Cha In Blue",
+     "start": "21:00",
+     "end": "23:00",
+     "when": "21 h à 23 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "chyz",
+   "station": "CHYZ 94,3",
+   "page": "https://le-radar.ca/radios/chyz/",
+   "shows": [
+    {
+     "title": "Kurdistan, Ici et là-bas",
+     "start": "21:00",
+     "end": "22:00",
+     "when": "21 h à 22 h",
+     "url": "https://chyz.ca/emission/kurdistan-ici-et-la-bas/"
+    }
+   ]
+  }
+ ],
+ "image": {
+  "url": "https://le-radar.ca/assets/news-images/70d779abf4792bc3.png",
+  "credit": "Illustration : Mathilde Ségar",
+  "source": "Quartier Libre",
+  "title": "Cinq nouvelles de la semaine",
+  "stock": false,
+  "length": 247221
+ },
+ "chapeau": "",
+ "generator": "ia:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "previous": {
+  "id": "2026-11-29-matin",
+  "path": "revues/2026-11-29-matin/",
+  "headline": "La revue du matin du dimanche 29 novembre 2026"
+ },
+ "headline": "La revue du soir du dimanche 29 novembre 2026",
+ "description": "La revue du soir du dimanche 29 novembre 2026. En tête de cette revue du soir, Quartier Libre publie « Cinq nouvelles de la semaine ».",
+ "intro": "En tête de cette revue du soir, Quartier Libre publie « Cinq nouvelles de la semaine ». Sur les terrains, en basketball féminin : Rouge et Or (ULaval) 77, Citadins (UQAM) 50.",
+ "articleIds": [
+  "7d2875e6138b7144"
+ ],
+ "sportKeys": [
+  "2026-11-29|Basketball (F)|Citadins (UQAM):50|Rouge et Or (ULaval):77",
+  "2026-11-29|Basketball (H)|Citadins (UQAM):84|Rouge et Or (ULaval):87",
+  "2026-11-29|Hockey (F)|Carabins (UdeM):2|Stingers (Concordia):1",
+  "2026-11-29|Hockey (F)|Martlets (McGill):5|Rouge et Or (ULaval):4",
+  "2026-11-29|Volleyball (F)|Carabins (UdeM):3|Patriotes (UQTR):1",
+  "2026-11-29|Volleyball (F)|Martlets (McGill):3|Piranhas (ÉTS):0",
+  "2026-11-29|Basketball (F)|Couguars (Chicoutimi):66|Filons (Thetford):47",
+  "2026-11-29|Basketball (F)|Dynamiques (Sainte-Foy):43|Panthères (Mérici collégial privé):41",
+  "2026-11-29|Basketball (F)|Astrelles (l’Abitibi-Témiscamingue):76|Atlas (Marie-Victorin):46",
+  "2026-11-29|Basketball (H)|Aigles (Ahuntsic):101|Griffons (l’Outaouais):73",
+  "2026-11-29|Basketball (H)|Cheetahs (Vanier):58|Filons (Thetford):67",
+  "2026-11-29|Basketball (H)|Lions (Champlain St. Lawrence):55|Élans (Garneau):92",
+  "2026-11-29|Basketball (H)|Hurricanes (Heritage):82|Rafales (Lanaudière à Terrebonne):62",
+  "2026-11-29|Basketball (H)|Boomerang (André-Laurendeau):77|Cheetahs (Vanier):61",
+  "2026-11-29|Basketball (H)|Dynamiques (Sainte-Foy):82|Panthères (Mérici collégial privé):71",
+  "2026-11-29|Basketball (H)|Gaulois (La Pocatière):63|Panthères (Mérici collégial privé):77",
+  "2026-11-29|Basketball (H)|Condors (Beauce-Appalaches):77|Titans (Limoilou):83",
+  "2026-11-29|Basketball (H)|Cyclones (Lanaudière à L’Assomption):60|L’Universel (Universel):71",
+  "2026-11-29|Basketball (H)|Cavaliers (Bois-de-Boulogne):60|Phénix (André-Grasset):71",
+  "2026-11-29|Basketball (H)|Gaillards (l’Abitibi-Témiscamingue):94|Vikings (Maisonneuve):61",
+  "2026-11-29|Soccer intérieur (F)|Griffons (l’Outaouais):1|Trad (Lanaudière à Joliette):5",
+  "2026-11-29|Soccer intérieur (F)|Noir et Or (Valleyfield):2|Trad (Lanaudière à Joliette):4",
+  "2026-11-29|Soccer intérieur (F)|Astrelles (l’Abitibi-Témiscamingue):5|Griffons (l’Outaouais):2",
+  "2026-11-29|Soccer intérieur (F)|Aigles (Ahuntsic):5|Astrelles (l’Abitibi-Témiscamingue):2",
+  "2026-11-29|Soccer intérieur (F)|Aigles (Ahuntsic):4|Atlas (Marie-Victorin):0",
+  "2026-11-29|Soccer intérieur (F)|Atlas (Marie-Victorin):0|Noir et Or (Valleyfield):4",
+  "2026-11-29|Soccer intérieur (F)|Cheminots (Saint-Jérôme):3|Phénix (André-Grasset):4",
+  "2026-11-29|Soccer intérieur (F)|Phénix (André-Grasset):5|Rafales (Lanaudière à Terrebonne):2",
+  "2026-11-29|Soccer intérieur (F)|Cheminots (Saint-Jérôme):8|Dynamiques (Jean-de-Brébeuf):1",
+  "2026-11-29|Soccer intérieur (F)|Dynamiques (Jean-de-Brébeuf):2|Rafales (Lanaudière à Terrebonne):3",
+  "2026-11-29|Soccer intérieur (H)|Atlas (Marie-Victorin):3|L’Universel (Universel):3",
+  "2026-11-29|Soccer intérieur (H)|Gladiateurs (Gérald-Godin):9|L’Universel (Universel):0",
+  "2026-11-29|Soccer intérieur (H)|Atlas (Marie-Victorin):1|Noir et Or (Valleyfield):2",
+  "2026-11-29|Soccer intérieur (H)|Dynamiques (Jean-de-Brébeuf):3|Phénix (André-Grasset):1",
+  "2026-11-29|Soccer intérieur (H)|Gaillards (l’Abitibi-Témiscamingue):2|Phénix (André-Grasset):4",
+  "2026-11-29|Soccer intérieur (H)|Dynamiques (Jean-de-Brébeuf):2|Rafales (Lanaudière à Terrebonne):2",
+  "2026-11-29|Soccer intérieur (H)|Noir et Or (Valleyfield):3|Rafales (Lanaudière à Terrebonne):6",
+  "2026-11-29|Soccer intérieur (H)|Gaillards (l’Abitibi-Témiscamingue):4|Gladiateurs (Gérald-Godin):4",
+  "2026-11-29|Volleyball (F)|Filons (Thetford):2|Électriks (Shawinigan):0",
+  "2026-11-29|Volleyball (F)|Électriks (Shawinigan):0|Électriks (Shawinigan, équipe Noir):2",
+  "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Électriks (Shawinigan):0",
+  "2026-11-29|Volleyball (F)|Dragons (Laflèche):0|Filons (Thetford):2",
+  "2026-11-29|Volleyball (F)|Filons (Thetford):2|Électriks (Shawinigan, équipe Noir):0",
+  "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Filons (Thetford):2",
+  "2026-11-29|Volleyball (F)|Capitaines (Matane):1|Panthères (Mérici collégial privé):2",
+  "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Panthères (Mérici collégial privé):0",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):2|Panthères (Mérici collégial privé):0",
+  "2026-11-29|Volleyball (F)|Panthères (Mérici collégial privé):2|Portageuses (Rivière-du-Loup):0",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):2|Capitaines (Matane):0",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):1|Capitaines (Matane):2",
+  "2026-11-29|Volleyball (F)|Capitaines (Matane):0|Faucons (Lévis):2",
+  "2026-11-29|Volleyball (F)|Portageuses (Rivière-du-Loup):0|Titans (Limoilou):2",
+  "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Titans (Limoilou):0",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):0|Titans (Limoilou):2",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):0|Portageuses (Rivière-du-Loup):2",
+  "2026-11-29|Volleyball (F)|Faucons (Lévis):2|Portageuses (Rivière-du-Loup):0",
+  "2026-11-29|Volleyball (F)|Dragons (Laflèche):0|Lauréats (Saint-Hyacinthe):2",
+  "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Lauréats (Saint-Hyacinthe):2",
+  "2026-11-29|Volleyball (F)|Lauréats (Saint-Hyacinthe):2|Électriks (Shawinigan, équipe Noir):1",
+  "2026-11-29|Volleyball (F)|Lauréats (Saint-Hyacinthe):2|Vulkins (Victoriaville):0",
+  "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Dragons (Laflèche):0",
+  "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):1|Diablos (Trois-Rivières):2",
+  "2026-11-29|Volleyball (F)|Barons (Séminaire de Sherbrooke):0|Vulkins (Victoriaville):2",
+  "2026-11-29|Volleyball (F)|Diablos (Trois-Rivières):2|Vulkins (Victoriaville):1",
+  "2026-11-29|Volleyball (F)|Vulkins (Victoriaville):0|Électriks (Shawinigan):2",
+  "2026-11-29|Volleyball (F)|Bleu Marin (la Gaspésie et des Îles):1|Bleu Marin (la Gaspésie et des Îles):2",
+  "2026-11-29|Volleyball (F)|Dynamiques (Jean-de-Brébeuf):0|Islanders (John-Abbott):2",
+  "2026-11-29|Volleyball (F)|Islanders (John-Abbott):2|Noir et Or (Valleyfield):1",
+  "2026-11-29|Volleyball (F)|Islanders (John-Abbott):2|Vikings (Maisonneuve):0",
+  "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Dynamiques (Jean-de-Brébeuf):0",
+  "2026-11-29|Volleyball (F)|Dynamiques (Jean-de-Brébeuf):1|Phénix (André-Grasset):2",
+  "2026-11-29|Volleyball (F)|Phénix (André-Grasset):2|Vikings (Maisonneuve):1",
+  "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Vikings (Maisonneuve):1",
+  "2026-11-29|Volleyball (F)|Noir et Or (Valleyfield):0|Phénix (André-Grasset):2",
+  "2026-11-29|Volleyball (F)|Astrelles (l’Abitibi-Témiscamingue):2|Noir et Or (Valleyfield):1",
+  "2026-11-29|Volleyball (H)|Géants (Saint-Jean-sur-Richelieu):3|Volontaires (Sherbrooke):1",
+  "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Dynamiques (Jean-de-Brébeuf):1",
+  "2026-11-29|Volleyball (H)|Dynamiques (Jean-de-Brébeuf):2|Noir et Or (Valleyfield):1",
+  "2026-11-29|Volleyball (H)|Cyclones (Lanaudière à L’Assomption):0|Dynamiques (Jean-de-Brébeuf):2",
+  "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Cyclones (Lanaudière à L’Assomption):0",
+  "2026-11-29|Volleyball (H)|Cavaliers (Champlain Saint-Lambert):2|Noir et Or (Valleyfield):1",
+  "2026-11-29|Volleyball (H)|Cyclones (Lanaudière à L’Assomption):0|Noir et Or (Valleyfield):2"
+ ],
+ "categories": [
+  "Revue de presse",
+  "Médias étudiants",
+  "Québec",
+  "Politique",
+  "Sport étudiant",
+  "Radio étudiante"
+ ],
+ "weather": {
+  "source": "Environnement et Changement climatique Canada",
+  "fetchedAt": "2026-11-30T00:15:25.275Z",
+  "cities": [
+   {
+    "code": "s0000620",
+    "name": "Québec",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses",
+      "kind": "low",
+      "temp": 2,
+      "icon": 12,
+      "pop": 40
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 5,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000635",
+    "name": "Montréal",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": 6,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 8,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000681",
+    "name": "Sherbrooke",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": 1,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 6,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000346",
+    "name": "Trois-Rivières",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": 5,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 5,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000393",
+    "name": "Rimouski",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Généralement nuageux",
+      "kind": "low",
+      "temp": 2,
+      "icon": 33,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 4,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000211",
+    "name": "Saguenay",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": -1,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 1,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000611",
+    "name": "Gatineau",
+    "group": "campus",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses",
+      "kind": "low",
+      "temp": 3,
+      "icon": 12,
+      "pop": 40
+     },
+     {
+      "name": "Lundi",
+      "sky": "Pluie",
+      "kind": "high",
+      "temp": 6,
+      "icon": 12,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000353",
+    "name": "Rouyn-Noranda",
+    "group": "campus",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie ou neige",
+      "kind": "low",
+      "temp": -2,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -2,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000591",
+    "name": "Kangiqsualujjuaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -8,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -1,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000719",
+    "name": "Kuujjuaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -11,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000699",
+    "name": "Tasiujaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -11,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000586",
+    "name": "Aupaluk",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -13,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -3,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000480",
+    "name": "Kangirsuk",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -10,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000544",
+    "name": "Quaqtaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -7,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -4,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000574",
+    "name": "Kangiqsujuaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -11,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -7,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000793",
+    "name": "Salluit",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Nuageux",
+      "kind": "low",
+      "temp": -11,
+      "icon": 10,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -9,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000563",
+    "name": "Ivujivik",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -9,
+      "icon": 16,
+      "pop": 40
+     },
+     {
+      "name": "Lundi",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -7,
+      "icon": 16,
+      "pop": 60
+     }
+    ]
+   },
+   {
+    "code": "s0000578",
+    "name": "Akulivik",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -10,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 16,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000711",
+    "name": "Puvirnituq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -11,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -8,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000627",
+    "name": "Inukjuak",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -4,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000599",
+    "name": "Umiujaq",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -3,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -3,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000542",
+    "name": "Kuujjuarapik",
+    "group": "nunavik",
+    "issued": "20261129203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige intermittente",
+      "kind": "low",
+      "temp": -1,
+      "icon": 16,
+      "pop": null
+     },
+     {
+      "name": "Lundi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000579",
+    "name": "Waskaganish",
+    "group": "eeyou",
+    "issued": "20261129204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "low",
+      "temp": -5,
+      "icon": 38,
+      "pop": 40
+     },
+     {
+      "name": "Lundi",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -5,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   }
+  ]
+ }
+}

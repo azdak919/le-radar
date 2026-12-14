@@ -1,4 +1,9 @@
 import { test, expect } from '@playwright/test';
+import fs from 'node:fs';
+
+// Grilles réelles mises à jour par le robot : les attentes suivent les données
+// (couverture CFAK 50 → 58 %, créneaux du samedi ajoutés, 7 déc. 2026).
+const schedules = JSON.parse(fs.readFileSync(new URL('../radio-schedules.json', import.meta.url), 'utf8'));
 
 // Toronto 02:12 HNE: the build-time midnight Jazz Boulevard must not survive hydration.
 test('radio hub hydrates the actual hour without repeated warning paragraphs @ci-critical', async ({ page }) => {
@@ -12,7 +17,7 @@ test('radio hub hydrates the actual hour without repeated warning paragraphs @ci
   await expect(details).toHaveCount(1);
   await expect(details).not.toHaveAttribute('open', '');
   await details.locator('summary').click();
-  await expect(details).toContainText('Grille partielle (50 %');
+  await expect(details).toContainText(`Grille partielle (${schedules.stations.cfak.coveragePercent} %`);
   await expect(details).toContainText('Sources et mises à jour');
   await expect(details.locator('a')).toHaveCount(6);
   await details.locator('summary').click();
@@ -53,7 +58,7 @@ test('midnight overlap priority agrees between client hub and grid @ci-critical'
 test('CFAK weekend uses the exact published end, including the exclusive boundary @ci-critical', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2026-11-07T07:12:00Z'));
   await page.goto('/radios/cfak/', { waitUntil: 'domcontentloaded' });
-  const weekend = page.locator('.seo-day[data-schedule-day="6"] li');
+  const weekend = page.locator('.seo-day[data-schedule-day="6"] li[data-schedule-start="00:00"]');
   await expect(weekend).toHaveCount(1);
   await expect(weekend).toHaveAttribute('data-schedule-end', '04:59');
   await expect(weekend).not.toContainText('Fin non publiée');

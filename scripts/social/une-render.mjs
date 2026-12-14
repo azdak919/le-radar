@@ -22,7 +22,7 @@ export function pageModel(model) {
   // Story « Jour de match » (match-story-lib.mjs) : modèle déjà réduit à l'affiche.
   if (model.match) return { match: model.match, slot: { kind: 'match' } };
   return {
-    slot: { label: model.slot.label, kind: model.slot.id, dayLabel: frDay(model.slot.day).replace(/^./, c => c.toUpperCase()),
+    slot: { label: model.slot.label, kind: model.slot.id, day: model.slot.day, dayLabel: frDay(model.slot.day).replace(/^./, c => c.toUpperCase()),
       dayLabelYear: frDayYear(model.slot.day).replace(/^./, c => c.toUpperCase()),
       // Prochaine édition (date absolue) : bandeau bas de la story, dans la zone recouverte par l'interface d'Instagram et de Facebook.
       next: model.slot.id === 'soir' ? `La une du matin · ${frShortDay(model.slot.day, 1)} · 7 h 45` : `La une du soir · ${frShortDay(model.slot.day, 0)} · 19 h 30` },

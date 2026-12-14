@@ -138,7 +138,8 @@ assert.equal(pw.length, 4); assert.equal(pw.at(-1).kind, 'more'); assert.equal(p
 assert.ok(pw.slice(0, 3).every((m) => m.uni), 'universitaire d’abord');
 assert.equal(new Set(pw.slice(0, 3).map((m) => m.sport)).size, 3, 'un sport différent avant de répéter');
 const more = L.matchStoryModel(pw.at(-1)).match;
-assert.equal(more.kind, 'more'); assert.equal(more.count, 27); assert.equal(more.items.length, 9); assert.equal(more.extra, 18);
+// 30 nov. 2026 : au plus MORE_MAX (6) lignes par image, le reste en renvoi (une liste de 9 était illisible au téléphone).
+assert.equal(more.kind, 'more'); assert.equal(more.count, 27); assert.equal(more.items.length, L.MORE_MAX); assert.equal(more.extra, 27 - L.MORE_MAX);
 assert.equal(L.matchKey(pw.at(-1)), '2026-11-28:aussi-soir');
 assert.match(L.matchStoryAlt(pw.at(-1)), /Aussi aujourd’hui/);
 
@@ -160,6 +161,10 @@ assert.ok(!tpl.includes('\u{1F12F}'), 'copyleft dessiné en CSS (« © » retour
 // Config et rendu.
 assert.deepEqual(CFG.networks, ['facebook', 'instagram']);
 assert.deepEqual(IMAGE_SIZES['match-story'], { width: 1080, height: 1920 });
+assert.deepEqual(IMAGE_SIZES['match-tiktok'], { width: 1080, height: 1920 }, 'variante TikTok : même cadre 9:16');
+{ const { tiktokImage } = await import('../scripts/social/match-story-run.mjs');
+  assert.equal(tiktokImage({ image: 's.jpg', tiktokImage: 't.jpg' }), 't.jpg', 'carrousel TikTok : variante hors interface');
+  assert.equal(tiktokImage({ image: 's.jpg' }), 's.jpg', 'entrée hébergée avant la variante : affiche de la story'); }
 assert.deepEqual(Object.keys(pageModel(L.matchStoryModel(all[0]))), ['match', 'slot']);
 console.log('social-match-story : OK');
 
@@ -184,10 +189,10 @@ console.log('match-story dédoublonnage : ok');
   const items = Array.from({ length: 12 }, (_, i) => ({ date: '2026-11-27', kind: 'game', sport: 'Hockey (F)', sportKey: 'hockey', verb: 'reçoit', time: '19:00', teams: [t('Carabins', 'UdeM'), t('Géants' + i, 'Saint-Jean-sur-Richelieu')] }));
   const { match } = L.matchStoryModel({ kind: 'more', date: '2026-11-27', items }, { index: 0, total: 1 });
   assert.match(match.items[0].text, /^Carabins \(UdeM\) reçoit Géants0 \(Saint‑Jean‑sur‑Richelieu\)$/);
-  assert.equal(match.extra, 3);
+  assert.equal(match.extra, 12 - L.MORE_MAX);
   const alt = L.matchStoryAlt({ kind: 'more', date: '2026-11-27', items });
   assert.match(alt, /\(Saint-Jean-sur-Richelieu\)/, 'alt : tirets ordinaires');
-  assert.match(alt, /et 3 autres sur le-radar\.ca\/sports/);
+  assert.match(alt, new RegExp(`et ${12 - L.MORE_MAX} autres sur le-radar\\.ca/sports`));
 }
 console.log('match-story aussi aujourd’hui : ok');
 
@@ -237,6 +242,30 @@ console.log('logo d’équipe site officiel : ok');
   assert.equal(L.teamLogo('alma-2', { root: tmp }), '../assets/logos/teams/alma.png');
   assert.equal(L.teamLogo('jonquiere-2', { root: tmp }), '');
 }
+// File Buffer (10 par canal, forfait gratuit) : une vague ne se programme qu'au plus 2 h avant son heure, et sa taille
+// suit les places libres ; jamais un match perdu (le surplus passe dans « Aussi aujourd'hui »).
+{
+  const R = await import('../scripts/social/match-story-run.mjs');
+  const [matin, soir] = L.WAVES, day = '2026-11-28', at = (iso) => Date.parse(iso);
+  assert.equal(R.waveDue(matin, day, at('2026-11-28T12:05:00Z')), true, '7 h 05 : vague de 9 h');
+  assert.equal(R.waveDue(soir, day, at('2026-11-28T12:05:00Z')), false, '7 h 05 : pas encore celle de 15 h');
+  assert.equal(R.waveDue(soir, day, at('2026-11-28T18:05:00Z')), true, '13 h 05 : vague de 15 h');
+  assert.equal(R.waveSize(6, 3), 3); assert.equal(R.waveSize(6, Infinity), 6); assert.equal(R.waveSize(6, 0), 0);
+  const mk = (i) => ({ kind: 'avenir', date: day, time: '19:00', sport: 'Basketball', sportKey: 'basketball', uni: i < 2, teams: [{ name: 'A' + i }, { name: 'B' + i }], verb: 'reçoit', gameId: 'g' + i });
+  const seven = [0, 1, 2, 3, 4, 5, 6].map(mk);
+  for (const n of [7, 6, 4, 2, 1]) {
+    const p = L.fitWave(seven, n);
+    assert.ok(p.length <= n, `${n} place(s)`);
+    const shown = p.flatMap((x) => (x.kind === 'more' ? x.items : [x])).map((x) => x.gameId).sort();
+    assert.deepEqual(shown, seven.map((x) => x.gameId).sort(), `${n} place(s) : aucun match perdu`);
+  }
+  assert.deepEqual(L.fitWave(seven, 6).map((x) => x.kind === 'more' ? `liste ${x.items.length}` : x.gameId), ['g0', 'g1', 'g2', 'g3', 'g4', 'liste 2']);
+  assert.deepEqual(L.fitWave(seven, 0), []);
+  // Capacité : places libres du canal le plus plein, moins la réserve de 2 pour La une et La revue.
+  const ch = (q, e) => ({ queued: async () => Array(q).fill({}), errored: async () => Array(e).fill({}) });
+  assert.equal(await R.storyCapacity(['facebook', 'instagram'], {}, { make: { facebook: ch(3, 1), instagram: ch(5, 0) } }), 3, '10 − 5 − 2');
+  assert.equal(await R.storyCapacity(['facebook'], {}, { make: { facebook: ch(9, 1) } }), 0, 'file pleine');
+}
 console.log('logos en lot et alias : ok');
 {
   const T = await import('../scripts/social/team-logo-fetch.mjs');
@@ -251,3 +280,108 @@ console.log('logos en lot et alias : ok');
   const wf = fs.readFileSync(new URL('../.github/workflows/social-team-logo.yml', import.meta.url), 'utf8');
   assert.equal((wf.match(/^      [a-z_]+:\n        description:/gm) || []).length <= 10, true, 'GitHub : 10 entrées au plus');
 }
+
+// SVG intégrés (28 nov. 2026) et logos « tous ou aucun » sur les affiches de voile.
+{
+  const T = await import('../scripts/social/team-logo-fetch.mjs');
+  const path_ = '<path d="' + 'M0 0L10 10'.repeat(30) + '" fill="#0055a4"/>';
+  const html = `<header><a class="site-logo" href="/"><svg viewBox="0 0 10 10"><title>Cégep X</title>${path_}</svg></a></header>
+    <button class="menu"><svg viewBox="0 0 10 10">${path_}</svg></button>
+    <div class="logo"><svg viewBox="0 0 1 1"><use href="#sprite-logo"/>${path_}</svg></div>
+    <span class="brand"><svg onload="x()" viewBox="0 0 1 1">${path_}</svg></span>
+    <a class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1">${path_.replace('#0055a4', '#fff')}</svg></a>`;
+  const s = T.inlineSvgs(html);
+  assert.equal(s.length, 2, 'logo d’en-tête et logo blanc ; pas le menu, ni <use>, ni script');
+  assert.match(s[0].svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/, 'rendu autonome');
+  assert.equal(s[0].title, 'Cégep X'); assert.equal(s[0].white, false); assert.equal(s[1].white, true);
+  assert.equal(T.imageExt(Buffer.from(s[0].svg)), 'svg');
+  assert.deepEqual(L.allOrNone([{ logo: 'a' }, { logo: '' }]).map((x) => x.logo), ['', '']);
+  assert.deepEqual(L.allOrNone([{ logo: 'a' }, { logo: 'b' }]).map((x) => x.logo), ['a', 'b']);
+}
+console.log('SVG intégrés et logos tous ou aucun : ok');
+
+// Ordre des stories (28 nov. 2026) : trois minutes par rang dans la vague, et une vague programmée reste figée.
+{
+  const R = await import('../scripts/social/match-story-run.mjs');
+  assert.equal(R.staggerAt('09:00', 0), '09:00');
+  assert.equal(R.staggerAt('09:00', 4), '09:12', 'trois minutes par rang');
+  assert.equal(R.staggerAt('09:00', 4, 1), '09:04');
+  assert.equal(R.staggerAt('15:58', 3), '16:07');
+  assert.equal(R.staggerAt('', 2), '', 'sans heure de vague : tout de suite');
+  const day = '2026-11-28';
+  const m = (id) => ({ kind: 'avenir', date: day, gameId: id });
+  const planned = ['a', 'b', 'c'].map((id, i) => ({ m: m(id), i, total: 3, wave: 'matin' }));
+  assert.deepEqual(R.freezePlan(planned, {}, day, 'matin'), planned, 'vague pas encore programmée : plan du moment');
+  // Passage suivant : « a » a commencé, « d » monterait dans le classement. La vague déjà programmée ne bouge pas.
+  const state = {
+    [`${day}:b`]: { key: `${day}:b`, wave: 'matin', order: 1, total: 3, image: 'u2', at: '2026-11-28T12:36:20Z', nets: {} },
+    [`${day}:a`]: { key: `${day}:a`, wave: 'matin', order: 0, total: 3, image: 'u1', at: '2026-11-28T12:36:16Z', nets: {} },
+    [`${day}:aussi-matin`]: { key: `${day}:aussi-matin`, wave: 'matin', order: 2, total: 3, image: 'u3', at: '2026-11-28T12:36:30Z', nets: {} },
+    [`${day}:z`]: { key: `${day}:z`, wave: 'soir', order: 0, image: 'u9', nets: {} },
+  };
+  const later = [m('b'), m('d'), m('c')].map((x, i) => ({ m: x, i, total: 3, wave: 'matin' }));
+  const f = R.freezePlan(later, state, day, 'matin');
+  assert.deepEqual(f.map((x) => x.key), [`${day}:a`, `${day}:b`, `${day}:aussi-matin`], 'mêmes stories, même ordre, rien d’ajouté');
+  assert.deepEqual(f.map((x) => x.i), [0, 1, 2]);
+  assert.ok(f.every((x) => x.frozen && x.total === 3));
+  assert.equal(f[0].m, null, 'match disparu du calendrier : réessai sur l’image déjà hébergée');
+  assert.equal(f[1].m.gameId, 'b');
+  // État d'avant le correctif (sans `wave`) : programmé à l'heure de la vague du matin → figé aussi.
+  const legacy = { [`${day}:x`]: { key: `${day}:x`, at: '2026-11-28T12:36:16Z', image: 'u', nets: { facebook: { at: 't', dueAt: '2026-11-28T14:00:00.000Z' } } } };
+  assert.deepEqual(R.frozenWave(legacy, day, 'matin'), [`${day}:x`]);
+  assert.deepEqual(R.frozenWave(legacy, day, 'soir'), []);
+}
+console.log('Ordre des stories (minute par rang, vague figée) : ok');
+
+// Rang interne d'une vague (ordre Buffer, espacement, plafond) : page absente → pas de trou.
+// Ces rangs ne sont plus gravés sur l'affiche (29 nov. 2026). S'il y a des matchs, la page reste.
+{
+  const R = await import('../scripts/social/match-story-run.mjs');
+  const day = '2026-11-29';
+  const game = (id) => ({ kind: 'avenir', date: day, gameId: id, teams: [{ name: 'A' }, { name: 'B' }], verb: 'reçoit', time: '12:00' });
+  const hole = [
+    { m: game('a'), i: 0, total: 5, key: `${day}:a` },
+    { m: null, i: 1, total: 5, key: `${day}:matchs` },
+    { m: game('c'), i: 2, total: 5, key: `${day}:c` },
+    { m: game('d'), i: 3, total: 5, key: `${day}:d` },
+    { m: { kind: 'more', date: day, wave: 'matin', items: [{ time: '10:00' }] }, i: 4, total: 5, key: `${day}:aussi-matin` },
+  ];
+  const out = R.finalizeStoryPlan(hole);
+  assert.deepEqual(out.map((x) => `${x.i + 1} de ${x.total}`), ['1 de 4', '2 de 4', '3 de 4', '4 de 4'], 'page 2 retirée : plus de trou 1, 3, 4, 5 de 5');
+  assert.ok(!out.some((x) => x.key.endsWith(':matchs')));
+  const withMatches = R.finalizeStoryPlan([
+    { m: game('a'), i: 0, total: 5 },
+    { m: { kind: 'more', date: day, title: 'Matchs du jour', items: [game('b'), game('c')] }, i: 1, total: 5 },
+    { m: game('d'), i: 3, total: 5 },
+  ]);
+  assert.equal(withMatches.length, 3);
+  assert.equal(withMatches[1].m.kind, 'more', 'des matchs : la page reste');
+  assert.deepEqual(withMatches.map((x) => `${x.i + 1} de ${x.total}`), ['1 de 3', '2 de 3', '3 de 3']);
+  // Calendrier figé (assez de matchs du matin pour forcer « Aussi aujourd'hui » avec 5 places).
+  // Pas sports-masthead.json : le fichier vivant se réduit en journée, et le test cassait dès qu'il
+  // ne restait plus que 5 matchs (29 nov. 2026, Vérification sur main après la PR 597).
+  const sports = ['hockey', 'basketball', 'volleyball'];
+  const morning = Array.from({ length: 8 }, (_, i) => ({
+    kind: 'avenir', date: day, gameId: `m${i}`, verb: 'reçoit', time: `${String(7 + i).padStart(2, '0')}:00`,
+    sport: sports[i % 3], sportKey: sports[i % 3], uni: i < 3,
+    teams: [{ name: `A${i}` }, { name: `B${i}` }],
+  }));
+  const mixed = [...morning, { ...game('soir'), time: '18:00' }];
+  const today = mixed.filter((m) => L.waveOf(m) === 'matin');
+  assert.equal(today.length, morning.length, 'la vague du matin écarte le match de 18 h');
+  const wave = L.fitWave(today, 5);
+  const numbered = R.finalizeStoryPlan(wave.map((m, i) => ({ m, i, total: 99, key: L.matchKey(m) })));
+  assert.deepEqual(numbered.map((x) => x.i), numbered.map((_, i) => i));
+  assert.ok(numbered.every((x) => x.total === numbered.length));
+  const covered = numbered.flatMap((x) => (x.m.kind === 'more' ? x.m.items : [x.m]));
+  assert.equal(covered.length, today.length, 'chaque match du jour est sur une page (affiche ou liste)');
+  assert.ok(numbered.some((x) => x.m.kind === 'more' && x.m.items.length), 'la page des autres matchs du jour est là');
+  assert.equal(numbered.length, 5, '5 places : 4 affiches et la liste du reste');
+  const split = R.finalizeWaves([
+    { m: game('a'), wave: 'matin', i: 0, total: 5 },
+    { m: null, wave: 'matin', i: 1, total: 5 },
+    { m: game('c'), wave: 'soir', i: 4, total: 9 },
+  ]);
+  assert.deepEqual(split.map((x) => `${x.wave} ${x.i + 1} de ${x.total}`), ['matin 1 de 1', 'soir 1 de 1']);
+}
+console.log('Numérotation des stories sans trou : ok');

@@ -6,7 +6,7 @@
 // (image-resolve.mjs) ; sans image, l'article attend le passage suivant (jamais publié sans).
 // Idempotent : data/mastodon-sent.json + derniers statuts publics + Idempotency-Key.
 // Sans MASTODON_TOKEN : essai. SHARE_NOW=true : un article frais, tout de suite.
-import { loadFrontRanks, scorer, recentUneKeys, articleKey } from './selection.mjs';
+import { loadFrontRanks, scorer, recentPublishedKeys, articleKey } from './selection.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseFeed, markImages, stripUtm, siteLink, buildTagged, LIMITS, detectLang } from './lib.mjs';
@@ -15,6 +15,7 @@ import { resolveImage } from './image-resolve.mjs';
 import { createMastodon, idemKey, mastodonInstance } from './channels/mastodon.mjs';
 import { plan, freshCandidates, titleKey } from './rate-limit.mjs';
 import { jitterMs } from './schedule.mjs';
+import { articleSeulRefuse, volumeFor } from './policy.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const STATE = path.join(ROOT, 'data/mastodon-sent.json');
@@ -22,6 +23,13 @@ const instance = mastodonInstance(), token = process.env.MASTODON_TOKEN || '';
 const acct = process.env.MASTODON_ACCT || 'leradar';
 let dry = process.env.DRY_RUN === 'true' || process.argv.includes('--dry-run');
 if (!token) { console.log('MASTODON_TOKEN absent : mode essai.'); dry = true; }
+const refusedSeul = articleSeulRefuse();
+if (refusedSeul) { console.log(refusedSeul); process.exit(0); }
+const volSeul = volumeFor('mastodon');
+if (volSeul && volSeul.perDay === 0) {
+  console.log('Articles un à un arrêtés sur mastodon (29 nov. 2026, Charles : plafond 0).');
+  process.exit(0);
+}
 const shareNow = process.env.SHARE_NOW === 'true';
 const save = () => { if (!dry) fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n'); };
 const len = s => [...String(s).replace(/https?:\/\/\S+/g, 'x'.repeat(23))].length; // Mastodon : lien = 23
@@ -41,7 +49,8 @@ const repeated = markImages(items);
 // Sélection commune (selection.mjs) : note par article ; rien de ce qui vient de paraître dans La une sur mastodon (24 h).
 const SEL_ROOT = new URL('../../', import.meta.url);
 const SCORE = scorer({ ranks: loadFrontRanks(new URL('news.json', SEL_ROOT)) });
-const IN_UNE = (() => { try { return recentUneKeys(JSON.parse(fs.readFileSync(new URL('data/social/une-state.json', SEL_ROOT), 'utf8')), 'mastodon'); } catch { return new Set(); } })();
+// Pas de doublon : article paru en une ou en revue sur mastodon depuis 48 h (29 nov. 2026).
+const IN_UNE = recentPublishedKeys(SEL_ROOT, 'mastodon');
 const pl = plan(items, state.sent, { network: 'mastodon', liveSince: state.liveSince, accounts: ACCOUNTS, score: SCORE, excluded: it => IN_UNE.has(articleKey(it)) });
 const { limits, status } = pl;
 console.log(`Mastodon @${acct} : ${status.hour}/${limits.perHour} cette heure, ${status.day}/${limits.perDay} sur 24 h (poids horaire ${limits.weight}, rodage ×${limits.ramp}) · ${pl.now.length} maintenant, ${pl.hold.length} au prochain passage, ${pl.skip.length} sauté(s) (doublon).`);

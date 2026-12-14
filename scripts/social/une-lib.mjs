@@ -41,7 +41,8 @@ export const PREPARED_NETS = ['instagram'];
 /**
  * Format d'image par réseau (revue du 12 nov. 2026, docs/social-engagement.md) : le portrait 4:5 s'affiche sans recadrage
  * pour une image seule dans les fils mobiles de X, Bluesky (recadre seulement au-delà de 1:2), Mastodon (4.x, ratio natif),
- * LinkedIn, Facebook et Tumblr. Instagram : une 3:4 1080×1440 (format grille, modèle B). Jamais de story ni de reel.
+ * LinkedIn, Facebook et Tumblr. Instagram : une 3:4 1080×1440 (format grille). Le dessin est le même partout (modèle B, 28 nov. 2026),
+ * ajusté à chaque format par affiches/social-une.js ; story 9:16 sur Instagram et Facebook (formats.une.story).
  * Le paysage 16:9 reste rendu en aperçu (repli), sans réseau attitré.
  */
 export const IMAGE_FOR = { facebook: 'portrait', tumblr: 'portrait', x: 'portrait', bluesky: 'portrait', mastodon: 'portrait', linkedin: 'portrait', instagram: 'grille' };
@@ -49,7 +50,7 @@ export const IMAGE_FOR = { facebook: 'portrait', tumblr: 'portrait', x: 'portrai
 export const STORY_FOR = { facebook: 'story' };
 /** Réseaux où la story de La une part (formats.une.story.networks ; défaut : Facebook et Instagram). */
 export const storyNets = (cfg) => (Array.isArray(cfg?.story?.networks) ? cfg.story.networks : ['facebook', 'instagram']).filter(n => n === 'facebook' || n === 'instagram');
-export const IMAGE_SIZES = { portrait: { width: 1080, height: 1350 }, grille: { width: 1080, height: 1440 }, article: { width: 1080, height: 1440 }, 'article-portrait': { width: 1080, height: 1350 }, paysage: { width: 1200, height: 675 }, story: { width: 1080, height: 1920 }, 'match-story': { width: 1080, height: 1920 } };
+export const IMAGE_SIZES = { portrait: { width: 1080, height: 1350 }, grille: { width: 1080, height: 1440 }, article: { width: 1080, height: 1440 }, 'article-portrait': { width: 1080, height: 1350 }, paysage: { width: 1200, height: 675 }, story: { width: 1080, height: 1920 }, 'match-story': { width: 1080, height: 1920 }, 'match-tiktok': { width: 1080, height: 1920 } };
 /** Post d’un seul article (modèle v6) sur tous les réseaux. Les unes matin/soir automatiques : IMAGE_FOR (portrait 4:5 / grille Instagram 3:4 modèle B). */
 export const ARTICLE_IMAGE_FOR = { instagram: 'article', facebook: 'article-portrait', tumblr: 'article-portrait', x: 'article-portrait', bluesky: 'article-portrait', mastodon: 'article-portrait', linkedin: 'article-portrait' };
 export const articleFormatsFor = (nets) => [...new Set((nets || []).map((n) => ARTICLE_IMAGE_FOR[n]).filter(Boolean))];
@@ -151,6 +152,17 @@ export function seatBySource(items, max = 4) {
   return chosen.sort((a, b) => Date.parse(b?.date || 0) - Date.parse(a?.date || 0));
 }
 
+
+/** Identifiants déjà retenus à la une : usedIds (jamais purgés) et les créneaux encore en mémoire, sauf le créneau courant. */
+export function uneSeenIds(state = {}, currentKey = '') {
+  const out = new Set(Array.isArray(state?.usedIds) ? state.usedIds.filter(Boolean) : []);
+  for (const [k, e] of Object.entries(state || {})) {
+    if (k.startsWith('_') || k === 'usedIds' || k === currentKey || !Array.isArray(e?.ids)) continue;
+    for (const id of e.ids) if (id) out.add(id);
+  }
+  return out;
+}
+
 /**
  * Sélection d'un créneau. `news` = news.json, `state` = data/social/une-state.json.
  * Retourne { items (normalisés), lead, ids, skip?, why, doubts }.
@@ -163,7 +175,10 @@ export function selectUne(news, slot, { now = Date.now(), state = {}, max = 4, m
   if (!Number.isFinite(updated) || (now - updated) / 3600e3 > maxNewsAgeH) doubts.push(`news.json trop ancien ou sans date (${Number.isFinite(updated) ? Math.round((now - updated) / 3600e3) + ' h' : 'inconnu'})`);
   // Infinity : toute la fenêtre admissible (fraîcheur, ménage, sport pro), pas les 9 plus récents de l'affiche.
   const picked = front.selectFrontPage(raw, new Date(now), null, Infinity, 'jour').items;
-  const seen = new Set(previousKeys(slot).flatMap(k => state[k]?.ids || []));
+  // Anti-doublon durable (30 nov. 2026, Charles) : un article déjà paru à la une ne revient plus à la une,
+  // même après 48 h. L'état garde les identifiants dans usedIds (conservés par pruneState au-delà de 21 jours).
+  // Repli : si plus aucun article n'est admissible, skip (pourquoi ci-dessous).
+  const seen = uneSeenIds(state, slot.key);
   let cand = picked.filter(it => { const id = front.articleId(it.link); return id && !seen.has(id) && Date.parse(it.date || 0) <= now; });
   if (slot.id === 'soir') cand = cand.filter(it => ymdOf(it.date) === slot.day);
   const available = cand.length;
@@ -307,6 +322,22 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
       next.push({ ...base, kind: 'avenir', gameId: g.gameId || '', date: g.date, when, teams: [{ ...me, reg: t.registryId || t.institutionId || '' }, op], verb: g.home ? 'reçoit' : 'visite', time: g.time || '' });
     }
   }
+  // Sans gameId (fil U SPORTS « campus »), une même rencontre arrive par les deux équipes, parfois en double (avec et sans
+  // heure) : « Stingers reçoit Carabins » et « Carabins visite Stingers » le même jour (audit du 28 nov. 2026). Une seule
+  // ligne par rencontre : même sport, même jour, mêmes deux équipes ; la version avec l'heure (ou à domicile) l'emporte.
+  const pairKey = (r) => [sportKeyOf({ sportKey: r.sportKey }), r.sport, r.date, r.kind === 'resultat' ? `${r.teams[0].score}-${r.teams[1].score}` : '', ...r.teams.map((t) => `${t.name}|${t.inst}`).sort()].join('§');
+  const oneGame = (list, better) => {
+    const pos = new Map(), out = [];
+    for (const r of list) {
+      if (r.gameId || (r.teams || []).length !== 2) { out.push(r); continue; }
+      const k = pairKey(r);
+      if (!pos.has(k)) { pos.set(k, out.length); out.push(r); continue; }
+      const i = pos.get(k); if (better(r, out[i])) out[i] = r;
+    }
+    return out;
+  };
+  res.splice(0, res.length, ...oneGame(res, () => false));
+  next.splice(0, next.length, ...oneGame(next, (a, b) => (!!a.time && !b.time) || (!!a.time === !!b.time && a.verb === 'reçoit' && b.verb !== 'reçoit')));
   const vary = list => { const seenS = new Set(), first = [], more = []; for (const r of list) (seenS.has(r.sportKey) ? more : first).push(r), seenS.add(r.sportKey); return [...first, ...more]; };
   const results = vary(res.sort((x, y) => (y.uni - x.uni) || String(y.date).localeCompare(String(x.date)))).slice(0, max);
   // À-venir : tri date / universitaire / heure, puis diversité par sport. Pas de re-tri
@@ -317,7 +348,8 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
 const team = t => `${t.name}${t.inst ? ` (${t.inst})` : ''}`;
 /** Sur Instagram : « Final » sans la date ; pour un match à venir, on garde l’heure et on n’écrit la date que si elle diffère du jour de la une. */
 function compactSportsWhen(r, day) {
-  if (r.kind === 'resultat') return 'Final';
+  // Résultat d'un autre jour que la une (ex. vendredi dans la une du samedi soir) : la date reste, sinon il passe pour celui du jour.
+  if (r.kind === 'resultat') return r.date && day && r.date !== day ? r.when : 'Final';
   const time = r.time ? frHour(r.time) : '';
   if (r.date && day && r.date === day) return time || frShort(r.date);
   return [r.date ? frShort(r.date) : '', time].filter(Boolean).join(' · ') || r.when;
@@ -623,7 +655,9 @@ export function buildUneText(model, net, spec = net === 'instagram' ? IG_SPEC : 
 /** Texte alternatif de l'image (≤ 1000 caractères). */
 export function altText(model) {
   const [lead, ...rest] = model.items;
-  let s = `Affiche « ${model.slot.label} » du Radar, ${frDay(model.slot.day)}. À la une : ${lead.title}, par ${lead.byline.replace(' · ', ', ')}.`;
+  // Une sans article : pas d'auteur, donc pas de « par . » (audit du 28 nov. 2026).
+  const by = String(lead.byline || '').trim();
+  let s = `Affiche « ${model.slot.label} » du Radar, ${frDay(model.slot.day)}. À la une : ${lead.title}${by ? `, par ${by.replace(' · ', ', ')}` : ''}.`;
   if (rest.length) s += ` Aussi : ${rest.map(x => `${x.title} (${x.byline.replace(' · ', ', ')})`).join(' ; ')}.`;
   return clip(s + ' Lire sur le-radar.ca.', 1000);
 }

@@ -19,8 +19,21 @@ export function volumeActive(now = Date.now(), policy = POLICY) {
 /** Réglage du volume réduit pour un réseau, ou null (inactif ou réseau non couvert). */
 export function volumeFor(network, now = Date.now(), policy = POLICY) {
   if (!volumeActive(now, policy)) return null;
-  const v = policy.volume, perDay = v.perDay?.[network]; if (!perDay) return null;
-  return { perDay, perHour: v.perHour?.[network] || perDay, minPerDay: Math.min(v.minPerDay || 0, perDay), perSource: v.perSourcePerDay || 1, fillAfterHour: v.fillAfterHour ?? 17, until: v.until };
+  const v = policy.volume;
+  // Réseau absent ou `perDay` null : pas de plafond réduit (le module réseau s'applique).
+  // `perDay: 0` est un vrai zéro (29 nov. 2026, Charles : plus d'articles un à un).
+  if (!v?.perDay || !Object.prototype.hasOwnProperty.call(v.perDay, network)) return null;
+  const perDay = v.perDay[network];
+  if (perDay == null) return null;
+  return { perDay, perHour: v.perHour?.[network] ?? perDay, minPerDay: Math.min(v.minPerDay || 0, perDay), perSource: v.perSourcePerDay || 1, fillAfterHour: v.fillAfterHour ?? 17, until: v.until };
+}
+
+/** SHARE_NOW / SHARE_URL : trappe d'un article seul, désormais fermée (29 nov. 2026, Charles). */
+export function articleSeulRefuse(env = process.env) {
+  if (env.SHARE_NOW === 'true' || String(env.SHARE_URL || '').trim()) {
+    return 'Publication d’un article seul désactivée (29 nov. 2026, Charles : la une, la revue et les carrousels les remplacent). SHARE_NOW et SHARE_URL n’envoient plus rien.';
+  }
+  return '';
 }
 
 /** Pas de 15 minutes du jour civil Toronto contenant `now`. */

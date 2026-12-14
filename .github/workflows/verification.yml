@@ -71,8 +71,18 @@ jobs:
         run: npm ci
       - name: Regenerate sports pages
         run: node scripts/generate-seo.js --update --sports-only
+      - name: ffmpeg (test de la vidéo muette)
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
       - name: Static and data checks
         run: npm run check
+        env:
+          # tests/revue-video.mjs saute l'encodage sans ffmpeg (runners des
+          # bots) ; ici ffmpeg est installé, l'encodage est donc exigé.
+          REQUIRE_FFMPEG: '1'
       - name: Revue du matin et du soir (unitaires)
         run: npm run test:revue
 

@@ -518,12 +518,12 @@ assert(chyzPage.includes('href="../../horaires/">Choisir une autre radio</a>'), 
 assert(chyzPage.includes('MAJ le'), 'radio CHYZ : date de mise à jour requise');
 assert(!chyzPage.includes('Dernière collecte réussie'), 'radio CHYZ : libellé collecte interne interdit');
 {
-  const { quebecWeekStartDate } = require('../scripts/seo-pages-lib.js');
-  const week = quebecWeekStartDate();
-  const weekLabel = new Intl.DateTimeFormat('fr-CA', {
-    timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric',
-  }).format(week);
-  assert(chyzPage.includes(`Semaine du ${weekLabel}`), `radio CHYZ : semaine courante requise (${weekLabel})`);
+  const { allowedWeekLabels, hasAllowedWeekLabel } = require('../scripts/seo-week-freshness.js');
+  const labels = allowedWeekLabels();
+  assert(
+    hasAllowedWeekLabel(chyzPage),
+    `radio CHYZ : semaine courante requise (${labels[0]})${labels[1] ? ` ou précédente le lundi matin (${labels[1]})` : ''}`,
+  );
 }
 assert(chyzPage.includes('id="tuner" class="tuner"'), 'radio CHYZ : lecteur natif requis');
 assert(!chyzPage.includes('id="radar-embed"'), 'radio CHYZ : iframe tuner interdit');

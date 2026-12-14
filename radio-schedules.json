@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:38:08.417Z",
+  "updatedAt": "2026-12-14T00:24:42.714Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -230,17 +230,17 @@
         },
         {
           "day": 4,
-          "start": "16:00",
-          "end": "17:00",
-          "title": "Chéri.e, j’arrive!",
-          "url": "https://chyz.ca/emission/cheri-e-jarrive/"
-        },
-        {
-          "day": 4,
           "start": "17:30",
           "end": "19:00",
           "title": "Les Arshitechs du Son",
           "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+        },
+        {
+          "day": 4,
+          "start": "18:45",
+          "end": "21:30",
+          "title": "Remparts de Québec",
+          "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
         },
         {
           "day": 4,
@@ -337,12 +337,12 @@
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "coveragePercent": 36
+      "coveragePercent": 37
     },
     "cism": {
       "grid": [
@@ -405,9 +405,23 @@
         {
           "day": 0,
           "start": "15:00",
+          "end": "16:00",
+          "title": "La Grapevine",
+          "url": "https://cism893.ca/emissions/la-grapevine"
+        },
+        {
+          "day": 0,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Le grand repos",
+          "url": "https://cism893.ca/emissions/le-grand-repos"
+        },
+        {
+          "day": 0,
+          "start": "17:00",
           "end": "19:00",
-          "title": "Le 21e GAMIQ en direct sur les ondes!",
-          "url": "https://cism893.ca/emissions/le-gala-alternatif-de-la-musique-emergente-du-quebec-gamiq-2026"
+          "title": "Symbiose",
+          "url": "https://cism893.ca/emissions/symbiose"
         },
         {
           "day": 0,
@@ -1106,9 +1120,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1275,7 +1289,7 @@
           "day": 1,
           "start": "19:00",
           "end": "20:00",
-          "title": "Dykes on Mykes"
+          "title": "Lesbo-sons"
         },
         {
           "day": 1,
@@ -1479,7 +1493,7 @@
           "day": 3,
           "start": "22:00",
           "end": "00:00",
-          "title": "Meanwhile"
+          "title": "Untethered"
         },
         {
           "day": 4,
@@ -1545,7 +1559,7 @@
           "day": 4,
           "start": "17:00",
           "end": "18:00",
-          "title": "The Barricade"
+          "title": "Off The Hour: La Voix des Immigrants"
         },
         {
           "day": 4,
@@ -1725,9 +1739,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2060,8 +2074,8 @@
           "day": 2,
           "start": "17:00",
           "end": "18:00",
-          "title": "CJLO's Alternative Mega Mix",
-          "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+          "title": "The Alley",
+          "url": "http://www.cjlo.com/shows/the-alley"
         },
         {
           "day": 2,
@@ -2403,8 +2417,8 @@
           "day": 5,
           "start": "11:00",
           "end": "12:00",
-          "title": "The Alley",
-          "url": "http://www.cjlo.com/shows/the-alley"
+          "title": "Booked",
+          "url": "http://www.cjlo.com/shows/booked"
         },
         {
           "day": 5,
@@ -2585,9 +2599,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2601,6 +2615,30 @@
           "title": "Les nuits CFAK",
           "url": "https://www.cfak.ca/balados/les-nuits-cfak",
           "sourceEnd": "04:59"
+        },
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "11:30",
+          "title": "Remix ta console (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion",
+          "sourceEnd": "11:30"
+        },
+        {
+          "day": 0,
+          "start": "14:00",
+          "end": "14:59",
+          "title": "La Souterraine (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/souterraine-rediffusion",
+          "sourceEnd": "14:59"
+        },
+        {
+          "day": 0,
+          "start": "20:00",
+          "end": "21:59",
+          "title": "Dichotomie 88.3 (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion",
+          "sourceEnd": "21:59"
         },
         {
           "day": 1,
@@ -2633,6 +2671,14 @@
           "title": "Le NEUF",
           "url": "https://www.cfak.ca/balados/le-neuf",
           "sourceEnd": "10:59"
+        },
+        {
+          "day": 1,
+          "start": "12:00",
+          "end": "12:59",
+          "title": "Le Ré-show : Deuxième service (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion",
+          "sourceEnd": "12:59"
         },
         {
           "day": 1,
@@ -2692,6 +2738,14 @@
         },
         {
           "day": 2,
+          "start": "13:00",
+          "end": "14:59",
+          "title": "Ciné-Histoire (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/cine-histoire-en-rediffusion",
+          "sourceEnd": "14:59"
+        },
+        {
+          "day": 2,
           "start": "18:30",
           "end": "19:59",
           "title": "L'Aut'Rock",
@@ -2748,11 +2802,35 @@
         },
         {
           "day": 3,
+          "start": "14:00",
+          "end": "14:59",
+          "title": "Ma radio Académia (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/ma-radio-academia-rediffusion",
+          "sourceEnd": "14:59"
+        },
+        {
+          "day": 3,
           "start": "16:00",
           "end": "17:59",
           "title": "Le SEIZE",
           "url": "https://www.cfak.ca/balados/le-seize",
           "sourceEnd": "17:59"
+        },
+        {
+          "day": 3,
+          "start": "19:00",
+          "end": "19:59",
+          "title": "Mangue, Goyave et Reggae (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion",
+          "sourceEnd": "19:59"
+        },
+        {
+          "day": 3,
+          "start": "21:00",
+          "end": "21:59",
+          "title": "La Récréation (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/recreation-rediffusion",
+          "sourceEnd": "21:59"
         },
         {
           "day": 4,
@@ -2801,6 +2879,14 @@
           "title": "Le DOUZE",
           "url": "https://www.cfak.ca/balados/le-douze",
           "sourceEnd": "12:59"
+        },
+        {
+          "day": 4,
+          "start": "21:00",
+          "end": "21:59",
+          "title": "Le terrain sportif (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/soccersports-en-rediffusion",
+          "sourceEnd": "21:59"
         },
         {
           "day": 5,
@@ -2889,18 +2975,34 @@
           "title": "Les nuits CFAK",
           "url": "https://www.cfak.ca/balados/les-nuits-cfak",
           "sourceEnd": "04:59"
+        },
+        {
+          "day": 6,
+          "start": "12:00",
+          "end": "12:59",
+          "title": "À nous le futur (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion",
+          "sourceEnd": "12:59"
+        },
+        {
+          "day": 6,
+          "start": "17:30",
+          "end": "18:59",
+          "title": "L'Aut'Rock (En rediffusion)",
+          "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion",
+          "sourceEnd": "18:59"
         }
       ],
       "sources": [
         "cfak:https://www.cfak.ca/programmation/",
-        "published-page-data:https://www.cfak.ca/_nuxt/static/1795544435/programmation/payload.js"
+        "published-page-data:https://www.cfak.ca/_nuxt/static/1796843318/programmation/payload.js"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "cfak",
       "name": "CFAK 88,3",
-      "coveragePercent": 50
+      "coveragePercent": 58
     },
     "choq": {
       "grid": [
@@ -2913,10 +3015,24 @@
         },
         {
           "day": 0,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Pôle hip-hop",
+          "url": "https://www.choq.ca/balados/pole-hip-hop"
+        },
+        {
+          "day": 0,
           "start": "17:00",
           "end": "18:00",
           "title": "Mutations",
           "url": "https://www.choq.ca/balados/mutations"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Kongossa na UQAM",
+          "url": "https://www.choq.ca/balados/kongossa-na-uqam"
         },
         {
           "day": 1,
@@ -2941,15 +3057,22 @@
         },
         {
           "day": 2,
-          "start": "12:50",
-          "end": "13:35",
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Le Monde Dans Mes Oreilles",
+          "url": "https://www.choq.ca/balados/le-monde-dans-mes-oreilles"
+        },
+        {
+          "day": 2,
+          "start": "12:45",
+          "end": "13:30",
           "title": "L'UQAM en info",
           "url": "https://www.choq.ca/balados/uqam-en-info"
         },
         {
           "day": 2,
-          "start": "14:10",
-          "end": "14:55",
+          "start": "14:00",
+          "end": "14:45",
           "title": "Onde de CHOQ",
           "url": "https://www.choq.ca/balados/onde-de-choq"
         },
@@ -2968,11 +3091,11 @@
           "url": "https://www.choq.ca/balados/live"
         },
         {
-          "day": 3,
-          "start": "11:00",
-          "end": "12:00",
-          "title": "Miroirs d’Orient",
-          "url": "https://www.choq.ca/balados/miroirs-dorient"
+          "day": 2,
+          "start": "20:30",
+          "end": "22:30",
+          "title": "10 sur 10 : un podcast 100% rap",
+          "url": "https://www.choq.ca/balados/10-sur-10-un-podcast-100-rap"
         },
         {
           "day": 3,
@@ -2984,9 +3107,16 @@
         {
           "day": 3,
           "start": "17:00",
-          "end": "17:45",
-          "title": "Effet Philo",
-          "url": "https://www.choq.ca/balados/effet-philo"
+          "end": "18:00",
+          "title": "J'men niche les babines",
+          "url": "https://www.choq.ca/balados/jmen-niche-les-babines"
+        },
+        {
+          "day": 3,
+          "start": "18:00",
+          "end": "19:00",
+          "title": "Les chroniques atmosphériques",
+          "url": "https://www.choq.ca/balados/les-chroniques-atmospheriques"
         },
         {
           "day": 4,
@@ -2994,6 +3124,13 @@
           "end": "13:45",
           "title": "Onde de CHOQ",
           "url": "https://www.choq.ca/balados/onde-de-choq"
+        },
+        {
+          "day": 4,
+          "start": "15:00",
+          "end": "15:45",
+          "title": "Les rois de l'arène",
+          "url": "https://www.choq.ca/balados/les-rois-de-larene"
         },
         {
           "day": 4,
@@ -3012,23 +3149,16 @@
         {
           "day": 4,
           "start": "20:00",
-          "end": "21:00",
+          "end": "21:10",
           "title": "La nouvelle école des surdoués",
           "url": "https://www.choq.ca/balados/la-nouvelle-ecole-des-surdoues"
         },
         {
           "day": 4,
-          "start": "21:00",
-          "end": "22:30",
+          "start": "21:10",
+          "end": "22:40",
           "title": "Le grand maître des jeux",
           "url": "https://www.choq.ca/balados/le-maitre-des-jeux"
-        },
-        {
-          "day": 5,
-          "start": "11:30",
-          "end": "12:30",
-          "title": "Opération beurre de cinoche",
-          "url": "https://www.choq.ca/balados/box-sophisme"
         },
         {
           "day": 5,
@@ -3039,29 +3169,29 @@
         },
         {
           "day": 5,
-          "start": "13:10",
-          "end": "13:55",
+          "start": "13:00",
+          "end": "13:45",
           "title": "Onde de CHOQ",
           "url": "https://www.choq.ca/balados/onde-de-choq"
         },
         {
           "day": 5,
           "start": "14:00",
-          "end": "14:30",
+          "end": "16:00",
           "title": "Les fleurs du tapis",
           "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
         },
         {
           "day": 5,
-          "start": "16:00",
-          "end": "17:00",
+          "start": "16:10",
+          "end": "17:10",
           "title": "Histoire de passer le temps",
           "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
         },
         {
           "day": 5,
-          "start": "17:00",
-          "end": "18:00",
+          "start": "17:30",
+          "end": "18:30",
           "title": "La Niche",
           "url": "https://www.choq.ca/balados/la-niche"
         },
@@ -3074,6 +3204,27 @@
         },
         {
           "day": 6,
+          "start": "16:00",
+          "end": "16:30",
+          "title": "Les fleurs du tapis",
+          "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+        },
+        {
+          "day": 6,
+          "start": "17:00",
+          "end": "17:30",
+          "title": "Les fleurs du tapis",
+          "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+        },
+        {
+          "day": 6,
+          "start": "18:00",
+          "end": "18:30",
+          "title": "Les fleurs du tapis",
+          "url": "https://www.choq.ca/balados/les-fleurs-du-tapis"
+        },
+        {
+          "day": 6,
           "start": "22:00",
           "end": "00:00",
           "title": "D'amour et de sexe",
@@ -3083,12 +3234,12 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-11-27T18:38:08.417Z",
-      "verifiedWeekOf": "2026-11-23",
-      "attemptedAt": "2026-11-27T18:38:08.417Z",
+      "checkedAt": "2026-12-14T00:24:42.714Z",
+      "verifiedWeekOf": "2026-12-07",
+      "attemptedAt": "2026-12-14T00:24:42.714Z",
       "id": "choq",
       "name": "CHOQ.ca",
-      "coveragePercent": 15
+      "coveragePercent": 20
     }
   }
 }

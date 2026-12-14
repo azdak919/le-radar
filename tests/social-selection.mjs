@@ -45,19 +45,21 @@ const seats = seatByScore([others[2], batch[4], others[1]], dues, { network: 'x'
 assert.equal(seats.find(x => x.dueAt === '2026-11-26T22:30:00Z').it.title, 'Titre b5', 'le meilleur prend la meilleure heure');
 assert.deepEqual(seats.map(x => x.dueAt), [...dues].sort(), 'retour trié par heure');
 
-// ── La une : pas de doublon sur le même réseau dans les 24 h
+// ── La une : pas de doublon sur le même réseau dans les 48 h (29 nov. 2026 : 24 h auparavant)
 const une = {
   _doc: 'x',
   '2026-11-26:matin': { at: '2026-11-26T12:45:00Z', ids: [articleKey(batch[4])], nets: { x: {}, facebook: {} } },
   '2026-11-24:soir': { at: '2026-11-25T00:40:00Z', ids: [articleKey(others[0])], nets: { x: {} } },
+  '2026-11-23:soir': { at: '2026-11-24T00:40:00Z', ids: [articleKey(others[1])], nets: { x: {} } },
 };
 assert.ok(recentUneKeys(une, 'x', { now }).has(articleKey(batch[4])), 'une du matin sur X');
-assert.ok(!recentUneKeys(une, 'x', { now }).has(articleKey(others[0])), 'plus de 24 h : de nouveau permis');
+assert.ok(recentUneKeys(une, 'x', { now }).has(articleKey(others[0])), '38 h : encore écarté (fenêtre de 48 h)');
+assert.ok(!recentUneKeys(une, 'x', { now }).has(articleKey(others[1])), 'plus de 48 h : de nouveau permis');
 assert.equal(recentUneKeys(une, 'threads', { now }).size, 0, 'Threads n’est pas dans La une');
 const liveSince = '2026-11-01T00:00:00Z';
 const pl = plan([...batch, ...others].map(i => ({ ...i, date: H(0.5) })), {}, { network: 'bluesky', liveSince, now, schedule: false, score: sc, excluded: it => recentUneKeys(une, 'bluesky', { now }).has(articleKey(it)) });
 assert.ok(pl.now.length > 0);
 const unex = plan([...batch].map(i => ({ ...i, date: H(0.5) })), {}, { network: 'bluesky', liveSince, now, schedule: false, score: sc, excluded: it => it.title === 'Titre b5' });
-assert.ok(![...unex.now, ...unex.hold, ...unex.skip].some(i => i.title === 'Titre b5'), 'exclu : ni publié, ni écarté pour de bon (il reviendra après 24 h)');
+assert.ok(![...unex.now, ...unex.hold, ...unex.skip].some(i => i.title === 'Titre b5'), 'exclu : ni publié, ni écarté pour de bon (il reviendra après 48 h)');
 
 console.log('social-selection : OK');
