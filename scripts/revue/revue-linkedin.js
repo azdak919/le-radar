@@ -1,5 +1,5 @@
 /**
- * Carrousel LinkedIn d'une revue (document PDF, pages 4:5 de 1080 × 1350 px).
+ * Carrousel LinkedIn d'une revue (document PDF, pages 4:5 de 1080 × 1350 px) ; mêmes pages en 3:4 1080 × 1440 pour Instagram.
  * LinkedIn affiche un PDF joint comme un carrousel qu'on fait glisser ; c'est le format le plus
  * engageant pour une Page (recherche du 25 nov. 2026). Construit à partir de
  * data/revue/reviews/<id>.json, imprimé par scripts/revue/revue-pdfs.mjs → revue/<id>/linkedin.pdf.
@@ -13,6 +13,8 @@
 // Choix et ordre des articles : scripts/revue/revue-social-pick.mjs (note sociale), avant ce rendu.
 const MAX_ARTICLES = 8;
 const W = 1080, H = 1350;
+// Instagram (29 nov. 2026, Charles) : mêmes pages en 3:4 1080 × 1440, le format natif du fil (comme la grille de La une).
+const IG_W = 1080, IG_H = 1440;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const frDate = (day) => {
@@ -426,8 +428,9 @@ function fitSportsLists() {
   return out;
 }
 
-function renderLinkedInCarousel(model = {}, { tiktok = false } = {}) {
-  const W = 1080, H = tiktok ? 1920 : 1350;
+/** `instagram` : mêmes pages en 3:4 (IG_W × IG_H) ; les 90 px en plus vont à la photo des pages d'article. */
+function renderLinkedInCarousel(model = {}, { tiktok = false, instagram = false } = {}) {
+  const W = 1080, H = tiktok ? 1920 : instagram ? IG_H : 1350;
   const items = (model.items || []).slice(0, MAX_ARTICLES);
   const lead = items[0] || {};
   const cover = model.image?.url || lead.image || '';
@@ -639,6 +642,10 @@ ${tiktok ? `
 .li-tt-cover .li-go { font-size: 28px; color: #fff; }
 .li-tt-cover .li-foot { left: 56px; right: 216px; bottom: 220px; color: rgba(255,255,255,.62); font: 400 18px/1.35 var(--sans); }
 .li-tt-cover .li-credits { color: rgba(255,255,255,.62); font: 400 18px/1.35 var(--sans); }
+` : ''}${instagram && !tiktok ? `
+/* Instagram 3:4 (1080 × 1440) : la hauteur en plus (90 px) va à la photo de chaque article ; le reste suit. */
+.li-photo { height: ${640 + IG_H - 1350}px; }
+.li-body { top: ${776 + IG_H - 1350}px; }
 ` : ''}
 </style></head>
 <body>
@@ -677,4 +684,4 @@ function sportsAlt(blk) {
 }
 
 function renderTikTokCarousel(model = {}) { return renderLinkedInCarousel(model, { tiktok: true }); }
-module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, coverHighlights, coverQuietLine, mediaInk, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, REVUES_URL };
+module.exports = { renderLinkedInCarousel, renderTikTokCarousel, carouselAlts, sportLabelFr, sportsPlan, fitSportsLists, fitPhotos, dropBrokenCoverCards, coverPhotos, coverHighlights, coverQuietLine, mediaInk, CAROUSEL_MAX, SPORT_INLINE_MAX, PAGE_MIN, MAX_ARTICLES, W, H, TT_W: 1080, TT_H: 1920, IG_W, IG_H, REVUES_URL };

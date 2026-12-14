@@ -9,7 +9,8 @@ import { itemsPrompt, tokensForBatch } from '../scripts/revue/revue-ai.mjs';
 assert.equal(titleSimilarity('même texte', 'même texte'), 1);
 assert.ok(titleSimilarity('bonjour', 'xylophone') < 0.2);
 
-const news = JSON.parse(fs.readFileSync('news.json', 'utf8'));
+// Articles sources figés (tests/fixtures/revue-quality-news.json, 29 nov. 2026) : ne dépend plus du news.json du moment.
+const news = JSON.parse(fs.readFileSync(new URL('./fixtures/revue-quality-news.json', import.meta.url), 'utf8'));
 const byId = new Map(news.items.map(it => [it.id, it]));
 const soir = JSON.parse(fs.readFileSync('data/revue/reviews/2026-11-19-soir.json', 'utf8'));
 const sourceOf = (published) => byId.get(published.id) || news.items.find(it => it.link && published.link && it.link.split('?')[0] === published.link.split('?')[0]) || { title: published.title, excerpt: published.excerpt, leadExcerpt: published.excerpt, lang: published.lang, source: published.source };
