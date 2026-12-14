@@ -761,3 +761,13 @@ console.log('revue : OK');
   console.log('revue (écran : colonne, banque, PDF) : OK');
 
 }
+
+// revue.css bien formée : une accolade orpheline faisait ignorer en silence tout un bloc d'impression (1er déc. 2026 :
+// vignettes réduites à 5 px en Lettre, sans qu'aucun test ne le voie).
+{
+  const css = fs.readFileSync(new URL('../revue.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'/g, '""');
+  let depth = 0, neg = 0;
+  for (const c of css) { if (c === '{') depth++; else if (c === '}') { depth--; if (depth < 0) neg++; } }
+  assert.equal(neg, 0, 'revue.css : accolade fermante orpheline');
+  assert.equal(depth, 0, 'revue.css : accolade non fermée');
+}

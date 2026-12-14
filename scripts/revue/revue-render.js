@@ -336,7 +336,11 @@ function uneText(x) {
   if (!x) return '';
   const lang = x.lang === 'en' && !x.resume ? ' lang="en"' : '';
   const t = x.resume || (x.excerpt ? `« ${x.excerpt} »` : '');
-  return t ? `        <p class="revue-une__text" aria-hidden="true"${lang}>${esc(t)}</p>` : '';
+  // Suite de la une (texte original, même plafond que les articles) : masquée ; le calibrage la dévoile si la colonne
+  // de droite laisse de la place sous le texte de une.
+  const suite = suiteOf(x);
+  const more = suite ? `<span class="revue-une__suite"${x.lang === 'en' ? ' lang="en"' : ''}> « ${esc(suite)} »</span>` : '';
+  return t ? `        <p class="revue-une__text" aria-hidden="true"${lang}>${esc(t)}${more}</p>` : '';
 }
 /** Encadré des grands formats (Legal, Tabloïd, A3) : sport (une régate si l'édition en a une) et radio en bref. */
 function encadreHtml(model) {
