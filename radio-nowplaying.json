@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-14T19:38:03.793Z",
+  "updatedAt": "2026-12-14T20:37:24.392Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Little Songs On The Prairie",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://chyz.ca/emission/little-songs-on-the-prairie/"
-      },
+      "current": null,
       "next": {
         "title": "Chéri.e, Jme Mobilise!",
         "source": "schedule",
@@ -20,14 +14,14 @@
         "url": "https://chyz.ca/emission/cheri-e-jmorganise/"
       },
       "track": "",
-      "showTitle": "Little Songs On The Prairie",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T19:37:14.997Z"
+      "checkedAt": "2026-12-14T20:36:43.770Z"
     },
     "cism": {
       "id": "cism",
@@ -54,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T19:37:28.356Z"
+      "checkedAt": "2026-12-14T20:36:57.469Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Radio Is Dead",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
-      },
-      "next": {
         "title": "Whose Vibe Is It Anyway",
         "source": "api-live",
         "start": "15:00",
         "end": "17:00"
       },
+      "next": {
+        "title": "En Profondeur",
+        "source": "api-live",
+        "start": "17:00",
+        "end": "18:00"
+      },
       "track": "",
-      "showTitle": "Radio Is Dead",
+      "showTitle": "Whose Vibe Is It Anyway",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T19:37:30.601Z"
+      "checkedAt": "2026-12-14T20:36:59.982Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "L'Organe à la radio",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/lorgane-a-la-radio"
-      },
-      "next": {
         "title": "Whip Appeal",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/whip-appeal"
       },
+      "next": {
+        "title": "Dreamscapes",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/dreamscapes"
+      },
       "track": "",
-      "showTitle": "L'Organe à la radio",
+      "showTitle": "Whip Appeal",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T19:37:54.424Z"
+      "checkedAt": "2026-12-14T20:37:13.632Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,21 +122,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-14T19:37:55.720Z"
+      "checkedAt": "2026-12-14T20:37:15.141Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHOQ.ca",
         "source": "api-live",
         "start": "15:00",
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "Jashim - Conmigo",
-      "showTitle": "",
+      "next": {
+        "title": "Faire avec",
+        "source": "api-live",
+        "start": "17:30",
+        "end": "18:30",
+        "slug": "faire-avec"
+      },
+      "track": "Marie Celeste - Combien de temps?",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-14T19:38:03.442Z"
+      "checkedAt": "2026-12-14T20:37:24.043Z"
     }
   }
 }
