@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 import * as L from '../scripts/revue/revue-lib.mjs';
 import { aiReview, itemsPrompt, chapeauPrompt } from '../scripts/revue/revue-ai.mjs';
 import { generate, gate, writeOutputs, loadConfig, resolveEditionClock, publicationGuard } from '../scripts/revue/revue-run.mjs';
@@ -26,9 +27,12 @@ assert.equal(gate({ now: Date.parse('2026-11-17T12:35:00Z'), cfg: unpublished })
 assert.match(gate({ now: Date.parse('2026-11-17T12:35:00Z'), cfg: unpublished }).why, /désactivée/);
 assert.equal(cfg.editions.matin.target, '07:00', 'heure idéale du matin inchangée');
 assert.equal(cfg.editions.soir.target, '19:15', 'heure idéale du soir : 19 h 15, avant La une');
-assert.equal(R.loadPublished(process.cwd()).enabled, true);
-const feedRevues = feedLib.revueFeedEntries(process.cwd());
-const revueIndex = JSON.parse(fs.readFileSync('data/revue/index.json', 'utf8'));
+// Revues publiées figées (tests/fixtures/revue-publiee : config, index et les 3 dernières éditions du 29 nov. 2026) :
+// l'index et le flux ne dépendent plus de la dernière publication du bot (aucun HTML dans tests/, publié par Jekyll).
+const PUB = fileURLToPath(new URL('./fixtures/revue-publiee/', import.meta.url));
+assert.equal(R.loadPublished(PUB).enabled, true);
+const feedRevues = feedLib.revueFeedEntries(PUB);
+const revueIndex = JSON.parse(fs.readFileSync(path.join(PUB, 'data/revue/index.json'), 'utf8'));
 const latestMatin = revueIndex.find((e) => e.edition === 'matin');
 const latestSoir = revueIndex.find((e) => e.edition === 'soir');
 assert.ok(latestMatin && latestSoir, 'index des revues : au moins une édition du matin et une du soir');
