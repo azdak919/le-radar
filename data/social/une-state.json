@@ -1,148 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-22:matin": {
-  "key": "2026-11-22:matin",
-  "at": "2026-11-22T12:38:09.719Z",
-  "ids": [
-   "46713dc6d779cee5",
-   "a96f8c63ec1c3e50",
-   "1eaca5ccd07e1da3",
-   "6b2aad6f19e0c7ac"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n▪️ La vie lors d’une régate d’aviron — Charles-David Desrochers · Quartier Libre\n▪️ Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications — Juliette Pain · La Pige\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
-   "x": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n▪️ La vie lors d’une régate d’aviron — Charles-David Desrochers · Quartier Libre\n\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n#polqc #UdeM #Montréal",
-   "tumblr": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n4. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n4. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nSun Ra, Sun Rise · CJLO 1690AM · dim. 22 nov. · 6 h\nPalmarès CHYZ · CHYZ 94,3 · dim. 22 nov. · 10 h\nOPUS · CHOQ.ca · dim. 22 nov. · 12 h\nLe char de marge · CISM 89,3 · dim. 22 nov. · 13 h\nBhum Bhum Time · CKUT 90,3 · dim. 22 nov. · 16 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/46713dc6d779cee5/\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\nhttps://le-radar.ca/article/a96f8c63ec1c3e50/\n\n3. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\nhttps://le-radar.ca/article/1eaca5ccd07e1da3/\n\n4. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\nhttps://le-radar.ca/article/6b2aad6f19e0c7ac/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final · sam. 21 nov.\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final · ven. 20 nov.\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · dim. 22 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nSun Ra, Sun Rise · CJLO 1690AM · dim. 22 nov. · 6 h\nPalmarès CHYZ · CHYZ 94,3 · dim. 22 nov. · 10 h\nOPUS · CHOQ.ca · dim. 22 nov. · 12 h\nLe char de marge · CISM 89,3 · dim. 22 nov. · 13 h\nBhum Bhum Time · CKUT 90,3 · dim. 22 nov. · 16 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "instagram": "☀️ La une du matin du Radar · dimanche 22 novembre\n\n1. La vie lors d’une régate d’aviron\n✍️ Charles-David Desrochers · Quartier Libre\n\n2. Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications\n✍️ Juliette Pain · La Pige\n\n3. Analyse : la communication politique du Parti québécois\n✍️ Nicolas Hamel · Le Collectif\n\n4. Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés\n✍️ Sabina Bellisario Giglio · The Concordian\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final\n🏐 Volleyball (F) · Citadins (UQAM) 3-0 Piranhas (ÉTS) · Final\n🏒 Hockey (F) · Stingers (Concordia) 4-1 Gaiters (Bishop’s) · Final\n🏒 Hockey (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · dim. 22 nov.\n🏐 Volleyball (F) · Citadins (UQAM) reçoit Carabins (UdeM) · 13 h\n\n📻 À l’écoute (radio étudiante) :\n\nSun Ra, Sun Rise · CJLO 1690AM · 6 h\nPalmarès CHYZ · CHYZ 94,3 · 10 h\nOPUS · CHOQ.ca · 12 h\nLe char de marge · CISM 89,3 · 13 h\nBhum Bhum Time · CKUT 90,3 · 16 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #UdeS #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem",
-   "la pige",
-   "cégepdejonquière",
-   "le collectif"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, dimanche 22 novembre. À la une : La vie lors d’une régate d’aviron, par Charles-David Desrochers, Quartier Libre. Aussi : Au marché de Noël de Chicoutimi, les artisans réclament davantage de vérifications (Juliette Pain, La Pige) ; Analyse : la communication politique du Parti québécois (Nicolas Hamel, Le Collectif) ; Les résultats des élections partielles du Syndicat étudiant de Concordia sont arrivés (Sabina Bellisario Giglio, The Concordian). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/82fe9be6c8fd3648bb30363af9cc3f3fea50d422/une/2026-11-22/matin-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/82fe9be6c8fd3648bb30363af9cc3f3fea50d422/une/2026-11-22/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-22T12:38:12.156Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2vn22uzub2d",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2vn22uzub2d"
-   },
-   "mastodon": {
-    "at": "2026-11-22T12:38:14.878Z",
-    "url": "https://piaille.fr/@leradar/117660129344834304",
-    "id": "117660129344834304"
-   },
-   "x": {
-    "at": "2026-11-22T12:38:17.866Z",
-    "id": "6b02e23702479690924c2185",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-22T12:38:18.780Z",
-    "url": "https://le-radar-ca.tumblr.com/post/833986073461981184",
-    "id": "833986073461981184"
-   },
-   "facebook": {
-    "at": "2026-11-22T12:38:23.342Z",
-    "id": "6b02e23b846b0ee90785e2dc",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-22T12:38:33.933Z",
-    "id": "6b02e23f02479690924c2404",
-    "status": ""
-   }
-  }
- },
- "2026-11-22:soir": {
-  "key": "2026-11-22:soir",
-  "at": "2026-11-23T00:37:21.756Z",
-  "ids": [
-   "044a956ff7972ef1",
-   "3994348df00c9d4e"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n▪️ Qu'est-ce qui n'a pas fonctionné avec l… — Eve Learns · The Link\n\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n#MédiasÉtudiants",
-   "mastodon": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n1. Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill\n✍️ Eve Learns · The Link\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n2. Médias : après la crise du papier, la crise d’Internet ?\n✍️ Maxim Fauteux · La Pige\nhttps://le-radar.ca/article/3994348df00c9d4e/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #McGill #CégepDeJonquière #Québec",
-   "x": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n▪️ Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de… — Eve Learns · The Link\n\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n#McGill",
-   "tumblr": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n1. Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill\n✍️ Eve Learns · The Link\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n2. Médias : après la crise du papier, la crise d’Internet ?\n✍️ Maxim Fauteux · La Pige\nhttps://le-radar.ca/article/3994348df00c9d4e/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n\n📻 À l’écoute (radio étudiante) :\nBluegrass Rambling · CKUT 90,3 · dim. 22 nov. · 19 h\nEastern Promises · CJLO 1690AM · dim. 22 nov. · 20 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n1. Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill\n✍️ Eve Learns · The Link\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n2. Médias : après la crise du papier, la crise d’Internet ?\n✍️ Maxim Fauteux · La Pige\nhttps://le-radar.ca/article/3994348df00c9d4e/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n\n📻 À l’écoute (radio étudiante) :\nBluegrass Rambling · CKUT 90,3 · dim. 22 nov. · 19 h\nEastern Promises · CJLO 1690AM · dim. 22 nov. · 20 h\nMix Anglo · CISM 89,3 · dim. 22 nov. · 20 h 30\nKurdistan, Ici et là-bas · CHYZ 94,3 · dim. 22 nov. · 21 h\nFolkswagen · CFAK 88,3 · lun. 23 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-22-soir/\n\n1. Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill\n✍️ Eve Learns · The Link\nhttps://le-radar.ca/article/044a956ff7972ef1/\n\n2. Médias : après la crise du papier, la crise d’Internet ?\n✍️ Maxim Fauteux · La Pige\nhttps://le-radar.ca/article/3994348df00c9d4e/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n\n📻 À l’écoute (radio étudiante) :\nBluegrass Rambling · CKUT 90,3 · dim. 22 nov. · 19 h\nEastern Promises · CJLO 1690AM · dim. 22 nov. · 20 h\nMix Anglo · CISM 89,3 · dim. 22 nov. · 20 h 30\nKurdistan, Ici et là-bas · CHYZ 94,3 · dim. 22 nov. · 21 h\nFolkswagen · CFAK 88,3 · lun. 23 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #McGill #Québec",
-   "instagram": "🌙 La une du soir du Radar · dimanche 22 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill\n✍️ Eve Learns · The Link\n\n2. Médias : après la crise du papier, la crise d’Internet ?\n✍️ Maxim Fauteux · La Pige\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n\n📻 À l’écoute (radio étudiante) :\n\nBluegrass Rambling · CKUT 90,3 · 19 h\nEastern Promises · CJLO 1690AM · 20 h\nMix Anglo · CISM 89,3 · 20 h 30\nKurdistan, Ici et là-bas · CHYZ 94,3 · 21 h\nFolkswagen · CFAK 88,3 · lun. 23 nov. · 7 h\n\nToute la une : le-radar.ca\n\n📸 Isobel Budding\n\n#MédiasÉtudiants #McGill #CégepDeJonquière #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the link",
-   "mcgill",
-   "la pige",
-   "cégepdejonquière"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, dimanche 22 novembre. À la une : Qu'est-ce qui n'a pas fonctionné avec la controverse sur le droit de McGill, par Eve Learns, The Link. Aussi : Médias : après la crise du papier, la crise d’Internet ? (Maxim Fauteux, La Pige). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/48aa1f69c84b91ddc5786e5aa13fe6356884b851/une/2026-11-22/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/48aa1f69c84b91ddc5786e5aa13fe6356884b851/une/2026-11-22/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-23T00:37:23.814Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2wva3h7e62q",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2wva3h7e62q"
-   },
-   "mastodon": {
-    "at": "2026-11-23T00:37:25.844Z",
-    "url": "https://piaille.fr/@leradar/117662957285999322",
-    "id": "117662957285999322"
-   },
-   "x": {
-    "at": "2026-11-23T00:37:28.283Z",
-    "id": "6b038ac6846b0ee907cdab8e",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-23T00:37:29.121Z",
-    "url": "https://le-radar-ca.tumblr.com/post/834031319877058560",
-    "id": "834031319877058560"
-   },
-   "facebook": {
-    "at": "2026-11-23T00:37:33.458Z",
-    "id": "6b038ac9846b0ee907cdad38",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-23T00:37:43.903Z",
-    "id": "6b038acdd5eabfb8ccf0c1f2",
-    "status": ""
-   }
-  }
- },
  "2026-11-23:matin": {
   "key": "2026-11-23:matin",
   "at": "2026-11-23T12:50:16.283Z",
@@ -1414,7 +1271,10 @@
   "d373043776c43bbd",
   "d8a38f484327e6c3",
   "e2940981097ce37d",
-  "fcf4eb6ff3cfe065"
+  "fcf4eb6ff3cfe065",
+  "eee554b403b6d4ea",
+  "1d4e5fe17023c870",
+  "86da15d70f1f0748"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3337,6 +3197,78 @@
    "instagram-story": {
     "at": "2026-12-13T12:52:43.691Z",
     "id": "6b1e951257640054287a28fb",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-13:soir": {
+  "key": "2026-12-13:soir",
+  "at": "2026-12-14T01:07:19.967Z",
+  "ids": [
+   "eee554b403b6d4ea",
+   "1d4e5fe17023c870",
+   "86da15d70f1f0748"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · dimanche 13 décembre\n\n▪️ UQAM : Au Centre sportif, la gratuité perd du terrain — Nihad Ferdaous Khetir · Montréal Campus\n\nhttps://le-radar.ca/article/eee554b403b6d4ea/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\n\n1. UQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/eee554b403b6d4ea/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UQAM #Québec",
+   "x": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\n\nUQAM : Au Centre sportif, la…\n✍️ Nihad Ferdaous Khetir · Montréal Campus\n\n+ 2 autres à la une\n\nhttps://le-radar.ca/\n\n#UQAM",
+   "tumblr": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\n\n1. UQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/eee554b403b6d4ea/\n\n2. Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps\n✍️ Charles-Alexandre Tétreault · Le Club-École\nhttps://le-radar.ca/article/1d4e5fe17023c870/\n\n3. 🏒 Le Championnat mondial junior approche à grands pas !\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/86da15d70f1f0748/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n\n📻 À l’écoute (radio étudiante) :\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 13 déc. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 13 déc. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 13 déc. · 20 h 30\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\n\n1. UQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/eee554b403b6d4ea/\n\n2. Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps\n✍️ Charles-Alexandre Tétreault · Le Club-École\nhttps://le-radar.ca/article/1d4e5fe17023c870/\n\n3. 🏒 Le Championnat mondial junior approche à grands pas !\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/86da15d70f1f0748/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n\n📻 À l’écoute (radio étudiante) :\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 13 déc. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 13 déc. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 13 déc. · 20 h 30\nCJLO's Alternative Mega Mix · CJLO 1690AM · dim. 13 déc. · 22 h\nFolkswagen · CFAK 88,3 FM · lun. 14 déc. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. UQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/eee554b403b6d4ea/\n\n2. Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps\n✍️ Charles-Alexandre Tétreault · Le Club-École\nhttps://le-radar.ca/article/1d4e5fe17023c870/\n\n3. 🏒 Le Championnat mondial junior approche à grands pas !\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/86da15d70f1f0748/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n\n📻 À l’écoute (radio étudiante) :\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 13 déc. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 13 déc. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 13 déc. · 20 h 30\nCJLO's Alternative Mega Mix · CJLO 1690AM · dim. 13 déc. · 22 h\nFolkswagen · CFAK 88,3 FM · lun. 14 déc. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-13-soir/\n\nUQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\n\nAussi à la une : Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps · Le Championnat mondial junior approche à grands pas !\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · dimanche 13 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. UQAM : Au Centre sportif, la gratuité perd du terrain\n✍️ Nihad Ferdaous Khetir · Montréal Campus\n\n2. Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps\n✍️ Charles-Alexandre Tétreault · Le Club-École\n\n3. 🏒 Le Championnat mondial junior approche à grands pas !\n✍️ Emerik Mathieu · Le Club-École\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (F) · Diablos (Trois-Rivières) 76-23 L’Indigo (Granby) · Final · ven. 11 déc.\n\n📻 À l’écoute (radio étudiante) :\n\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · 19 h\nCountry Classics · CKUT 90,3 FM · 20 h\nMix Anglo · CISM 89,3 FM · 20 h 30\nCJLO's Alternative Mega Mix · CJLO 1690AM · 22 h\nFolkswagen · CFAK 88,3 FM · lun. 14 déc. · 7 h\n\nToute la une : le-radar.ca\n\n📸 Gabrielle Bujold-Martineau\n\n#MédiasÉtudiants #UQAM #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "montréal campus",
+   "uqam",
+   "le club-école"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, dimanche 13 décembre. À la une : UQAM : Au Centre sportif, la gratuité perd du terrain, par Nihad Ferdaous Khetir, Montréal Campus. Aussi : Shedeur Sanders, la réponse que les Browns de Cleveland attendent depuis trop longtemps (Charles-Alexandre Tétreault, Le Club-École) ; Le Championnat mondial junior approche à grands pas ! (Emerik Mathieu, Le Club-École). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/527247ff0224b544d7061966729895b02bb5f7e5/une/2026-12-13/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/527247ff0224b544d7061966729895b02bb5f7e5/une/2026-12-13/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/527247ff0224b544d7061966729895b02bb5f7e5/une/2026-12-13/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-14T01:07:22.441Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4lqozhvri23",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4lqozhvri23"
+   },
+   "mastodon": {
+    "at": "2026-12-14T01:07:25.039Z",
+    "url": "https://piaille.fr/@leradar/117781983713516576",
+    "id": "117781983713516576"
+   },
+   "x": {
+    "at": "2026-12-14T01:07:28.505Z",
+    "id": "6b1f414ebee0e9daae138ab7",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-14T01:07:38.250Z",
+    "id": "6b1f41515f81751efe3dc5e4",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-14T01:07:55.275Z",
+    "id": "6b1f41655764005428af9166",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-14T01:08:03.051Z",
+    "id": "6b1f416bbee0e9daae13943a",
     "status": "sent"
    }
   }
