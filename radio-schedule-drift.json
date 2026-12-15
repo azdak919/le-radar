@@ -1,16 +1,13 @@
 {
-  "checkedAt": "2026-12-14T10:40:23.903Z",
+  "checkedAt": "2026-12-15T16:43:48.319Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 3,
-    "drift": [
-      "cism",
-      "ckut"
-    ],
+    "stable": 5,
+    "drift": [],
     "overhaul": [
-      "choq"
+      "chyz"
     ],
     "unreachable": []
   },
@@ -18,7 +15,62 @@
     {
       "id": "chyz",
       "published": 47,
-      "fresh": 47,
+      "fresh": 28,
+      "added": [
+        "dim 09:30–10:30 Palmarès CHYZ",
+        "dim 13:00–16:00 Radio Futura",
+        "dim 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans",
+        "mar 16:00–17:30 Chéri.e, l'année est finie!",
+        "mer 16:00–17:30 Chéri.e, l'année est finie!",
+        "mer 18:45–21:30 Remparts de Québec",
+        "jeu 12:00–13:00 Les Affamé-es",
+        "jeu 16:00–17:30 Chéri.e, l'année est finie!",
+        "jeu 19:00–20:00 3600 secondes d'histoire",
+        "ven 09:30–10:30 Palmarès CHYZ",
+        "sam 09:30–10:30 Palmarès CHYZ",
+        "sam 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans"
+      ],
+      "removed": [
+        "dim 10:00–10:30 Palmarès CHYZ",
+        "dim 13:00–14:30 Radio Futura",
+        "dim 14:45–17:30 Remparts de Québec",
+        "dim 19:00–21:00 Le Monde d'Erik Arsenault - 10 ans",
+        "dim 21:00–22:00 Kurdistan, Ici et là-bas",
+        "lun 10:00–11:00 K-C'EST ÇA ?",
+        "lun 11:00–12:00 APRIORI",
+        "lun 14:00–15:00 Little Songs On The Prairie",
+        "lun 16:00–17:00 Chéri.e, Jme Mobilise!",
+        "lun 18:30–19:30 Femmes de l'ombre",
+        "mar 10:00–11:30 L'art des Histoires",
+        "mar 16:00–17:30 Chéri.e, j’arrive!",
+        "mar 19:00–20:00 CATHJO FAIT DE LA RADIO",
+        "mer 10:00–11:00 Conduite Antisportive",
+        "mer 11:00–11:30 Question de savoir",
+        "mer 14:00–14:30 Radio-Ciné",
+        "mer 16:00–17:30 Chéri.e, j’arrive!",
+        "mer 18:30–19:30 3600 secondes d'histoire",
+        "mer 19:30–21:30 Funk Connection",
+        "mer 21:30–22:30 Blasphème",
+        "jeu 10:00–12:00 Sons de Cloches",
+        "jeu 11:30–12:30 Conduite Antisportive",
+        "jeu 18:45–21:30 Remparts de Québec",
+        "ven 08:00–10:00 Vendredi Nostalgie",
+        "ven 10:00–10:30 Palmarès CHYZ",
+        "ven 11:00–12:00 Punk-o-rama",
+        "ven 13:30–15:00 Conduite Antisportive",
+        "ven 16:00–17:30 Chéri.e, j’arrive!",
+        "sam 09:00–10:00 Au delà du geste",
+        "sam 10:00–10:30 Palmarès CHYZ",
+        "sam 12:00–12:30 Un Monde de Couleurs et de Son"
+      ],
+      "changed": 43,
+      "ratio": 0.915,
+      "status": "overhaul"
+    },
+    {
+      "id": "cism",
+      "published": 110,
+      "fresh": 110,
       "added": [],
       "removed": [],
       "changed": 0,
@@ -26,49 +78,14 @@
       "status": "stable"
     },
     {
-      "id": "cism",
-      "published": 110,
-      "fresh": 108,
-      "added": [
-        "ven 11:00–15:00 Top 50"
-      ],
-      "removed": [
-        "ven 11:00–13:00 Rebelles soniques",
-        "ven 13:00–14:00 Le palmarès",
-        "ven 14:00–15:00 Salsa et Bembê"
-      ],
-      "changed": 4,
-      "ratio": 0.036,
-      "status": "drift"
-    },
-    {
       "id": "ckut",
-      "published": 101,
+      "published": 100,
       "fresh": 100,
-      "added": [
-        "lun 19:00–20:00 Dykes on Mykes",
-        "mar 18:00–19:00 Prison Radio",
-        "mer 00:00–02:00 WarpCor / Out of the Void",
-        "mer 02:00–04:00 Space Plane",
-        "mer 22:00–00:00 Lo Signal - 3rd Wed Of The Week",
-        "jeu 17:00–18:00 Off the Hour: Labour Radio",
-        "jeu 23:00–01:00 L'aire du Diable",
-        "ven 19:00–22:00 LLA/Macondo"
-      ],
-      "removed": [
-        "lun 19:00–20:00 Lesbo-sons",
-        "mar 18:00–19:00 Rez Rock Radio",
-        "mer 00:00–02:00 Space Plane",
-        "mer 02:00–04:00 WarpCor / Out of the Void",
-        "mer 22:00–00:00 Untethered",
-        "jeu 17:00–18:00 Off The Hour: La Voix des Immigrants",
-        "jeu 23:00–01:00 You Need A Heart To Live 2",
-        "ven 19:00–20:00 Listening to Latin America: Blanca-Victoria",
-        "ven 20:00–22:00 Macondo"
-      ],
-      "changed": 17,
-      "ratio": 0.168,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cjlo",
@@ -92,46 +109,13 @@
     },
     {
       "id": "choq",
-      "published": 32,
+      "published": 27,
       "fresh": 27,
-      "added": [
-        "dim 18:00–19:00 CUCH CAST",
-        "lun 13:30–14:30 Opération beurre de cinoche",
-        "lun 17:30–18:30 Faire avec",
-        "lun 19:00–20:00 Bitume",
-        "mar 16:00–17:30 Passion Psy",
-        "mer 11:00–12:00 Miroirs d’Orient",
-        "mer 17:00–18:00 Effet Philo",
-        "mer 19:00–20:00 Les Amazones",
-        "jeu 21:00–22:30 Le grand maître des jeux",
-        "ven 11:30–12:30 Opération beurre de cinoche",
-        "ven 16:00–17:00 Histoire de passer le temps",
-        "sam 00:00–01:00 Palmarès CHOQ.ca",
-        "sam 10:00–11:00 Podcast Nomade: L'art de se rencontrer"
-      ],
-      "removed": [
-        "dim 14:00–16:00 Pôle hip-hop",
-        "lun 10:00–11:00 Kongossa na UQAM",
-        "mar 11:00–12:00 Le Monde Dans Mes Oreilles",
-        "mar 20:30–22:30 10 sur 10 : un podcast 100% rap",
-        "mer 15:00–16:00 Palmarès CHOQ.ca",
-        "mer 17:00–18:00 J'men niche les babines",
-        "mer 18:00–19:00 Les chroniques atmosphériques",
-        "jeu 15:00–15:45 Les rois de l'arène",
-        "jeu 18:30–19:45 Les Apatrides Anonymes",
-        "jeu 20:00–21:10 La nouvelle école des surdoués",
-        "jeu 21:10–22:40 Le grand maître des jeux",
-        "ven 14:00–16:00 Les fleurs du tapis",
-        "ven 16:10–17:10 Histoire de passer le temps",
-        "ven 17:30–18:30 La Niche",
-        "sam 16:00–16:30 Les fleurs du tapis",
-        "sam 17:00–17:30 Les fleurs du tapis",
-        "sam 18:00–18:30 Les fleurs du tapis",
-        "sam 22:00–00:00 D'amour et de sexe"
-      ],
-      "changed": 31,
-      "ratio": 0.969,
-      "status": "overhaul"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     }
   ]
 }
