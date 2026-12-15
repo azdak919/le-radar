@@ -3331,28 +3331,38 @@
       "via": "disk",
       "nameKey": "capture-decran-le-2026-12-01-a-07.55.40-edited.png"
     },
-    "26a0456084d4dd32": {
-      "local": "assets/news-images/26a0456084d4dd32.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57-1024x680.png",
+    "26912659f4bd5796": {
+      "local": "assets/news-images/26912659f4bd5796.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57.png",
       "host": "lecollectif.ca",
-      "bytes": 76758,
-      "updatedAt": "2026-12-15T18:39:58.544Z",
+      "bytes": 116457,
+      "updatedAt": "2026-12-15T19:10:18.288Z",
       "via": "disk",
       "nameKey": "capture-decran-le-2026-11-30-a-16.54.57.png"
     },
-    "2ce82f0620d59d77": {
-      "local": "assets/news-images/2ce82f0620d59d77.webp",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA4.jpg",
+    "43472c2adc2f741d": {
+      "local": "assets/news-images/43472c2adc2f741d.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/Bebe_JadeTrudelle.jpg",
       "host": "montrealcampus.ca",
-      "bytes": 299166,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-15T18:40:02.494Z",
-      "via": "photon-resize",
-      "nameKey": "cineia4.jpg"
+      "bytes": 24948,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-15T19:10:18.677Z",
+      "via": "origin",
+      "nameKey": "bebe_jadetrudelle.jpg"
+    },
+    "7995c68b81a4bfd1": {
+      "local": "assets/news-images/7995c68b81a4bfd1.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 278176,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-15T19:10:18.960Z",
+      "via": "origin",
+      "nameKey": "cineia6.jpg"
     }
   },
-  "updatedAt": "2026-12-15T18:40:02.506Z",
-  "count": 344,
+  "updatedAt": "2026-12-15T19:10:19.278Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6854,6 +6864,14 @@
     "878897b424819e7a": {
       "reason": "budget",
       "at": "2026-12-15T18:40:02.504Z"
+    },
+    "1b9545f9071be45d": {
+      "reason": "budget",
+      "at": "2026-12-15T19:10:19.275Z"
+    },
+    "bfa00b766232fb0c": {
+      "reason": "budget",
+      "at": "2026-12-15T19:10:19.277Z"
     }
   }
 }
