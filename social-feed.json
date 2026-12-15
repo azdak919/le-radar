@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T16:42:58.457Z",
-  "count": 17,
+  "updated": "2026-12-15T17:47:44.704Z",
+  "count": 19,
   "items": [
     {
       "name": "Montréal Campus",
@@ -19,7 +19,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/montrealcampus",
           "handle": "montrealcampus",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "stats": "Montréal Campus. 6,238 followers · 2 talking about this. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
           "label": "Facebook"
         },
         {
@@ -244,6 +244,28 @@
       ]
     },
     {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "Concordia University’s independent student-run newspaper since 1973.",
+          "label": "X"
+        }
+      ]
+    },
+    {
       "name": "Impact Campus",
       "institution": "Université Laval",
       "type": "universite",
@@ -262,6 +284,42 @@
           "handle": "impactcampus",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Le Club-École",
+      "institution": "UQAM",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/leclubecole/",
+          "handle": "@leclubecole",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/leclubecole",
+          "handle": "leclubecole",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://x.com/LeClubEcole",
+          "handle": "@LeClubEcole",
+          "stats": "",
+          "label": "X"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UCThDl9bMNdsi0FkgRfAxU7g",
+          "handle": "@UCThDl9bMNdsi0FkgRfAxU7g",
+          "stats": "",
+          "label": "YouTube"
         }
       ]
     },
