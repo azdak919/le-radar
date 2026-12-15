@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:07:14.866Z",
+  "updatedAt": "2026-12-15T10:07:37.853Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T09:06:44.362Z"
+      "checkedAt": "2026-12-15T10:07:04.586Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T09:06:45.398Z"
+      "checkedAt": "2026-12-15T10:07:05.941Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Attik / Show For Children",
-        "source": "api-live",
-        "start": "03:00",
-        "end": "05:00"
-      },
-      "next": {
         "title": "The Beat Power Hour",
         "source": "api-live",
         "start": "05:00",
         "end": "07:00"
       },
+      "next": {
+        "title": "Tuesday Morning After Pt1",
+        "source": "api-live",
+        "start": "07:00",
+        "end": "08:00"
+      },
       "track": "",
-      "showTitle": "Attik / Show For Children",
+      "showTitle": "The Beat Power Hour",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T09:06:50.670Z"
+      "checkedAt": "2026-12-15T10:07:09.055Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T09:07:04.810Z"
+      "checkedAt": "2026-12-15T10:07:23.125Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,21 +128,27 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T09:07:05.658Z"
+      "checkedAt": "2026-12-15T10:07:24.443Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les rois de l'arène",
         "source": "api-live",
         "start": "05:00",
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Thierry Larose - L",
-      "showTitle": "",
+      "next": {
+        "title": "L'UQAM en info",
+        "source": "api-live",
+        "start": "12:45",
+        "end": "13:30",
+        "slug": "uqam-en-info"
+      },
+      "track": "Rachel Chinouriri - Crash this car",
+      "showTitle": "Les rois de l'arène",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -152,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T09:07:14.515Z"
+      "checkedAt": "2026-12-15T10:07:37.502Z"
     }
   }
 }
