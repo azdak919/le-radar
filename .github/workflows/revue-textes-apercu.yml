@@ -1,7 +1,8 @@
 name: Revue — aperçu des huit textes
 
-# Huit résumés réels du modèle llama 3.3 70B, sur cette branche. Secrets déjà dans le dépôt.
-# Le jeton n’est jamais affiché. Artefact apercu-70b et commentaire de PR.
+# Banc d'essai des IA gratuites (revue-textes-apercu.mjs) : les mêmes articles de référence résumés par chaque modèle
+# disponible (Workers AI : Llama 3.3 70B, GPT-OSS 120B, Mistral Small 3.1 ; Groq et Google si leurs secrets sont posés),
+# relus par LanguageTool. Les jetons ne sont jamais affichés. Artefact apercu-ia et commentaire de PR côte à côte.
 on:
   workflow_dispatch:
     inputs:
@@ -14,6 +15,7 @@ on:
       - 'scripts/revue/revue-textes-apercu.mjs'
       - 'scripts/revue/revue-ai.mjs'
       - 'scripts/revue/revue-quality.mjs'
+      - 'scripts/revue/revue-langue.mjs'
       - '.github/workflows/revue-textes-apercu.yml'
 
 permissions:
@@ -23,26 +25,44 @@ permissions:
 jobs:
   textes:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
+    # Relecture du français des résumés d'IA (revue-langue.mjs) : LanguageTool, libre (LGPL), sur le runner ; aucun
+    # texte ne sort. Injoignable : pas de relecture, rien de bloqué.
+    services:
+      languagetool:
+        image: erikvl87/languagetool:6.8-dockerupdate-1@sha256:4010609d184061db012accb65526349cddc7c15166c150b8b6bf69e465ffd731
+        ports:
+          - 8010:8010
+        env:
+          Java_Xms: 512m
+          Java_Xmx: 1536m
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
-      - name: Huit textes
+      - name: LanguageTool prêt
+        run: |
+          for i in $(seq 1 45); do curl -fsS -o /dev/null http://localhost:8010/v2/languages && exit 0; sleep 2; done
+          echo "::warning::LanguageTool injoignable, résumés non relus"
+      - name: Banc d'essai des IA
         env:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: node scripts/revue/revue-textes-apercu.mjs apercu-70b
+          # Cascade d'IA gratuites (revue-ai.mjs) : un secret absent retire simplement ce fournisseur.
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LANGUAGETOOL_URL: http://localhost:8010
+        run: node scripts/revue/revue-textes-apercu.mjs apercu-ia
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
-          name: apercu-70b
-          path: apercu-70b/
+          name: apercu-ia
+          path: apercu-ia/
           if-no-files-found: ignore
       - name: Commentaire sur la PR
-        if: always() && hashFiles('apercu-70b/commentaire.md') != ''
+        if: always() && hashFiles('apercu-ia/commentaire.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number || inputs.pr }}
-        run: gh pr comment "$PR" --body-file apercu-70b/commentaire.md
+        run: gh pr comment "$PR" --body-file apercu-ia/commentaire.md

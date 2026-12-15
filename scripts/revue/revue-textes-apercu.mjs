@@ -1,21 +1,30 @@
 #!/usr/bin/env node
-// Aperçu des huit textes demandés : appel réel à Workers AI (llama 3.3 70B),
-// mêmes secrets que la revue, jamais affichés. Écrit un JSON et un commentaire.
-// Sans CLOUDFLARE_AI_TOKEN ou CLOUDFLARE_ACCOUNT_ID : nomme le secret manquant et s’arrête.
+// Banc d'essai des IA de la revue (15 déc. 2026) : les mêmes articles de référence, résumés par chaque modèle gratuit
+// disponible, en lots de 4 comme en production, avec les mêmes garde-fous et la relecture LanguageTool si
+// LANGUAGETOOL_URL est posé. Écrit un JSON et un commentaire de PR côte à côte. Secrets jamais affichés ; un fournisseur
+// sans secret est simplement absent du banc.
 import fs from 'node:fs';
 import path from 'node:path';
-import { aiReview, MODEL } from './revue-ai.mjs';
+import { aiReview, providers, MODEL } from './revue-ai.mjs';
 import { NEURON_BUDGET_PER_RUN } from './revue-quality.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
-const outDir = path.resolve(process.argv[2] || 'apercu-70b');
+const outDir = path.resolve(process.argv[2] || 'apercu-ia');
 
-const missing = ['CLOUDFLARE_AI_TOKEN', 'CLOUDFLARE_ACCOUNT_ID'].filter(k => !process.env[k]);
-if (missing.length) {
-  const msg = `Secret Cloudflare manquant : ${missing.join(', ')}. Aucun n’a été créé.`;
+/** Candidats : le modèle actuel, deux autres modèles de Workers AI (même jeton), Groq et Google si leurs secrets sont posés. */
+const CANDIDATES = [
+  { label: 'Llama 3.3 70B · Workers AI (actuel)', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: MODEL } },
+  { label: 'GPT-OSS 120B · Workers AI', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' } },
+  { label: 'Mistral Small 3.1 24B · Workers AI', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: '@cf/mistralai/mistral-small-3.1-24b-instruct' } },
+  { label: 'GPT-OSS 120B · Groq', env: { REVUE_AI_PROVIDERS: 'groq' } },
+  { label: 'Gemma 4 31B · Google AI Studio', env: { REVUE_AI_PROVIDERS: 'google' } },
+].filter((c) => providers({ ...process.env, ...c.env }).length);
+
+if (!CANDIDATES.length) {
+  const msg = 'Aucun secret d’IA (CLOUDFLARE_AI_TOKEN et CLOUDFLARE_ACCOUNT_ID, GROQ_API_KEY ou GEMINI_API_KEY) : rien à comparer.';
   console.error(msg);
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'result.json'), JSON.stringify({ missing, model: MODEL }, null, 2) + '\n');
+  fs.writeFileSync(path.join(outDir, 'result.json'), JSON.stringify({ candidats: [] }, null, 2) + '\n');
   fs.writeFileSync(path.join(outDir, 'commentaire.md'), msg + '\n');
   process.exit(2);
 }
@@ -64,43 +73,43 @@ function article(title) {
 }
 
 const items = WANTED.map(article);
-const results = [];
-let neurons = 0;
-for (const item of items) {
-  const ai = await aiReview([item], { batchSize: 1, maxCalls: 2, chapeau: false });
-  const got = ai.items[item.id] || {};
-  neurons += ai.neurons || 0;
-  const passed = got.resumeBy === 'ia';
-  results.push({
-    title: item.title,
-    source: item.source,
-    lang: item.lang,
-    texte: got.modelText || '',
-    publie: got.resume || '',
-    barriere: passed ? 'passée' : 'repli',
-    pourquoi: got.why || '',
-    neurones: Math.round((ai.neurons || 0) * 10) / 10,
+const runs = [];
+for (const c of CANDIDATES) {
+  const t0 = Date.now();
+  const ai = await aiReview(items, { env: { ...process.env, ...c.env }, batchSize: 4, maxCalls: 6, chapeau: false });
+  const rows = items.map((x) => {
+    const got = ai.items[x.id] || {};
+    const lt = ai.log.filter((l) => l.startsWith('LanguageTool :') && l.endsWith(`(${x.id}).`)).map((l) => l.replace(/^LanguageTool : | \(.*\)\.$/g, ''));
+    return { texte: got.modelText || '', retenu: got.resume || '', ia: got.resumeBy === 'ia', pourquoi: got.why || '', languagetool: lt };
   });
-  console.log(`${passed ? 'OK' : 'REPLI'} ${results.at(-1).neurones} neurones — ${item.title}`);
+  const run = { label: c.label, secondes: Math.round((Date.now() - t0) / 1000), neurones: Math.round(ai.neurons), retenus: rows.filter((r) => r.ia).length,
+    corrections: rows.reduce((n, r) => n + r.languagetool.length, 0), echecs: ai.log.filter((l) => /en échec/.test(l)), rows };
+  runs.push(run);
+  console.log(`${c.label} : ${run.retenus}/${items.length} retenus, ${run.secondes} s, ~${run.neurones} neurones${run.echecs.length ? `, ${run.echecs.length} échec(s)` : ''}`);
 }
 
-const report = { model: MODEL, plafondParPassage: NEURON_BUDGET_PER_RUN, neurones: Math.round(neurons * 10) / 10, resultats: results };
+const report = { plafondParPassage: NEURON_BUDGET_PER_RUN, languagetool: !!process.env.LANGUAGETOOL_URL, articles: items.map((x) => ({ title: x.title, source: x.source, lang: x.lang })), runs };
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'result.json'), JSON.stringify(report, null, 2) + '\n');
 
 const lines = [
-  `Aperçu 70B (\`${MODEL}\`), ${report.neurones} neurones estimés au total. Plafond d’un passage : ${NEURON_BUDGET_PER_RUN}. Forfait gratuit, 10 000 neurones par jour.`,
+  `Banc d’essai des IA gratuites : ${items.length} articles de référence, lots de 4 comme en production, mêmes garde-fous${report.languagetool ? ', relecture LanguageTool' : ''}.`,
+  '',
+  '| Modèle | Résumés retenus | Corrections LanguageTool | Durée | Neurones Workers estimés |',
+  '|---|---|---|---|---|',
+  ...runs.map((r) => `| ${r.label} | ${r.retenus}/${items.length} | ${r.corrections} | ${r.secondes} s | ${r.label.includes('Workers') ? `~${r.neurones}` : '—'} |`),
+  '',
+  ...runs.filter((r) => r.echecs.length).map((r) => `> ${r.label} : ${r.echecs.slice(0, 3).join(' ; ')}`),
   '',
 ];
-results.forEach((r, i) => {
-  lines.push(`### ${i + 1}. ${r.title}`);
-  lines.push('');
-  lines.push(`**Texte du modèle.** ${r.texte || '_(aucune réponse)_'}`);
-  lines.push('');
-  lines.push(`**Barrière.** ${r.barriere}${r.pourquoi ? ` — ${r.pourquoi}` : ''}. Neurones estimés : ${r.neurones}.`);
-  if (!r.texte || r.barriere === 'repli') lines.push(`**Texte retenu.** ${r.publie || '_(aucun chapô français)_'}`);
-  lines.push('');
+items.forEach((x, i) => {
+  lines.push(`### ${i + 1}. ${x.title}`, '', `_${x.source}${x.lang === 'en' ? ', en anglais' : ''}._`, '');
+  for (const r of runs) {
+    const row = r.rows[i];
+    const verdict = row.ia ? (row.languagetool.length ? `retenu, corrigé : ${row.languagetool.join(' ; ')}` : 'retenu') : `refusé${row.pourquoi ? ` (${row.pourquoi})` : ''}`;
+    lines.push(`**${r.label}** — ${verdict}. ${row.texte || '_(aucune réponse)_'}`, '');
+  }
 });
 const md = lines.join('\n');
-fs.writeFileSync(path.join(outDir, 'commentaire.md'), md + '\n');
-console.log(`Total estimé : ${report.neurones} neurones.`);
+fs.writeFileSync(path.join(outDir, 'commentaire.md'), md.length > 60000 ? `${md.slice(0, 60000)}\n\n_(tronqué : voir l’artefact apercu-ia)_\n` : md + '\n');
+console.log(`Total : ${runs.length} modèle(s), ~${runs.reduce((n, r) => n + r.neurones, 0)} neurones Workers estimés.`);

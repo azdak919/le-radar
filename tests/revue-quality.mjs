@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import * as L from '../scripts/revue/revue-lib.mjs';
 import { aiReview } from '../scripts/revue/revue-ai.mjs';
 import { chapoExtract, cutAtLastSentence, estimateNeurons, extraFacts, sentenceCount, sourceHasName, sourceHasNumber, titleSimilarity, TITLE_SIMILARITY_MAX, NEURON_BUDGET_PER_RUN, NEURONS_IN_PER_M, NEURONS_OUT_PER_M } from '../scripts/revue/revue-quality.mjs';
-import { itemsPrompt, tokensForBatch } from '../scripts/revue/revue-ai.mjs';
+import { itemsPrompt, tokensForBatch, providers } from '../scripts/revue/revue-ai.mjs';
+import { frenchCheck } from '../scripts/revue/revue-langue.mjs';
 
 assert.equal(titleSimilarity('même texte', 'même texte'), 1);
 assert.ok(titleSimilarity('bonjour', 'xylophone') < 0.2);
@@ -121,5 +122,75 @@ assert.equal(hits, 1, 'un 429 arrête les appels suivants');
 assert.equal(down.items.a.resumeBy, 'chapo');
 assert.match(down.items.a.resume, /conseil municipal/);
 assert.ok(down.log.some(l => /429|quota/.test(l)));
+
+// ── Cascade d'IA gratuites (15 déc. 2026) : Groq, puis Google AI Studio, puis Workers AI, puis le chapô ──
+const ALL = { GROQ_API_KEY: 'g-secret', GEMINI_API_KEY: 'k-secret', CLOUDFLARE_AI_TOKEN: 't-secret', CLOUDFLARE_ACCOUNT_ID: 'c' };
+assert.deepEqual(providers(ALL).map((p) => p.id), ['groq', 'google', 'workers'], 'ordre : la meilleure d’abord');
+assert.deepEqual(providers({ ...ALL, REVUE_AI_PROVIDERS: 'workers,groq' }).map((p) => p.id), ['workers', 'groq'], 'restreindre et réordonner');
+assert.deepEqual(providers({ CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c' }).map((p) => p.model), ['@cf/meta/llama-3.3-70b-instruct-fp8-fast'], 'sans nouveau secret : comme avant');
+assert.equal(providers({ ...ALL, REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' }).at(-1).url, 'https://api.cloudflare.com/client/v4/accounts/c/ai/v1/chat/completions', 'autre modèle Workers : route compatible OpenAI');
+assert.ok(estimateNeurons(4200, 1250, '@cf/openai/gpt-oss-120b') < estimateNeurons(4200, 1250) / 2, 'GPT-OSS sur Workers : moins de la moitié des neurones');
+{
+  const oa = (obj) => ({ ok: true, json: async () => ({ choices: [{ message: { content: JSON.stringify(obj) } }] }) });
+  const hits = { groq: 0, google: 0, workers: 0, lt: 0 };
+  const who = (url) => (/groq/.test(url) ? 'groq' : /generativelanguage/.test(url) ? 'google' : /cloudflare/.test(url) ? 'workers' : 'lt');
+  const opts = { batchSize: 1, maxCalls: 8, chapeau: false, sleep: async () => {} };
+  // 1. Groq au quota : Google prend le relais, Groq n'est plus rappelé, Workers jamais.
+  let r = await aiReview([{ ...csu, id: 'x1' }, { ...csu, id: 'x2' }], { ...opts, env: ALL, fetchImpl: async (url, o) => {
+    hits[who(url)]++;
+    if (who(url) === 'groq') return { ok: false, status: 429, json: async () => ({}) };
+    assert.equal(JSON.parse(o.body).model, 'gemma-4-31b-it');
+    return oa({ items: [{ n: 1, resume: csuFr, theme: 'Vie de campus' }] });
+  } });
+  assert.deepEqual([hits.groq, hits.google, hits.workers], [1, 2, 0], 'un 429 passe la main pour tout le passage');
+  assert.equal(r.items.x1.resumeBy, 'ia'); assert.equal(r.items.x2.model, 'gemma-4-31b-it');
+  assert.equal(r.model, 'gemma-4-31b-it', 'le modèle qui a écrit signe l’édition');
+  assert.ok(r.log.some((l) => /Groq .*quota.*fournisseur suivant/.test(l)));
+  assert.ok(!/secret/.test(JSON.stringify(r)), 'aucun secret dans le résultat ni le journal');
+  // 2. Seconde chance : un chiffre inventé chez Groq → l'article est redemandé à Google.
+  for (const k of Object.keys(hits)) hits[k] = 0;
+  r = await aiReview([{ ...csu, id: 'y' }], { ...opts, env: ALL, fetchImpl: async (url) => {
+    hits[who(url)]++;
+    return oa({ items: [{ n: 1, resume: who(url) === 'groq' ? `${csuFr} Il y avait 450 votants.` : csuFr, theme: 'Vie de campus' }] });
+  } });
+  assert.deepEqual([hits.groq, hits.google], [1, 1]);
+  assert.equal(r.items.y.resumeBy, 'ia'); assert.equal(r.items.y.model, 'gemma-4-31b-it');
+  assert.ok(r.log.some((l) => /repli \(extrait\) — chiffre absent \(450\)/.test(l)));
+  // 3. LanguageTool : un mot hors du français chez Groq → Google ; une faute d'accord à correction unique → corrigée.
+  for (const k of Object.keys(hits)) hits[k] = 0;
+  r = await aiReview([{ ...csu, id: 'z' }], { ...opts, env: { ...ALL, LANGUAGETOOL_URL: 'http://lt:8010/' }, fetchImpl: async (url, o) => {
+    hits[who(url)]++;
+    if (who(url) === 'lt') {
+      assert.equal(url, 'http://lt:8010/v2/check');
+      const text = new URLSearchParams(o.body).get('text');
+      const w = hits.lt === 1 ? 'représentants' : 'siège';
+      const m = hits.lt === 1
+        ? { offset: text.indexOf(w), length: w.length, rule: { id: 'MORFOLOGIK_RULE_FR', issueType: 'misspelling' }, replacements: [{ value: 'représentant' }, { value: 'représentantes' }] }
+        : { offset: text.indexOf(w), length: w.length, rule: { id: 'ACCORD', issueType: 'grammar' }, replacements: [{ value: 'sièg' }] };
+      return { ok: true, json: async () => ({ matches: [m] }) };
+    }
+    return oa({ items: [{ n: 1, resume: csuFr, theme: 'Vie de campus' }] });
+  } });
+  assert.deepEqual([hits.groq, hits.google, hits.lt], [1, 1, 2]);
+  assert.equal(r.items.z.model, 'gemma-4-31b-it', 'mot hors du français : redemandé ailleurs');
+  assert.match(r.items.z.resume, /Ana Rostam sièg au conseil/, 'accord corrigé (correction unique)');
+  assert.ok(r.log.some((l) => /mot hors du français \(représentants\)/.test(l)));
+  assert.ok(r.log.some((l) => /LanguageTool : « siège » → « sièg »/.test(l)));
+}
+// Relecture seule : mots d'une source française admis, noms propres jamais touchés, serveur absent → rien.
+{
+  const lt = (matches) => async () => ({ ok: true, json: async () => ({ matches }) });
+  const t = 'Les championnats nationals de la formation trifluvienne avec Pfefferle.';
+  const at = (w, type, reps = []) => ({ offset: t.indexOf(w), length: w.length, rule: { id: 'R', issueType: type }, replacements: reps.map((value) => ({ value })) });
+  const ms = [at('nationals', 'misspelling', ['nationaux', 'national']), at('trifluvienne', 'misspelling'), at('Pfefferle', 'misspelling')];
+  let c = await frenchCheck(t, { source: 'La formation trifluvienne', lang: 'fr', env: { LANGUAGETOOL_URL: 'http://lt' }, fetchImpl: lt(ms) });
+  assert.deepEqual(c.unknown, ['nationals'], 'trifluvienne vient de la source, Pfefferle est un nom');
+  c = await frenchCheck(t, { source: 'the team qualified for nationals with the trifluvienne', lang: 'en', env: { LANGUAGETOOL_URL: 'http://lt' }, fetchImpl: lt(ms) });
+  assert.deepEqual(c.unknown, ['nationals', 'trifluvienne'], 'source anglaise : un mot courant repris n’a pas été traduit');
+  c = await frenchCheck(t, { env: {}, fetchImpl: lt(ms) });
+  assert.equal(c.checked, false); assert.equal(c.text, t);
+  c = await frenchCheck(t, { env: { LANGUAGETOOL_URL: 'http://lt' }, fetchImpl: async () => { throw new Error('refus'); } });
+  assert.equal(c.checked, false); assert.match(c.error, /refus/);
+}
 
 console.log('revue-quality : OK');

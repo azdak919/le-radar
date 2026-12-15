@@ -295,11 +295,21 @@ function sportHtml(model) {
     : `        <p class="revue-more"><a href="${SITE}/sports/">Tableau complet du sport étudiant</a></p>`, '      </section>');
   return out.join('\n');
 }
-/** « @cf/meta/llama-3.3-70b-instruct-fp8-fast » → « Llama 3.3 70B » (lisible sur papier) ; identifiant inconnu → tel quel. */
+/**
+ * « @cf/meta/llama-3.3-70b-instruct-fp8-fast » → « Llama 3.3 70B », « openai/gpt-oss-120b » → « GPT-OSS 120B »,
+ * « gemma-4-31b-it » → « Gemma 4 31B », « …/mistral-small-3.1-24b-instruct » → « Mistral Small 3.1 24B » (lisible sur
+ * papier) ; plusieurs modèles (« a + b », cascade de revue-ai.mjs) → « A et B » ; identifiant inconnu → tel quel.
+ */
 function aiModelName(id) {
-  const seg = String(id || '').split('/').pop();
-  const m = seg.match(/^([a-z]+)-(\d+(?:\.\d+)?)-(\d+b)\b/i);
-  return m ? `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]} ${m[3].toUpperCase()}` : seg;
+  const names = String(id || '').split(' + ').filter(Boolean).map((one) => {
+    const seg = one.split('/').pop();
+    if (/^gpt-oss-(\d+b)\b/i.test(seg)) return `GPT-OSS ${seg.match(/^gpt-oss-(\d+b)/i)[1].toUpperCase()}`;
+    const m = seg.match(/^([a-z]+)((?:-[a-z]+)*)-(\d+(?:\.\d+)?)-(\d+b)\b/i);
+    if (!m) return seg;
+    const cap = (w) => `${w[0].toUpperCase()}${w.slice(1)}`;
+    return [cap(m[1]), ...m[2].split('-').filter(Boolean).map(cap), m[3], m[4].toUpperCase()].join(' ');
+  });
+  return names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names.at(-1)}` : names[0] || '';
 }
 /** Méthode en trois rubriques (Médias cités, Résumés, Données) : section « Sources et méthode » à l'écran, ours imprimé. */
 function methodLines(model, { short = false } = {}) {
@@ -913,7 +923,8 @@ function robotsWithNewsSitemap(text, enabled) {
   return lines.join('\n') + '\n';
 }
 
-module.exports = { suiteOf,
+module.exports = {
+  aiModelName, suiteOf,
   SITE, PUBLISHER, NEWS_SITEMAP, CONFIG_PATH, INDEX_PATH, REVIEWS_DIR,
   frDayYear, frShort, frClock, isoMtl, rfc822, groupByTheme,
   articleBody, reviewJsonLd, renderReviewPage, renderIndexPage, legacyRedirectPage, SITE, newsSitemap, sitemapEntries,
