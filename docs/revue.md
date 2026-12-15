@@ -19,6 +19,9 @@ auteurs crédités. Sport étudiant et médias étudiants seulement, jamais de s
 | `scripts/revue/revue-render.js` | Page (chrome du site), index des archives, JSON-LD `NewsArticle`, sitemap Google News, entrées RSS. |
 | `scripts/revue/revue-weather.mjs` | Prévisions ECCC (Datamart MSC, fichiers citypage XML) lues à la production de l’édition. |
 | `scripts/revue/revue-games.js` | Sudoku et mots cachés déterministes (graine = date + édition), avec solutions. |
+| `scripts/revue/revue-pdf-check.mjs` | Prépresse : mots imprimés les uns sur les autres dans un PDF (`pdftotext -bbox`). |
+| `scripts/revue/revue-livret.mjs` | Livret 11 × 17 de la revue de la semaine : imposition des pages Lettre, sans dépendance. |
+| `tests/revue-imprimeur.mjs` | Une, sport pro, résumés redondants, plancher du matin, impression, chevauchements, livret. |
 | `scripts/revue/revue-run.mjs` | CLI : `--gate`, `--edition`, `--day`, `--sample --out`, `--refresh`, `--rebuild`, `--sans-meteo`. |
 | `scripts/revue/revue-sample.sh`, `revue-screenshots.mjs` | Exemples matin + soir, captures (mobile 390 px, ordinateur 1280 px, clair/sombre) et PDF d’impression Letter, Legal, Tabloid, A4, A3 (`captures/impression/`). |
 | `revue.css` | Styles de la page (variables du site, mode sombre). Hors coquille du service worker. |
@@ -52,6 +55,20 @@ auteurs crédités. Sport étudiant et médias étudiants seulement, jamais de s
   `assets/stock-images/` sinon vignette Commons 1280 px ; l’établissement du premier match universitaire, saison du
   jour, aucun visage). Rien du tout (ni article, ni sport, ni radio) : l’édition est
   sautée et notée dans `data/revue/state.json` (`skipWithoutArticles`). `news.json` vieux de plus de 6 h : refus.
+- **Plancher d’articles** (14 déc. 2026, avis d’éditeur) : `minArticles` dans `data/revue/config.json` (matin : 3,
+  soir : 0). Sous le plancher, l’édition est sautée et notée dans `state.json` ; la suivante reprend sa période
+  (`periodOf` recule jusqu’à la dernière revue publiée). Le soir d’un matin sauté prend aussi les résultats de la
+  veille (`edition.sportsDays = 1`, gardé dans le modèle et revalidé). 8 revues du matin sur 13 (2 au 14 déc.)
+  avaient 0 ou 1 article.
+- **La une** (14 déc. 2026, remplace « le plus récent ») : `pickUne` (`revue-lib.mjs`) note chaque article. Une vraie
+  photo compte le plus (pas une image de la banque du site, pas une photo de moins de 800 px, lue en ligne à la
+  production par `probePhotoWidth`). Ensuite : un crédit de banque d’images (Unsplash, Pexels…) est pénalisé, un sujet
+  de campus (Vie de campus, Éducation, mots « étudiant », « cégep »…) passe devant une dépêche internationale, puis le
+  français et un auteur nommé. La fraîcheur ne fait que départager. La une est en tête du modèle : page, PDF, amorce
+  de l’IA, carrousels, vidéo et revue de la semaine montrent le même article, avec sa photo (jamais celle d’un autre).
+- **Sport pro** : aussi repéré par le chapô (Victoire de Montréal, Canadiens, Alouettes, Super Bowl) sauf si
+  l’article parle de sport étudiant (RSEQ, U SPORTS, équipes de campus), et par le titre (trophée Lombardi, équipes de
+  la LPHF, Red Wings…).
 - **Rattrapage** : lancement manuel avec une date `AAAA-MM-JJ` et l’édition `matin` ou `soir` (exemple décoché).
   L’horloge est celle de l’édition, 7 h ou 19 h 15 (heure de Montréal), même hors de la fenêtre du jour.
   Les articles sont ceux de cette fenêtre (le soir commence à 7 h, il ne reprend pas la nuit du matin).
@@ -126,9 +143,13 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   élément d’interface ; page nommée `@page revue`, mises en page choisies par `@media print` selon la
   largeur et la hauteur de la page (`revue.css`). La mention automatique reste une phrase discrète en pied.
 - Imprimé seulement, en plus :
-  - **émojis en couleur** (rubriques, sports dont ⛵, radio) avec un sous-ensemble de Noto Color Emoji (OFL,
-    `assets/revue/noto-color-emoji-revue.woff2`, `NOTO-EMOJI-OFL.txt`), régénéré par
-    `scripts/revue/subset-revue-emoji-font.py` (`--check` vérifie que chaque émoji utilisé est couvert) ;
+  - **aucun émoji** sur papier depuis le 14 déc. 2026 (avis d’imprimeur : un pictogramme en couleur au milieu d’un
+    titre de rubrique fait journal de démonstration). La police `assets/revue/noto-color-emoji-revue.woff2` reste
+    pour l’écran (`scripts/revue/subset-revue-emoji-font.py --check`) ;
+  - **secrétariat de rédaction et prépresse** (14 déc. 2026, fin de `revue.css`) : texte en noir pur (plus de gris
+    #111 à #666, qui bave et pâlit sur papier journal), légendes de photo à 6,5 pt au moins, un code QR par rubrique
+    (sport, radio) et celui de l’édition, plus un par article ; aucun module vide (« Aucun nouveau résultat… », rubrique
+    sans résultat ni match, radio sans émission : classes `revue-empty`, `revue-sub--empty`, `revue-section--empty`) ;
   - **vignettes** des autres articles, comme à l’accueil : photo entière (jamais rognée), crédit discret, images du
     Radar seulement ; petites à droite en Lettre et A4, plus grandes en Légal, Tabloïd et A3 (première photo de chaque
     rubrique pleine colonne) ;
@@ -145,7 +166,10 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
     Whapmagoostui) : absentes plutôt que remplacées par une ville voisine. Aucune donnée → aucun bloc
     (`--sans-meteo` ou `REVUE_WEATHER=0` pour s’en passer) ;
   - **jeux** : sudoku (solution unique) et mots cachés tirés des titres de l’édition, générés de façon déterministe à
-    partir de la date et de l’édition (`scripts/revue/revue-games.js`), solutions en petit et à l’envers à la fin ;
+    partir de la date et de l’édition (`scripts/revue/revue-games.js`). **Solutions** : à l’écran, celles de
+    l’édition, repliées ; sur papier, celles de l’**édition précédente** (`previousGames`, recalculées depuis
+    `data/revue/reviews/<previous.id>.json` ; la revue de la semaine reprend celles du samedi d’avant), avec la
+    mention « Solutions dans la prochaine revue ». Imprimées à côté des grilles, celles du jour se lisaient d’un coup d’œil ;
   - **colophon** sobre, une seule fois à la fin : logo, « Le Réseau Académique de Découverte et d’Agrégation de
     Ressources », mention d’indépendance, nous joindre (azdak-qc@proton.me), code libre sous GNU AGPLv3, lien
     cliquable et **code QR** vers l’édition (Nayuki QR Code generator, MIT, compatible AGPLv3, déjà dans
@@ -157,6 +181,18 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   seuls en bas de page ou de colonne, cartes et lignes jamais coupées, images bornées dans la page.
   `tests/print-formats.spec.mjs` produit un PDF par format et le vérifie (débordement, pages presque vides, intertitres
   orphelins, pied de page, titres présents, lus colonne par colonne).
+- **Mots superposés** (`scripts/revue/revue-pdf-check.mjs`) : le calibrage de `revue-pdfs.mjs` refuse toute version où
+  des mots s’impriment les uns sur les autres (boîtes de `pdftotext -bbox`, même hauteur, recouvrement de plus de 60 %
+  en hauteur et 30 % en largeur) et l’avertit sinon. Du 12 au 14 déc. 2026, la règle fit-2 du Tabloïd et de l’A3
+  mettait la météo en 4 colonnes et superposait les lignes des villes (56 à 118 mots par PDF) ; règle retirée.
+  Sans `pdftotext`, aucun contrôle, jamais un blocage.
+- **Livret de la revue de la semaine** (`livret.pdf`, `scripts/revue/revue-livret.mjs`) : les pages Lettre imposées
+  deux par deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (4 pages : recto [4 | 1], verso
+  [2 | 3]) : une imprimerie de quartier ou une photocopieuse 11 × 17 recto verso le sort tel quel, il se plie au
+  centre. Il vise 4 pages pleines : au besoin, la météo (une prévision de 36 h dans un livret lu toute la semaine) puis
+  jusqu’à 6 des articles les plus anciens en sortent (jamais de la page ni des autres PDF) ; sinon 8 pages. Imposition
+  vectorielle sans dépendance (chaque page devient un XObject de formulaire, mise à jour incrémentale du PDF de
+  Chromium). Un échec laisse les autres PDF et la page en ligne, avec un avertissement.
 
 ## Garde-fous (jamais de revue vide ni inventée)
 
@@ -170,6 +206,8 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
    même nombre, accepte une flexion légère et une courte table de traductions (Fine Arts = Beaux-Arts, Tehran =
    Téhéran). Elle n’exige pas que tous les chiffres du chapô soient recopiés. Repli : extrait fidèle du chapô.
    Un article anglais dont le modèle a produit un français valide le garde ; sinon il reste une citation.
+   Rejeté aussi s’il se répète (`redundantSentence` : une phrase dont 75 % des mots pleins sont déjà dans les
+   précédentes, réglé sur les 185 résumés publiés au 14 déc. 2026) ou s’il ne dit rien (« semblables ou différentes »).
 3. IA indisponible (secrets absents, erreur, quota de 10 000 neurones/jour, HTTP 429 ou 403) : même repli.
    Le modèle est llama 3.3 70B sur le forfait gratuit Workers AI. Un passage s’arrête à 1 800 neurones estimés
    (deux éditions ≈ 3 600, sous les 10 000 du jour, sans facturation à l’usage). Au-delà, chapô.

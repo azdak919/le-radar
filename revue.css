@@ -839,7 +839,8 @@ html[data-wide-preview] .seo-wire.revue-wire,
 @media print and (min-width: 9in) {
   html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 10.5cm !important; }
   html.revue-fit-1 .revue-wire .revue .revue-item__fig--big img, html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 4.2cm !important; }
-  html.revue-fit-2 .revue-wire .revue-meteo__grid { columns: 4 !important; }
+  /* Plus de météo en 4 colonnes au calibrage fit-2 : le bloc est déjà en 1 colonne dans .revue-cols (règle plus bas),
+   * et ces 4 colonnes faisaient se chevaucher les lignes des villes (Tabloïd et A3, 12 au 14 déc. 2026). */
   html.revue-fit-2 .revue-wire .revue-cover img { max-height: 9cm !important; }
   html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 3.6cm !important; }
 }
@@ -921,3 +922,24 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku { width: calc(var(--sdk) * 100cqw) !important; max-width: none !important; height: auto !important; aspect-ratio: auto !important; margin-inline: auto; table-layout: fixed; }
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku td { width: calc(var(--sdk) * 100cqw / 9); height: calc(var(--sdk) * 100cqw / 9); padding: 0 !important; font-size: calc(var(--sdk) * 100cqw / 9 * .5) !important; line-height: 1 !important; }
 }
+
+/* ══════════ Secrétariat de rédaction et prépresse (14 déc. 2026) ══════════
+ * Papier journal : texte en noir pur (un gris fin bave et pâlit à l'offset), légendes de photo à 6,5 pt au moins (le
+ * crédit est une obligation), un code QR par rubrique et celui de l'édition (plus un par article), aucun module vide
+ * (« Aucun nouveau résultat… »), aucun émoji en couleur. Solutions imprimées : celles de l'édition précédente
+ * (revue-render.js, previousGames). Spécificité haute (:root:root) : ces règles passent devant les calibrages fit-N.
+ * Vérifié par tests/print-formats.spec.mjs et tests/revue.mjs. */
+@media print {
+  :root:root .revue-wire .revue :is(.revue-top__qr, .revue-section__qr, .revue-flag__ears, .revue-flag__devise, .revue-une__byline,
+    .revue-cover figcaption, p.revue-lede, .revue-station__city, .seo-section__lead, .revue-item__inst, .revue-item__byline,
+    .revue-item__resume, .revue-item__excerpt p, .revue-item__fig figcaption, .revue-level, .revue-league, .revue-colophon p,
+    .revue-meteo__table th, .revue-meteo__table td, .revue-meteo__when, .revue-meteo__src, .revue-jeu__rule, .revue-mots td,
+    .revue-mots__list, .revue-solutions__title, .revue-mots--sol td, .revue-sudoku--sol td, .revue-item__suite p, .revue-jeu__next) { color: #000 !important; }
+  :root:root .revue-wire .revue :is(.revue-item__fig figcaption, .revue-cover figcaption) { font-size: 6.5pt !important; }
+  :root:root .revue-wire .revue .revue-item__qr { display: none !important; }
+  :root:root .revue-wire .revue :is(.revue-empty, .revue-sub--empty, .revue-section--empty) { display: none !important; }
+  :root:root .revue-wire .revue .revue-emoji { display: none !important; }
+  :root:root .revue-wire .revue :is(details.revue-solutions-box, section.revue-solutions:not(.revue-solutions--prev)) { display: none !important; }
+  :root:root .revue-wire .revue .revue-jeu__next { display: block !important; font: italic 400 6.6pt/1.3 var(--serif) !important; margin: 3pt 0 0 !important; }
+}
+.revue-wire .revue-jeu__next { display: none; }

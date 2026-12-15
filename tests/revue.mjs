@@ -347,7 +347,7 @@ assert.ok(tamper(c => { c.items[0].link = 'https://exemple.com/invente'; }).some
 assert.ok(tamper(c => { c.items[2].authors = ['Aurélie Souka']; }).some(p => /auteurs différents/.test(p)), 'un auteur oublié = refus');
 assert.ok(tamper(c => { c.items[0].title = 'Titre inventé'; }).some(p => /titre modifié/.test(p)));
 assert.ok(tamper(c => { c.items[0].excerpt = 'Phrase inventée.'; }).some(p => /extrait absent/.test(p)));
-assert.ok(tamper(c => { c.items[0].resume = 'Le ministre Dupont annonce 12 millions pour les jeunes du campus.'; }).some(p => /résumé refusé/.test(p)));
+assert.ok(tamper(c => { c.items.find(x => x.resumeBy !== 'chapo').resume = 'Le ministre Dupont annonce 12 millions pour les jeunes du campus.'; }).some(p => /résumé refusé/.test(p)), 'résumé d’IA inventé = refus');
 assert.ok(tamper(c => { c.sports.results[0].teams[0].score = 99; }).some(p => /résultat absent/.test(p)));
 assert.ok(tamper(c => { c.radio[0].shows[0].title = 'Émission inventée'; }).some(p => /émission absente/.test(p)));
 assert.ok(tamper(c => { c.items = []; c.sports = { results: [], next: [] }; c.radio = []; }).some(p => /vide/.test(p)), 'revue vide refusée');

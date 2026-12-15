@@ -8,15 +8,15 @@
 //   node scripts/revue/revue-semaine.mjs --day 2026-11-28       # un samedi donné (rattrapage)
 //   node scripts/revue/revue-semaine.mjs --day 2026-11-28 --sample --out /tmp/revue   # exemple hors dépôt
 //
-// Sélection : au plus MAX_ITEMS articles, MAX_PER_SOURCE par média ; un article mis à la une d'une revue quotidienne
-// passe devant, puis ceux qui ont une photo et un résumé. Sport : les résultats de la semaine (universitaire d'abord),
+// Sélection : au plus MAX_ITEMS articles, MAX_PER_SOURCE par média, sans sport pro ; un article mis à la une d'une revue
+// quotidienne passe devant, puis ceux qui ont une photo et un résumé. La une : pickUne (règle d'éditeur, revue-lib). Sport : les résultats de la semaine (universitaire d'abord),
 // puis les matchs du week-end et de la semaine suivante.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import * as L from './revue-lib.mjs';
 import { fetchWeather } from './revue-weather.mjs';
-import { writeOutputs, loadConfig } from './revue-run.mjs';
+import { writeOutputs, loadConfig, probePhotoWidth } from './revue-run.mjs';
 
 const require = createRequire(import.meta.url);
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
@@ -49,11 +49,13 @@ export function weekGate(now, index = []) {
 }
 
 /** Articles de la semaine : dédoublonnés, notés, au plus MAX_PER_SOURCE par média ; la une d'abord. */
-export function pickWeekItems(dailies, { max = MAX_ITEMS, perSource = MAX_PER_SOURCE } = {}) {
+export function pickWeekItems(dailies, { max = MAX_ITEMS, perSource = MAX_PER_SOURCE, photoWidth = L.localPhotoWidth } = {}) {
   const byId = new Map();
   for (const d of dailies) {
-    const lead = (d.items || []).find((x) => x.image && !x.imageStock);
+    // Une de la revue quotidienne : son premier article (pickUne, depuis le 14 déc. 2026) ; avant, l'article de sa photo.
+    const lead = (d.items || []).find((x) => d.image?.url && x.image === d.image.url) || d.items?.[0];
     for (const x of d.items || []) {
+      if (L.isProSport(x)) continue;
       const prev = byId.get(x.id);
       const score = (x === lead ? 3 : 0) + (x.image && !x.imageStock ? 1 : 0) + (x.resume && x.resumeBy === 'ia' ? 1 : 0);
       if (!prev || score > prev.score || (score === prev.score && (x.resume || '').length > (prev.x.resume || '').length)) byId.set(x.id, { x, score: Math.max(score, prev?.score || 0) });
@@ -68,9 +70,8 @@ export function pickWeekItems(dailies, { max = MAX_ITEMS, perSource = MAX_PER_SO
     count.set(x.source, n + 1);
     out.push(x);
   }
-  // Une : le mieux noté avec une vraie photo ; puis le reste, du plus récent au plus ancien.
-  const lead = out.find((x) => x.image && !x.imageStock) || out[0];
-  return lead ? [lead, ...out.filter((x) => x !== lead).sort((a, b) => Date.parse(b.date) - Date.parse(a.date))] : [];
+  // Une : même règle d'éditeur que les revues quotidiennes (pickUne) ; puis le reste, du plus récent au plus ancien.
+  return L.uneFirst(out, { photoWidth });
 }
 
 /** Sport : résultats de la semaine (universitaire d'abord, puis le plus récent), matchs à partir du samedi. */
@@ -108,14 +109,23 @@ export function weekIntro(model, days) {
   return parts.join(' ');
 }
 
-/** Modèle de la revue de la semaine pour le samedi `sat`, ou null si aucune revue quotidienne ne couvre la semaine. */
-export function buildWeek({ sat, index, reviews, schedules, cfg, now, published = null }) {
+/** Revues quotidiennes de la semaine du samedi `sat`, de la plus ancienne à la plus récente. */
+export function weekDailies({ sat, index, reviews }) {
   const days = weekDays(sat);
-  const dailies = (index || []).filter((r) => r.edition !== L.WEEK.id && days.includes(r.day))
+  return (index || []).filter((r) => r.edition !== L.WEEK.id && days.includes(r.day))
     .sort((a, b) => Date.parse(a.datePublished) - Date.parse(b.datePublished))
     .map((r) => reviews[r.id]).filter(Boolean);
+}
+
+/**
+ * Modèle de la revue de la semaine pour le samedi `sat`, ou null si aucune revue quotidienne ne couvre la semaine.
+ * `photoWidth(x)` : largeur connue de la photo d'un article (règle de une), 0 si inconnue.
+ */
+export function buildWeek({ sat, index, reviews, schedules, cfg, now, published = null, photoWidth = L.localPhotoWidth }) {
+  const days = weekDays(sat);
+  const dailies = weekDailies({ sat, index, reviews });
   if (!dailies.length) return null;
-  const items = pickWeekItems(dailies);
+  const items = pickWeekItems(dailies, { photoWidth });
   const sports = weekSports(dailies, sat);
   const edition = { ...L.WEEK, day: sat, key: L.reviewId(sat, L.WEEK.id) };
   const radioCfg = { ...cfg, radio: { ...(cfg.radio || {}), windows: { ...(cfg.radio?.windows || {}), semaine: ['07:00', '24:00'] } } };
@@ -124,7 +134,10 @@ export function buildWeek({ sat, index, reviews, schedules, cfg, now, published 
   const ai = { model: dailies.map((d) => String(d.generator || '')).find((g) => g.startsWith('ia:'))?.slice(3) || '', chapeau: '', items: Object.fromEntries(items.filter((x) => x.resume).map((x) => [x.id, { resume: x.resume, resumeBy: x.resumeBy || 'ia', theme: x.theme }])) };
   const period = { start: L.mtlInstant(days[0], '00:00'), end: L.mtlInstant(days.at(-1), '23:59') };
   const raw = items.map(({ resume, resumeBy, ...x }) => x);
-  const m = L.buildModel({ edition, period, items: raw, sports, radio, now, ai: ai.model ? ai : null, published });
+  // Revue de la semaine précédente : lien « ← » et solutions des jeux imprimées (revue-render, solutions de la veille).
+  const prevWeek = (index || []).find((r) => r.id === L.reviewId(L.addDays(sat, -7), L.WEEK.id));
+  const previous = prevWeek ? { id: prevWeek.id, path: prevWeek.path, headline: prevWeek.headline } : null;
+  const m = L.buildModel({ edition, period, items: raw, sports, radio, now, ai: ai.model ? ai : null, published, previous, photoWidth });
   m.intro = weekIntro(m, days);
   m.description = `Le meilleur des médias étudiants du Québec du ${frRange(days[0], days.at(-1))} : ${m.items.length} articles, les résultats du sport étudiant et les matchs à venir.`;
   m.week = { days, editions: dailies.map((d) => d.id) };
@@ -152,7 +165,12 @@ async function main() {
   const published = live ? null : new Date(L.mtlInstant(sat, L.WEEK.target)).toISOString();
   const at = live ? now : Date.parse(published);
   const reviews = Object.fromEntries(index.filter((r) => r.edition !== L.WEEK.id).map((r) => [r.id, rd(`data/revue/reviews/${r.id}.json`, null)]).filter(([, m]) => m));
-  let model = buildWeek({ sat, index, reviews, schedules: rd('radio-schedules.json', { stations: {} }), cfg, now: at, published });
+  // Largeur des photos candidates (règle de une), lue en ligne ; 0 = inconnue, jamais bloquant.
+  const widths = new Map();
+  const candidates = pickWeekItems(weekDailies({ sat, index, reviews }), { photoWidth: () => 0 }).filter((x) => x.image && !x.imageStock);
+  await Promise.all(candidates.map(async (x) => widths.set(x.image, await probePhotoWidth(x.image))));
+  const photoWidth = (x) => widths.get(x?.image) || L.localPhotoWidth(x);
+  let model = buildWeek({ sat, index, reviews, schedules: rd('radio-schedules.json', { stations: {} }), cfg, now: at, published, photoWidth });
   if (!model) { summary(`Revue de la semaine ${sat} : aucune revue quotidienne du ${weekDays(sat)[0]} au ${weekDays(sat).at(-1)}, rien n'est publié.`); return; }
   if (live && !has('sans-meteo')) {
     try { const weather = await fetchWeather(); if (weather?.cities?.length) model = { ...model, weather }; } catch { /* météo facultative */ }

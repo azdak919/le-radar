@@ -3,7 +3,8 @@
 //  - Sélection, sport, radio et garde-fou : scripts/revue/revue-lib.mjs ; résumés IA : revue-ai.mjs ; rendu : revue-render.js.
 //  - Publication RÉELLE seulement si data/revue/config.json `publish` vaut true (défaut : false). Sinon, rien n'est écrit dans
 //    le dépôt ; `--sample --out dossier` produit un exemple complet (pages, flux, sitemaps) hors du dépôt.
-//  - Rien de neuf (aucun article depuis la revue précédente) : édition sautée, comme La une du soir.
+//  - Rien de neuf (aucun article depuis la revue précédente) : édition sautée, comme La une du soir. Sous le plancher
+//    d'articles de l'édition (minArticles, matin : 3) : sautée aussi, la suivante reprend la période.
 //  - IA indisponible ou texte refusé : gabarit déterministe (extraits d'origine). Revue vide ou donnée non vérifiable : rien ne sort.
 // Usage :
 //   node scripts/revue/revue-run.mjs --gate                       # porte du workflow (due=true|false)
@@ -92,6 +93,17 @@ export function gate({ now = Date.now(), cfg = loadConfig(), index = [], state =
   return { due: false, edition: '', mode: '', id: '', day: '', why: `hors des fenêtres : ${tz(now)}` };
 }
 
+/**
+ * Largeur réelle d'une photo d'article (pour la règle de une : pas de photo de moins de 800 px à la une), lue dans ses
+ * premiers 128 Ko. 0 si inconnue (réseau, format) : la photo reste admise, sans bonus. Jamais bloquant.
+ */
+export async function probePhotoWidth(url, fetchImpl = fetch) {
+  try {
+    const r = await fetchImpl(url, { headers: { Range: 'bytes=0-131071' }, signal: AbortSignal.timeout(6000) });
+    if (!r.ok) return 0;
+    return L.imageWidthOf(Buffer.from(await r.arrayBuffer()));
+  } catch { return 0; }
+}
 /** Taille de l'image (enclosure RSS) : HEAD, 0 si inconnue. */
 async function imageLength(url) {
   try { const r = await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(8000) }); return r.ok ? Number(r.headers.get('content-length') || 0) : 0; } catch { return 0; }
@@ -128,7 +140,7 @@ export async function generate(editionId, now, io) {
     const prev = reviews[edition.key];
     if (!prev) return { status: 'sautée', why: `${edition.key} : aucune revue du soir à mettre à jour` };
     const cov = L.covered(index, edition.key, reviews);
-    const fresh = L.periodSports(io.masthead, edition, { coveredKeys: cov.sports, cfg, at: atOf(prev.datePublished) });
+    const fresh = L.periodSports(io.masthead, { ...edition, sportsDays: prev.edition?.sportsDays }, { coveredKeys: cov.sports, cfg, at: atOf(prev.datePublished) });
     const known = new Set(prev.sports.results.map(r => r.key));
     const added = fresh.results.filter(r => !known.has(r.key));
     if (!added.length) return { status: 'inchangée', why: `${edition.key} : aucun nouveau résultat` };
@@ -144,6 +156,13 @@ export async function generate(editionId, now, io) {
   const period = L.periodOf(edition, now, index, cfg, { nominal: !!io.nominal });
   const cov = L.covered(index, edition.key, reviews);
   const items = L.selectArticles(io.news, period, { coveredIds: cov.ids, max: cfg.maxArticles });
+  // Plancher d'articles (data/revue/config.json minArticles, matin : 3 depuis le 14 déc. 2026) : une revue du matin à un
+  // article et des grilles de radio n'est pas une édition. Elle est sautée ; le soir reprend sa période et ses résultats.
+  const floor = Number(cfg.minArticles?.[edition.id]) || 0;
+  if (floor && items.length < floor) return { status: 'sautée', why: `${items.length} article(s) entre ${tz(period.start)} et ${tz(period.end)}, sous le plancher de ${floor} : ${edition.key} sautée, la revue suivante reprend la période` };
+  // Revue du matin du même jour sautée (data/revue/state.json) : le soir reprend aussi les résultats de la veille.
+  const matinKey = L.reviewId(edition.day, 'matin');
+  if (edition.id === 'soir' && io.state?.[matinKey]?.skipped && !index.some(r => r.id === matinKey)) edition.sportsDays = 1;
   // Sport de la date demandée : `edition.day` suit `now` (--day / --at), pas l’horloge réelle.
   const sports = L.periodSports(io.masthead, edition, { coveredKeys: cov.sports, cfg, at: atOf(reviews[edition.key]?.datePublished || now) });
   const radio = L.periodRadio(io.schedules, edition, cfg);
@@ -151,15 +170,19 @@ export async function generate(editionId, now, io) {
   // sauf si `publishWithoutArticles` est false ou qu'il n'y a ni match, ni résultat, ni émission.
   const filler = sports.results.length || sports.next.length || radio.some(s => s.shows.length);
   if (!items.length && cfg.skipWithoutArticles && !(cfg.publishWithoutArticles !== false && filler)) return { status: 'sautée', why: `aucun nouvel article entre ${tz(period.start)} et ${tz(period.end)} : édition sautée` };
-  const ai = !items.length || cfg.ai?.enabled === false ? null : await aiReview(items, { env, fetchImpl: io.fetchImpl || fetch, batchSize: cfg.ai?.batchSize, maxCalls: cfg.ai?.maxCallsPerRun, edition: edition.id });
+  // Largeur des photos (règle de une) : sur disque si le miroir est là, sinon lue en ligne (io.probePhoto) ; 0 = inconnue.
+  const widths = new Map();
+  if (io.probePhoto) await Promise.all(items.filter(x => x.image && !x.imageStock).map(async x => { widths.set(x.image, Number(await io.probePhoto(x.image)) || 0); }));
+  const photoWidth = x => widths.get(x?.image) || (io.photoWidth || L.localPhotoWidth)(x);
+  const ai = !items.length || cfg.ai?.enabled === false ? null : await aiReview(items, { env, fetchImpl: io.fetchImpl || fetch, batchSize: cfg.ai?.batchSize, maxCalls: cfg.ai?.maxCallsPerRun, edition: edition.id, photoWidth });
   for (const l of ai?.log || []) console.log(l);
   const prevEntry = index.filter(r => r.edition !== L.WEEK.id && r.id !== edition.key && Date.parse(r.datePublished) < now).sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))[0];
-  let model = L.buildModel({ edition, period, items, sports, radio, now, ai, published: reviews[edition.key]?.datePublished || null, previous: prevEntry ? { id: prevEntry.id, path: prevEntry.path, headline: prevEntry.headline } : null });
+  let model = L.buildModel({ edition, period, items, sports, radio, now, ai, photoWidth, published: reviews[edition.key]?.datePublished || null, previous: prevEntry ? { id: prevEntry.id, path: prevEntry.path, headline: prevEntry.headline } : null });
   let problems = L.validateReview(model, data);
   // Un texte d'IA refusé au contrôle final : on retombe sur le gabarit pour TOUTE la revue plutôt que de publier un doute.
   if (problems.some(p => /^(résumé|chapeau) refusé/.test(p))) {
     console.log(`::warning::garde-fou final : ${problems.filter(p => /refusé/.test(p)).join(' ; ')} → gabarit déterministe.`);
-    model = L.buildModel({ edition, period, items, sports, radio, now, ai: null, published: model.datePublished, previous: model.previous });
+    model = L.buildModel({ edition, period, items, sports, radio, now, ai: null, photoWidth, published: model.datePublished, previous: model.previous });
     problems = L.validateReview(model, data);
   }
   // Météo ECCC du moment (Datamart sous /today/). Une date civile passée n’est pas relue :
@@ -251,10 +274,11 @@ async function main() {
 
   const reviews = Object.fromEntries(index.slice(0, 12).map(r => [r.id, rd(path.join(dataRoot, `data/revue/reviews/${r.id}.json`), null)]).filter(([, m]) => m));
   const io = {
-    cfg, index, reviews, news: rd(newsFile), masthead: rd(arg('sports', 'sports-masthead.json'), { teams: {} }), schedules: rd(arg('radio', 'radio-schedules.json'), { stations: {} }),
+    cfg, index, reviews, state, news: rd(newsFile), masthead: rd(arg('sports', 'sports-masthead.json'), { teams: {} }), schedules: rd(arg('radio', 'radio-schedules.json'), { stations: {} }),
     refresh: has('refresh') || process.env.REVUE_MODE === 'rafraichir', wallClock: wall, nominal: clock.nominal,
     // Date civile passée : ne pas interroger le Datamart (il ne sert que /today/). Jamais un échec.
     fetchWeather: has('sans-meteo') || process.env.REVUE_WEATHER === '0' || clock.pastDate ? null : () => fetchWeather(),
+    probePhoto: url => probePhotoWidth(url),
   };
   console.log(`IA : ${aiEnabled() ? 'active (Workers AI)' : 'désactivée → gabarit déterministe'}`);
   if (has('drain')) {

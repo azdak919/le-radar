@@ -11,6 +11,8 @@
  "_publishWithoutArticles": "Sans nouvel article mais avec des matchs, des résultats ou des émissions : l’édition sort quand même (sport et radio en tête, photo campus en couverture). false = ancien comportement (édition sautée).",
  "maxLookbackHours": 48,
  "maxArticles": 40,
+ "minArticles": { "matin": 3, "soir": 0 },
+ "_minArticles": "Plancher d’articles par édition (14 déc. 2026, décision de Charles) : sous le plancher, l’édition est sautée et la suivante reprend sa période. 8 revues du matin sur 13 (2 au 14 déc.) avaient 0 ou 1 article.",
  "radio": { "maxPerStation": 4, "windows": { "matin": ["07:00", "17:00"], "soir": ["19:15", "24:00"] } },
  "sports": { "upcomingDays": 3, "upcomingFallbackDays": 7 },
  "ai": { "enabled": true, "maxCallsPerRun": 12, "batchSize": 4, "_neurons": "llama-3.3-70b, plafond 1800 neurones par passage, forfait gratuit 10000/jour" },

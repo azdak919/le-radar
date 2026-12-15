@@ -202,7 +202,7 @@ function radioHtml(model) {
   const rows = model.radio || [];
   const window = model.edition.id === 'soir' ? 'de la soirée du' : 'de la journée du';
   return [
-    '      <section class="seo-section revue-section" id="radio" aria-labelledby="radio-titre">',
+    `      <section class="seo-section revue-section${rows.length ? '' : ' revue-section--empty'}" id="radio" aria-labelledby="radio-titre">`,
     `        <h2 id="radio-titre">${emo('📻')}À l’écoute sur les radios étudiantes</h2>`,
     `        ${smallQr(`${SITE}/horaires/`, 'revue-section__qr', 'Grilles')}`,
     rows.length
@@ -229,7 +229,7 @@ function sportHtml(model) {
   const shown = flat.slice(0, NEXT_LIMIT);
   const rest = Math.max(0, flat.length - shown.length);
   const nextBlock = () => {
-    const o = ['        <h3 class="revue-sub">Prochains matchs</h3>'];
+    const o = [`        <h3 class="revue-sub${next.length ? '' : ' revue-sub--empty'}">Prochains matchs</h3>`];
     if (!next.length) o.push('        <p class="revue-empty">Aucun match étudiant inscrit au calendrier pour les prochains jours.</p>');
     const byDay = new Map();
     for (const { d, r } of shown) { if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(r); }
@@ -241,12 +241,13 @@ function sportHtml(model) {
     return o;
   };
   const refreshed = model.refreshedAt ? ` Résultats mis à jour le ${esc(frDayYear(mtlParts(model.refreshedAt).ymd))} à ${esc(frClock(model.refreshedAt))}.` : '';
+  // Rubrique sans résultat ni match : imprimée nulle part (revue.css, modules vides), toujours là à l'écran.
   const out = [
-    '      <section class="seo-section revue-section" id="sport" aria-labelledby="sport-titre">',
+    `      <section class="seo-section revue-section${results.length || next.length ? '' : ' revue-section--empty'}" id="sport" aria-labelledby="sport-titre">`,
     `        <h2 id="sport-titre">${emo('🏟️')}Sport étudiant</h2>`,
     `        ${smallQr(`${SITE}/sports/`, 'revue-section__qr', 'Sports')}`,
   ];
-  out.push('        <h3 class="revue-sub">Résultats</h3>');
+  out.push(`        <h3 class="revue-sub${results.length ? '' : ' revue-sub--empty'}">Résultats</h3>`);
   if (!results.length) out.push(`        <p class="revue-empty">Aucun nouveau résultat sportif étudiant pour cette période.${refreshed}</p>`);
   else {
     out.push(`        <p class="seo-section__lead">Tous les résultats connus du sport étudiant (RSEQ, U SPORTS et ligues étudiantes), universitaire d’abord.${refreshed}</p>`);
@@ -458,10 +459,38 @@ function meteoHtml(model) {
 }
 const sudokuTable = (cells, cls) => `<table class="${cls}">${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(r => `<tr>${cells.slice(r * 9, r * 9 + 9).map(v => `<td>${v || ''}</td>`).join('')}</tr>`).join('')}</table>`;
 const lettersTable = (grid, cls) => `<table class="${cls}">${grid.map(row => `<tr>${row.map(ch => `<td>${ch || ''}</td>`).join('')}</tr>`).join('')}</table>`;
-/** Sudoku et mots cachés de l'édition (déterministes), solutions à la fin, en petit et à l'envers. */
+/**
+ * Revue précédente (data/revue/reviews/<id>.json) : ses jeux se recalculent à l'identique (gamesFor, déterministe), pour
+ * imprimer leurs solutions. Pour la revue de la semaine, celle du samedi d'avant. null si elle n'est pas sur le disque.
+ */
+function previousGames(model, dir = REVIEWS_DIR) {
+  const id = String(model?.previous?.id || '');
+  if (!/^\d{4}-\d{2}-\d{2}-[a-z]+$/.test(id)) return null;
+  try {
+    const prev = JSON.parse(fs.readFileSync(path.join(dir, `${id}.json`), 'utf8'));
+    const day = prev.edition?.day || id.slice(0, 10);
+    const label = prev.edition?.id === 'semaine' ? `de la revue de la semaine du ${frShort(day)}` : `de la revue du ${prev.edition?.id || ''} du ${frShort(day)}`;
+    return { games: gamesFor(prev), label };
+  } catch { return null; }
+}
+const solutionsBlock = (g, cls, title) => [
+  `        <section class="${cls}" aria-hidden="true">`,
+  '          <div class="revue-solutions__flip">',
+  `            <p class="revue-solutions__title">${esc(title)}</p>`,
+  g.words ? `            ${lettersTable(g.words.answer, 'revue-mots revue-mots--sol')}` : '',
+  g.sudoku ? `            ${sudokuTable(g.sudoku.solution, 'revue-sudoku revue-sudoku--sol')}` : '',
+  '          </div>',
+  '        </section>',
+].filter(Boolean).join('\n');
+/**
+ * Sudoku et mots cachés de l'édition (déterministes). Solutions : à l'écran, celles de cette édition, repliées
+ * (revue-web.js) ; sur papier, celles de l'édition précédente, comme un quotidien (14 déc. 2026 : imprimées à côté des
+ * grilles, les solutions du jour se lisaient d'un coup d'œil). Sans édition précédente, aucune solution imprimée.
+ */
 function jeuxHtml(model) {
   let g;
   try { g = gamesFor(model); } catch { return { jeux: '', solutions: '' }; }
+  const prev = previousGames(model);
   const parts = [];
   if (g.words) parts.push([
     '          <div class="revue-jeu revue-jeu--mots">',
@@ -479,18 +508,13 @@ function jeuxHtml(model) {
     '          </div>',
   ].join('\n'));
   if (!parts.length) return { jeux: '', solutions: '' };
-  const solutions = [
-    '        <section class="revue-solutions" aria-hidden="true">',
-    '          <div class="revue-solutions__flip">',
-    '            <p class="revue-solutions__title">Solutions</p>',
-    g.words ? `            ${lettersTable(g.words.answer, 'revue-mots revue-mots--sol')}` : '',
-    g.sudoku ? `            ${sudokuTable(g.sudoku.solution, 'revue-sudoku revue-sudoku--sol')}` : '',
-    '          </div>',
-    '        </section>',
-  ].filter(Boolean).join('\n');
-  // Solutions dans le bloc Jeux : petite 3e colonne à l'envers à l'impression (seules en page 4, elles laissaient
-  // une page presque vide, 30 nov. 2026) ; à l'écran, revue-web.js les replie dans « Solutions ».
-  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, solutions, '        </section>'].join('\n');
+  // La première section.revue-solutions est celle de l'écran (revue-web.js la replie dans « Solutions ») ; celle de
+  // l'édition précédente suit, imprimée seulement (revue.css).
+  const solutions = solutionsBlock(g, 'revue-solutions', 'Solutions');
+  const prevSolutions = prev ? solutionsBlock(prev.games, 'revue-solutions revue-solutions--prev', `Solutions ${prev.label}`) : '';
+  const next = model.edition?.id === 'semaine' ? 'Solutions dans la revue de la semaine prochaine.' : 'Solutions dans la prochaine revue.';
+  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts,
+    `          <p class="revue-jeu__next" aria-hidden="true">${next}</p>`, solutions, prevSolutions, '        </section>'].filter(Boolean).join('\n');
 
   return { jeux, solutions: '' };
 }
@@ -526,7 +550,7 @@ function syncEditionPdfLinks(dir) {
   const htmlPath = path.join(dir, 'index.html');
   if (!fs.existsSync(htmlPath)) return false;
   let html = fs.readFileSync(htmlPath, 'utf8');
-  const files = ['lettre.pdf', 'legal.pdf', 'tabloid.pdf', 'a4.pdf', 'a3.pdf'];
+  const files = ['lettre.pdf', 'legal.pdf', 'tabloid.pdf', 'a4.pdf', 'a3.pdf', 'livret.pdf'];
   let present = 0;
   for (const file of files) {
     if (fs.existsSync(path.join(dir, file))) { present += 1; continue; }
@@ -544,6 +568,8 @@ function pdfBarHtml(model = {}) {
     ['tabloid.pdf', 'Tabloïd'],
     ['a4.pdf', 'A4'],
     ['a3.pdf', 'A3'],
+    // Revue de la semaine : livret à imprimer recto verso sur 11 × 17 et à plier (revue-livret.mjs).
+    ...(model.edition?.id === 'semaine' ? [['livret.pdf', 'Livret 11 × 17 à plier']] : []),
   ];
   const items = formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`).join('\n');
   return [
@@ -840,6 +866,6 @@ module.exports = { suiteOf,
   SITE, PUBLISHER, NEWS_SITEMAP, CONFIG_PATH, INDEX_PATH, REVIEWS_DIR,
   frDayYear, frShort, frClock, isoMtl, rfc822, groupByTheme,
   articleBody, reviewJsonLd, renderReviewPage, renderIndexPage, legacyRedirectPage, SITE, newsSitemap, sitemapEntries,
-  pdfDownloadName, pdfBarHtml, syncEditionPdfLinks, qrLinkHtml, sportHtml,
+  pdfDownloadName, pdfBarHtml, syncEditionPdfLinks, qrLinkHtml, sportHtml, previousGames, radioHtml,
   feedContentHtml, feedItemXml, revueFeedXml, loadConfig, loadPublished, robotsWithNewsSitemap, jsonForScript,
 };

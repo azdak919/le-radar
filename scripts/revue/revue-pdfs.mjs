@@ -20,6 +20,8 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
+import { pdfOverlaps } from './revue-pdf-check.mjs';
+import { imposeBooklet } from './revue-livret.mjs';
 import { publishRevueVideo } from './revue-video-encode.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
@@ -28,6 +30,8 @@ const { revueWantsVideo } = createRequire(import.meta.url)('./revue-video.js');
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = Number(process.env.PW_PORT || 4193);
+/** Articles qui peuvent sortir du livret de la semaine pour qu'il tienne sur une feuille 11 × 17 (4 pages Lettre). */
+const LIVRET_MAX_CUT = 6;
 const FORMATS = [
   { file: 'lettre.pdf', format: 'Letter' },
   { file: 'legal.pdf', format: 'Legal' },
@@ -50,7 +54,7 @@ function startServer() {
   });
 }
 
-async function printEdition(browser, id) {
+export async function printEdition(browser, id) {
   const pageUrl = `http://127.0.0.1:${PORT}/revues/${id}/`;
   const outDir = join(root, 'revues', id);
   mkdirSync(outDir, { recursive: true });
@@ -111,8 +115,10 @@ async function printEdition(browser, id) {
     } catch { return []; } finally { rmSync(f, { force: true }); }
   };
   const lastPageFill = (buf) => { const p = pageFills(buf); return p.length ? p.at(-1).fill : 1; };
-  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.).
-  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85));
+  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.), et
+  // aucun mot imprimé sur un autre (revue-pdf-check.mjs ; météo du Tabloïd et de l'A3 au calibrage fit-2, 12 au 14 déc. 2026).
+  const overlaps = (buf) => (pdfOverlaps(buf) || []).length;
+  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85)) && !overlaps(buf);
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
     const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
@@ -155,11 +161,60 @@ async function printEdition(browser, id) {
     if (shown) console.log(`   ${fmt.file} : suite de ${shown} article(s) sur ${nSuite}`);
     await setFit(0);
     if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
+    const crossed = pdfOverlaps(best) || [];
+    if (crossed.length) console.log(`::warning::${id} ${fmt.file} : ${crossed.length} mot(s) imprimé(s) sur d'autres, p. ${[...new Set(crossed.map((x) => x.page))].join(', ')} (ex. « ${crossed[0].a} » / « ${crossed[0].b} »)`);
     writeFileSync(dest, best);
     if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);
+  }
+  // Livret de la revue de la semaine (revue-livret.mjs) : pages Lettre imposées sur 11 × 17, recto verso, à plier.
+  // 4 pages pleines (une feuille) ; au besoin, la météo (une prévision de 36 h dans un livret lu toute la semaine), puis
+  // les articles les plus anciens sortent du livret (jamais de la page ni des autres PDF), au plus LIVRET_MAX_CUT ;
+  // sinon 8 pages. Facultatif : un échec n'empêche ni les autres PDF ni la publication.
+  if (/-semaine$/.test(id)) {
+    const files = [join(outDir, 'livret.pdf'), join(outDir, `le-radar-revue-${id}-livret.pdf`)];
+    try {
+      const raw = JSON.parse(readFileSync(join(root, 'data/revue/reviews', `${id}.json`), 'utf8'));
+      const cutOrder = (raw.items || []).slice(1).sort((a, b) => Date.parse(a.date || 0) - Date.parse(b.date || 0)).map((x) => `a-${x.id}`);
+      // Spécificité très haute : les règles d'impression (revue.css) forcent display à coups de !important.
+      await page.addStyleTag({ content: ':root:root:root:root:root:root .livret-cut { display: none !important; }' });
+      // Niveau 0 : tout ; 1 : sans météo ; 1 + k : sans météo ni les k articles les plus anciens.
+      const cut = (level) => page.evaluate(({ meteo, ids }) => {
+        document.querySelectorAll('.livret-cut').forEach((el) => el.classList.remove('livret-cut'));
+        if (meteo) document.querySelectorAll('.revue-meteo').forEach((el) => el.classList.add('livret-cut'));
+        for (const i of ids) document.getElementById(i)?.classList.add('livret-cut');
+      }, { meteo: level >= 1, ids: cutOrder.slice(0, Math.max(0, level - 1)) });
+      const opts = { format: 'Letter', printBackground: false, preferCSSPageSize: true };
+      const tried = [];
+      const fits = async (maxPages, maxLevel) => {
+        for (let level = 0; level <= Math.min(maxLevel, cutOrder.length + 1); level++) {
+          await cut(level);
+          for (const f of [0, 1, 2, 3]) {
+            await setFit(f);
+            const buf = await page.pdf(opts);
+            const n = pagesOf(buf);
+            if (n <= maxPages && !overlaps(buf)) tried.push({ buf, level, f, n });
+            if (n <= maxPages && layoutOk(buf)) return { buf, level, f, n };
+          }
+        }
+        return null;
+      };
+      // Sinon : 8 pages, la plus longue version sans chevauchement (moins de pages blanches au dos).
+      const chosen = (await fits(4, LIVRET_MAX_CUT + 1)) || (await fits(8, 0))
+        || tried.filter((t) => t.n <= 8 && t.level === 0).sort((a, b) => b.n - a.n)[0];
+      await cut(0);
+      await setFit(0);
+      if (!chosen) throw new Error(`plus de 8 pages Lettre même resserré`);
+      writeFileSync(files[0], imposeBooklet(chosen.buf));
+      copyFileSync(files[0], files[1]);
+      const out = [chosen.level >= 1 ? 'sans météo' : '', chosen.level > 1 ? `${chosen.level - 1} article(s) parmi les plus anciens hors livret` : '', chosen.f ? `calibrage ${chosen.f}` : ''].filter(Boolean);
+      console.log(`   livret.pdf : ${chosen.n} p. Lettre sur ${Math.ceil(Math.max(4, chosen.n) / 4)} feuille(s) 11 × 17${out.length ? ` (${out.join(', ')})` : ''}`);
+    } catch (e) {
+      for (const f of files) rmSync(f, { force: true });
+      console.log(`::warning::${id} livret.pdf non produit (${String(e?.message || e).slice(0, 160)}) ; les autres PDF restent.`);
+    }
   }
   await page.close();
 }

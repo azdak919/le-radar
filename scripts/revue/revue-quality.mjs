@@ -39,6 +39,30 @@ export function sentenceCount(text) {
 }
 
 /**
+ * Phrase qui redit les précédentes (revue du matin du 14 déc. 2026 : « …a plaidé devant la Cour suprême du Canada le
+ * 2 décembre. Elle a eu la chance de plaider devant la Cour suprême du Canada. Elle a réalisé cela quatre ans après… »).
+ * Mots pleins (4 lettres et plus, ramenés à leurs 5 premières lettres pour « plaidé » / « plaider ») : si au moins
+ * REDUNDANT_SHARE (75 %, réglé sur les 185 résumés publiés au 14 déc. 2026 : 4 redites réelles, aucun faux positif) d’une phrase est déjà dans les phrases d’avant, elle n’apporte rien. Retourne son rang (1, 2…) ou 0.
+ */
+export const REDUNDANT_SHARE = 0.75;
+const REDUNDANT_STOP = new Set('avait avaient etait etaient avec dans pour plus sont cette comme entre apres avant tout tous toute toutes leur leurs elle elles ils mais donc encore aussi etre avoir fait faire cela ceci dont sous vers chez lors depuis ainsi alors very that this with from have were their there which about after into over also than they them been'.split(' '));
+const stems = s => new Set((fold(s).match(/\p{L}{4,}/gu) || []).filter(w => !REDUNDANT_STOP.has(w)).map(w => w.slice(0, 5)));
+export function redundantSentence(text) {
+  const parts = String(text || '').replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+/u).filter(Boolean);
+  const seen = new Set();
+  for (let i = 0; i < parts.length; i++) {
+    const w = stems(parts[i]);
+    if (i > 0 && w.size >= 4) {
+      let known = 0;
+      for (const x of w) if (seen.has(x)) known++;
+      if (known / w.size >= REDUNDANT_SHARE) return i;
+    }
+    for (const x of w) seen.add(x);
+  }
+  return 0;
+}
+
+/**
  * Coupe au dernier point complet (. ! ? …), au plus `maxSentences` phrases.
  * Une fin de phrase coupée par le plafond de jetons disparaît. Chaîne vide s’il n’y a aucune phrase finie.
  */
