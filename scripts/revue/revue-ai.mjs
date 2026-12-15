@@ -79,6 +79,10 @@ export function itemsPrompt(batch) {
     '(« cherche à comprendre », « mieux comprendre », « souhaite ainsi »). ' +
     'N’invente rien : aucun chiffre, nom propre, citation ni date qui ne figure pas dans le texte, ' +
     'aucun guillemet, jamais « demain », « hier », « aujourd’hui » ni « week-end ». ' +
+    // Banc d'essai du 15 déc. 2026 : GPT-OSS écrivait « cent six », « soixante-dix » (refusés par le garde-fou des
+    // chiffres), en *italique*, et parfois au-delà de la longueur permise.
+    'Écris tout nombre en chiffres comme dans le texte (106, 70), jamais en lettres, sans aucune mise en forme (ni astérisque ni italique), ' +
+    'au plus 500 caractères par article. ' +
     'Un article en anglais est résumé en français. Garde comme sujet la personne ou l’organisation nommée dans le titre, ' +
     'ne la remplace jamais par une autre personne du chapô, et n’affirme rien que le texte ne dit pas. ' +
     'Choisis aussi un thème parmi : ' + TOPICS.join(', ') + '.\n' +
@@ -157,7 +161,7 @@ export async function aiReview(items, { env = process.env, fetchImpl = fetch, ba
     const refused = [];
     for (const [k, x] of batch.entries()) {
       const a = rows.find(e => Number(e?.n) === k + 1) || rows[k];
-      const raw = typeof a?.resume === 'string' ? a.resume.replace(/\s+/g, ' ').trim().replace(/^[«"“]\s*|\s*[»"”]$/g, '') : '';
+      const raw = typeof a?.resume === 'string' ? a.resume.replace(/\*+/g, '').replace(/\s+/g, ' ').trim().replace(/^[«"“]\s*|\s*[»"”]$/g, '') : '';
       const resume = cutAtLastSentence(raw, 3) || raw;
       const theme = TOPIC_TO_THEME[a?.theme] || out.items[x.id]?.theme || '';
       const got = await polish(x, accept(x, resume, theme));
