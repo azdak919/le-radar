@@ -1,12 +1,35 @@
 {
-  "at": "2026-12-15T01:09:20.668Z",
+  "at": "2026-12-15T02:41:02.305Z",
   "cards": 1405,
-  "probedCards": 8,
+  "probedCards": 145,
   "queueDeferred": 0,
-  "urls": 7,
-  "broken": 1,
+  "urls": 134,
+  "broken": 3,
   "repaired": 1,
   "items": [
+    {
+      "source": "La Griffe",
+      "title": "Record battu ! Le plus jeune champion de la Formula 1 : un résumé de saison",
+      "link": "https://journallagriffe.ca/2026/12/record-battu-le-plus-jeune-champion-de-la-formula-1-un-resume-de-saison/",
+      "field": "image",
+      "variant": "",
+      "url": "https://journallagriffe.ca/wp-content/uploads/2026/12/kimi-flag.webp",
+      "status": 0,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Impact Campus",
+      "title": "STEP : vers une grève pour la fin de session?",
+      "link": "https://impactcampus.ca/actualites/step-vers-une-greve-pour-la-fin-de-session/",
+      "field": "image",
+      "variant": "",
+      "url": "http://impactcampus.ca/wp-content/uploads/2026/11/step.png",
+      "status": 403,
+      "type": "text/html; charset=utf-8",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "The Campus",
       "title": "Battling Adversity",
