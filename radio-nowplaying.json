@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:37:48.418Z",
+  "updatedAt": "2026-12-15T01:37:41.190Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T00:37:08.520Z"
+      "checkedAt": "2026-12-15T01:36:59.476Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T00:37:21.684Z"
+      "checkedAt": "2026-12-15T01:37:12.905Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Dykes on Mykes",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
-      },
-      "next": {
         "title": "Underground Sounds",
         "source": "api-live",
         "start": "20:00",
         "end": "22:00"
       },
+      "next": {
+        "title": "Drastic Plastic",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "23:00"
+      },
       "track": "",
-      "showTitle": "Dykes on Mykes",
+      "showTitle": "Underground Sounds",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,66 +74,66 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T00:37:24.161Z"
+      "checkedAt": "2026-12-15T01:37:16.308Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Monday Mass with Father Kate",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/monday-mass-with-father-kate"
-      },
-      "next": {
         "title": "In The Garage",
         "source": "schedule-live",
         "start": "20:00",
         "end": "21:00",
         "url": "http://www.cjlo.com/shows/in-the-garage"
       },
+      "next": {
+        "title": "LEKTOR DECODER",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/lektor-decoder"
+      },
       "track": "",
-      "showTitle": "Monday Mass with Father Kate",
+      "showTitle": "In The Garage",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T00:37:38.595Z"
+      "checkedAt": "2026-12-15T01:37:30.405Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le terrain sportif",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "20:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/soccersports"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le terrain sportif",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T00:37:39.689Z"
+      "checkedAt": "2026-12-15T01:37:31.323Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Bitume",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00",
-        "slug": "bitume"
-      },
+      "current": null,
       "next": {
         "title": "Les rois de l'arène",
         "source": "schedule",
@@ -141,10 +141,10 @@
         "end": "07:00",
         "url": "https://www.choq.ca/balados/les-rois-de-larene"
       },
-      "track": "Maryze - SHY PRTY GRL",
-      "showTitle": "Bitume",
+      "track": "Rosario Caméléon - Puppy Loop Hole",
+      "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
         "api-live",
         "schedule"
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T00:37:48.068Z"
+      "checkedAt": "2026-12-15T01:37:40.839Z"
     }
   }
 }
