@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-15T21:37:24.684Z",
+  "updatedAt": "2026-12-15T22:37:29.045Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, j'arrive!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/",
-        "special": true
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "CATHJO FAIT DE LA RADIO",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://chyz.ca/emission/la-plug/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, j'arrive!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "schedule-live"
+        "schedule-live",
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T21:36:44.199Z"
+      "checkedAt": "2026-12-15T22:36:46.627Z"
     },
     "cism": {
       "id": "cism",
@@ -56,25 +56,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T21:36:57.560Z"
+      "checkedAt": "2026-12-15T22:36:59.899Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Montreal Sessions",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
-      },
-      "next": {
         "title": "Off The Hour: Local Journalism Stories",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00"
       },
+      "next": {
+        "title": "Prison Radio",
+        "source": "api-live",
+        "start": "18:00",
+        "end": "19:00"
+      },
       "track": "",
-      "showTitle": "Montreal Sessions",
+      "showTitle": "Off The Hour: Local Journalism Stories",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,34 +82,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T21:37:00.127Z"
+      "checkedAt": "2026-12-15T22:37:02.648Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Bikini Brrroadcast",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
-      },
-      "next": {
         "title": "The Alley",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/the-alley"
       },
+      "next": {
+        "title": "feminemix",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/feminemix"
+      },
       "track": "",
-      "showTitle": "Bikini Brrroadcast",
+      "showTitle": "The Alley",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T21:37:14.487Z"
+      "checkedAt": "2026-12-15T22:37:17.015Z"
     },
     "cfak": {
       "id": "cfak",
@@ -130,18 +130,12 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T21:37:15.951Z"
+      "checkedAt": "2026-12-15T22:37:18.185Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Passion Psy",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "slug": "passion-psy"
-      },
+      "current": null,
       "next": {
         "title": "Le Studio",
         "source": "api-live",
@@ -149,8 +143,8 @@
         "end": "19:00",
         "slug": "live"
       },
-      "track": "Episode - Épisode 7",
-      "showTitle": "Passion Psy",
+      "track": "Shygirl - Alyse",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -160,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T21:37:24.333Z"
+      "checkedAt": "2026-12-15T22:37:28.695Z"
     }
   }
 }
