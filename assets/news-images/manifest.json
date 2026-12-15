@@ -11,46 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "934bf524437fb86d": {
-      "local": "assets/news-images/934bf524437fb86d.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2018/01/IMG_0081.jpg",
-      "host": "theconcordian.com",
-      "bytes": 77135,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:12.880Z",
-      "via": "origin",
-      "nameKey": "img_0081.jpg"
-    },
-    "04193d41c67f9ea9": {
-      "local": "assets/news-images/04193d41c67f9ea9.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Dove-Cameron-FINAL-GIRL.png",
-      "host": "theconcordian.com",
-      "bytes": 102029,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-17T10:04:12.576Z",
-      "via": "resize-proxy",
-      "nameKey": "dove-cameron-final-girl.png"
-    },
-    "a5d35385efd28c25": {
-      "local": "assets/news-images/a5d35385efd28c25.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/georgios-pantazopolous.png",
-      "host": "theconcordian.com",
-      "bytes": 216150,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-17T10:04:12.634Z",
-      "via": "resize-proxy",
-      "nameKey": "georgios-pantazopolous.png"
-    },
-    "a3f828284e367373": {
-      "local": "assets/news-images/a3f828284e367373.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Lil-Baby-FRESH.png",
-      "host": "theconcordian.com",
-      "bytes": 233420,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-17T10:04:12.687Z",
-      "via": "resize-proxy",
-      "nameKey": "lil-baby-fresh.png"
-    },
     "426e8bffe1cefa87": {
       "local": "assets/news-images/426e8bffe1cefa87.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/10/IMG_0876.jpeg",
@@ -100,16 +60,6 @@
       "updatedAt": "2026-11-20T17:57:08.615Z",
       "via": "origin",
       "nameKey": "mirror_lake_on_muskoka_line_i0021644.jpeg"
-    },
-    "3bfd300673b996c6": {
-      "local": "assets/news-images/3bfd300673b996c6.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/DSC06398.jpg",
-      "host": "theconcordian.com",
-      "bytes": 127196,
-      "contentType": "image/webp",
-      "updatedAt": "2026-11-20T17:57:15.613Z",
-      "via": "photon-resize",
-      "nameKey": "dsc06398.jpg"
     },
     "97d23e97e2696bf1": {
       "local": "assets/news-images/97d23e97e2696bf1.webp",
@@ -3349,10 +3299,50 @@
       "updatedAt": "2026-12-15T20:40:27.264Z",
       "via": "resize-proxy",
       "nameKey": "isabelle-gagnon.jpg"
+    },
+    "7a45f84c195316c6": {
+      "local": "assets/news-images/7a45f84c195316c6.webp",
+      "remote": "https://i0.wp.com/journallagriffe.ca/wp-content/uploads/2026/12/istockphoto-1409722748-612x612-1.jpg?fit=612%2C408&ssl=1",
+      "host": "i0.wp.com",
+      "bytes": 31688,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-15T23:39:43.649Z",
+      "via": "origin",
+      "nameKey": "istockphoto-1409722748-612x612-1.jpg"
+    },
+    "ac1bf7de9881c0bc": {
+      "local": "assets/news-images/ac1bf7de9881c0bc.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/Image.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 217054,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-15T23:39:43.880Z",
+      "via": "origin",
+      "nameKey": "image.jpg"
+    },
+    "a41d5e924a0163c5": {
+      "local": "assets/news-images/a41d5e924a0163c5.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/DSC0283-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 208095,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-15T23:39:43.888Z",
+      "via": "origin",
+      "nameKey": "dsc0283.jpg"
+    },
+    "5edb0c12acd4c285": {
+      "local": "assets/news-images/5edb0c12acd4c285.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/17_emotions-et-militantisme.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 289578,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-15T23:39:49.629Z",
+      "via": "photon-resize",
+      "nameKey": "17_emotions-et-militantisme.jpg"
     }
   },
-  "updatedAt": "2026-12-15T22:09:00.982Z",
-  "count": 344,
+  "updatedAt": "2026-12-15T23:39:49.653Z",
+  "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -5032,16 +5022,16 @@
       "at": "2026-11-19T22:38:33.312Z"
     },
     "a5d35385efd28c25": {
-      "reason": "failed",
-      "at": "2026-11-20T17:57:15.682Z"
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.645Z"
     },
     "a3f828284e367373": {
-      "reason": "failed",
-      "at": "2026-11-20T17:57:16.345Z"
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.643Z"
     },
     "04193d41c67f9ea9": {
-      "reason": "failed",
-      "at": "2026-11-20T17:57:17.591Z"
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.641Z"
     },
     "c14a4773dda7bfda": {
       "reason": "budget",
@@ -6930,6 +6920,22 @@
     "b53459291b41afb7": {
       "reason": "budget",
       "at": "2026-12-15T20:40:36.312Z"
+    },
+    "1b9545f9071be45d": {
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.634Z"
+    },
+    "bfa00b766232fb0c": {
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.638Z"
+    },
+    "934bf524437fb86d": {
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.648Z"
+    },
+    "3bfd300673b996c6": {
+      "reason": "budget",
+      "at": "2026-12-15T23:39:49.650Z"
     }
   }
 }
