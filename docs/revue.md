@@ -15,7 +15,9 @@ auteurs crédités. Sport étudiant et médias étudiants seulement, jamais de s
 | --- | --- |
 | `data/revue/config.json` | Interrupteur `publish`, heures des éditions, fenêtres, limites (articles, radio, sport, IA). |
 | `scripts/revue/revue-lib.mjs` | Fenêtres horaires (heure de Montréal, DST), sélection des articles, thèmes, radio, sport, garde anti-hallucination, validation. |
-| `scripts/revue/revue-ai.mjs` | Résumés de deux ou trois phrases et amorce éditoriale par Workers AI (`@cf/meta/llama-3.3-70b-instruct-fp8-fast`, forfait gratuit, plafond de neurones). |
+| `scripts/revue/revue-ai.mjs` | Résumés de deux ou trois phrases et amorce éditoriale : cascade d’IA à poids ouverts, forfaits gratuits seulement (Groq GPT-OSS 120B, Google Gemma 4 31B, Workers AI Llama 3.3 70B), puis chapô. |
+| `scripts/revue/revue-langue.mjs` | Relecture du français des résumés par LanguageTool (libre, service Docker du workflow) : accords corrigés, mot hors du français refusé. |
+| `scripts/revue/revue-textes-apercu.mjs` | Banc d’essai : les mêmes articles résumés par chaque modèle disponible, côte à côte en commentaire de PR. |
 | `scripts/revue/revue-render.js` | Page (chrome du site), index des archives, JSON-LD `NewsArticle`, sitemap Google News, entrées RSS. |
 | `scripts/revue/revue-weather.mjs` | Prévisions ECCC (Datamart MSC, fichiers citypage XML) lues à la production de l’édition. |
 | `scripts/revue/revue-games.js` | Sudoku et mots cachés déterministes (graine = date + édition), avec solutions. |
@@ -233,10 +235,33 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
    Un article anglais dont le modèle a produit un français valide le garde ; sinon il reste une citation.
    Rejeté aussi s’il se répète (`redundantSentence` : une phrase dont 75 % des mots pleins sont déjà dans les
    précédentes, réglé sur les 185 résumés publiés au 14 déc. 2026) ou s’il ne dit rien (« semblables ou différentes »).
-3. IA indisponible (secrets absents, erreur, quota de 10 000 neurones/jour, HTTP 429 ou 403) : même repli.
-   Le modèle est llama 3.3 70B sur le forfait gratuit Workers AI. Un passage s’arrête à 1 800 neurones estimés
-   (deux éditions ≈ 3 600, sous les 10 000 du jour, sans facturation à l’usage). Au-delà, chapô.
-4. Avant écriture : tout lien de la page qui ne vient pas du modèle fait échouer l’écriture.
+3. **Cascade d’IA gratuites** (15 déc. 2026, `revue-ai.mjs`) : des modèles à poids ouverts, sur des forfaits
+   gratuits seulement, du meilleur au repli. Un fournisseur ne sert que si son secret est posé dans le dépôt :
+   - **Groq, GPT-OSS 120B** (OpenAI, Apache 2.0) — secret `GROQ_API_KEY` (compte gratuit sur console.groq.com, sans
+     carte). 100 requêtes et 200 000 jetons par jour, 10 requêtes et 8 000 jetons par minute : 20 s entre deux appels
+     (`REVUE_GROQ_GAP_MS`). Une édition fait de 3 à 7 appels.
+   - **Google AI Studio, Gemma 4 31B** (poids ouverts) — secret `GEMINI_API_KEY` (aistudio.google.com, sans carte).
+     Quota par projet, affiché dans AI Studio. Au forfait gratuit, Google peut se servir des requêtes pour ses
+     produits : ce sont des extraits d’articles déjà publiés.
+   - **Cloudflare Workers AI, Llama 3.3 70B** — secrets `CLOUDFLARE_AI_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`, comme
+     avant. Un passage s’arrête à 1 800 neurones estimés (10 000 par jour). `REVUE_WORKERS_MODEL` peut nommer un
+     autre modèle (GPT-OSS 120B ou Mistral Small 3.1 coûtent 3 à 4 fois moins de neurones), par la route
+     compatible OpenAI de Cloudflare.
+
+   Quota (429), forfait (402/403) ou deux échecs : fournisseur suivant pour le reste du passage. Un résumé refusé
+   par les garde-fous est redemandé une fois au fournisseur suivant. Tous en échec : chapô, comme avant. Le modèle
+   qui a écrit le plus de résumés signe l’édition (`generator`, ours : « IA ouverte (GPT-OSS 120B et Llama 3.3
+   70B) »). `REVUE_AI_PROVIDERS=groq,workers` restreint ou réordonne ; `REVUE_AI=off` coupe tout.
+4. **Relecture du français** (`revue-langue.mjs`) : LanguageTool (libre, LGPL), en service Docker des workflows qui
+   appellent l’IA (image épinglée par empreinte), relit chaque résumé et l’amorce sur le runner ; aucun texte ne sort.
+   Une faute de grammaire en minuscules avec une seule correction proposée est corrigée. Un mot inconnu en
+   minuscules qui n’est pas repris d’une source française (« championnats nationals », traduction ratée) fait
+   refuser le résumé, redemandé au fournisseur suivant. Noms propres, style et typographie ne sont jamais touchés.
+   Serveur injoignable : pas de relecture, rien de bloqué.
+5. **Banc d’essai** (*Revue — aperçu des huit textes*, sur toute PR qui touche l’IA) : les mêmes articles de
+   référence résumés par chaque modèle disponible, en lots de 4, côte à côte en commentaire de PR, avec les refus
+   et les corrections. Pour choisir l’ordre de la cascade sur pièces.
+6. Avant écriture : tout lien de la page qui ne vient pas du modèle fait échouer l’écriture.
 
 ## Activer la publication (décision de Charles)
 

@@ -21,6 +21,12 @@ export const RESUME_MAX_CHARS = 560;
 export const NEURONS_IN_PER_M = 26668;
 export const NEURONS_OUT_PER_M = 204805;
 export const NEURON_BUDGET_PER_RUN = 1800;
+/** Neurones par million de jetons [entrée, sortie] des autres modèles de Workers AI essayés (même page, déc. 2026). */
+export const NEURONS_PER_M = {
+  'llama-3.3-70b-instruct-fp8-fast': [NEURONS_IN_PER_M, NEURONS_OUT_PER_M],
+  'gpt-oss-120b': [31818, 68182],
+  'mistral-small-3.1-24b-instruct': [31876, 50488],
+};
 
 const fold = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -194,8 +200,10 @@ export function chapoExtract(text, title = '', { maxSentences = 3 } = {}) {
 }
 
 /** Estimation haute : 1 jeton pour 3 caractères, et toute la sortie demandée. */
-export function estimateNeurons(inputChars, outputTokens) {
+export function estimateNeurons(inputChars, outputTokens, model = '') {
   const inn = Math.ceil(Math.max(0, inputChars) / 3);
   const out = Math.max(0, outputTokens);
-  return (inn / 1e6) * NEURONS_IN_PER_M + (out / 1e6) * NEURONS_OUT_PER_M;
+  // Modèle inconnu : tarif de Llama 3.3 70B, le plus cher en sortie (estimation haute).
+  const [pin, pout] = NEURONS_PER_M[String(model).split('/').pop()] || [NEURONS_IN_PER_M, NEURONS_OUT_PER_M];
+  return (inn / 1e6) * pin + (out / 1e6) * pout;
 }
