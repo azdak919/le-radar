@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:42:43.334Z",
+  "updated": "2026-12-15T12:13:38.969Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7985,12 +7985,24 @@
       "via": "save-page-now",
       "source": "Le Club-École",
       "snapshot": "https://web.archive.org/web/20261214094116/https://leclubecole.com/la-degringolade-continue-pour-les-canadiens-de-montreal/"
+    },
+    "https://leclubecole.com/shedeur-sanders-la-reponse-que-les-browns-de-cleveland-attendent-depuis-trop-longtemps/": {
+      "at": "2026-12-15T12:12:09.868Z",
+      "via": "save-page-now",
+      "source": "Le Club-École",
+      "snapshot": "https://web.archive.org/web/20261215121151/https://leclubecole.com/shedeur-sanders-la-reponse-que-les-browns-de-cleveland-attendent-depuis-trop-longtemps/"
+    },
+    "https://leclubecole.com/le-championnat-mondial-junior-approche-a-grands-pas/": {
+      "at": "2026-12-15T12:12:38.677Z",
+      "via": "save-page-now",
+      "source": "Le Club-École",
+      "snapshot": "https://web.archive.org/web/20261215121218/https://leclubecole.com/le-championnat-mondial-junior-approche-a-grands-pas/"
     }
   },
   "stats": {
-    "total": 1395,
+    "total": 1397,
     "lastRun": {
-      "saved": 1,
+      "saved": 2,
       "skipped": 0,
       "failed": 5,
       "stoppedEarly": true
@@ -8070,17 +8082,19 @@
     "Impact Campus": {
       "host": "impactcampus.ca",
       "pages": 42,
-      "checkedAt": "2026-12-07T14:10:20.567Z"
+      "checkedAt": "2026-12-07T14:10:20.567Z",
+      "stale": true
     },
     "The Concordian": {
       "host": "theconcordian.com",
       "pages": 122,
-      "checkedAt": "2026-12-06T22:28:46.824Z"
+      "checkedAt": "2026-12-06T22:28:46.824Z",
+      "stale": true
     },
     "La Griffe": {
       "host": "journallagriffe.ca",
       "pages": 1,
-      "checkedAt": "2026-12-08T04:37:16.830Z"
+      "checkedAt": "2026-12-15T12:11:44.369Z"
     },
     "Le Club-École": {
       "host": "leclubecole.com",
