@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:37:40.311Z",
+  "updatedAt": "2026-12-15T03:37:24.499Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T02:37:13.311Z"
+      "checkedAt": "2026-12-15T03:36:55.263Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T02:37:14.500Z"
+      "checkedAt": "2026-12-15T03:36:56.662Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Underground Sounds",
-        "source": "api-live",
-        "start": "20:00",
-        "end": "22:00"
-      },
-      "next": {
         "title": "Drastic Plastic",
         "source": "api-live",
         "start": "22:00",
         "end": "23:00"
       },
+      "next": {
+        "title": "27th Hr.",
+        "source": "api-live",
+        "start": "23:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Underground Sounds",
+      "showTitle": "Drastic Plastic",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,61 +74,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T02:37:16.965Z"
+      "checkedAt": "2026-12-15T03:36:59.960Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "LEKTOR DECODER",
-        "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/lektor-decoder"
-      },
-      "next": {
         "title": "Past Tense",
         "source": "schedule-live",
         "start": "22:00",
         "end": "23:00",
         "url": "http://www.cjlo.com/shows/past-tense"
       },
+      "next": {
+        "title": "CJLO's Alternative Mega Mix",
+        "source": "schedule-live",
+        "start": "23:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+      },
       "track": "",
-      "showTitle": "LEKTOR DECODER",
+      "showTitle": "Past Tense",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T02:37:30.590Z"
+      "checkedAt": "2026-12-15T03:37:14.382Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Le terrain sportif",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/soccersports"
-      },
+      "current": null,
       "next": {
         "title": "Les nuits CFAK",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "00:00",
         "end": "06:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
-      "showTitle": "Le terrain sportif",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T02:37:31.466Z"
+      "checkedAt": "2026-12-15T03:37:15.808Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "07:00",
         "url": "https://www.choq.ca/balados/les-rois-de-larene"
       },
-      "track": "Nicole Sabouné - Lubnan",
+      "track": "Andrike$ Black - REPETITION",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +147,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T02:37:39.960Z"
+      "checkedAt": "2026-12-15T03:37:24.148Z"
     }
   }
 }
