@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-15T06:51:49.864Z",
+  "updated": "2026-12-15T08:09:52.494Z",
   "total": 1405,
-  "withPhoto": 1245,
-  "withStock": 140,
+  "withPhoto": 1254,
+  "withStock": 138,
   "withCampusBank": 119,
-  "fullyCovered": 1353,
-  "leadReadyPhotos": 1319,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 0,
-  "stockSearches": 4,
-  "stockFound": 15,
-  "campusBankFound": 13,
+  "fullyCovered": 1359,
+  "leadReadyPhotos": 1323,
+  "pageScraped": 13,
+  "photosRecovered": 13,
+  "imagesCleared": 2,
+  "stockSearches": 8,
+  "stockFound": 18,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -37,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
+      "reason": "no-stock-match",
+      "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif"
     }
   ]
 }

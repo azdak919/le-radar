@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-15T06:52:49.770Z",
+  "updated": "2026-12-15T08:11:52.975Z",
   "total": 1405,
   "withImage": 1244,
   "withCredit": 1244,
   "cited": 867,
-  "pending": 246,
+  "pending": 243,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
