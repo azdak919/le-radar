@@ -198,13 +198,20 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   en hauteur et 30 % en largeur) et l’avertit sinon. Du 12 au 14 déc. 2026, la règle fit-2 du Tabloïd et de l’A3
   mettait la météo en 4 colonnes et superposait les lignes des villes (56 à 118 mots par PDF) ; règle retirée.
   Sans `pdftotext`, aucun contrôle, jamais un blocage.
+- **Typographie française** (`scripts/revue/revue-typo.js`, 15 déc. 2026, relecture des PDF) : dans le texte de la
+  page, des PDF, des carrousels et de la vidéo, une espace déjà présente devant « : ; ? ! » et « » », après « « »,
+  entre un nombre et « % », « h » ou « $ », dans « 10 h 30 » et entre une équipe et son score devient insécable (plus
+  de « % » ni de score seul en tête de ligne). On n'ajoute aucune espace : les titres anglais restent tels quels.
+  Crédits « Photo: » → « Photo : » ; dans un extrait, guillemets droits → “ ” et guillemet resté ouvert refermé.
+  « Étudiante » du bandeau en 700 : aucune graisse absente des polices du site (en 800 synthétique, l'accent du É se
+  perdait dans le PDF).
 - **Livret à plier de la revue de la semaine** (`livret.pdf`, bouton « Livret à plier (11 × 17, recto verso) »,
   `scripts/revue/revue-livret.mjs`) : toute l’édition, météo et radio comprises, en pages Lettre imposées deux par
   deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (8 pages : recto [8 | 1] et verso [2 | 7], puis
   [6 | 3] et [4 | 5]). Les lecteurs l’impriment recto verso et le plient, sans rien régler ; à l’écran, l’ordre des
-  pages est donc celui de l’imprimeur. Chaque face porte dans la marge du haut sa consigne (feuille 1 ou 2, recto
-  ou verso, retourner sur le bord court, glisser la feuille 2 dans la feuille 1, plier, agrafer) et des repères de
-  pli en pointillé ; le menu PDF de la page répète ce mode d’emploi. Le **PDF Lettre** reste la version dans l’ordre, pour qui n’aime pas les
+  pages est donc celui de l’imprimeur. Chaque face porte, discrètement dans la marge du haut (5 pt gris clair), sa
+  consigne (« Livret 1/2 verso · feuille 2 dans la feuille 1, plier au pointillé, agrafer ») et de fins repères de
+  pli en pointillé ; le menu PDF de la page répète ce mode d’emploi en une ligne. Le **PDF Lettre** reste la version dans l’ordre, pour qui n’aime pas les
   livrets (15 déc. 2026). Un cahier compte un multiple de 4 pages : `revue-pdfs.mjs` part de la version la plus
   aérée (photos et texte plus grands, suites des articles) vers la plus serrée et garde la première qui tombe juste,
   pages pleines ; sinon la plus courte, complétée de pages blanches à la fin. Imposition vectorielle sans dépendance

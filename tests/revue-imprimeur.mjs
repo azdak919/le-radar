@@ -148,10 +148,10 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   const plain = sp.replace(/<span class="revue-emoji"[^>]*>[^<]*<\/span> /g, '');
   assert.match(plain, /Matchs du sam\. 5 au ven\. 11 déc\. Gagnant en gras/, 'période sans « déc.. »');
   assert.ok(plain.indexOf('Hockey universitaire féminin D1') < plain.indexOf('Basketball collégial'), 'universitaire d’abord');
-  assert.match(plain, /<b class="revue-res__win">Cheminots \(Saint-Jérôme\) 69<\/b>, Blues \(Dawson\) 63/, 'gagnant d’abord, en gras, même listé second');
+  assert.match(plain, /<b class="revue-res__win">Cheminots \(Saint-Jérôme\)\u00a069<\/b>, Blues \(Dawson\)\u00a063/, 'gagnant d’abord, en gras, même listé second');
   assert.match(plain, /Hockey universitaire féminin D1 · <time class="revue-res__day" datetime="2026-12-05">sam\. 5 déc\.<\/time><\/h4>/, 'un seul jour : date dans l’intertitre');
   assert.match(plain, /<li><time class="revue-res__day" datetime="2026-12-11">ven\. 11 déc\.<\/time> /, 'plusieurs jours : date en tête de ligne');
-  assert.match(plain, /A \(X\) 1, B \(Y\) 1 <span class="revue-res__tie">\(nul\)<\/span>/);
+  assert.match(plain, /A \(X\)\u00a01, B \(Y\)\u00a01 <span class="revue-res__tie">\(nul\)<\/span>/);
   assert.doesNotMatch(plain, /Final|Basketball \(F\)|revue-league/, 'plus de « Final », de « (F) » ni de ligue sur chaque ligne');
   // Solutions de l'édition elle-même, imprimées sous les grilles (15 déc. 2026 : renvoyées à la prochaine revue, elles
   // manquaient dans un PDF imprimé seul, et toute la revue de la semaine du 12 déc. en était privée).
@@ -162,7 +162,7 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   // Deux offres pour la semaine (15 déc. 2026) : le PDF Lettre dans l'ordre, et le livret complet à plier (imposé).
   assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>Livret à plier \(11 × 17, recto verso\)</);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
-  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /revue-pdf__hint">Livret : imprimez recto verso[^<]*glissez la feuille 2 dans la feuille 1, pliez au centre/, 'mode d’emploi du livret sous le lien');
+  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>[^<]*<\/a><\/li>\s*<li class="revue-pdf__hint">Recto verso, bord court[ \u00a0]; feuille 2 dans la feuille 1, plier, agrafer\./, 'mode d’emploi du livret sous le lien');
   const pdfs = fs.readFileSync('scripts/revue/revue-pdfs.mjs', 'utf8');
   assert.match(pdfs, /imposeBooklet\(chosen\.buf\)/, 'livret imposé pour le pliage');
   assert.doesNotMatch(pdfs, /livret-cut|LIVRET_MAX_CUT/, 'livret complet : aucun article, ni météo ni radio, retiré');
@@ -174,6 +174,22 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.match(css, /\.revue-flag__etudiante \{[^}]*font-weight: 700;/, '« Étudiante » en 700 : en 800 synthétique, l’accent du É disparaissait du PDF');
   assert.doesNotMatch(css, /font-weight: [89]00/, 'aucune graisse absente des polices du site');
   assert.match(R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8'))), /Gratuit · le-radar\.ca\/revues</, 'adresse des revues : /revues');
+  // Typographie française (15 déc. 2026, relecture des PDF) : espaces insécables, crédits, guillemets.
+  {
+    const Ty = require('../scripts/revue/revue-typo.js');
+    assert.equal(Ty.frSpaces('En tête : « Titre ? » · 60 % · de 10 h 30 à 12 h ; fin !'), 'En tête\u00a0: «\u00a0Titre\u00a0?\u00a0» · 60\u00a0% · de 10\u00a0h\u00a030 à 12\u00a0h\u00a0; fin\u00a0!');
+    assert.equal(Ty.frSpaces('like moss? What'), 'like moss? What', 'aucune espace ajoutée (titres anglais)');
+    assert.equal(Ty.frSpacesHtml('<a href="x" title="a : b">a : b</a><style>.x :is(p){}</style>'), '<a href="x" title="a : b">a\u00a0: b</a><style>.x :is(p){}</style>', 'ni attributs ni CSS');
+    assert.equal(Ty.creditFr('Photo: Cléo Clamen'), 'Photo : Cléo Clamen');
+    assert.equal(Ty.creditFr('photos :Jane'), 'Photos : Jane');
+    assert.equal(Ty.creditFr('Image via Pinterest'), 'Image via Pinterest');
+    assert.equal(Ty.quoteInner('"It\'s great," he said. "It\'s like my favourite game, I think.'), '“It\'s great,” he said. “It\'s like my favourite game, I think.”', 'guillemet ouvert refermé');
+    assert.equal(Ty.quoteInner('and so on." Then'), '“and so on.” Then', 'fermant sans ouvrant');
+    const page = R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8')));
+    const body = page.slice(page.indexOf('<main'), page.lastIndexOf('</main>')).replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '');
+    assert.doesNotMatch(body, / [:;?!»]| %|« |\d h\b/, 'plus d’espace sécable devant la ponctuation double, « % » ou « h »');
+    assert.doesNotMatch(page, /<figcaption>Photo:/, 'crédits « Photo : »');
+  }
   // Photos d'article (15 déc. 2026) : sur toute la colonne au-dessus du titre, plus de vignette flottée qui écrasait le titre.
   const photos = css.slice(css.indexOf("Photos d'article à l'impression"));
   assert.ok(photos.length < css.length, 'bloc des photos d’article présent');
@@ -245,16 +261,15 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
       // Mots des pages (sous la marge du haut ; la consigne du livret y occupe les 20 premiers points).
       const where = (pg, t) => Number([...pg.matchAll(/xMin="([\d.]+)" yMin="([\d.]+)"[^>]*>([^<]*)</g)].find((m) => Number(m[2]) > 30 && m[3] === t)?.[1]);
       const text = (pg) => [...pg.matchAll(/>([^<]+)<\/word>/g)].map((m) => m[1]).join(' ');
-      assert.match(text(pages[0]), /Livret · feuille 1 sur 1 · recto\. Imprimez recto verso en retournant la feuille sur le bord court\./, 'consigne au recto');
-      assert.match(text(pages[1]), /verso\. Pliez au centre, sur les repères en pointillé, et agrafez au pli\./, 'consigne au verso');
+      assert.match(text(pages[0]), /Livret 1\/1 recto · recto verso, bord court/, 'consigne au recto');
+      assert.match(text(pages[1]), /Livret 1\/1 verso · plier au pointillé, agrafer/, 'consigne au verso');
       // Recto : [blanche | 1] ; verso : [2 | 3].
       assert.ok(where(pages[0], '1') > 612, 'page 1 à droite du recto');
       assert.ok(where(pages[1], '2') < 612 && where(pages[1], '3') > 612, 'pages 2 et 3 au verso');
     } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   }
   assert.throws(() => imposeBooklet(Buffer.from('%PDF-1.4\nrien\n')), /startxref/);
-  assert.deepEqual(foldNotes(2).map((t) => t.slice(0, 33)), ['Livret · feuille 1 sur 2 · recto.', 'Livret · feuille 1 sur 2 · verso.', 'Livret · feuille 2 sur 2 · recto.', 'Livret · feuille 2 sur 2 · verso.']);
-  assert.match(foldNotes(2)[1], /Glissez la feuille 2 dans la feuille 1, puis pliez au centre/);
+  assert.deepEqual(foldNotes(2), ['Livret 1/2 recto · recto verso, bord court', 'Livret 1/2 verso · feuille 2 dans la feuille 1, plier au pointillé, agrafer', 'Livret 2/2 recto · recto verso, bord court', 'Livret 2/2 verso · feuille 2 dans la feuille 1, plier au pointillé, agrafer']);
   assert.ok(!imposeBooklet(src, { notes: false }).toString('latin1').includes('/LvF'), 'sans consignes sur demande');
 }
 

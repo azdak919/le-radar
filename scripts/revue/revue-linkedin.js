@@ -16,7 +16,9 @@ const W = 1080, H = 1350;
 // Instagram (29 nov. 2026, Charles) : mêmes pages en 3:4 1080 × 1440, le format natif du fil (comme la grille de La une).
 const IG_W = 1080, IG_H = 1440;
 
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const { frSpaces, creditFr } = require('./revue-typo.js');
+// Espaces insécables du français (revue-typo.js) : « quel prix ? » ne laisse jamais « ? » seul en tête de ligne.
+const esc = (s) => frSpaces(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const frDate = (day) => {
   const d = new Date(`${day}T12:00:00Z`);
   return Number.isFinite(d.getTime()) ? new Intl.DateTimeFormat('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d) : '';
@@ -43,7 +45,7 @@ const REVUES_URL = 'https://le-radar.ca/revues/';
 const clip = (s, n) => { const t = String(s || '').trim(); return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; };
 
 function articlePage(it, i, total, model) {
-  const img = it.image ? `<div class="li-photo"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(it.credit)}</span>` : ''}</div>` : '';
+  const img = it.image ? `<div class="li-photo"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(creditFr(it.credit))}</span>` : ''}</div>` : '';
   const kicker = [it.theme, it.source, it.institution].filter(Boolean).map(esc).join(' · ');
   const text = it.resume || it.excerpt || '';
   return `<section class="li-page li-article${img ? '' : ' li-article--noimg'}">
@@ -199,7 +201,7 @@ function dropBrokenCoverCards() {
 }
 
 function tiktokArticlePage(it, model) {
-  const img = it.image ? `<div class="li-photo li-photo-full"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(it.credit)}</span>` : ''}</div>` : '';
+  const img = it.image ? `<div class="li-photo li-photo-full"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(creditFr(it.credit))}</span>` : ''}</div>` : '';
   const kicker = [it.theme, it.source, it.institution].filter(Boolean).map(esc).join(' · ');
   const text = it.resume || it.excerpt || '';
   return `<section class="li-page li-article${img ? '' : ' li-article--noimg'}">

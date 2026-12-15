@@ -1,8 +1,8 @@
 // Livret de la revue de la semaine : les pages Lettre (8,5 × 11 po) imposées deux par deux sur des feuilles 11 × 17 po,
 // dans l'ordre d'un cahier plié au centre (8 pages : [8 | 1] [2 | 7] puis [6 | 3] [4 | 5]). Imprimé recto verso et plié,
 // il se lit comme un journal (14 déc. 2026, avis d'imprimeur). Ce sont les lecteurs qui l'impriment (15 déc.) : chaque
-// face porte, dans la marge du haut, sa consigne (feuille, recto ou verso, comment assembler et plier) et des repères de
-// pli en pointillé au centre, en haut et en bas.
+// face porte, discrètement dans la marge du haut, sa consigne (feuille, recto ou verso, comment assembler et plier) et
+// de fins repères de pli en pointillé au centre, en haut et en bas.
 //
 // Aucune dépendance : chaque page du PDF de Chromium (xref classique, sans flux d'objets) devient un XObject de
 // formulaire, vectoriel, posé sur une nouvelle page ; le tout est ajouté en mise à jour incrémentale (les anciennes pages
@@ -154,11 +154,12 @@ function pageContent(pdf, dict) {
 
 /** Consigne de chaque face, dans l'ordre des faces de bookletOrder (recto, verso, recto…). */
 export function foldNotes(nSheets) {
-  const stack = nSheets === 1 ? '' : nSheets === 2 ? 'Glissez la feuille 2 dans la feuille 1, puis pliez' : `Emboîtez les feuilles (la feuille ${nSheets} au centre), puis pliez`;
+  // Discrètes (15 déc. 2026) : une ligne courte, petite et grise, que l'on trouve si on la cherche.
+  const stack = nSheets === 1 ? '' : nSheets === 2 ? 'feuille 2 dans la feuille 1, ' : `feuilles emboîtées (la ${nSheets} au centre), `;
   const out = [];
   for (let s = 1; s <= nSheets; s++) {
-    out.push(`Livret · feuille ${s} sur ${nSheets} · recto. Imprimez recto verso en retournant la feuille sur le bord court.`);
-    out.push(`Livret · feuille ${s} sur ${nSheets} · verso. ${stack || 'Pliez'} au centre, sur les repères en pointillé, et agrafez au pli.`);
+    out.push(`Livret ${s}/${nSheets} recto · recto verso, bord court`);
+    out.push(`Livret ${s}/${nSheets} verso · ${stack}plier au pointillé, agrafer`);
   }
   return out;
 }
@@ -218,10 +219,10 @@ export function imposeBooklet(buf, { notes = true } = {}) {
       ops.push(`q 1 0 0 1 ${i * W - x0} ${-y0} cm ${name} Do Q`);
     });
     if (notes) {
-      // Repères de pli (pointillés gris au centre, 22 pt en haut et en bas) et consigne à 20 pt du haut, dans la marge
-      // de 11 mm des pages, au-dessus de la zone non imprimable des imprimantes de bureau (environ 4 mm).
-      ops.push(`q 0.45 G 0.6 w [3 3] 0 d ${W} ${H} m ${W} ${H - 22} l S ${W} 0 m ${W} 22 l S Q`);
-      ops.push(`BT /LvF 6.5 Tf 0.25 g 36 ${H - 20} Td ${pdfString(texts[si])} Tj ET`);
+      // Repères de pli (fins pointillés gris clair au centre, 16 pt en haut et en bas) et consigne en 5 pt gris clair à
+      // 18 pt du haut, dans la marge de 11 mm des pages, hors de la zone non imprimable des imprimantes (environ 4 mm).
+      ops.push(`q 0.7 G 0.4 w [2 2] 0 d ${W} ${H} m ${W} ${H - 16} l S ${W} 0 m ${W} 16 l S Q`);
+      ops.push(`BT /LvF 5 Tf 0.6 g 36 ${H - 18} Td ${pdfString(texts[si])} Tj ET`);
     }
     const content = deflateSync(Buffer.from(ops.join('\n') + '\n', 'latin1'));
     const c = add(`<</Filter /FlateDecode /Length ${content.length}>>`, content);

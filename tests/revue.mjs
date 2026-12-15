@@ -485,10 +485,10 @@ assert.match(html, /<meta property="og:image" content="https:\/\/le-radar\.ca\/a
 assert.match(html, /<meta name="twitter:card" content="summary_large_image" \/>/);
 assert.match(html, /<meta name="twitter:title" content="La revue du matin du mardi 17 novembre 2026" \/>/);
 assert.match(html, /<meta property="article:published_time" content="2026-11-17T07:3\d:00-05:00" \/>/);
-assert.match(html, /<p class="revue-disclosure">Revue préparée automatiquement par Le Radar à partir des sources citées ; chaque texte, titre et photo appartient à son média et à ses auteurs\.<\/p>\s*<\/article>/, 'transparence : une phrase discrète en pied d’article');
+assert.match(html, /<p class="revue-disclosure">Revue préparée automatiquement par Le Radar à partir des sources citées\u00a0; chaque texte, titre et photo appartient à son média et à ses auteurs\.<\/p>\s*<\/article>/, 'transparence : une phrase discrète en pied d’article');
 assert.doesNotMatch(R.articleBody(m), /revue-note|🤖/, 'plus d’encadré « générée automatiquement » en ouverture');
 assert.doesNotMatch(html, /revue-count|\(\d+\)<\/h[234]>/, 'aucun décompte entre parenthèses dans les intertitres');
-assert.match(html, /<p class="seo-lead revue-lede">Le Collectif suit le budget[^<]*Martlets au basketball\. Sur les terrains, en basketball féminin : Stingers \(Concordia\) 55, Martlets \(McGill\) 54\.<\/p>/, 'amorce : IA vérifiée puis phrase sportive');
+assert.match(html, /<p class="seo-lead revue-lede">Le Collectif suit le budget[^<]*Martlets au basketball\. Sur les terrains, en basketball féminin\u00a0: Stingers \(Concordia\) 55, Martlets \(McGill\) 54\.<\/p>/, 'amorce : IA vérifiée puis phrase sportive');
 assert.match(html, /<link rel="stylesheet" href="\.\.\/\.\.\/revue\.css" \/>/);
 assert.match(html, /<script src="\.\.\/\.\.\/seo-page-theme\.js"><\/script>/, 'modes clair et sombre du site');
 for (const x of m.items) {
@@ -496,7 +496,7 @@ for (const x of m.items) {
   for (const a of x.authors) assert.ok(html.includes(a), `auteur crédité : ${a}`);
 }
 assert.ok(html.includes('Par <span class="notranslate" translate="no">Aurélie Souka et Caroline Lizin</span>'));
-assert.match(html, /<b class="revue-res__win">Stingers \(Concordia\) 55<\/b>, Martlets \(McGill\) 54/, 'résultat en agate : gagnant d’abord, en gras');
+assert.match(html, /<b class="revue-res__win">Stingers \(Concordia\)\u00a055<\/b>, Martlets \(McGill\)\u00a054/, 'résultat en agate : gagnant d’abord, en gras');
 assert.ok(html.includes('<span class="revue-item__inst">UdeS</span>') && !/Université de Sherbrooke \(UdeS\)/.test(html), 'établissement : sigle seul');
 assert.ok(R.articleBody({ ...m, items: m.items.map(x => ({ ...x, institution: 'Université de Sherbrooke (UdeS)' })) }).includes('<span class="revue-item__inst">UdeS</span>'), 'revue déjà générée « Nom (SIGLE) » : sigle seul au rendu');
 assert.match(html, /<header class="revue-flag" aria-hidden="true">[\s\S]*assets\/icon\.svg[\s\S]*LE-RADAR\.ca[\s\S]*La revue du matin[\s\S]*<\/header>/, 'manchette imprimée : logo à gauche du mot-symbole, édition');
@@ -606,7 +606,7 @@ assert.match(item, /<guid isPermaLink="true">https:\/\/le-radar\.ca\/revues\/202
 assert.match(item, /<pubDate>Tue, 17 Nov 2026 12:3\d:00 \+0000<\/pubDate>/);
 assert.match(item, /<enclosure url="https:\/\/le-radar\.ca\/assets\/news-images\/abc\.jpg" length="12345" type="image\/jpeg" \/>/);
 assert.match(item, /<category>Revue de presse<\/category>/); assert.match(item, /<category>Sport étudiant<\/category>/);
-assert.match(item, /<content:encoded><!\[CDATA\[[\s\S]*Aurélie Souka et Caroline Lizin[\s\S]*La collation[\s\S]*Stingers \(Concordia\) 55<\/b>, Martlets \(McGill\) 54[\s\S]*\]\]><\/content:encoded>/, 'contenu complet');
+assert.match(item, /<content:encoded><!\[CDATA\[[\s\S]*Aurélie Souka et Caroline Lizin[\s\S]*La collation[\s\S]*Stingers \(Concordia\)\u00a055<\/b>, Martlets \(McGill\)\u00a054[\s\S]*\]\]><\/content:encoded>/, 'contenu complet');
 assert.match(item, /<dc:creator>Le Radar<\/dc:creator>/);
 const feed = R.revueFeedXml([m]);
 assert.match(feed, /^<\?xml version="1\.0" encoding="UTF-8"\?>\n<rss version="2\.0"/);

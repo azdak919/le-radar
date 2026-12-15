@@ -33,7 +33,7 @@ assert.doesNotMatch(html, /<span class="li-brand-sm">LE-RADAR/, 'pas de marque e
   const h1 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [g] } });
   // Un seul match : sur la page de fin (jamais seul sur une page), l'en-tête du jour dit la liste.
   assert.match(h1, /<h4 class="li-sp-day">À venir · Jeudi 26 novembre<\/h4>/);
-  assert.match(h1, /<b class="li-sp-t">18 h<\/b><div class="li-sp-body"><p class="li-sp-tl"><span class="li-sp-tn">Citadins \(UQAM\)<\/span><\/p><p class="li-sp-tl"><span class="li-sp-vb">visite<\/span><span class="li-sp-tn">Gaiters \(Bishop’s\)<\/span><\/p><small class="li-sp-sp">🏀 Basketball féminin<\/small>/);
+  assert.match(h1, /<b class="li-sp-t">18\u00a0h<\/b><div class="li-sp-body"><p class="li-sp-tl"><span class="li-sp-tn">Citadins \(UQAM\)<\/span><\/p><p class="li-sp-tl"><span class="li-sp-vb">visite<\/span><span class="li-sp-tn">Gaiters \(Bishop’s\)<\/span><\/p><small class="li-sp-sp">🏀 Basketball féminin<\/small>/);
   assert.doesNotMatch(h1, /Chez les/);
   assert.match(h1, /Calendrier : RSEQ\./);
   const h2 = renderLinkedInCarousel({ ...one, sports: { results: [], next: [{ ...g, venue: 'Centre sportif Bishop’s' }] } });

@@ -14,6 +14,7 @@ const qrcodegen = require('../vendor/qrcodegen-v1.8.0.js');
 const IC = require('../institution-color-lib.js');
 const { gamesFor } = require('./revue-games.js');
 const { sportLabelFr } = require('../social/match-list-core.cjs');
+const { frSpaces, frSpacesHtml, creditFr, quoteInner } = require('./revue-typo.js');
 
 const ROOT = path.join(__dirname, '..', '..');
 const SITE = (process.env.RADAR_SITE_URL || 'https://le-radar.ca').replace(/\/$/, '');
@@ -128,7 +129,7 @@ function itemPhoto(x) {
 }
 /** Vignette comme sur l'accueil : photo entière (jamais rognée), crédit discret. */
 function itemFig(src, credit, rank, big = false) {
-  return `            <figure class="revue-item__fig${big ? ' revue-item__fig--big' : ''}" data-photo="${rank}"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" />${credit ? `<figcaption>${esc(credit)}</figcaption>` : ''}</figure>`;
+  return `            <figure class="revue-item__fig${big ? ' revue-item__fig--big' : ''}" data-photo="${rank}"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" />${credit ? `<figcaption>${esc(creditFr(credit))}</figcaption>` : ''}</figure>`;
 }
 /**
  * Suite de l'article pour combler un vide à l'impression : phrases du texte original pas encore montrées (résumé,
@@ -159,7 +160,7 @@ function itemHtml(x, leadId = '', photo = null) {
   const authors = authorsLine(x.authors || []);
   const text = x.resume
     ? `<p class="revue-item__resume" data-texte="ia">${esc(x.resume)}</p>`
-    : (x.excerpt ? `<blockquote class="revue-item__excerpt" data-texte="extrait"${lang} cite="${esc(x.link)}"><p>« ${esc(x.excerpt)} »</p></blockquote>` : '');
+    : (x.excerpt ? `<blockquote class="revue-item__excerpt" data-texte="extrait"${lang} cite="${esc(x.link)}"><p>« ${esc(quoteInner(x.excerpt))} »</p></blockquote>` : '');
   return [
     `          <li class="revue-item${photo ? ' revue-item--photo' : ''}" id="a-${esc(x.id)}"${x.id === leadId ? ' data-une="1"' : ''}>`,
     photo ? itemFig(photo.src, String(x.credit || '').trim(), photo.rank, photo.big) : '',
@@ -168,7 +169,7 @@ function itemHtml(x, leadId = '', photo = null) {
     `            <h4 class="revue-item__title"><a href="${esc(x.link)}"${EXT}${lang}>${x.sport ? emo(esc(x.sport)) : ''}${esc(x.title)}</a></h4>`,
     `            <p class="revue-item__byline">${authors ? `Par <span class="notranslate" translate="no">${esc(authors)}</span> · ` : ''}<time datetime="${esc(isoMtl(x.date))}">${esc(when)}</time></p>`,
     text ? `            ${text}` : '',
-    (() => { const t = x.id === leadId ? '' : suiteOf(x); return t ? `            <blockquote class="revue-item__suite" data-texte="suite"${lang} cite="${esc(x.link)}" aria-hidden="true"><p>« ${esc(t)} »</p></blockquote>` : ''; })(),
+    (() => { const t = x.id === leadId ? '' : suiteOf(x); return t ? `            <blockquote class="revue-item__suite" data-texte="suite"${lang} cite="${esc(x.link)}" aria-hidden="true"><p>« ${esc(quoteInner(t))} »</p></blockquote>` : ''; })(),
     `            <p class="revue-item__more"><a href="${esc(x.link)}"${EXT}>Lire l’article sur <span class="notranslate" translate="no">${esc(x.source)}</span> <span aria-hidden="true">↗</span></a></p>`,
     '          </li>',
   ].filter(Boolean).join('\n');
@@ -231,10 +232,11 @@ function scoreHtml(r) {
   const t = r.teams || [];
   if (t.length !== 2 || !t.every((x) => Number.isFinite(Number(x.score)))) return esc(r.text);
   const [a, b] = r.tie ? t : [...t].sort((x, y) => Number(y.score) - Number(x.score));
-  const line = `${teamName(a)} ${Number(a.score)}`;
+  // Espace insécable : jamais le score seul à la ligne sous le nom de l'équipe (15 déc. 2026).
+  const line = `${teamName(a)}\u00a0${Number(a.score)}`;
   return r.tie || Number(a.score) === Number(b.score)
-    ? `${line}, ${teamName(b)} ${Number(b.score)} <span class="revue-res__tie">(nul)</span>`
-    : `<b class="revue-res__win">${line}</b>, ${teamName(b)} ${Number(b.score)}`;
+    ? `${line}, ${teamName(b)}\u00a0${Number(b.score)} <span class="revue-res__tie">(nul)</span>`
+    : `<b class="revue-res__win">${line}</b>, ${teamName(b)}\u00a0${Number(b.score)}`;
 }
 function sportHtml(model) {
   const { results = [], next = [] } = model.sports || {};
@@ -323,8 +325,8 @@ function sourcesHtml(model) {
 }
 /** « Photo : Jane Doe · Le Délit, « Titre » » ; le média n'est pas répété si le crédit le nomme déjà. */
 function coverCaption(img) {
-  if (img.campus) return `${String(img.credit || '').trim()}, « ${img.title} »`;
-  const credit = String(img.credit || '').trim();
+  if (img.campus) return `${creditFr(img.credit)}, « ${img.title} »`;
+  const credit = creditFr(img.credit);
   const src = credit && credit.toLowerCase().includes(String(img.source).toLowerCase()) ? '' : img.source;
   return `${credit}${credit && src ? ' · ' : ''}${src}${credit || src ? ', ' : ''}« ${img.title} »`;
 }
@@ -618,7 +620,7 @@ function pdfBarHtml(model = {}) {
   const items = [
     ...formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`),
     // Mode d'emploi du livret, comme dans la marge du PDF (revue-livret.mjs, foldNotes).
-    ...(model.edition?.id === 'semaine' ? ['        <li class="revue-pdf__hint">Livret : imprimez recto verso (retourner sur le bord court), glissez la feuille 2 dans la feuille 1, pliez au centre et agrafez au pli. Les pages semblent dans le désordre à l’écran : c’est normal.</li>'] : []),
+    ...(model.edition?.id === 'semaine' ? ['        <li class="revue-pdf__hint">Recto verso, bord court ; feuille 2 dans la feuille 1, plier, agrafer. Pages mélangées à l’écran : c’est voulu.</li>'] : []),
   ].join('\n');
   return [
     '      <div class="revue-pdf">',
@@ -729,9 +731,10 @@ function renderReviewPage(model, { robots = 'index,follow,max-image-preview:larg
   ].join('\n');
   return renderPage({
     lang: 'fr', path: model.path, altPath: model.path, title, description: model.description,
-    h1: `${model.edition.emoji} ${model.headline}`, eyebrow: 'Revue de presse étudiante',
+    h1: `${model.edition.emoji} ${frSpaces(model.headline)}`, eyebrow: 'Revue de presse étudiante',
     crumbs: [{ label: 'Accueil', href: '../../' }, { label: 'Revues', href: '../' }, { label: model.headline }],
-    bodyHtml: articleBody(model), jsonLd: jsonForScript(reviewJsonLd(model)), siteBase: SITE, updated: stamp(model.dateModified),
+    // Espaces insécables du français dans le texte de la page et des PDF (revue-typo.js).
+    bodyHtml: frSpacesHtml(articleBody(model)), jsonLd: jsonForScript(reviewJsonLd(model)), siteBase: SITE, updated: stamp(model.dateModified),
     robots, alternate: false, extraHead: head, extraStyles: ['revue.css'], extraScripts: ['revue-web.js'], wireClass: 'revue-wire', ogType: 'article', ogImage: model.image?.url || null,
   });
 }

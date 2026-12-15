@@ -10,6 +10,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { frSpaces, creditFr } = require('./revue-typo.js');
 const IC = require('../institution-color-lib.js');
 const core = require('../social/match-list-core.cjs');
 const { coverHighlights, coverPhotos, sportLabelFr, coverQuietLine } = require('./revue-linkedin.js');
@@ -23,7 +24,8 @@ const PAPER = '#f3f1ea';
 const FILL = { dark: '#f2f2f2', light: '#1c1c1c' };
 const REVUES_URL = 'le-radar.ca/revues';
 
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Espaces insécables du français (revue-typo.js) : « quel prix ? » ne laisse jamais « ? » seul en tête de ligne.
+const esc = (s) => frSpaces(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmLabel = (name) => { const n = String(name || '').trim(); return /\d{2,3},\d$/.test(n) ? `${n} FM` : n; };
 const authorsOf = (it) => (Array.isArray(it?.authors) ? it.authors : [it?.authors]).filter(Boolean).join(', ');
 const frDateLong = (day) => (/^\d{4}-\d{2}-\d{2}$/.test(String(day || '')) ? `${core.frDay(day)} ${String(day).slice(0, 4)}` : '');
@@ -166,7 +168,7 @@ function coverPage(model, picked, segs, index, total) {
 
 function articlePage(it, model, segs, index, total) {
   const ed = model.edition || {};
-  const credit = String(it.credit || '').trim();
+  const credit = creditFr(it.credit);
   const photo = it.image ? `<div class="rv-photo"><img src="${esc(it.image)}" alt="" />${credit ? `<span class="rv-credit">${esc(credit)}</span>` : ''}</div>` : '';
   const who = [it.source, it.institution].filter((v, i, a) => v && a.indexOf(v) === i).join(' · ');
   const by = authorsOf(it) ? `Par ${authorsOf(it)}${it.source ? ` · ${it.source}` : ''}` : (it.source || '');
