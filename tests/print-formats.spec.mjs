@@ -146,7 +146,8 @@ for (const [name, pg] of Object.entries(PAGES)) {
       if (process.env.PRINT_OUT) { fs.mkdirSync(process.env.PRINT_OUT, { recursive: true }); fs.writeFileSync(path.join(process.env.PRINT_OUT, `${name}-${format}.pdf`.replace(/[^\w.-]+/g, '-')), pdf); } // exemples à relire
       if (!hasPdftotext) { if (process.env.CI) throw new Error('pdftotext requis en CI (poppler-utils)'); return; } // local sans poppler : contrôles PDF sautés
       const pages = pdfPages(pdf);
-      const footer = /^\s*LE\s*\S?RADAR\.ca\s+Page \d+ \/ \d+\s*$/;
+      // La revue imprime la marque en vectoriel (assets/revue-marque.svg) : pas de texte « LE-RADAR.ca », seulement « Page x / y ».
+      const footer = /^\s*(?:LE\s*\S?RADAR\.ca\s+)?Page \d+ \/ \d+\s*$/;
       const bodies = pages.map((t) => t.split('\n').map((l) => l.trimEnd()).filter((l) => l.trim() && !footer.test(l)));
       bodies.forEach((lines, i) => expect(lines.length, `page ${i + 1}/${pages.length} blanche ou presque`).toBeGreaterThan(2));
       // Un intertitre n'est jamais la dernière ligne d'une page (sauf la dernière page).
@@ -155,7 +156,7 @@ for (const [name, pg] of Object.entries(PAGES)) {
         const last = squeeze(lines.at(-1));
         expect([...heads].some((h) => h && (h === last || (last.length > 6 && h.startsWith(last)))), `page ${i + 1} se termine par un intertitre orphelin : ${lines.at(-1).trim()}`).toBe(false);
       });
-      expect(pages.every((t) => t.split('\n').some((l) => footer.test(l))), 'pied de page (logo + LE-RADAR.ca, page x / y) sur chaque feuille').toBe(true);
+      expect(pages.every((t) => t.split('\n').some((l) => footer.test(l))), 'pied de page (marque, page x / y) sur chaque feuille').toBe(true);
       const all = squeeze(pdfPages(pdf, '-raw').join('\n'));
       for (const t of pg.titles || []) expect(all.includes(squeeze(t)), `titre perdu à l’impression : ${t}`).toBe(true);
       if (pg.onePageFrom) expect(pages.length, 'fiche d’article sur une seule feuille').toBe(1);
