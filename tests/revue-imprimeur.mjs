@@ -1,6 +1,6 @@
 // Avis d'éditeur et d'imprimeur sur les revues du 13 et du 14 déc. 2026 : la une choisie par une règle d'éditeur et la
 // même partout, sport pro écarté aussi par le chapô, résumés redondants refusés, revue du matin sautée sous 3 articles,
-// impression sans module vide ni émoji ni QR par article, solutions de l'édition précédente, contrôle des mots qui se
+// impression sans module vide ni émoji ni QR par article, solutions sous les jeux, contrôle des mots qui se
 // chevauchent (météo du Tabloïd) et livret 11 × 17 de la revue de la semaine.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -8,7 +8,6 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
 import { deflateSync } from 'node:zlib';
 import * as L from '../scripts/revue/revue-lib.mjs';
 import { redundantSentence } from '../scripts/revue/revue-quality.mjs';
@@ -129,7 +128,7 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.deepEqual(items.map((x) => x.id), ['c'], 'sport pro retiré de la semaine aussi');
 }
 
-// ── Impression : modules vides, solutions de la veille, livret au menu de la semaine ──
+// ── Impression : modules vides, solutions sous les jeux, livret au menu de la semaine ──
 {
   const empty = R.sportHtml({ edition: { id: 'soir', day: '2026-12-14' }, sports: { results: [], next: [] } });
   assert.match(empty, /revue-section revue-section--empty/, 'rubrique sport vide : marquée, jamais imprimée');
@@ -137,17 +136,34 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.match(half, /revue-sub revue-sub--empty">Résultats/);
   assert.doesNotMatch(half, /revue-section--empty/);
   assert.match(R.radioHtml({ edition: { id: 'soir', day: '2026-12-14' }, radio: [] }), /revue-section--empty/);
-  const PUB = fileURLToPath(new URL('./fixtures/revue-publiee/data/revue/reviews/', import.meta.url));
-  const prev = R.previousGames({ previous: { id: '2026-11-28-soir' } }, PUB);
-  assert.ok(prev?.games?.sudoku?.solution?.length === 81, 'jeux de la revue précédente recalculés');
-  assert.equal(prev.label, 'de la revue du soir du sam. 28 nov.');
-  assert.equal(R.previousGames({ previous: { id: '../../etc/passwd' } }, PUB), null);
-  assert.equal(R.previousGames({ previous: null }, PUB), null);
+  // Sport en agate (15 déc. 2026) : intertitre de ligue en toutes lettres, gagnant d'abord et en gras, plus de « Final ».
+  const t = (name, inst, score) => ({ name, inst, score });
+  const res = (date, league, a, b, extra = {}) => ({ emoji: '🏀', sport: 'Basketball (F)', sportKey: 'basketball', league, uni: /universitaire/.test(league), date, when: 'Final', teams: [a, b], text: 'x', ...extra });
+  const sp = R.sportHtml({ edition: { id: 'semaine', day: '2026-12-12' }, sports: { next: [], results: [
+    res('2026-12-06', 'Basketball collégial féminin D2', t('Blues', 'Dawson', 63), t('Cheminots', 'Saint-Jérôme', 69)),
+    res('2026-12-11', 'Basketball collégial féminin D2', t('Diablos', 'Trois-Rivières', 76), t('L’Indigo', 'Granby', 23)),
+    res('2026-12-05', 'Hockey universitaire féminin D1', t('Stingers', 'Concordia', 3), t('Rouge et Or', 'ULaval', 0), { sport: 'Hockey (F)', sportKey: 'hockey' }),
+    res('2026-12-06', 'Soccer collégial masculin D1', t('A', 'X', 1), t('B', 'Y', 1), { tie: true }),
+  ] } });
+  const plain = sp.replace(/<span class="revue-emoji"[^>]*>[^<]*<\/span> /g, '');
+  assert.match(plain, /Matchs du sam\. 5 au ven\. 11 déc\. Gagnant en gras/, 'période sans « déc.. »');
+  assert.ok(plain.indexOf('Hockey universitaire féminin D1') < plain.indexOf('Basketball collégial'), 'universitaire d’abord');
+  assert.match(plain, /<b class="revue-res__win">Cheminots \(Saint-Jérôme\) 69<\/b>, Blues \(Dawson\) 63/, 'gagnant d’abord, en gras, même listé second');
+  assert.match(plain, /Hockey universitaire féminin D1 · <time class="revue-res__day" datetime="2026-12-05">sam\. 5 déc\.<\/time><\/h4>/, 'un seul jour : date dans l’intertitre');
+  assert.match(plain, /<li><time class="revue-res__day" datetime="2026-12-11">ven\. 11 déc\.<\/time> /, 'plusieurs jours : date en tête de ligne');
+  assert.match(plain, /A \(X\) 1, B \(Y\) 1 <span class="revue-res__tie">\(nul\)<\/span>/);
+  assert.doesNotMatch(plain, /Final|Basketball \(F\)|revue-league/, 'plus de « Final », de « (F) » ni de ligue sur chaque ligne');
+  // Solutions de l'édition elle-même, imprimées sous les grilles (15 déc. 2026 : renvoyées à la prochaine revue, elles
+  // manquaient dans un PDF imprimé seul, et toute la revue de la semaine du 12 déc. en était privée).
+  const jeux = R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8')));
+  assert.match(jeux, /revue-jeux[\s\S]*<section class="revue-solutions"[\s\S]*revue-sudoku--sol/, 'solutions de l’édition sous les jeux');
+  assert.doesNotMatch(jeux, /revue-solutions--prev|prochaine revue/, 'plus de solutions renvoyées à l’édition suivante');
   assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"/);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
   const css = fs.readFileSync('revue.css', 'utf8');
   assert.doesNotMatch(css, /revue-fit-2[^{]*revue-meteo__grid\s*\{\s*columns:\s*4/, 'plus de météo en 4 colonnes au calibrage (lignes superposées)');
-  for (const rule of [/\.revue-item__qr \{ display: none !important; \}/, /\.revue-emoji \{ display: none !important; \}/, /revue-section--empty\) \{ display: none !important; \}/, /section\.revue-solutions:not\(\.revue-solutions--prev\)\) \{ display: none !important; \}/]) assert.match(css, rule);
+  for (const rule of [/\.revue-item__qr \{ display: none !important; \}/, /\.revue-emoji \{ display: none !important; \}/, /revue-section--empty\) \{ display: none !important; \}/]) assert.match(css, rule);
+  assert.doesNotMatch(css, /revue-solutions--prev|revue-jeu__next|:is\(details\.revue-solutions-box, section\.revue-solutions/, 'solutions de l’édition imprimées, plus celles de la précédente');
   // Photos d'article (15 déc. 2026) : sur toute la colonne au-dessus du titre, plus de vignette flottée qui écrasait le titre.
   const photos = css.slice(css.indexOf("Photos d'article à l'impression"));
   assert.ok(photos.length < css.length, 'bloc des photos d’article présent');

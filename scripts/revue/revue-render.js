@@ -13,6 +13,7 @@ const { renderPage, escapeHtml, T: SITE_T, BRAND_SIGNATURE, CONTACT_MAIL } = req
 const qrcodegen = require('../vendor/qrcodegen-v1.8.0.js');
 const IC = require('../institution-color-lib.js');
 const { gamesFor } = require('./revue-games.js');
+const { sportLabelFr } = require('../social/match-list-core.cjs');
 
 const ROOT = path.join(__dirname, '..', '..');
 const SITE = (process.env.RADAR_SITE_URL || 'https://le-radar.ca').replace(/\/$/, '');
@@ -217,10 +218,32 @@ function radioHtml(model) {
     '      </section>',
   ].join('\n');
 }
+/**
+ * Sport en agate, comme les pages de résultats d'un journal (15 déc. 2026 : « Hockey (F) universitaire » puis, sur chaque
+ * ligne, « Hockey universitaire féminin D1 · Final · sam. 5 déc. » se lisait mal). Un intertitre par ligue, en toutes
+ * lettres (discipline, niveau, genre, division) ; dessous, le gagnant en premier et en gras, « Stingers (Concordia) 3,
+ * Rouge et Or (ULaval) 0 ». Rubrique de plusieurs jours : la date dans l'intertitre si toute la ligue a joué le même jour,
+ * sinon en tête de ligne. Plus de « Final » (tous le sont).
+ */
+const sportLeague = (r) => String(r.league || '').trim() || `${sportLabelFr(r.sport, r.sportKey)} ${r.uni ? 'universitaire' : 'collégial'}`;
+const teamName = (t) => `${esc(t.name)}${t.inst ? ` (${esc(t.inst)})` : ''}`;
+function scoreHtml(r) {
+  const t = r.teams || [];
+  if (t.length !== 2 || !t.every((x) => Number.isFinite(Number(x.score)))) return esc(r.text);
+  const [a, b] = r.tie ? t : [...t].sort((x, y) => Number(y.score) - Number(x.score));
+  const line = `${teamName(a)} ${Number(a.score)}`;
+  return r.tie || Number(a.score) === Number(b.score)
+    ? `${line}, ${teamName(b)} ${Number(b.score)} <span class="revue-res__tie">(nul)</span>`
+    : `<b class="revue-res__win">${line}</b>, ${teamName(b)} ${Number(b.score)}`;
+}
 function sportHtml(model) {
   const { results = [], next = [] } = model.sports || {};
   const groups = new Map();
-  for (const r of results) { const k = `${r.uni ? 'u' : 'c'}|${r.emoji} ${r.sport}`; if (!groups.has(k)) groups.set(k, { emoji: r.emoji, label: r.sport, uni: r.uni, items: [] }); groups.get(k).items.push(r); }
+  for (const r of results) { const lg = sportLeague(r), k = `${r.uni ? 'u' : 'c'}|${lg}`; if (!groups.has(k)) groups.set(k, { emoji: r.emoji, label: lg, uni: !!r.uni, items: [] }); groups.get(k).items.push(r); }
+  const sorted = [...groups.values()].sort((a, b) => (b.uni - a.uni) || a.label.localeCompare(b.label, 'fr'));
+  for (const g of sorted) g.items = g.items.map((r, i) => ({ r, i })).sort((a, b) => String(a.r.date || '').localeCompare(String(b.r.date || '')) || a.i - b.i).map((x) => x.r);
+  const dates = [...new Set(results.map((r) => r.date).filter(Boolean))].sort();
+  const oneDay = dates.length <= 1;
   const days = new Map();
   for (const r of next) { if (!days.has(r.date)) days.set(r.date, []); days.get(r.date).push(r); }
   const NEXT_LIMIT = 12;
@@ -235,7 +258,7 @@ function sportHtml(model) {
     for (const { d, r } of shown) { if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(r); }
     for (const [d, list] of byDay) {
       o.push(`        <h4 class="revue-day">${esc(cap(frDayYear(d)))}</h4>`, '        <ul class="revue-next">');
-      for (const r of list) o.push(`          <li>${r.time ? `<time>${esc(hhmm(r.time))}</time> ` : ''}<span class="revue-sportname">${emo(esc(r.emoji))}${esc(r.sport)}</span> · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
+      for (const r of list) o.push(`          <li>${r.time ? `<time>${esc(hhmm(r.time))}</time> ` : ''}<span class="revue-sportname">${emo(esc(r.emoji))}${esc(sportLeague(r))}</span> · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
       o.push('        </ul>');
     }
     return o;
@@ -250,10 +273,17 @@ function sportHtml(model) {
   out.push(`        <h3 class="revue-sub${results.length ? '' : ' revue-sub--empty'}">Résultats</h3>`);
   if (!results.length) out.push(`        <p class="revue-empty">Aucun nouveau résultat sportif étudiant pour cette période.${refreshed}</p>`);
   else {
-    out.push(`        <p class="seo-section__lead">Tous les résultats connus du sport étudiant (RSEQ, U SPORTS et ligues étudiantes), universitaire d’abord.${refreshed}</p>`);
-    for (const g of groups.values()) {
-      out.push(`        <h4 class="revue-sport">${emo(esc(g.emoji))}${esc(g.label)} <span class="revue-level">${g.uni ? 'universitaire' : 'collégial'}</span></h4>`, '        <ul class="revue-results">');
-      for (const r of g.items) out.push(`          <li><span class="revue-score notranslate" translate="no">${esc(r.text)}</span> <span class="revue-league">${esc([r.league, r.when].filter(Boolean).join(' · '))}</span></li>`);
+    // « du sam. 5 au ven. 11 déc. » (même mois) ; jamais « déc.. » en fin de phrase.
+    const [d0, d1] = [dates[0], dates.at(-1)];
+    const range = !dates.length ? '' : oneDay ? `Matchs du ${frDayYear(d0)}`
+      : `Matchs du ${d0.slice(0, 7) === d1.slice(0, 7) ? frShort(d0).replace(/\s+\S+$/, '') : frShort(d0)} au ${frShort(d1)}`;
+    const when = range ? `${esc(range)}${range.endsWith('.') ? '' : '.'} ` : '';
+    out.push(`        <p class="seo-section__lead">${when}Gagnant en gras ; universitaire d’abord, puis collégial.${refreshed}</p>`);
+    for (const g of sorted) {
+      const gDays = [...new Set(g.items.map((r) => r.date).filter(Boolean))];
+      const head = !oneDay && gDays.length === 1 ? ` · <time class="revue-res__day" datetime="${esc(gDays[0])}">${esc(frShort(gDays[0]))}</time>` : '';
+      out.push(`        <h4 class="revue-sport">${emo(esc(g.emoji))}${esc(g.label)}${head}</h4>`, '        <ul class="revue-results">');
+      for (const r of g.items) out.push(`          <li>${!oneDay && gDays.length > 1 && r.date ? `<time class="revue-res__day" datetime="${esc(r.date)}">${esc(frShort(r.date))}</time> ` : ''}<span class="revue-score notranslate" translate="no">${scoreHtml(r)}</span></li>`);
       out.push('        </ul>');
     }
   }
@@ -347,8 +377,8 @@ function encadreHtml(model) {
   const sail = results.find(sailing);
   if (sail && !res.includes(sail)) res.splice(res.length - 1, 1, sail);
   const sport = res.length
-    ? res.map((r) => `            <li><b>${emo(esc(r.emoji))}${esc(r.sport)}</b> <span class="notranslate" translate="no">${esc(r.text)}</span></li>`)
-    : next.slice(0, 4).map((r) => `            <li><b>${esc(frShort(r.date))}${r.time ? `, ${esc(hhmm(r.time))}` : ''}</b> ${emo(esc(r.emoji))}${esc(r.sport)} · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
+    ? res.map((r) => `            <li><b>${emo(esc(r.emoji))}${esc(sportLabelFr(r.sport, r.sportKey))}</b> <span class="notranslate" translate="no">${r.kind === 'classement' ? esc(r.text) : scoreHtml(r)}</span></li>`)
+    : next.slice(0, 4).map((r) => `            <li><b>${esc(frShort(r.date))}${r.time ? `, ${esc(hhmm(r.time))}` : ''}</b> ${emo(esc(r.emoji))}${esc(sportLabelFr(r.sport, r.sportKey))} · <span class="notranslate" translate="no">${esc(r.text)}</span></li>`);
   const shows = (model.radio || []).flatMap((st) => st.shows.map((s) => ({ ...s, station: st.station, stationId: st.id })))
     .sort((a, b) => String(a.start).localeCompare(String(b.start))).slice(0, 4);
   if (!sport.length && !shows.length) return '';
@@ -460,37 +490,13 @@ function meteoHtml(model) {
 const sudokuTable = (cells, cls) => `<table class="${cls}">${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(r => `<tr>${cells.slice(r * 9, r * 9 + 9).map(v => `<td>${v || ''}</td>`).join('')}</tr>`).join('')}</table>`;
 const lettersTable = (grid, cls) => `<table class="${cls}">${grid.map(row => `<tr>${row.map(ch => `<td>${ch || ''}</td>`).join('')}</tr>`).join('')}</table>`;
 /**
- * Revue précédente (data/revue/reviews/<id>.json) : ses jeux se recalculent à l'identique (gamesFor, déterministe), pour
- * imprimer leurs solutions. Pour la revue de la semaine, celle du samedi d'avant. null si elle n'est pas sur le disque.
- */
-function previousGames(model, dir = REVIEWS_DIR) {
-  const id = String(model?.previous?.id || '');
-  if (!/^\d{4}-\d{2}-\d{2}-[a-z]+$/.test(id)) return null;
-  try {
-    const prev = JSON.parse(fs.readFileSync(path.join(dir, `${id}.json`), 'utf8'));
-    const day = prev.edition?.day || id.slice(0, 10);
-    const label = prev.edition?.id === 'semaine' ? `de la revue de la semaine du ${frShort(day)}` : `de la revue du ${prev.edition?.id || ''} du ${frShort(day)}`;
-    return { games: gamesFor(prev), label };
-  } catch { return null; }
-}
-const solutionsBlock = (g, cls, title) => [
-  `        <section class="${cls}" aria-hidden="true">`,
-  '          <div class="revue-solutions__flip">',
-  `            <p class="revue-solutions__title">${esc(title)}</p>`,
-  g.words ? `            ${lettersTable(g.words.answer, 'revue-mots revue-mots--sol')}` : '',
-  g.sudoku ? `            ${sudokuTable(g.sudoku.solution, 'revue-sudoku revue-sudoku--sol')}` : '',
-  '          </div>',
-  '        </section>',
-].filter(Boolean).join('\n');
-/**
- * Sudoku et mots cachés de l'édition (déterministes). Solutions : à l'écran, celles de cette édition, repliées
- * (revue-web.js) ; sur papier, celles de l'édition précédente, comme un quotidien (14 déc. 2026 : imprimées à côté des
- * grilles, les solutions du jour se lisaient d'un coup d'œil). Sans édition précédente, aucune solution imprimée.
+ * Sudoku et mots cachés de l'édition (déterministes), avec leurs solutions : à l'écran repliées (revue-web.js), sur
+ * papier en petit sous les grilles. Le 14 déc. 2026, elles étaient renvoyées à l'édition suivante, comme dans un
+ * quotidien ; mais un PDF s'imprime seul et la revue de la semaine n'imprimait plus aucune solution (15 déc. 2026).
  */
 function jeuxHtml(model) {
   let g;
   try { g = gamesFor(model); } catch { return { jeux: '', solutions: '' }; }
-  const prev = previousGames(model);
   const parts = [];
   if (g.words) parts.push([
     '          <div class="revue-jeu revue-jeu--mots">',
@@ -508,13 +514,16 @@ function jeuxHtml(model) {
     '          </div>',
   ].join('\n'));
   if (!parts.length) return { jeux: '', solutions: '' };
-  // La première section.revue-solutions est celle de l'écran (revue-web.js la replie dans « Solutions ») ; celle de
-  // l'édition précédente suit, imprimée seulement (revue.css).
-  const solutions = solutionsBlock(g, 'revue-solutions', 'Solutions');
-  const prevSolutions = prev ? solutionsBlock(prev.games, 'revue-solutions revue-solutions--prev', `Solutions ${prev.label}`) : '';
-  const next = model.edition?.id === 'semaine' ? 'Solutions dans la revue de la semaine prochaine.' : 'Solutions dans la prochaine revue.';
-  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts,
-    `          <p class="revue-jeu__next" aria-hidden="true">${next}</p>`, solutions, prevSolutions, '        </section>'].filter(Boolean).join('\n');
+  const solutions = [
+    '        <section class="revue-solutions" aria-hidden="true">',
+    '          <div class="revue-solutions__flip">',
+    '            <p class="revue-solutions__title">Solutions</p>',
+    g.words ? `            ${lettersTable(g.words.answer, 'revue-mots revue-mots--sol')}` : '',
+    g.sudoku ? `            ${sudokuTable(g.sudoku.solution, 'revue-sudoku revue-sudoku--sol')}` : '',
+    '          </div>',
+    '        </section>',
+  ].filter(Boolean).join('\n');
+  const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, solutions, '        </section>'].join('\n');
 
   return { jeux, solutions: '' };
 }
@@ -801,8 +810,8 @@ function feedContentHtml(model) {
   }
   const { results = [], next = [] } = model.sports || {};
   out.push('<h2>🏟️ Sport étudiant</h2>');
-  out.push(results.length ? `<h3>Résultats</h3><ul>${results.map((r) => `<li>${esc(`${r.emoji} ${r.sport} · ${r.text}`)} <small>${esc([r.league, r.when].filter(Boolean).join(' · '))}</small></li>`).join('')}</ul>` : p('Aucun nouveau résultat sportif étudiant pour cette période.'));
-  if (next.length) out.push(`<h3>Prochains matchs</h3><ul>${next.map((r) => `<li>${esc(`${frShort(r.date)}${r.time ? ` · ${r.time.replace(':', ' h ').replace(' h 00', ' h')}` : ''} · ${r.emoji} ${r.sport} · ${r.text}`)}</li>`).join('')}</ul>`);
+  out.push(results.length ? `<h3>Résultats</h3><ul>${results.map((r) => `<li>${esc(`${r.emoji} ${sportLeague(r)} · `)}${r.kind === 'classement' ? esc(r.text) : scoreHtml(r)}${r.date ? ` <small>${esc(frShort(r.date))}</small>` : ''}</li>`).join('')}</ul>` : p('Aucun nouveau résultat sportif étudiant pour cette période.'));
+  if (next.length) out.push(`<h3>Prochains matchs</h3><ul>${next.map((r) => `<li>${esc(`${frShort(r.date)}${r.time ? ` · ${r.time.replace(':', ' h ').replace(' h 00', ' h')}` : ''} · ${r.emoji} ${sportLeague(r)} · ${r.text}`)}</li>`).join('')}</ul>`);
   out.push(p(`<a href="${esc(model.url)}">Lire la revue sur le-radar.ca</a>`));
   out.push(p(`<small>${DISCLOSURE}</small>`));
   return out.join('\n');
@@ -866,6 +875,6 @@ module.exports = { suiteOf,
   SITE, PUBLISHER, NEWS_SITEMAP, CONFIG_PATH, INDEX_PATH, REVIEWS_DIR,
   frDayYear, frShort, frClock, isoMtl, rfc822, groupByTheme,
   articleBody, reviewJsonLd, renderReviewPage, renderIndexPage, legacyRedirectPage, SITE, newsSitemap, sitemapEntries,
-  pdfDownloadName, pdfBarHtml, syncEditionPdfLinks, qrLinkHtml, sportHtml, previousGames, radioHtml,
+  pdfDownloadName, pdfBarHtml, syncEditionPdfLinks, qrLinkHtml, sportHtml, radioHtml,
   feedContentHtml, feedItemXml, revueFeedXml, loadConfig, loadPublished, robotsWithNewsSitemap, jsonForScript,
 };

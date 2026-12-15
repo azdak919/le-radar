@@ -134,7 +134,7 @@ export function buildWeek({ sat, index, reviews, schedules, cfg, now, published 
   const ai = { model: dailies.map((d) => String(d.generator || '')).find((g) => g.startsWith('ia:'))?.slice(3) || '', chapeau: '', items: Object.fromEntries(items.filter((x) => x.resume).map((x) => [x.id, { resume: x.resume, resumeBy: x.resumeBy || 'ia', theme: x.theme }])) };
   const period = { start: L.mtlInstant(days[0], '00:00'), end: L.mtlInstant(days.at(-1), '23:59') };
   const raw = items.map(({ resume, resumeBy, ...x }) => x);
-  // Revue de la semaine précédente : lien « ← » et solutions des jeux imprimées (revue-render, solutions de la veille).
+  // Revue de la semaine précédente : lien « ← ».
   const prevWeek = (index || []).find((r) => r.id === L.reviewId(L.addDays(sat, -7), L.WEEK.id));
   const previous = prevWeek ? { id: prevWeek.id, path: prevWeek.path, headline: prevWeek.headline } : null;
   const m = L.buildModel({ edition, period, items: raw, sports, radio, now, ai: ai.model ? ai : null, published, previous, photoWidth });

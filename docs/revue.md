@@ -142,6 +142,13 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   radio). Texte à empattements justifié avec césure française, grilles de radio en agate, aucun lien « Lire… », aucun
   élément d’interface ; page nommée `@page revue`, mises en page choisies par `@media print` selon la
   largeur et la hauteur de la page (`revue.css`). La mention automatique reste une phrase discrète en pied.
+- **Résultats sportifs en agate** (15 déc. 2026, à l’écran comme sur papier, `sportHtml`) : un intertitre par ligue en
+  toutes lettres (« Hockey universitaire féminin D1 », plus « Hockey (F) ») ; dessous, le gagnant en premier et en gras,
+  « Stingers (Concordia) 3, Rouge et Or (ULaval) 0 » ; la date dans l’intertitre si toute la ligue a joué le même jour,
+  sinon en tête de ligne, et nulle part si la rubrique tient en un jour ; plus de « Final » ni de ligue répétés sur
+  chaque ligne. Prochains matchs et encadré « En bref » nomment aussi la discipline en toutes lettres.
+- **Calibrage aéré** (`revue-pdfs.mjs`) : aussi pour une édition d’une seule page qui garde plus de 15 % de blanc en
+  bas ; la photo de une grandit (8 puis 11 cm de haut au moins, 11 puis 15 cm en Tabloïd et A3).
 - Imprimé seulement, en plus :
   - **aucun émoji** sur papier depuis le 14 déc. 2026 (avis d’imprimeur : un pictogramme en couleur au milieu d’un
     titre de rubrique fait journal de démonstration). La police `assets/revue/noto-color-emoji-revue.woff2` reste
@@ -170,10 +177,9 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
     Whapmagoostui) : absentes plutôt que remplacées par une ville voisine. Aucune donnée → aucun bloc
     (`--sans-meteo` ou `REVUE_WEATHER=0` pour s’en passer) ;
   - **jeux** : sudoku (solution unique) et mots cachés tirés des titres de l’édition, générés de façon déterministe à
-    partir de la date et de l’édition (`scripts/revue/revue-games.js`). **Solutions** : à l’écran, celles de
-    l’édition, repliées ; sur papier, celles de l’**édition précédente** (`previousGames`, recalculées depuis
-    `data/revue/reviews/<previous.id>.json` ; la revue de la semaine reprend celles du samedi d’avant), avec la
-    mention « Solutions dans la prochaine revue ». Imprimées à côté des grilles, celles du jour se lisaient d’un coup d’œil ;
+    partir de la date et de l’édition (`scripts/revue/revue-games.js`). **Solutions** : celles de l’édition,
+    repliées à l’écran, en petit sous les grilles sur papier. Renvoyées à l’édition suivante comme dans un quotidien
+    (14 déc. 2026), elles manquaient dans un PDF imprimé seul ; la revue de la semaine du 12 déc. n’en avait aucune ;
   - **colophon** sobre, une seule fois à la fin : logo, « Le Réseau Académique de Découverte et d’Agrégation de
     Ressources », mention d’indépendance, nous joindre (azdak-qc@proton.me), code libre sous GNU AGPLv3, lien
     cliquable et **code QR** vers l’édition (Nayuki QR Code generator, MIT, compatible AGPLv3, déjà dans

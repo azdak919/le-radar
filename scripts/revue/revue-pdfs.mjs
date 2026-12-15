@@ -140,7 +140,9 @@ export async function printEdition(browser, id) {
     }
     // Dernière page remplie à moins de la moitié sans pouvoir la supprimer : version plus aérée (photos, texte) si elle
     // garde le même nombre de pages, pour répartir le contenu au lieu de laisser une fin de journal presque vide.
-    if (!fit && pagesOf(best) > 1 && lastPageFill(best) < 0.5) {
+    // Édition d'une seule page (peu d'articles) : aérée dès qu'il reste plus de 15 % de blanc en bas, la photo de une
+    // grandit (revue.css) ; un tiers de page restait vide sous une photo de 3 cm (Tabloïd du 13 déc. au matin).
+    if (!fit && lastPageFill(best) < (pagesOf(best) === 1 ? 0.85 : 0.5)) {
       for (const k of [2, 1]) {
         await setFit(`air-${k}`);
         const buf = await page.pdf(opts);

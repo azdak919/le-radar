@@ -496,7 +496,7 @@ for (const x of m.items) {
   for (const a of x.authors) assert.ok(html.includes(a), `auteur crédité : ${a}`);
 }
 assert.ok(html.includes('Par <span class="notranslate" translate="no">Aurélie Souka et Caroline Lizin</span>'));
-assert.ok(html.includes('Stingers (Concordia) 55-54 Martlets (McGill)'));
+assert.match(html, /<b class="revue-res__win">Stingers \(Concordia\) 55<\/b>, Martlets \(McGill\) 54/, 'résultat en agate : gagnant d’abord, en gras');
 assert.ok(html.includes('<span class="revue-item__inst">UdeS</span>') && !/Université de Sherbrooke \(UdeS\)/.test(html), 'établissement : sigle seul');
 assert.ok(R.articleBody({ ...m, items: m.items.map(x => ({ ...x, institution: 'Université de Sherbrooke (UdeS)' })) }).includes('<span class="revue-item__inst">UdeS</span>'), 'revue déjà générée « Nom (SIGLE) » : sigle seul au rendu');
 assert.match(html, /<header class="revue-flag" aria-hidden="true">[\s\S]*assets\/icon\.svg[\s\S]*LE-RADAR\.ca[\s\S]*La revue du matin[\s\S]*<\/header>/, 'manchette imprimée : logo à gauche du mot-symbole, édition');
@@ -606,7 +606,7 @@ assert.match(item, /<guid isPermaLink="true">https:\/\/le-radar\.ca\/revues\/202
 assert.match(item, /<pubDate>Tue, 17 Nov 2026 12:3\d:00 \+0000<\/pubDate>/);
 assert.match(item, /<enclosure url="https:\/\/le-radar\.ca\/assets\/news-images\/abc\.jpg" length="12345" type="image\/jpeg" \/>/);
 assert.match(item, /<category>Revue de presse<\/category>/); assert.match(item, /<category>Sport étudiant<\/category>/);
-assert.match(item, /<content:encoded><!\[CDATA\[[\s\S]*Aurélie Souka et Caroline Lizin[\s\S]*La collation[\s\S]*Stingers \(Concordia\) 55-54[\s\S]*\]\]><\/content:encoded>/, 'contenu complet');
+assert.match(item, /<content:encoded><!\[CDATA\[[\s\S]*Aurélie Souka et Caroline Lizin[\s\S]*La collation[\s\S]*Stingers \(Concordia\) 55<\/b>, Martlets \(McGill\) 54[\s\S]*\]\]><\/content:encoded>/, 'contenu complet');
 assert.match(item, /<dc:creator>Le Radar<\/dc:creator>/);
 const feed = R.revueFeedXml([m]);
 assert.match(feed, /^<\?xml version="1\.0" encoding="UTF-8"\?>\n<rss version="2\.0"/);
