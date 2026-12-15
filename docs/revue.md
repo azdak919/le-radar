@@ -203,8 +203,9 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   entre un nombre et « % », « h » ou « $ », dans « 10 h 30 » et entre une équipe et son score devient insécable (plus
   de « % » ni de score seul en tête de ligne). On n'ajoute aucune espace : les titres anglais restent tels quels.
   Crédits « Photo: » → « Photo : » ; dans un extrait, guillemets droits → “ ” et guillemet resté ouvert refermé.
-  « Étudiante » du bandeau en 700 : aucune graisse absente des polices du site (en 800 synthétique, l'accent du É se
-  perdait dans le PDF).
+  « Étudiante » du bandeau en 700 : aucune graisse absente des polices du site. Le bandeau, première ligne de la
+  page, a un interligne de 1,5 et 2 pt d'air au-dessus : Chrome rogne ce qui dépasse en haut de la zone imprimable,
+  et l'accent du « É » était coupé.
 - **Livret à plier de la revue de la semaine** (`livret.pdf`, bouton « Livret à plier (11 × 17, recto verso) »,
   `scripts/revue/revue-livret.mjs`) : toute l’édition, météo et radio comprises, en pages Lettre imposées deux par
   deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (8 pages : recto [8 | 1] et verso [2 | 7], puis

@@ -173,6 +173,7 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.match(css, /\.revue-solutions__print > g \{ transform: rotate\(180deg\) !important;/, 'rotation rétablie malgré style-chrome.css');
   assert.match(css, /\.revue-flag__etudiante \{[^}]*font-weight: 700;/, '« Étudiante » en 700 : en 800 synthétique, l’accent du É disparaissait du PDF');
   assert.doesNotMatch(css, /font-weight: [89]00/, 'aucune graisse absente des polices du site');
+  assert.match(css, /\.revue-flag__ears \{[^}]*font: 600 6\.5pt\/1\.5 [^}]*padding-top: 2pt;/, 'bandeau, première ligne de la page : de l’air au-dessus, sinon l’accent du É est rogné à l’impression');
   assert.match(R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8'))), /Gratuit · le-radar\.ca\/revues</, 'adresse des revues : /revues');
   // Typographie française (15 déc. 2026, relecture des PDF) : espaces insécables, crédits, guillemets.
   {
