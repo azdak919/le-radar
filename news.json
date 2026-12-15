@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-15T19:08:04.331Z",
+  "updated": "2026-12-15T19:37:22.115Z",
   "updatedSlot": null,
   "count": 1407,
   "freshnessSessions": 3,
   "sources": {
     "Quartier Libre": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 10,
-      "freshArticleCount": 10,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 164,
+      "freshArticleCount": 164,
       "lastArticle": "2026-12-14T21:00:00.000Z",
-      "lastFetchOk": "2026-12-15T19:06:54.873Z"
+      "lastFetchOk": null
     },
     "Montréal Campus": {
       "fetchOk": true,
@@ -18,7 +18,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-12-15T18:30:49.000Z",
-      "lastFetchOk": "2026-12-15T19:06:55.634Z"
+      "lastFetchOk": "2026-12-15T19:36:36.808Z"
     },
     "Le Délit": {
       "fetchOk": true,
@@ -26,7 +26,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-11-25T21:04:15.000Z",
-      "lastFetchOk": "2026-12-15T19:06:58.522Z"
+      "lastFetchOk": "2026-12-15T19:36:39.690Z"
     },
     "The McGill Daily": {
       "fetchOk": true,
@@ -34,23 +34,23 @@
       "articleCount": 15,
       "freshArticleCount": 15,
       "lastArticle": "2026-11-30T17:00:21.000Z",
-      "lastFetchOk": "2026-12-15T19:06:59.257Z"
+      "lastFetchOk": "2026-12-15T19:36:40.414Z"
     },
     "The Link": {
-      "fetchOk": false,
-      "stale": true,
-      "articleCount": 417,
-      "freshArticleCount": 417,
-      "lastArticle": "2026-12-08T05:33:00.000Z",
-      "lastFetchOk": null
-    },
-    "Zone Campus": {
       "fetchOk": true,
       "stale": false,
-      "articleCount": 10,
-      "freshArticleCount": 2,
+      "articleCount": 20,
+      "freshArticleCount": 20,
+      "lastArticle": "2026-12-08T05:33:00.000Z",
+      "lastFetchOk": "2026-12-15T19:36:42.185Z"
+    },
+    "Zone Campus": {
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 4,
+      "freshArticleCount": 4,
       "lastArticle": "2026-12-09T22:27:32.000Z",
-      "lastFetchOk": "2026-12-15T19:07:01.586Z"
+      "lastFetchOk": null
     },
     "L'Exemplaire": {
       "fetchOk": true,
@@ -58,15 +58,15 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-12-14T19:12:51.000Z",
-      "lastFetchOk": "2026-12-15T19:07:03.478Z"
+      "lastFetchOk": "2026-12-15T19:36:44.737Z"
     },
     "Le Collectif": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 10,
-      "freshArticleCount": 10,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 349,
+      "freshArticleCount": 349,
       "lastArticle": "2026-12-14T18:04:59.000Z",
-      "lastFetchOk": "2026-12-15T19:07:04.850Z"
+      "lastFetchOk": null
     },
     "Exil": {
       "fetchOk": true,
@@ -74,15 +74,15 @@
       "articleCount": 10,
       "freshArticleCount": 1,
       "lastArticle": "2026-11-24T18:02:12.000Z",
-      "lastFetchOk": "2026-12-15T19:07:05.297Z"
+      "lastFetchOk": "2026-12-15T19:36:45.628Z"
     },
     "La Pige": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 10,
-      "freshArticleCount": 10,
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 479,
+      "freshArticleCount": 479,
       "lastArticle": "2026-12-09T14:05:09.000Z",
-      "lastFetchOk": "2026-12-15T19:07:06.311Z"
+      "lastFetchOk": null
     },
     "Le Polyscope": {
       "fetchOk": true,
@@ -90,15 +90,15 @@
       "articleCount": 20,
       "freshArticleCount": 10,
       "lastArticle": "2026-12-10T14:10:24.833Z",
-      "lastFetchOk": "2026-12-15T19:07:07.636Z"
+      "lastFetchOk": "2026-12-15T19:36:48.213Z"
     },
     "The Tribune": {
-      "fetchOk": true,
-      "stale": false,
-      "articleCount": 20,
-      "freshArticleCount": 20,
-      "lastArticle": "2026-09-08T15:35:43.000Z",
-      "lastFetchOk": "2026-12-15T19:07:10.046Z"
+      "fetchOk": false,
+      "stale": true,
+      "articleCount": 81,
+      "freshArticleCount": 81,
+      "lastArticle": "2026-11-07T14:51:01.000Z",
+      "lastFetchOk": null
     },
     "The Campus": {
       "fetchOk": true,
@@ -106,7 +106,7 @@
       "articleCount": 20,
       "freshArticleCount": 20,
       "lastArticle": "2026-12-07T18:12:59.000Z",
-      "lastFetchOk": "2026-12-15T19:07:10.668Z"
+      "lastFetchOk": "2026-12-15T19:36:49.101Z"
     },
     "The Plant": {
       "fetchOk": true,
@@ -114,7 +114,7 @@
       "articleCount": 10,
       "freshArticleCount": 10,
       "lastArticle": "2026-12-07T09:55:30.000Z",
-      "lastFetchOk": "2026-12-15T19:07:10.873Z"
+      "lastFetchOk": "2026-12-15T19:36:49.304Z"
     },
     "L'Oisif": {
       "fetchOk": true,
@@ -122,7 +122,7 @@
       "articleCount": 3,
       "freshArticleCount": 0,
       "lastArticle": "2019-08-23T18:43:43.000Z",
-      "lastFetchOk": "2026-12-15T19:07:12.320Z"
+      "lastFetchOk": "2026-12-15T19:36:51.828Z"
     },
     "La Gifle": {
       "fetchOk": true,
@@ -130,7 +130,7 @@
       "articleCount": 10,
       "freshArticleCount": 0,
       "lastArticle": "2018-05-19T20:19:20.000Z",
-      "lastFetchOk": "2026-12-15T19:07:12.528Z"
+      "lastFetchOk": "2026-12-15T19:36:52.101Z"
     },
     "Le Trait d'Union": {
       "fetchOk": true,
@@ -138,7 +138,7 @@
       "articleCount": 10,
       "freshArticleCount": 0,
       "lastArticle": "2024-11-14T14:41:41.000Z",
-      "lastFetchOk": "2026-12-15T19:07:13.981Z"
+      "lastFetchOk": "2026-12-15T19:36:52.809Z"
     },
     "The Concordian": {
       "fetchOk": true,
@@ -146,7 +146,7 @@
       "articleCount": 6,
       "freshArticleCount": 6,
       "lastArticle": "2026-12-11T18:43:54.000Z",
-      "lastFetchOk": "2026-12-15T19:07:15.314Z"
+      "lastFetchOk": "2026-12-15T19:36:53.277Z"
     },
     "Impact Campus": {
       "fetchOk": false,
@@ -187,22 +187,23 @@
       "excerpt": "Les courts métrages générés par intelligence artificielle générative (IAG) comportent aujourd’hui plusieurs limites, à commencer par le coût de certains logiciels.",
       "image": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg",
       "_pageAuthor": "Nihad Ferdaous Khetir",
-      "leadExcerpt": "Au cœur de la culture populaire actuelle, l’Odyssée d’Elon Musk pose un dilemme incontournable : l’utilisation de l’IA dans le cinéma représente-t-elle une révolution technologique ou une trahison artistique ? Cette dernière prend une place croissante dans l’industrie du cinéma, bien qu’elle s’accompagne de coûts financiers et éthiques importants.",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
-      "imageLocal": "assets/news-images/7995c68b81a4bfd1.jpg",
-      "imageLocalKey": "7995c68b81a4bfd1",
-      "imageHealthKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg|",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:24.100Z",
       "sourceImageCredit": "Illustration : Gracieuseté de Gabriel Briens",
       "sourceImageCreator": "Gracieuseté de Gabriel Briens",
       "sourceImageCreditUrl": "https://montrealcampus.ca/2026/12/15/le-pari-couteux-de-realiser-avec-lia/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "cineia6.jpg",
-      "sourceImageCreditRev": 18
+      "sourceImageCreditRev": 18,
+      "sourceImageCreditTriedAt": "2026-12-15T19:10:24.100Z",
+      "leadImageReady": true,
+      "leadImageCheckedKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg|",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg|",
+      "imageHealthAt": "2026-12-15T19:10:20.594Z",
+      "leadExcerpt": "Au cœur de la culture populaire actuelle, l’Odyssée d’Elon Musk pose un dilemme incontournable : l’utilisation de l’IA dans le cinéma représente-t-elle une révolution technologique ou une trahison artistique ? Cette dernière prend une place croissante dans l’industrie du cinéma, bien qu’elle s’accompagne de coûts financiers et éthiques importants.",
+      "imageLocal": "assets/news-images/7995c68b81a4bfd1.jpg",
+      "imageLocalKey": "7995c68b81a4bfd1",
+      "imageLocalVia": "origin"
     },
     {
       "source": "Montréal Campus",
@@ -220,12 +221,13 @@
       "leadExcerpt": "Dresser une liste de prénoms pour un futur enfant, s’attarder devant la section bébé dans un magasin de vêtements ou regarder des vidéos sur TikTok d’un adorable chérubin : l’appel de la parentalité ne fait clairement plus autant rêver les jeunes adultes qu’autrefois. Est-ce une question de temps ou plutôt un réel désintérêt pour la parentalité ?",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/Bebe_JadeTrudelle.jpg|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageLocal": "assets/news-images/43472c2adc2f741d.jpg",
       "imageLocalKey": "43472c2adc2f741d",
+      "imageLocalVia": "origin",
       "imageHealthKey": "https://montrealcampus.ca/wp-content/uploads/2026/11/Bebe_JadeTrudelle.jpg|",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:24.754Z",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:42.563Z",
       "sourceImageCredit": "Photo : Jade Trudelle",
       "sourceImageCreator": "Jade Trudelle",
       "sourceImageCreditUrl": "https://montrealcampus.ca/2026/12/15/un-bebe-pas-tout-de-suite/",
@@ -248,7 +250,6 @@
       "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif",
       "authorCheckedAt": "2026-12-14T21:07:40.295Z",
       "authorAttemptAt": "2026-12-14T21:07:40.295Z",
-      "_pageAuthor": "Clément Pirotte",
       "leadExcerpt": "Chaque fin d’année, le processus se répète : trouver les cadeaux adéquats, n’oublier personne, surveiller son budget. La quête des cadeaux de Noël implique plusieurs défis. Comment faire plaisir à ses proches sans s’épuiser ni se ruiner ? Le montant moyen que les Canadien·ne·s prévoient de dépenser pour les cadeaux des Fêtes de fin d’année 2026 est de 661 dollars, soit 10 % de moins qu’en 2025. « Le coût de la vie élevé complique l’achat de cadeaux pour de plus en plus de personnes chaque année », analyse la conseillère budgétaire à l’Association coopérative d’économie familiale (ACEF) de l’Est de Montréal, Olga Cherezova.",
       "leadImageReady": false,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif|",
@@ -265,7 +266,8 @@
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "14_faire-plaisir.avif",
-      "sourceImageCreditRev": 18
+      "sourceImageCreditRev": 18,
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -286,24 +288,24 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "coco_couverture.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:31.076Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Coco_Couverture.jpg|https://upload.wikimedia.org/wikipedia/commons/c/c8/Pavillon_Ernest-Lemieux_06.jpg",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
-      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Coco_Couverture.jpg|https://upload.wikimedia.org/wikipedia/commons/c/c8/Pavillon_Ernest-Lemieux_06.jpg",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:45.677Z",
+      "leadImageReady": false,
+      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Coco_Couverture.jpg|https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Coco_Couverture.jpg|https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
       "leadExcerpt": "La troupe de théâtre Les Treize de l’Université Laval s’apprête à présenter Coco, une comédie dramatique adaptée d’un texte de Nathalie Doummar. Sous la direction de Miguel Llanca-Bérard et de Camille Pirau, les étudiants s’affairent à préparer les représentations officielles. L’Exemplaire a assisté à une répétition pour découvrir les coulisses de cette production théâtrale étudiante. En moins de deux heures, la pièce explore la sororité, l’amour, la sexualité et le passage à la vie adulte dans un langage typiquement québécois. Après le décès de leur amie d’enfance, Viviane, Simone, Katya et Maggie découvrent le journal intime de Coco. Dans un chalet de campagne, les quatre femmes revisitent leurs souvenirs et explorent la complexité de leur amitié, montrant ainsi que les liens peuvent perdurer, malgré la disparition de leur amie.",
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pavillon_Ernest-Lemieux_06.jpg",
-      "imageTitle": "Pavillon Ernest-Lemieux 06",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageTitle": "Pavillon DKN, Université Laval 11",
       "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
       "imageCreator": "Cephas",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Ernest-Lemieux_06.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon%20DKN%2C%20Universit%C3%A9%20Laval%2011.jpg",
       "imageLocal": "assets/news-images/9002d52a3dd55954.jpg",
       "imageLocalKey": "9002d52a3dd55954",
       "imageLocalVia": "resize-proxy",
-      "stockImageLocal": "assets/stock-images/0c9e04d1a3c8a7bd.jpg",
+      "stockImageLocal": "assets/stock-images/364c184501fed794.jpg",
       "sourceImageCreditHintRev": 1
     },
     {
@@ -325,13 +327,12 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-08-a-08.40.55-e1797273031702.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:35.201Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:47.930Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Capture-decran-le-2026-12-08-a-08.40.55-e1797273031702.png|https://upload.wikimedia.org/wikipedia/commons/6/68/Pavillon_Agathe-Lacerte_03.jpg",
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
       "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/Capture-decran-le-2026-12-08-a-08.40.55-e1797273031702.png|https://upload.wikimedia.org/wikipedia/commons/6/68/Pavillon_Agathe-Lacerte_03.jpg",
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "leadExcerpt": "Face à la hausse du coût de la vie, les consommateurs cherchent de nouvelles façons d’économiser. Alors que le Black Friday encourage d'acheter du neuf au rabais, les articles de seconde main gagnent en popularité. Sur les réseaux sociaux comme dans les magasins, ces articles usagés attirent de plus en plus de consommateurs à la recherche de trouvailles. La hausse du coût de la vie influence les habitudes de consommation des Québécois. En octobre 2026, l’indice des prix à la consommation (IPC) a augmenté de 3,4 %, selon l’Institut de la statistique du Québec. Cet indice mesure la variation du prix des biens et des services consommés par les ménages. Cette hausse a notamment un effet sur le budget des consommateurs et sur leurs habitudes d’achat.",
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pavillon_Agathe-Lacerte_03.jpg",
       "imageTitle": "Pavillon Agathe-Lacerte",
       "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
@@ -339,6 +340,7 @@
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Agathe-Lacerte_03.jpg",
+      "leadExcerpt": "Face à la hausse du coût de la vie, les consommateurs cherchent de nouvelles façons d’économiser. Alors que le Black Friday encourage d'acheter du neuf au rabais, les articles de seconde main gagnent en popularité. Sur les réseaux sociaux comme dans les magasins, ces articles usagés attirent de plus en plus de consommateurs à la recherche de trouvailles. La hausse du coût de la vie influence les habitudes de consommation des Québécois. En octobre 2026, l’indice des prix à la consommation (IPC) a augmenté de 3,4 %, selon l’Institut de la statistique du Québec. Cet indice mesure la variation du prix des biens et des services consommés par les ménages. Cette hausse a notamment un effet sur le budget des consommateurs et sur leurs habitudes d’achat.",
       "imageLocal": "assets/news-images/17e7c087b4a19f9b.jpg",
       "imageLocalKey": "17e7c087b4a19f9b",
       "imageLocalVia": "resize-proxy",
@@ -357,7 +359,6 @@
       "date": "2026-12-14T18:04:59.000Z",
       "excerpt": "Entre les sessions d’étude, les examens et le besoin constant de décrocher des écrans, la course à pied s’impose depuis longtemps comme un réflexe bien-être chez la communauté étudiante. Depuis quelques années, une variante gagne du terrain sur les sentiers : le canicross.",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS_canicross_credit-Elina-Volkova.png",
-      "_pageAuthor": "Frédérique Maysenhoelder",
       "sourceImageCredit": "Photo : Elina Volkova",
       "sourceImageCreator": "Elina Volkova",
       "sourceImageCreditUrl": "https://lecollectif.ca/sports-et-bien-etre/le-canicross-seduit-de-plus-en-plus/",
@@ -373,7 +374,8 @@
       "leadExcerpt": "Entre les sessions d’étude, les examens et le besoin constant de décrocher des écrans, la course à pied s’impose depuis longtemps comme un réflexe bien-être chez la communauté étudiante. Depuis quelques années, une variante gagne du terrain sur les sentiers : le canicross. Le principe est simple et dynamique : un coureur ou une coureuse et son chien avancent ensemble, reliés par une longe élastique fixée à un harnais adapté pour l’animal et à une ceinture de course autour de la taille de l’humain.",
       "imageLocal": "assets/news-images/b3b6fb88f0636342.jpg",
       "imageLocalKey": "b3b6fb88f0636342",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -387,7 +389,6 @@
       "date": "2026-12-14T18:03:10.000Z",
       "excerpt": "Les Ligues majeures de baseball (MLB) sont tombées en lock-out le 2 décembre dernier en raison de l’expiration de la convention collective des joueurs. Les propriétaires veulent un plafond salarial, tandis que l’association des joueurs (MLBPA) n’en veut pas. Le conflit met",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS-Conflit-de-travail-dans-la-MLB_Credit-Steve-DiMatteo-via-Pexels-scaled.jpg",
-      "_pageAuthor": "Nicolas Hamel",
       "sourceImageCredit": "Photo : Steve DiMatteo",
       "sourceImageCreator": "Steve DiMatteo",
       "sourceImageCreditUrl": "https://lecollectif.ca/edition-papier/conflit-de-travail-dans-la-mlb/",
@@ -403,7 +404,8 @@
       "leadExcerpt": "Les Ligues majeures de baseball (MLB) sont tombées en lock-out le 2 décembre dernier en raison de l’expiration de la convention collective des joueurs. Les propriétaires veulent un plafond salarial, tandis que l’association des joueurs (MLBPA) n’en veut pas. Le conflit met notamment à risque la saison qui est supposée débuter le 24 mars 2027.",
       "imageLocal": "assets/news-images/1840d43cada93d26.jpg",
       "imageLocalKey": "1840d43cada93d26",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -417,7 +419,6 @@
       "date": "2026-12-14T18:00:54.000Z",
       "excerpt": "La puissance du plus récent épisode d’El Niño, ce réchauffement des eaux du Pacifique à des hauteurs plus chaudes que la normale, entraine les météorologues à croire que notre prochain hiver sera plus vert que blanc. Si plusieurs s’inquiètent de ne pas pouvoir profiter d’un",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORT-Est_ce_le_moment_de_paniquer_pour_la_saison_de_ski-Credit_Facebook_Mont_Orford.jpeg",
-      "_pageAuthor": "Olivier Boivin",
       "sourceImageCredit": "Photo : Facebook Mont Orford",
       "sourceImageCreator": "Facebook Mont Orford",
       "sourceImageCreditUrl": "https://lecollectif.ca/sports-et-bien-etre/faut-il-sinquieter-pour-la-saison-de-ski/",
@@ -434,7 +435,8 @@
       "leadExcerpt": "La puissance du plus récent épisode d’El Niño, ce réchauffement des eaux du Pacifique à des hauteurs plus chaudes que la normale, entraine les météorologues à croire que notre prochain hiver sera plus vert que blanc. Si plusieurs s’inquiètent de ne pas pouvoir profiter d’un décor parsemé de neige poudreuse à l’occasion de leur session annuelle de déballage de cadeaux, plusieurs s’inquiètent pour leur saison de ski. À l’aube de la période la plus achalandée de l’année pour les stations de ski, est-ce que vous avez à craindre que vos skis, vos bâtons et vos salopettes de neige prennent la poussière ? Voici ce que les stations en question en pensent, un peu partout au Québec.",
       "imageLocal": "assets/news-images/f05429fc9b992130.jpg",
       "imageLocalKey": "f05429fc9b992130",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -448,7 +450,6 @@
       "date": "2026-12-14T17:56:41.000Z",
       "excerpt": "Le 9 décembre dernier, c’était la 5e édition d’une belle initiative au Cégep de Sherbrooke, où des gens de tous âges ont pu venir se déhancher pour une bonne cause. Le « Zumbathon au profit des paniers de Noël », organisé par le comité d’animation socioculturelle du Cégep, vise",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS_Zumbathon.png",
-      "_pageAuthor": "Olivier Boivin",
       "sourceImageCredit": "Photo : Zumba",
       "sourceImageCreator": "Zumba",
       "sourceImageCreditUrl": "https://lecollectif.ca/sports-et-bien-etre/un-cours-de-zumba-a-saveur-dentraide-a-laube-du-temps-des-fetes/",
@@ -465,7 +466,8 @@
       "leadExcerpt": "Le 9 décembre dernier, c’était la 5e édition d’une belle initiative au Cégep de Sherbrooke, où des gens de tous âges ont pu venir se déhancher pour une bonne cause. Le « Zumbathon au profit des paniers de Noël », organisé par le comité d’animation socioculturelle du Cégep, vise à offrir un petit coup de pouce aux personnes étudiantes vivant le stress de la précarité financière.",
       "imageLocal": "assets/news-images/536c1eba28df0a73.png",
       "imageLocalKey": "536c1eba28df0a73",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -479,7 +481,6 @@
       "date": "2026-12-14T17:51:15.000Z",
       "excerpt": "Le pire se confirme pour la Victoire de Montréal. La directrice générale de l’équipe, Danièle Sauvageau, a confirmé que la joueuse étoile Marie-Philip Poulin n’effectuera finalement pas de retour au jeu pour la campagne 2026-2027, elle qui se rétablit toujours de son opération",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORTS_Marie-Philip_Poulin_SourceWikimediaCommons.jpg",
-      "_pageAuthor": "Olivier Boivin",
       "sourceImageCredit": "Photo : Wikimedia Commons",
       "sourceImageCreator": "Wikimedia Commons",
       "sourceImageCreditUrl": "https://lecollectif.ca/sports-et-bien-etre/operation-au-genou-marie-philip-poulin-ratera-lentierete-de-la-saison/",
@@ -496,7 +497,8 @@
       "leadExcerpt": "Le pire se confirme pour la Victoire de Montréal. La directrice générale de l’équipe, Danièle Sauvageau, a confirmé que la joueuse étoile Marie-Philip Poulin n’effectuera finalement pas de retour au jeu pour la campagne 2026-2027, elle qui se rétablit toujours de son opération au genou de juillet dernier. « Après analyse, c’est préférable pour l’athlète, pour son bien-être », a souligné Sauvageau, qui a aussi écarté toute possibilité que la capitaine de l’équipe réintègre l’effectif en cas de qualification au bal printanier pour la Victoire. Cette décision remonte à il y a de cela plusieurs semaines, l’organisation souhaitant protéger Poulin pour pouvoir « la garder longtemps ».",
       "imageLocal": "assets/news-images/23b0ed94609f2d31.jpg",
       "imageLocalKey": "23b0ed94609f2d31",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -510,7 +512,6 @@
       "date": "2026-12-14T17:49:03.000Z",
       "excerpt": "Avec le temps des Fêtes qui approche à grands pas, on se retrouve déjà dans le dernier droit d’une autre saison de football dans la NFL. Le portrait des équipes qui prendront part à cette grande traversée du désert en plein mois de janvier commence à se dessiner.",
       "image": "",
-      "_pageAuthor": "Olivier Boivin",
       "leadImageReady": false,
       "leadImageCheckedKey": "|https://upload.wikimedia.org/wikipedia/commons/9/94/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "leadImageCheckedAt": "2026-12-15T18:39:30.502Z",
@@ -524,7 +525,8 @@
       "imageProvider": "campus-bank",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:UNIVERSIT%C3%89%20DE%20SHERBROOKE%2C%20CAMPUS%20LONGUEUIL%2C%20QC%20-%20panoramio%20(1).jpg",
       "leadExcerpt": "Avec le temps des Fêtes qui approche à grands pas, on se retrouve déjà dans le dernier droit d’une autre saison de football dans la NFL. Le portrait des équipes qui prendront part à cette grande traversée du désert en plein mois de janvier commence à se dessiner. Qui seront cette année ces deux équipes qui nous en mettront plein la vue à l’occasion du Super Bowl LXI, en direct du SoFi Stadium ? Tour d’horizon des équipes prétendantes.",
-      "stockImageLocal": "assets/stock-images/e02c43fbba64df8b.jpg"
+      "stockImageLocal": "assets/stock-images/e02c43fbba64df8b.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -540,7 +542,6 @@
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_VenteDunBienDefectueuxEntreParticuliers_Source-Pexels.jpg",
       "authorCheckedAt": "2026-12-14T18:08:05.210Z",
       "authorAttemptAt": "2026-12-14T18:08:05.210Z",
-      "_pageAuthor": "Évelyne Poulin",
       "sourceImageCredit": "Photo : Pexels",
       "sourceImageCreator": "Pexels",
       "sourceImageCreditUrl": "https://lecollectif.ca/societe/mauvaise-surprise-apres-lachat-dun-bien-usage-quelles-possibilites/",
@@ -557,7 +558,8 @@
       "leadExcerpt": "Vous achetez un véhicule usagé d’un particulier et vous rendez compte après que celui-ci présente un problème : les freins sont complètement usés et nécessitent un changement. Celui qui vous l’a vendu sur Marketplace ne vous a jamais avisé de cet élément.",
       "imageLocal": "assets/news-images/6650967758eedced.jpg",
       "imageLocalKey": "6650967758eedced",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -571,7 +573,6 @@
       "date": "2026-12-14T17:36:02.000Z",
       "excerpt": "Le Nouveau Parti démocratique (NPD) et le Parti libéral du Canada (PLC) sortent grands gagnants des six élections partielles fédérales tenues le lundi 7 décembre dernier, tandis que le Bloc québécois n’a remporté aucun comté. Les deux circonscriptions montréalaises en jeu",
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_Le-NPD-gagne-deux-circonscriptions-un-recul-pour-Carney_Credit-Lars-Hagberg-dans-la-galerie-photo-du-premier-ministre-du-Canada-scaled.jpg",
-      "_pageAuthor": "Nicolas Hamel",
       "sourceImageCredit": "Photo : Lars Hagberg dans la galerie photo du premier ministre du Canada",
       "sourceImageCreator": "Lars Hagberg dans la galerie photo du premier ministre du Canada",
       "sourceImageCreditUrl": "https://lecollectif.ca/societe/le-npd-gagne-deux-circonscriptions-un-recul-pour-carney/",
@@ -588,7 +589,8 @@
       "leadExcerpt": "Le Nouveau Parti démocratique (NPD) et le Parti libéral du Canada (PLC) sortent grands gagnants des six élections partielles fédérales tenues le lundi 7 décembre dernier, tandis que le Bloc québécois n’a remporté aucun comté. Les deux circonscriptions montréalaises en jeu passent aux mains des néo-démocrates, tandis que les libéraux en ont remporté trois. Les conservateurs sont, pour leur part, repartis avec une circonscription. La Chambre des communes compte maintenant 176 députés libéraux sur 343, alors que la majorité se situe à 172 députés.",
       "imageLocal": "assets/news-images/a6c3845a5e9b41ca.jpg",
       "imageLocalKey": "a6c3845a5e9b41ca",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -609,7 +611,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "t_2416bc1549a0460eb52edb91efbf6188_name_2026_11_16_8d51542e_824a_4ceb_9401_a661da515471_png_1920x1080.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:37.955Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:50.235Z",
       "leadImageReady": false,
       "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/12/t_2416bc1549a0460eb52edb91efbf6188_name_2026_11_16_8d51542e_824a_4ceb_9401_a661da515471_png_1920x1080.jpg|https://upload.wikimedia.org/wikipedia/commons/e/e6/Pavillon_Louis-Jacques-Casault_-_Universit%C3%A9_-Laval_-_Quebec_City_-_October_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "leadImageCheckedAt": "2026-12-15T18:39:30.502Z",
@@ -643,7 +645,6 @@
       "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_LePariDuTribunalSpecialiseEnViolenceConjugaleEtSexuelle_Source-Protecteur-du-citoyen.jpg",
       "authorCheckedAt": "2026-12-14T17:08:17.485Z",
       "authorAttemptAt": "2026-12-14T17:08:17.485Z",
-      "_pageAuthor": "Caroline Lizin",
       "sourceImageCredit": "Photo : protecteur du citoyen",
       "sourceImageCreator": "protecteur du citoyen",
       "sourceImageCreditUrl": "https://lecollectif.ca/societe/le-pari-du-tribunal-specialise-en-violence-conjugale-et-sexuelle/",
@@ -660,7 +661,8 @@
       "leadExcerpt": "Ce rapport, déposé en décembre 2020, contenait 190 recommandations visant notamment à améliorer l’accompagnement des victimes. La création d’un tribunal spécialisé ayant pour objectif de « rebâtir la confiance des personnes victimes de violence sexuelle et de violence conjugale envers le système de justice » en faisait partie. Entre autres, sa mise en place permet aux victimes d’avoir un accompagnement psychosocial et judiciaire dès le dépôt de leur plainte. L’accès à des renseignements sur leurs droits, un intervenant attribué, ainsi que l’offre d’un encadrement sécuritaire, et ce, pour l’entièreté du processus judiciaire, sont des exemples d’accompagnement offert pour les victimes.",
       "imageLocal": "assets/news-images/475e87c1ff857a62.jpg",
       "imageLocalKey": "475e87c1ff857a62",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -693,7 +695,8 @@
       "leadExcerpt": "Le 6 décembre 1989, Gamil Gharbi, mieux connu sous le nom de Marc Lépine, se disant antiféministe, a tué 14 femmes et en a blessé 13 autres à l’École Polytechnique de Montréal. La Journée nationale de commémoration et d’action contre la violence faite aux femmes, désignée par le Parlement en 1991, rappelle 37 ans plus tard que le combat est loin d’être terminé. Dimanche dernier, des roses blanches ont été déposées devant la Polytechnique. Treize victimes étaient étudiantes, la quatorzième était employée. Le soir, quatorze faisceaux lumineux ont été allumés un à un sur le mont Royal pendant la lecture des noms, un quinzième faisceau étant allumé en l’honneur de toutes les victimes de féminicide. Tout le monde est d’ailleurs invité à porter un ruban blanc en signe de solidarité.",
       "imageLocal": "assets/news-images/9e39d3aa292689f4.jpg",
       "imageLocalKey": "9e39d3aa292689f4",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -808,7 +811,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "e-pdf.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:42.033Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:52.549Z",
       "leadImageReady": false,
       "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/e-pdf.jpg|https://upload.wikimedia.org/wikipedia/commons/9/96/Pavillon_Adrien-Pouliot_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "leadImageCheckedAt": "2026-12-15T18:39:30.502Z",
@@ -1275,7 +1278,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "8-9_boycott.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:43.228Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:52.997Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/8-9_boycott.jpg|",
       "leadImageCheckedAt": "2026-12-15T18:39:30.502Z",
@@ -1284,7 +1287,8 @@
       "leadExcerpt": "Pour certaines personnes, consommer est un acte anodin. Pour d’autres, c’est une capacité à exprimer ses convictions à travers ses pratiques de consommation. Le boycottage fait partie des moyens d’action qu’emploient certain·e·s consommateurs·rice·s pour se réapproprier leur pouvoir d’agir sur le monde et faire entendre leurs revendications. Mais quelles sont les mécaniques du boycottage et comment évaluer son efficacité ? Dans une société capitaliste et mondialisée, la consommation occupe une place centrale. Publicité, innovations technologiques, pression sociale : les injonctions à consommer sont partout. L’être humain est devenu en quelques décennies un homo consumens défini et mesuré à l’aune de sa capacité à consommer. Cette réalité donne néanmoins un réel pouvoir aux consommateur·rice·s, qui sont à même d’influer sur la variable demande de la loi de l’offre et de la demande. C’est dans cette perspective que s’inscrit la mécanique du boycottage : en refusant un produit, en s’abstenant de l’acheter, les acheteur·euse·s reprennent la main et deviennent acteur·rice·s de leur propre consommation.",
       "imageLocal": "assets/news-images/869d9313d956c76e.jpg",
       "imageLocalKey": "869d9313d956c76e",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -1336,7 +1340,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "1_couverture.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:44.204Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:53.300Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/1_couverture.jpg|",
       "leadImageCheckedAt": "2026-12-15T18:39:30.502Z",
@@ -1345,7 +1349,8 @@
       "leadExcerpt": "Quand les voies habituelles paraissent insuffisantes, certain·e·s citoyen·ne·s choisissent de désobéir. Du Québec de 2012 à la France d’aujourd’hui, en passant par le mouvement des droits civiques aux États-Unis, la désobéissance civile interroge la façon dont nos démocraties écoutent leurs citoyen·ne·s. « Il y a plusieurs façons de gifler quelqu’un : il y a la gifle frontale, puis il y a une façon beaucoup plus insidieuse, qui consiste tout simplement à regarder avec mépris, condescendance, et donc à diminuer l’interlocuteur », explique le professeur titulaire au Département de philosophie de l’Université de Montréal (UdeM) Christian Nadeau, à propos du dédain témoigné face à certaines revendications.",
       "imageLocal": "assets/news-images/16bcce3adfc1765a.jpg",
       "imageLocalKey": "16bcce3adfc1765a",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -1457,7 +1462,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "5_mobilisation-udem.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:45.259Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:53.599Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/5_mobilisation-udem.png|",
       "leadImageCheckedAt": "2026-12-15T02:40:21.417Z",
@@ -1466,7 +1471,8 @@
       "leadExcerpt": "L’Université de Montréal (UdeM) semble plus calme que d’autres universités québécoises lorsque vient le temps de manifester. Une tangente depuis 2012, année au cours de laquelle le droit de grève des étudiant·e·s a été remis en question. Depuis, la structure associative de l’UdeM détient une corrélation directe sur la capacité de mobilisation de ses étudiant·e·s. Lors de la semaine du 9 au 13 novembre 2026, 13 % des étudiant·e·s de l’UdeM ont fait grève, contre 48 % des étudiant·e·s de l’Université du Québec à Montréal (UQAM). Dans quelle mesure l’organisation structurelle de l’UdeM contribue-t-elle à cet écart de mobilisation ?",
       "imageLocal": "assets/news-images/d90e02660e5557e2.jpg",
       "imageLocalKey": "d90e02660e5557e2",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Montréal Campus",
@@ -1543,7 +1549,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "913930110_1464189139261233_4262758164299744129_n.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:46.855Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:54.088Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://zonecampus.ca/wp-content/uploads/2026/12/913930110_1464189139261233_4262758164299744129_n-819x1024.jpg|",
       "leadImageCheckedAt": "2026-12-15T02:40:21.417Z",
@@ -1553,7 +1559,8 @@
       "leadExcerpt": "Le groupe de post-hardcore fusionnant des touches folk Truck Violence sera en spectacle le 11 décembre prochain au Zénob pour présenter son second album, The Weathervane Is My Body, qui a fait l’unanimité. La première partie sera assurée par Faon, une formation qui a fait sa place depuis plusieurs années sur la scène alternative trifluvienne. Le groupe rappelle les sonorités grunge en français et s’inscrit dans cette tangente avec des vers d’oreille comme la chanson Varsovie, diffusée un peu partout dans la francophonie.",
       "imageLocal": "assets/news-images/a2f467c1b3e3a21d.jpg",
       "imageLocalKey": "a2f467c1b3e3a21d",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "Quartier Libre",
@@ -1585,7 +1592,8 @@
       "leadExcerpt": "Alors que la situation sociale et politique se tend en France, la jeunesse témoigne d’un rapport parfois éprouvant à l’actualité. Entre exposition médiatique, inquiétudes personnelles et questionnements sur le rôle des journalistes, cette crise transforme aussi sa manière de s’informer. Pour les jeunes qui suivent les mobilisations françaises depuis l’étranger, l’éloignement géographique peut renforcer le sentiment d’impuissance. Installé en Saskatchewan depuis septembre dans le cadre d’un doctorat en histoire à l’Université de Saskatchewan, Alexis Grussi-Séné avait déjà anticipé ce que représenterait le fait de vivre loin de la France. « Dès qu’on m’a proposé ce poste en Saskatchewan, j’ai directement pensé à mai 2027, aux élections, indique-t-il. Je me suis dit : “Non, je ne serai pas là, je ne vais pas pouvoir lutter et être en manifestation.” »",
       "imageLocal": "assets/news-images/d61fa8d6c0e1c0b8.jpg",
       "imageLocalKey": "d61fa8d6c0e1c0b8",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Montréal Campus",
@@ -1635,7 +1643,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "936628953_1682124496997289_3267170042868318691_n.jpeg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:48.291Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:54.375Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://zonecampus.ca/wp-content/uploads/2026/12/936628953_1682124496997289_3267170042868318691_n.jpeg|",
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
@@ -1644,7 +1652,8 @@
       "leadExcerpt": "Le groupe montréalais qui fait actuellement le tour du monde, Béton Armé, sera présent pour la première fois à Trois-Rivières, au Café-bar le Nord-Ouest, le 10 décembre prochain. Ce concert sera l’une des dernières grandes étincelles punks de l’année 2026. Le groupe sera notamment accompagné de Morsure, une formation de Saint-Georges-de-Windsor qui a fait paraître en juillet dernier l’EP Violence de fond de rang, dans la pure tradition du do it yourself. Suivra ensuite Ain’t Right, un groupe provenant, comme Béton Armé, de la métropole, qui a fait paraître de son côté un split en mai 2026 avec Ultra Razzia. Ce spectacle est produit par Rebel Sound Collective, qui continue de façonner progressivement sa place sur la scène punk québécoise grâce à la diversité des artistes qu’il amène à Trois-Rivières.",
       "imageLocal": "assets/news-images/1a508463049fc7fd.jpg",
       "imageLocalKey": "1a508463049fc7fd",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -1664,7 +1673,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "20261119_193136238_ios-scaled-e1795205754147.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:50.044Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:54.943Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/20261119_193136238_iOS-scaled-e1795205754147.jpg|",
       "leadImageCheckedAt": "2026-12-14T22:09:48.397Z",
@@ -1673,7 +1682,8 @@
       "leadExcerpt": "Sur TikTok, Instagram et Youtube, certains enfants accumulent des millions d’abonnés avant même d’avoir terminé l’école primaire. Derrière ces vidéos qui semblent parfois anodines se trouve une réalité plus complexe : celle de parents qui exposent leur enfant au public, parfois pour qu’ils deviennent une vraie source de revenue. Autrefois connu dans le domaine de la télé, ce phénomène s’est maintenant transporté sur les réseaux sociaux, et les parents en sont l’une des causes principales. Selon une étude réalisée en 2022 par l’Observatoire de la parentalité et de l’éducation numérique (OPEN), en collaboration avec TF1, 53 % des parents français interrogés avaient déjà publié des photos ou des vidéos de leurs enfants en ligne. Parmi eux, 91 % avaient commencé avant que leur enfant atteigne l’âge de cinq ans, et 43 % dès la naissance.",
       "imageLocal": "assets/news-images/a5efef422ef03fec.jpg",
       "imageLocalKey": "a5efef422ef03fec",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -1729,14 +1739,15 @@
       "imageLocalVia": "origin",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/20-21_noel-dans-le-parc-1.webp|",
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:26.228Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:55.242Z",
       "sourceImageCredit": "Photo : Quartier Libre",
       "sourceImageCreator": "",
       "sourceImageCreditUrl": "https://quartierlibre.ca/que-faire-a-montreal-en-decembre/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "20-21_noel-dans-le-parc-1.webp",
-      "sourceImageCreditRev": 18
+      "sourceImageCreditRev": 18,
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -1766,7 +1777,8 @@
       "leadExcerpt": "Lumières de Noël, machines à café ou encore grille-pains se succèdent sur les tables, dans l’espoir de retrouver une seconde vie. Lors de ces soirées de réparation, certains objets ont une valeur sentimentale bien plus grande que leur valeur financière, ce qui pousse leurs propriétaires à tenter de les sauver. Organisés à Chicoutimi et à Jonquière depuis 2023, ces ateliers s’inspirent d’un concept né à Amsterdam, aux Pays-Bas. Le principe est simple : apporter un appareil défectueux à des bénévoles, qui tentent de le réparer gratuitement.",
       "imageLocal": "assets/news-images/0f16ae529363af90.jpg",
       "imageLocalKey": "0f16ae529363af90",
-      "imageLocalVia": "resize-proxy"
+      "imageLocalVia": "resize-proxy",
+      "_retainedFromCache": true
     },
     {
       "source": "Montréal Campus",
@@ -1913,14 +1925,13 @@
       "sourceImageCreditTriedAt": "2026-12-08T06:11:02.620Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IY1_0125_copie_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/IY1_0125_copie_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T10:10:53.052Z",
       "leadExcerpt": "\"It's great. We use hockey to help others, and it's very fun for us,\" Lussier said. \"It's like my favourite game, I think. And it's fun to see all the teddy bears tossed on the ice when you're on it, and you score the goal.\"",
       "imageLocal": "assets/news-images/6f796413e52b1013.jpg",
       "imageLocalKey": "6f796413e52b1013",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -1946,14 +1957,13 @@
       "sourceImageCreditTriedAt": "2026-12-08T06:11:04.004Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/DSC_0641_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/DSC_0641_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T10:10:53.052Z",
       "leadExcerpt": "On Nov. 27, the Théâtre Paradoxe was sold out with students dressed in their best, there to witness the three months of training and preparation of their friends pay off. The full card featured 11 three-round fights with 22 boxers competing. Each boxer was accompanied by their trainers who coached them from the corner in between rounds. The Victoria Pool Society’s (VPS) Student Fight Night was a spectacle that Montrealers do not get treated to often enough. Boxing is one of the world’s most popular and oldest sports, giving anyone and everyone the chance to be a star. One of the night’s fighters, Jasmine Samson, explained what motivated her to sign up.",
       "imageLocal": "assets/news-images/21ffaa77dc3493a5.jpg",
       "imageLocalKey": "21ffaa77dc3493a5",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "La Pige",
@@ -1983,7 +1993,8 @@
       "leadExcerpt": "L’exercice militaire hors-base du Groupe Compagnie d’Intervention Arctique Est, qui se déroule dans la région des Passes-Dangereuses, commence ce lundi 23 novembre. Cet entraînement vise, entre autres, à valider la capacité au GCIA-E à déployer une force militaire. L’exercice se déroule sur les terres de la Couronne, au nord de la Zone d’exploitation contrôlée (ZEC) des Passes-Dangereuses. Le relief varié permettra au GCIA-E de pratiquer leurs opérations dans un environnement éloigné. Le territoire favorise aussi diverses activités tactiques, notamment des opérations offensives et défensives, dans un contexte d’entraînement réaliste.",
       "imageLocal": "assets/news-images/3063d9f62863d9ee.jpg",
       "imageLocalKey": "3063d9f62863d9ee",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Link",
@@ -2009,14 +2020,13 @@
       "sourceImageCreditTriedAt": "2026-12-08T04:10:28.886Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/articles/_resized/WF269824.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/articles/_resized/WF269824.jpg|",
       "imageHealthAt": "2026-12-15T10:10:53.052Z",
       "leadExcerpt": "On Nov. 30, Concordia and McGill’s Students for Palestine’s Honour and Resistance (SPHR) organizations and the Canadian Palestinian Foundation of Quebec (CPFQ) co-hosted their third annual MENA & Muslim Youth Dinner and Bazaar fundraiser for Gaza. The event featured over 20 vendors, local artists and organizations, a catered dinner and a performance by the dabke dance troupe, Nabd Kanaan. After decades of ongoing illegal occupation in Palestine, Israel has been committing genocide in Gaza since October 2023, killing and imprisoning thousands of Palestinians, destroying homes and leaving Palestinians displaced with little to no access to survival necessities.",
       "imageLocal": "assets/news-images/ea0f3a951c047729.jpg",
       "imageLocalKey": "ea0f3a951c047729",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Concordian",
@@ -2069,14 +2079,15 @@
       "imageLocalVia": "resize-proxy",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/10_11_greve-photo-2.jpg|",
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:27.183Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:55.541Z",
       "sourceImageCredit": "Photo : Quartier Libre",
       "sourceImageCreator": "",
       "sourceImageCreditUrl": "https://quartierlibre.ca/greve-cinq-jours-solidarite-etudiante/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "10_11_greve-photo-2.jpg",
-      "sourceImageCreditRev": 18
+      "sourceImageCreditRev": 18,
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -2106,7 +2117,8 @@
       "leadExcerpt": "Une équipe d’improvisation d’Alma a fait rayonner le Québec sur la scène européenne en remportant la compétition du Mini Mondial d’impro de Mons, en Belgique. Les quatre improvisateurs ont participé à la 15e édition de l’événement, qui s’est déroulée du 5 au 22 novembre 2026. Ils sont revenus au pays avec une victoire, mais surtout avec une expérience humaine et artistique inoubliable. L’aventure a commencé en novembre 2025, lorsque Derek Fortin a été contacté par les organisateurs à la recherche d’une équipe québécoise. Faisant partie d’un groupe d’improvisation établi à Alma depuis deux ans, il a proposé à ses collègues de tenter l’expérience. Quatre membres ont accepté de relever le défi.",
       "imageLocal": "assets/news-images/f5c7f34d452eab17.jpg",
       "imageLocalKey": "f5c7f34d452eab17",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Griffe",
@@ -2170,8 +2182,7 @@
       "leadExcerpt": "For painter, illustrator and muralist Kezna Dalz, a mural is never entirely hers to keep. Once the paint dries and the scaffolding comes down, her work becomes part of the city and belongs to the people. It reflects something fundamental about her artistic practice: creating something, letting it go and allowing others to find their own meaning in it. \"Yes, it's my creation, but then it doesn't really belong to me in the end,\" Dalz said. \"It belongs to the person that's going to walk by at eight in the morning on their way to work.\"",
       "imageLocal": "assets/news-images/a91f19183acb0fd4.jpg",
       "imageLocalKey": "a91f19183acb0fd4",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "Quartier Libre",
@@ -2190,7 +2201,8 @@
       "leadExcerpt": "« Un mouvement, c’est simplement des gens qui se mettent en mouvement », disait Gloria Steinem, journaliste et militante féministe américaine qui s’est éteinte en septembre dernier. Elle aurait sans doute aimé voir les milliers d’étudiant·e·s qui sont descendu·e·s dans la rue cet automne, au Québec pour réclamer des stages rémunérés et en France pour contester le système d’admission aux études supérieures. Depuis deux ans, des jeunes se mobilisent aussi ailleurs dans le monde, entre autres contre la vie beaucoup trop chère et la corruption. Les raisons de manifester varient, mais le ras-le-bol, lui, se fait entendre partout.",
       "leadImageReady": false,
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z"
+      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -2210,7 +2222,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image-16.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:51.638Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:55.857Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-16.jpg|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2219,7 +2231,8 @@
       "leadExcerpt": "Le Service de l’aménagement du territoire et de l’urbanisme, travail sur trois documents en simultané : le schéma d’aménagement et de développement, le plan d’urbanisme et la réglementation municipale. Leur mise à jour doit être complétée en 2027, conformément aux nouvelles orientations gouvernementales en aménagement du territoire, entrées en vigueur en décembre 2024. Pour la cheffe par intérim de l’équipe d’urbanisme et de planification, Christina Tremblay, cette révision représente une occasion de mieux répondre aux réalités actuelles et d’anticiper l’évolution de la ville. Notamment avec le vieillissement de la population, les changements climatiques avec les zones inondables et la protection des milieux naturels précieuse pour la région.",
       "imageLocal": "assets/news-images/c8b541a90c17f580.jpg",
       "imageLocalKey": "c8b541a90c17f580",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "La Griffe",
@@ -2269,7 +2282,7 @@
       "leadExcerpt": "College football has become one of the biggest businesses in American sport. Millions of fans tune in every Saturday, universities compete for national championships and television networks pay billions of dollars for the privilege of broadcasting it all. The athletes themselves have become increasingly valuable pieces of this machine, and for years, the question of whether they deserve a share of the profits has dominated conversations surrounding the NCAA. With name, image and likeness (NIL) deals and direct institutional compensation now reshaping the American college sports landscape, one question remains: when university sport becomes a business, who actually benefits?",
       "leadImageReady": false,
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z"
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z"
     },
     {
       "source": "The Campus",
@@ -2288,7 +2301,7 @@
       "leadExcerpt": "Have you ever wondered why the Montreal Canadiens would decline a sponsor offering to pay them not to have a patch on the St-Flanelle? Or how the PWHL builds their fan activations? Over the weekend of Nov. 12-14, I had the pleasure of attending the John Molson Sports Marketing (JMSM) conference in Montreal, where many sports business professionals answered students’ questions about their favourite teams and leagues. The conference began on Thursday night, when all-access pass holders received a gift bag, featuring soda, non-alcoholic beers and energy drinks to fuel us throughout the conference.",
       "leadImageReady": false,
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z"
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z"
     },
     {
       "source": "The Campus",
@@ -2307,7 +2320,7 @@
       "leadExcerpt": "The Bishop’s Gaiters women’s hockey team will have their star forward back for a fifth season as Gabrielle Santerre has decided to return to Bishop’s for her last year of eligibility rather than declaring for the PWHL draft. The announcement came earlier in November as the Gaiters were enjoying their best season start in the history of the program.",
       "leadImageReady": false,
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z"
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z"
     },
     {
       "source": "The Campus",
@@ -2329,7 +2342,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.10.54.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:52.055Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:56.263Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.10.54.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2360,7 +2373,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.09.30.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:52.481Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:56.643Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.09.30.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2392,7 +2405,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.08.01.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:52.853Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:57.037Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.08.01.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2423,7 +2436,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.06.42.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:53.274Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:57.401Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.06.42.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2454,7 +2467,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.05.20.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:53.630Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:57.762Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.05.20.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2509,15 +2522,15 @@
       "date": "2026-12-07T16:35:55.000Z",
       "excerpt": "Did you know that the Borough of Lennoxville helps with a local student’s tuition through a bursary? If not, it wouldn’t be a surprise; if you’ve looked through the scholarships section of the academic calendar, there is no listed bursary being provided by",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.35.15.png",
-      "authorCheckedAt": "2026-12-14T19:37:19.151Z",
-      "authorAttemptAt": "2026-12-14T19:37:19.151Z",
+      "authorCheckedAt": "2026-12-15T19:37:33.023Z",
+      "authorAttemptAt": "2026-12-15T19:37:33.023Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/tackle-push-pull-the-future-of-the-student-patrol-program/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.35.15.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:54.072Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:58.136Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.35.15.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2540,15 +2553,15 @@
       "date": "2026-12-07T16:34:43.000Z",
       "excerpt": "Universities all around the country are slashing varsity sports teams for financial reasons. Are they doing it correctly? What does the future of varsity sports look like for Canada? These questions are perplexing even the highest positioned figures in the",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.34.02.png",
-      "authorCheckedAt": "2026-12-14T19:37:19.369Z",
-      "authorAttemptAt": "2026-12-14T19:37:19.369Z",
+      "authorCheckedAt": "2026-12-15T19:37:33.236Z",
+      "authorAttemptAt": "2026-12-15T19:37:33.236Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/quiet-cuts-and-crowdfunding-what-future-for-varsity-sports-in-canada/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.34.02.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:54.524Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:58.505Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.34.02.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2571,15 +2584,15 @@
       "date": "2026-12-07T16:33:20.000Z",
       "excerpt": "Four years after Quebec passed legislation meant to safeguard academic freedoms on university campuses, new findings suggest that many professors across the province still self-censor in class lectures. A provincial federation of professors is raising a red",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.25.44.png",
-      "authorCheckedAt": "2026-12-14T19:37:19.585Z",
-      "authorAttemptAt": "2026-12-14T19:37:19.585Z",
+      "authorCheckedAt": "2026-12-15T19:37:33.451Z",
+      "authorAttemptAt": "2026-12-15T19:37:33.451Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/professors-report-self-censoring-four-years-after-bill-32/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-13.25.44.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:54.907Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:58.862Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-13.25.44.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2602,15 +2615,15 @@
       "date": "2026-12-07T16:31:38.000Z",
       "excerpt": "When you open Héma-Quebec`s website, the first thing you read is ” Take a minute, give years.” On Nov. 23, 2026, from 9:30 a.m. to 4:30 p.m., many Bishop’s Students and community members committed to this slogan and came together with the common goal of",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.30.39.png",
-      "authorCheckedAt": "2026-12-14T19:37:19.804Z",
-      "authorAttemptAt": "2026-12-14T19:37:19.804Z",
+      "authorCheckedAt": "2026-12-15T19:37:33.671Z",
+      "authorAttemptAt": "2026-12-15T19:37:33.671Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/take-a-minute-give-years-bishops-universitys-impact-in-blood-donation/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.30.39.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:55.319Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:59.223Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.30.39.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2634,8 +2647,8 @@
       "date": "2026-12-07T16:29:54.000Z",
       "excerpt": "For students interested in law, politics or simply learning more about the legal profession, Bishop’s University’s Pre-Law Society is working to create opportunities that bring the world of law closer to campus. As co-leads, Olivia Norby and Erik Mackenzie hope to make the",
       "image": "",
-      "authorCheckedAt": "2026-12-14T19:37:20.020Z",
-      "authorAttemptAt": "2026-12-14T19:37:20.020Z",
+      "authorCheckedAt": "2026-12-15T19:37:33.886Z",
+      "authorAttemptAt": "2026-12-15T19:37:33.886Z",
       "leadExcerpt": "For students interested in law, politics or simply learning more about the legal profession, Bishop’s University’s Pre-Law Society is working to create opportunities that bring the world of law closer to campus. As co-leads, Olivia Norby and Erik Mackenzie hope to make the society a welcoming space where students can explore their interests, connect with others and gain valuable experiences outside the classroom. Throughout the academic year, we aim to offer students more than just an introduction to law school. Our initiatives include LSAT preparation opportunities, guest speaker events featuring individuals with experience in the legal field and opportunities to learn about different career paths within the profession. We want to make legal education more accessible and give students the chance to ask questions, build connections and discover whether a future in law is right for them.",
       "leadImageReady": false,
       "leadImageCheckedKey": "|",
@@ -2654,15 +2667,15 @@
       "date": "2026-12-07T16:16:40.000Z",
       "excerpt": "With final exams approaching faster than anyone would like, the question of best places to study remains at the front of students’ minds. Finding the best study spot in Lennoxville depends on the workload you have and your own personal preferences. A quiet room can make a",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.16.12.png",
-      "authorCheckedAt": "2026-12-14T19:37:20.235Z",
-      "authorAttemptAt": "2026-12-14T19:37:20.235Z",
+      "authorCheckedAt": "2026-12-15T19:37:34.104Z",
+      "authorAttemptAt": "2026-12-15T19:37:34.104Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/the-campus-top-five-favourite-study-spots-in-lennoxville/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.16.12.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:55.705Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:59.598Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.16.12.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2686,15 +2699,15 @@
       "date": "2026-12-07T16:15:34.000Z",
       "excerpt": "On Nov. 25, Dr. Daniel Miller hosted a lecture through the Political and International Studies Association (PISA) in the Gait, examining the historical relationship between Christianity, American politics and the rise of Christian nationalism. Through the lecture, it became",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.11.40.png",
-      "authorCheckedAt": "2026-12-14T19:37:20.457Z",
-      "authorAttemptAt": "2026-12-14T19:37:20.457Z",
+      "authorCheckedAt": "2026-12-15T19:37:34.322Z",
+      "authorAttemptAt": "2026-12-15T19:37:34.322Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/pisa-guest-lecture-on-the-rise-of-christian-nationalism-in-america/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.11.40.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:56.075Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:59.955Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.11.40.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2718,15 +2731,15 @@
       "date": "2026-12-07T16:11:07.000Z",
       "excerpt": "What if your students could teach you just as much as you teach them? On the Thailand-Myanmar border, where thousands of displaced youth face uncertainty about their future, education represents not only a learning opportunity, but also the potential for possibility and",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.09.52.png",
-      "authorCheckedAt": "2026-12-14T19:37:20.675Z",
-      "authorAttemptAt": "2026-12-14T19:37:20.675Z",
+      "authorCheckedAt": "2026-12-15T19:37:34.538Z",
+      "authorAttemptAt": "2026-12-15T19:37:34.538Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/the-lessons-we-dont-find-in-textbooks/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.09.52.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:56.434Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:00.384Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.09.52.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2750,15 +2763,15 @@
       "date": "2026-12-07T16:09:18.000Z",
       "excerpt": "El Aziz The future is coming, and so is the big question: where will you live? Sherbrooke home prices climbed 11.7 per cent over the past year, more than double Quebec’s 5.1 per cent average (Sagen, 2026). Renting requires less upfront capital, and prices grow more",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.01.11.png",
-      "authorCheckedAt": "2026-12-14T19:37:20.891Z",
-      "authorAttemptAt": "2026-12-14T19:37:20.891Z",
+      "authorCheckedAt": "2026-12-15T19:37:34.752Z",
+      "authorAttemptAt": "2026-12-15T19:37:34.752Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/rent-or-buy-sherbrookes-market-makes-the-call-tricky-advice-from-bishops-real-estate-club/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-11.01.11.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:57.048Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:00.775Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-11.01.11.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2782,15 +2795,15 @@
       "date": "2026-12-07T16:00:36.000Z",
       "excerpt": "When an email landed in The Campus’ inbox proposing an interview with a young entrepreneur, he himself had no idea it had been sent. Artificial intelligence had identified the newspaper, found its contact information and pitched the interview on his behalf. For",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.59.58.png",
-      "authorCheckedAt": "2026-12-14T19:37:16.939Z",
-      "authorAttemptAt": "2026-12-14T19:37:16.939Z",
+      "authorCheckedAt": "2026-12-15T19:37:30.000Z",
+      "authorAttemptAt": "2026-12-15T19:37:30.000Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/adapt-or-get-left-behind-entrepreneurship-in-the-age-of-ai/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-10.59.58.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:57.407Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:01.133Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.59.58.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2810,19 +2823,19 @@
       "lang": "en",
       "title": "Bishop’s University music students take the stage for an evening of jazz and pop",
       "link": "https://thebucampus.ca/2026/12/07/bishops-university-music-students-take-the-stage-for-an-evening-of-jazz-and-pop/",
-      "author": "Olivia Norby",
+      "author": "Olivia Norby – Editor-in-Chief",
       "date": "2026-12-07T15:57:34.000Z",
       "excerpt": "Bishop’s University’s musical talent was on full display on Nov. 30 as students gathered at Bandeen Hall for an evening of live jazz and pop performances. The free concert, which ran from 8 to 9 p.m., showcased the creativity and musical",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.57.00.png",
-      "authorCheckedAt": "2026-12-14T19:37:17.159Z",
-      "authorAttemptAt": "2026-12-14T19:37:17.159Z",
+      "authorCheckedAt": "2026-12-15T19:37:30.222Z",
+      "authorAttemptAt": "2026-12-15T19:37:30.222Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/bishops-university-music-students-take-the-stage-for-an-evening-of-jazz-and-pop/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-10.57.00.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:57.780Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:01.502Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.57.00.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2845,15 +2858,15 @@
       "date": "2026-12-07T15:55:27.000Z",
       "excerpt": "On Nov. 18, 2026, Bishop’s University’s Indigenous Student Success Centre brought together Indigenous students from Bishop’s University and Université de Sherbrooke for a deerskin drum-making workshop at Kwigw8mna. Moe Cark (Two-Spirit Indigenous artist and",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.54.37.png",
-      "authorCheckedAt": "2026-12-14T19:37:17.379Z",
-      "authorAttemptAt": "2026-12-14T19:37:17.379Z",
+      "authorCheckedAt": "2026-12-15T19:37:30.442Z",
+      "authorAttemptAt": "2026-12-15T19:37:30.442Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/moe-clark-leads-drum-making-workshop/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-10.54.37.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:58.162Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:01.867Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.54.37.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2877,15 +2890,15 @@
       "date": "2026-12-07T15:54:06.000Z",
       "excerpt": "Something weird was brewing in the faux boardroom set up in Turner Studio’s theatre this past mid-November. From the 18th to the 22nd, the Bishop’s drama department presented Annie Baker’s surreal and subtle slow-burn play The Antipodes. Eight Hollywood writers sit around a",
       "image": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.53.19.png",
-      "authorCheckedAt": "2026-12-14T19:37:17.605Z",
-      "authorAttemptAt": "2026-12-14T19:37:17.605Z",
+      "authorCheckedAt": "2026-12-15T19:37:30.657Z",
+      "authorAttemptAt": "2026-12-15T19:37:30.657Z",
       "sourceImageCredit": "Photo: The Campus",
       "sourceImageCreditUrl": "https://thebucampus.ca/2026/12/07/the-antipodes-asks-how-weird-is-too-weird/",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-07-a-10.53.19.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:58.523Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:02.248Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-07-a-10.53.19.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -2909,15 +2922,15 @@
       "date": "2026-12-07T15:50:00.000Z",
       "excerpt": "The hard truths of inter-city travel Transport companies are greedy for taking advantage of students during the holidays by price gouging. Graphic Mira De Koven This article originally appeared in The Link Volume 47, Issue 6, published November 24, 2026.",
       "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Intercity_travel_Mira_de_Koven_690_521.png",
-      "authorCheckedAt": "2026-12-14T19:37:18.831Z",
-      "authorAttemptAt": "2026-12-14T19:37:18.831Z",
+      "authorCheckedAt": "2026-12-15T19:37:32.701Z",
+      "authorAttemptAt": "2026-12-15T19:37:32.701Z",
       "sourceImageCredit": "Photo: The Link",
       "sourceImageCreditUrl": "https://thelinknewspaper.ca/article/16619",
       "sourceImageCreditFrom": "media",
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "06_ops_intercity_travel_mira_de_koven_690_521.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:59.622Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:04.507Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/06_OPS_Intercity_travel_Mira_de_Koven_690_521.png|",
       "leadImageCheckedAt": "2026-12-15T01:09:00.172Z",
@@ -2926,8 +2939,7 @@
       "leadExcerpt": "At 7:43 p.m. on Oct. 8, I received a very short email from Megabus telling me that my trip the next day to see my parents for Thanksgiving would, in fact, not be offered. “Valued Megabus Customer,” the email read, “this trip is cancelled. Our sincerest apologies for the inconvenience.” They apologized twice, once again at the bottom of the email. I’m sure they meant it. I am not alone in saying that Megabus, once quite efficient, has struggled as of late with its reliability. TripAdvisor rates Megabus at an abysmal 1.7, with one reviewer writing, “An absolute disgrace and the worst experience of my life.” The service gets increasingly erratic near the holidays and when inter-city transit is in greater demand, such as at the start of the school year in September.",
       "imageLocal": "assets/news-images/db8ed0bda0ae3f8a.png",
       "imageLocalKey": "db8ed0bda0ae3f8a",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Plant",
@@ -3137,7 +3149,7 @@
       "sourceImageCreditRev": 18,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/12/image34.png|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://theplantnews.com/wp-content/uploads/2026/12/image34.png|",
       "imageHealthAt": "2026-12-14T22:10:33.699Z",
       "leadExcerpt": "7 PM at the Plant office now, and I feel my brain twisting and turning. Charlie was just teaching us about the awesome mathematical shape paper takes after being folded a bunch of times, and now Sibora’s discussing the fascinating history of Modigliani, the guy who paints people with no faces. Needless to say, I’m intrigued. And, I think my synapses can take it. Bring on the learning.",
@@ -3165,7 +3177,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image19.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:10:59.835Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:04.726Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://i0.wp.com/theplantnews.com/wp-content/uploads/2026/12/image19.png?fit=1703%2C1902&ssl=1|",
       "leadImageCheckedAt": "2026-12-15T11:42:21.770Z",
@@ -3232,8 +3244,7 @@
       "imageProvider": "campus-bank",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_F._Hall_Building_01.JPG",
       "leadExcerpt": "The results of the 2026 fall Concordia Student Union (CSU) by-elections are in. Only 10.9 per cent of eligible students voted in the elections that occurred from Nov. 9 to Nov. 11, a decrease of 0.3 percentage points from last year despite the CSU's efforts to boost turnout.",
-      "stockImageLocal": "assets/stock-images/582ef31c64537478.jpg",
-      "_retainedFromCache": true
+      "stockImageLocal": "assets/stock-images/582ef31c64537478.jpg"
     },
     {
       "source": "La Pige",
@@ -3263,7 +3274,8 @@
       "leadExcerpt": "Le projet d’implantation d’un laminoir dans la région continue de faire l’objet de discussions entre les acteurs politiques et industriels. Une rencontre tenue mercredi à Jonquière avec Jérôme Pécresse, chef de la direction de Rio Tinto Aluminium, a permis de relancer les échanges autour de cette éventuelle installation. Un projet industriel qui pourrait renforcer la transformation de l’aluminium dans la région. Les députés Mario Simard et Jimmy Bouchard se sont réjouis de cette rencontre, qui s’inscrit dans la continuité des démarches entreprises ces dernières semaines pour favoriser la transformation de l’aluminium au Québec.",
       "imageLocal": "assets/news-images/289af9cfac03b59a.jpg",
       "imageLocalKey": "289af9cfac03b59a",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Plant",
@@ -3414,7 +3426,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image27.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:00.011Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:04.907Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/12/image27.png|",
       "leadImageCheckedAt": "2026-12-15T15:10:33.725Z",
@@ -3478,7 +3490,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image39.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:00.191Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:05.092Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://i0.wp.com/theplantnews.com/wp-content/uploads/2026/12/image39.jpg?fit=701%2C438&ssl=1|",
       "leadImageCheckedAt": "2026-12-15T13:41:41.719Z",
@@ -3520,8 +3532,7 @@
       "leadExcerpt": "The Gaiters came into this game with an 8-0 record in the season, but the Stingers were ultimately able to come out with the win. Stingers coach Julie Chu emphasized the importance of putting in the effort throughout the full length of the game.",
       "imageLocal": "assets/news-images/02c88e193a25c165.jpg",
       "imageLocalKey": "02c88e193a25c165",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Concordian",
@@ -3663,14 +3674,13 @@
       "sourceImageCreditTriedAt": "2026-12-05T03:38:58.198Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/articles/_resized/085A1487.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/articles/_resized/085A1487.jpg|",
       "imageHealthAt": "2026-12-15T15:11:16.241Z",
       "leadExcerpt": "On Nov. 27 and 28, the second annual edition of Blood Moon Ritual, Montreal’s anti-fascist black metal festival, was held at the St. Denis Catholic Church. The festival featured an artists’ market, tabling by local anti-fascist and community organizations such as Montréal Antifasciste and Front Pop!!! and free food distributed by Food Against Fascism MTL and NDG Food Not Bombs.",
       "imageLocal": "assets/news-images/35aa20f592e2006a.jpg",
       "imageLocalKey": "35aa20f592e2006a",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -3696,14 +3706,13 @@
       "sourceImageCreditTriedAt": "2026-12-05T00:41:03.228Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/CHX26_1031_SKATEBOARD_3795_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/CHX26_1031_SKATEBOARD_3795_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T11:43:06.247Z",
       "leadExcerpt": "As I crouched on the ground watching Valentina Garriga barrel towards me at full speed, I began to wonder what kind of a world I had just entered and if I would live to tell anyone about it. Before I had another second to think, I hit the shutter on my camera, jumping out of the way just as she glided over the rail and passed me with a furious elegance.",
       "imageLocal": "assets/news-images/94c09c6854a86b83.jpg",
       "imageLocalKey": "94c09c6854a86b83",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Plant",
@@ -3725,7 +3734,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image-20a0a7bd.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:00.370Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:05.271Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://i0.wp.com/theplantnews.com/wp-content/uploads/2026/12/image-20a0a7bd.png?fit=1628%2C2048&ssl=1|",
       "leadImageCheckedAt": "2026-12-15T13:41:41.719Z",
@@ -3795,7 +3804,8 @@
       "leadExcerpt": "Sur les réseaux sociaux, des femmes dénoncent la minimisation ou la remise en question de leur vécu par des professionnel·le·s de la santé, un phénomène qu’elles qualifient de détournement cognitif (gaslighting) médical. Quartier Libre a recueilli les témoignages de plusieurs d’entre elles pour comprendre comment cette expérience se manifeste dans le secteur des soins en santé mentale. Pour l’étudiante au baccalauréat en travail social Vanessa Ha, le détournement cognitif médical s’échelonne sur une dizaine d’années. Dès sa première consultation d’une heure et demie avec une psychologue dans un CLSC, elle reçoit un diagnostic de trouble de personnalité limite (TPL), sans même avoir rencontré de psychiatre.",
       "imageLocal": "assets/news-images/f5538c116a95826c.jpg",
       "imageLocalKey": "f5538c116a95826c",
-      "imageLocalVia": "origin"
+      "imageLocalVia": "origin",
+      "_retainedFromCache": true
     },
     {
       "source": "The Plant",
@@ -3817,7 +3827,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image35.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:00.545Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:05.451Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theplantnews.com/wp-content/uploads/2026/12/image35.png|",
       "leadImageCheckedAt": "2026-12-15T11:42:21.770Z",
@@ -3942,7 +3952,7 @@
       "sourceImageCreditRev": 18,
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theconcordian.com/wp-content/uploads/2026/12/LouCarla_1126_MoulinCinemania_VOL44-1-1.jpg|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://theconcordian.com/wp-content/uploads/2026/12/LouCarla_1126_MoulinCinemania_VOL44-1-1.jpg|",
       "imageHealthAt": "2026-12-15T06:10:27.424Z",
       "leadExcerpt": "À CINEMANIA, le cinéma francophone ne se raconte pas au singulier. La programmation du festival montréalais rassemble des œuvres aux univers et aux thématiques très variés. Pourtant, parmi les films présentés cette année, plusieurs revenaient sur une période historique commune : les deux guerres mondiales. De Moulin, de László Nemes, à Les Rayons et les Ombres, de Xavier Giannoli, en passant par Le Faux Soir, de Michaël R. Roskam, La Troisième Nuit, de Daniel Auteuil, et Les Braves, de Lukas Dhont, ces films proposent des regards très différents sur les conflits du 20e siècle. Certains s’intéressent aux figures de la Résistance, d’autres aux mécanismes de la collaboration, aux gestes de solidarité ou à la vie des soldats loin des combats.",
@@ -4039,7 +4049,8 @@
       "leadExcerpt": "Depuis le 15 novembre, il est interdit de stationner dans les rues de Saguenay entre minuit et 7 h, et ce jusqu’au 1er avril. Dans les logements étudiants, où une seule case doit souvent servir à trois voitures, la règle devient un casse-tête. Félix Parenteau, étudiant au Cégep de Jonquière, partage un appartement avec deux colocataires. Le logement n’offre qu’une case. « Ma seule option reste la rue », dit-il. L’hiver dernier, il a reçu plusieurs constats à hauteur de 150 $. « C’est fâchant de recevoir un “ticket” alors que je ne peux rien faire. » Il aimerait que l’interdiction s’applique seulement les soirs de tempête, et que chaque locataire ait droit à une case gratuite.",
       "imageLocal": "assets/news-images/386ebdd72a29c53a.jpg",
       "imageLocalKey": "386ebdd72a29c53a",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -4069,7 +4080,8 @@
       "leadExcerpt": "Depuis la pandémie, les jouets antistress sont de plus en plus populaires, selon un rapport de Fortune Business Insights. Cependant ce n’est pas la popularité des jouets qui incite les ventes, l’intention d’achat reste d’offrir un soulagement contre l’anxiété. Pour la directrice clinique à l’organisme RELIEF (Le chemin de la santé mentale), Annie Beaudin, le but initial reste inchangé. Pour elle, voir et parler publiquement des jouets antistress a permis d’avoir plus de ces jouets dans les magasins.",
       "imageLocal": "assets/news-images/c6b7424e0b33ed74.jpg",
       "imageLocalKey": "c6b7424e0b33ed74",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -4099,7 +4111,8 @@
       "leadExcerpt": "Pour savoir où se trouvent les sites accessibles, le vanlifer peut consulter le site web Terego et réserver une nuit, un peu comme à l’hôtel. Un des endroits possibles au Saguenay est la Fromagerie Blackburn. « L’idée, ce n’est pas juste d’offrir des stationnements gratuits, c’est aussi de faire découvrir des sites qui ont un intérêt touristique », mentionne la cofondatrice, Karine Morin. Les sites sont des endroits agrotouristiques, comme des fermes, des microbrasseries, des sites de plein air ou encore des musées. Les services offerts Terego sont aussi accessibles pour les véhicules motorisés et les roulottes.",
       "imageLocal": "assets/news-images/fe3ab9916d990eb8.jpg",
       "imageLocalKey": "fe3ab9916d990eb8",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -4246,14 +4259,13 @@
       "sourceImageCreditTriedAt": "2026-12-04T21:19:28.558Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/articles/_resized/085A0492.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/articles/_resized/085A0492.jpg|",
       "imageHealthAt": "2026-12-15T02:41:02.304Z",
       "leadExcerpt": "Hundreds of Montrealers gathered outside City Hall on Nov. 26 to protest the recent comments and budget announcements made by Montreal Mayor Soraya Martinez Ferrada. The protest, billed as the “Manif Soraya Dinner,” occurred after the mayor made controversial comments in an interview with French-language media outlet Quatre95, during which she compared the city’s proposed 2027 budget to a personal budget.",
       "imageLocal": "assets/news-images/3f4b676711c3639a.jpg",
       "imageLocalKey": "3f4b676711c3639a",
-      "imageLocalVia": "disk",
-      "_retainedFromCache": true
+      "imageLocalVia": "disk"
     },
     {
       "source": "The Link",
@@ -4285,8 +4297,7 @@
       "leadExcerpt": "Bilal Harper, the campaigns executive of SPHR Concordia, pointed out the absence of a Palestinian studies program at Concordia, despite the existence of the Azrieli Institute of Israel Studies at the university. The Link has granted Harper a pseudonym to protect their identity.",
       "imageLocal": "assets/news-images/124a46a0b41e25d3.jpg",
       "imageLocalKey": "124a46a0b41e25d3",
-      "imageLocalVia": "disk",
-      "_retainedFromCache": true
+      "imageLocalVia": "disk"
     },
     {
       "source": "The Link",
@@ -4312,14 +4323,13 @@
       "sourceImageCreditTriedAt": "2026-12-04T21:19:30.894Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_IMG_5725_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_IMG_5725_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T02:41:02.304Z",
       "leadExcerpt": "On the morning of Dec. 2, Concordia University Campus Safety and Prevention Services (CSPS) intercepted a 21-year-old male who had been arrested several days prior. The individual was arrested at his home on Nov. 29 after the Montreal police (SPVM) received a report of alleged threats to commit a shooting in a “higher education establishment in the Ville-Marie borough.” The SPVM then clarified in its Dec. 2 press release that no threat was made against the establishment. “The investigation concluded that there was no threat towards the higher education establishment, but rather criminal harassment towards a person who had communications with the suspect in the previous days,” the SPVM said.",
       "imageLocal": "assets/news-images/77498d0430305c8a.jpg",
       "imageLocalKey": "77498d0430305c8a",
-      "imageLocalVia": "disk",
-      "_retainedFromCache": true
+      "imageLocalVia": "disk"
     },
     {
       "source": "Quartier Libre",
@@ -4351,7 +4361,8 @@
       "leadExcerpt": "Certaines femmes voient leur détresse minimisée ou leurs symptômes banalisés lors de consultations en santé mentale. Comment comprendre ce phénomène, souvent désigné comme un détournement cognitif (gaslighting) médical, et préserver la confiance dans la relation de soins ? Quartier Libre s’est entretenu avec des professionnel·le·s pour explorer ces questions et les pistes de solution. Selon la chercheuse en éthique médicale Devora Shapiro et la psychologue clinicienne Anna Hayburn, le détournement cognitif médical touche davantage les femmes, et les expériences de ces dernières avec le système de santé sont « massivement négatives ».",
       "imageLocal": "assets/news-images/87c7c4f9220ee2f2.jpg",
       "imageLocalKey": "87c7c4f9220ee2f2",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -4371,7 +4382,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "img_1290.jpeg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:02.105Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:05.934Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_1290.jpeg|",
       "leadImageCheckedAt": "2026-12-15T02:40:21.417Z",
@@ -4380,7 +4391,8 @@
       "leadExcerpt": "Le contexte d’insécurité alimentaire qui sévit dans la région force Moisson Saguenay à mettre les bouchées doubles pour mobiliser la sphère publique face à la faim. L’organisme a annoncé la semaine dernière le lancement du Mouvement Nourrir, une initiative soutenue par Desjardins qui a pour but d’encourager l’engagement citoyen, entrepreneurial et politique. Dans le « trop petit » entrepôt de Moisson Saguenay, entre les conserves et les boîtes de denrées, Desjardins annonçait la remise d’un chèque de 100 000 $ à l’organisme. « C’est la demande grandissante sur le terrain qui nous a poussés à créer le Mouvement Nourrir », explique le directeur général de Moisson Saguenay, Yannick Soumis.",
       "imageLocal": "assets/news-images/d702502f4f18b68c.jpg",
       "imageLocalKey": "d702502f4f18b68c",
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Club-École",
@@ -4432,7 +4444,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "image1.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:03.356Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:06.389Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/image1.jpg|",
       "leadImageCheckedAt": "2026-12-15T02:40:21.417Z",
@@ -4679,7 +4691,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-12.22.43.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:03.742Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:06.811Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-12.22.43.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -4711,7 +4723,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-12.21.30.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:04.126Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:07.220Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-12.21.30.png|",
       "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
@@ -4744,7 +4756,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-12.20.17.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:04.500Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:07.600Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-12.20.17.png|",
       "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
@@ -4776,7 +4788,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-12.19.05.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:04.845Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:08.020Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-12.19.05.png?w=966|",
       "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
@@ -4808,7 +4820,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.35.04.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:05.259Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:08.450Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.35.04.png|",
       "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
@@ -4840,7 +4852,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.34.02.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:05.706Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:08.825Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.34.02.png?w=766|",
       "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
@@ -4873,7 +4885,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.33.00.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:06.175Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:09.194Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.33.00.png?w=766|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -4906,7 +4918,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.31.58.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:06.595Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:09.571Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.31.58.png?w=773|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -4939,10 +4951,10 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.30.30.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:06.937Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:09.926Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.30.30.png|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.30.30.png|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "When we first heard that Bishop’s University would be ending its support for women’s rugby as a varsity program, the initial reaction was disbelief. For many of us, it was difficult to understand how a program that has meant so much to so many people could suddenly be facing an uncertain future. On Nov. 13, the university’s Board of Governors adopted a new Athletic Investment Model (AIM), announcing that both women’s rugby and men’s lacrosse would no longer receive varsity support following the 2026–27 academic year. The university explained that the decision was part of an effort to concentrate financial resources on fewer varsity teams and create a more sustainable athletics program.",
@@ -4970,7 +4982,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.28.43.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:07.302Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:10.289Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.28.43.png?w=771|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -5002,10 +5014,10 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.27.22.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:07.733Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:10.672Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.27.22.png|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.27.22.png|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "The date is Nov. 5, 2022; it’s a sunny and abnormally hot fall afternoon in Lennoxville, and the Bishop’s Gaiters are one 3rd down stop away from their third Loney Bowl appearance in as many years. As the visiting Mount Allison quarterback Justin Vogels is flushed out of the pocket, he lofts up one final throw; the only player in catching radius is first-year Gaiters Defensive Back, Alex MacDonald. As the 18-year-old from Eastern Passage, Nova Scotia goes up for a routine catch to take the Gaiters to the promised land, anything but routine ensues. Not only does Alex drop the pass, but the ball falls into the hands of a Mount Alison receiver who scampers into the endzone for a touchdown. Utter disbelief swept Coulter Field.",
@@ -5033,7 +5045,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.25.36.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:08.141Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:11.052Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.25.36.png|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -5065,7 +5077,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.24.20.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:08.519Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:11.419Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.24.20.png|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -5098,7 +5110,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.22.46.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:08.891Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:11.775Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.22.46.png?w=766|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -5131,7 +5143,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.21.38.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:09.262Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:12.144Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.21.38.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -5163,7 +5175,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-02-a-11.20.10.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:09.704Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:12.546Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-02-a-11.20.10.png?w=857|",
       "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
@@ -5194,7 +5206,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "img_2415.jpg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:11.396Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:13.027Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_2415.jpg|",
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
@@ -5205,8 +5217,8 @@
       "imageCropFocalY": 0.2,
       "imageLocal": "assets/news-images/5450f1f398e801c6.webp",
       "imageLocalKey": "5450f1f398e801c6",
-      "_retainedFromCache": true,
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -5349,7 +5361,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-01-a-16.19.23.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:11.769Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:13.430Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-01-a-16.19.23.png?w=918|",
       "leadImageCheckedAt": "2026-12-15T06:09:57.104Z",
@@ -5382,7 +5394,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-01-a-16.14.00.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T19:11:12.139Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:13.855Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-01-a-16.14.00.png|",
       "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
@@ -5414,7 +5426,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "capture-decran-le-2026-12-01-a-16.03.42.png",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-15T15:41:56.815Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:40:14.233Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thebucampus.ca/wp-content/uploads/2026/12/capture-decran-le-2026-12-01-a-16.03.42.png|",
       "leadImageCheckedAt": "2026-12-14T22:09:48.397Z",
@@ -5479,7 +5491,7 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "img_0214.jpeg",
       "sourceImageCreditRev": 18,
-      "sourceImageCreditTriedAt": "2026-12-14T19:10:25.631Z",
+      "sourceImageCreditTriedAt": "2026-12-15T19:39:43.108Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214.jpeg|",
       "leadImageCheckedAt": "2026-12-14T22:09:48.397Z",
@@ -5552,8 +5564,7 @@
       "leadExcerpt": "In February 2025, U.S. President Donald Trump signed an executive order banning transgender girls and women from female sports. He later sued the state of California for allowing transgender athletes to compete in girls’ school sports. There are currently 31 out of 50 U.S. states with laws or regulations banning transgender students from competing in school sports in alignment with their gender identity. Four states (two of which previously lacked bans) approved ballot measures enacting similar bans in the 2026 midterm elections.",
       "imageLocal": "assets/news-images/5ca8760b2bc4a510.jpg",
       "imageLocalKey": "5ca8760b2bc4a510",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -5584,8 +5595,7 @@
       "leadExcerpt": "During one of my first weeks of journalism school, a professor told my class that you could either be a journalist or an activist. This rigid distinction is tied to the traditional notion of objectivity within journalism. However, the idea that journalists are passive observers who report on all sides of an issue as outsiders is merely an illusion. We journalists come to this profession with our own values, beliefs and assumptions. Every single editorial decision we make exemplifies our bias, whether it’s the issue we choose to cover, the source we seek to interview or the words we use in our reporting.",
       "imageLocal": "assets/news-images/fc8d5d629b129980.jpg",
       "imageLocalKey": "fc8d5d629b129980",
-      "imageLocalVia": "disk",
-      "_retainedFromCache": true
+      "imageLocalVia": "disk"
     },
     {
       "source": "Le Collectif",
@@ -5739,8 +5749,8 @@
       "leadExcerpt": "Comme dans partout dans la province, plus de 500 bénévoles sillonneront les rues du Saguenay–Lac-Saint-Jean, jeudi prochain. Avec l’insécurité alimentaire qui ne cesse de croître au Québec, la Guignolée des médias est consciente que les besoins sont « plus gros que jamais ».",
       "imageLocal": "assets/news-images/db774519881e1612.jpg",
       "imageLocalKey": "db774519881e1612",
-      "_retainedFromCache": true,
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -5770,8 +5780,8 @@
       "leadExcerpt": "Depuis la sortie du reportage d’Enquête sur la maltraitance animale dans les domaines de l’élevage ce jeudi dernier, les réactions s’enflamment sur les réseaux sociaux. L’Union des producteurs agricoles du Saguenay-Lac-Saint-Jean réagit critiquement au reportage. Pour rappel, c’est plus de 100 fermes à travers le Québec qui ont été infiltrées depuis 2019 dans ce reportage. Des images et des vidéos troublantes ont été recueillies sur les conditions des animaux d’élevage dans les fermes québécoises.",
       "imageLocal": "assets/news-images/b9216386e54d8b75.jpg",
       "imageLocalKey": "b9216386e54d8b75",
-      "_retainedFromCache": true,
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -5960,8 +5970,8 @@
       "leadExcerpt": "C’est justement son principal adversaire, le socialiste Jean-Luc Mélenchon, chef du parti La France insoumise, qui a la cote chez les jeunes. Les intentions de vote chez les 18-24 ans s’établissent à 41 %, tandis que le soutien à l’échelle nationale est estimé à environ 17-20 %. Raphaël Glucksmann, député européen et chef du parti Place publique, a remporté la primaire du camp social-démocrate en octobre dernier. Il se positionne comme un candidat de gauche réformiste, pro-européen et favorable à une défense européenne renforcée. Selon les récents sondages, il obtiendrait environ 8 à 10 % des intentions de vote au premier tour, un score qui le place parmi les candidats sérieux, mais possiblement insuffisant pour passer au second tour.",
       "imageLocal": "assets/news-images/33f558ea6ab572b2.jpg",
       "imageLocalKey": "33f558ea6ab572b2",
-      "_retainedFromCache": true,
-      "imageLocalVia": "disk"
+      "imageLocalVia": "disk",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -6145,14 +6155,13 @@
       "sourceImageCreditTriedAt": "2026-12-01T06:08:32.009Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/01_Fallahi_WhereIsHere_Nov28_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/01_Fallahi_WhereIsHere_Nov28_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T02:41:02.304Z",
       "leadExcerpt": "The Hive Theatre hosted the first Side Theatre Festival in Concordia University’s EV building from Nov. 27 to Nov. 29, platforming works by Iranian diaspora artists.",
       "imageLocal": "assets/news-images/3315029be1c3b0c3.jpg",
       "imageLocalKey": "3315029be1c3b0c3",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "Impact Campus",
@@ -6337,7 +6346,8 @@
       "leadExcerpt": "Diplômé de l’Université de Sherbrooke à l’École de gestion (anciennement la Faculté d’administration), administrateur de sociétés chevronné et promoteur sportif de renom, Normand Legault a marqué durablement l’histoire moderne du sport automobile en dirigeant le Grand Prix du Canada et en fondant GPF1. Pendant près de trente ans, il a œuvré sans relâche pour assurer le rayonnement international de la Formule 1 à Montréal, érigeant l’événement en un rendez-vous incontournable du calendrier mondial.",
       "imageLocal": "assets/news-images/26912659f4bd5796.jpg",
       "imageLocalKey": "26912659f4bd5796",
-      "_retainedFromCache": true
+      "_retainedFromCache": true,
+      "imageLocalVia": "disk"
     },
     {
       "source": "Le Collectif",
@@ -6825,14 +6835,13 @@
       "sourceImageCreditTriedAt": "2026-11-27T17:08:52.663Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_1111_SPVM_6365_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_1111_SPVM_6365_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "A third former Montreal police (SPVM) officer was arrested on Nov. 25 for alleged racist and discriminatory acts involving officers at Station 39. The arrests come following a warrant issued by the Director of Criminal and Penal Prosecutions (DPCP).",
       "imageLocal": "assets/news-images/ef0e929bff777fe2.jpg",
       "imageLocalKey": "ef0e929bff777fe2",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -6865,8 +6874,7 @@
       "leadExcerpt": "My preteens were full of vibrant colours. I haven’t seen these fun styles in stores in a long time. Recently, the clothing trends for preteens have gone from $8 T-shirts at Walmart to a $45 “viral” shirt from an overly expensive clothing store at the mall. Kids are given access to social media and technology earlier than ever these days, with apps like TikTok offering an endless supply of trends, fashion influencers and viral dupes. As these children grow up, they see what the influencers are wearing and want to be just like them.",
       "imageLocal": "assets/news-images/825a95dced15f1ad.jpg",
       "imageLocalKey": "825a95dced15f1ad",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The McGill Daily",
@@ -7083,8 +7091,7 @@
       "leadExcerpt": "The film documents the history of revolutionaries from Lebanon to Morocco in the 1970s. Saab was born and raised in West Beirut and studied at Sorbonne University in Paris. Saab began her documentary career when she was sent to Egypt and Syria to cover the October War in 1973 for a French television channel. Saab continued to create documentaries on conflicts in Southwest Asia and North Africa from the 1970s through the 2000s. Her films include The Sahara Is Not For Sale and Beirut, My City.",
       "imageLocal": "assets/news-images/fe2e56c67b657364.jpg",
       "imageLocalKey": "fe2e56c67b657364",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "L'Exemplaire",
@@ -7105,22 +7112,22 @@
       "sourceImageCreditImageKey": "megadeduction_hd.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-14T20:40:28.643Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/megadeduction_HD.png|https://upload.wikimedia.org/wikipedia/commons/1/16/Telus_Stadium%2C_Laval_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
-      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/megadeduction_HD.png|https://upload.wikimedia.org/wikipedia/commons/1/16/Telus_Stadium%2C_Laval_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/1/16/Telus_Stadium%2C_Laval_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "imageTitle": "Telus Stadium, Laval University",
-      "imageCredit": "Photo : Rubisco4 / CC BY-SA 3.0 · Wikimedia Commons",
-      "imageCreator": "Rubisco4",
-      "imageLicense": "CC BY-SA 3.0",
+      "leadImageReady": false,
+      "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/megadeduction_HD.png|https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/11/megadeduction_HD.png|https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pavillon_Abitibi-Price_02.jpg",
+      "imageTitle": "Pavillon Abitibi-Price",
+      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Cephas",
+      "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Telus%20Stadium%2C%20Laval%20University.jpg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Abitibi-Price_02.jpg",
       "imageLocal": "assets/news-images/d0bfd08432e60894.jpg",
       "imageLocalKey": "d0bfd08432e60894",
       "imageLocalVia": "resize-proxy",
-      "stockImageLocal": "assets/stock-images/d370becfa12a7952.jpg"
+      "stockImageLocal": "assets/stock-images/407561b39acb9670.jpg"
     },
     {
       "source": "La Pige",
@@ -7967,7 +7974,7 @@
       "sourceImageCreditTriedAt": "2026-11-25T12:40:49.448Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Manifs-etudiantes-.png|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/Manifs-etudiantes-.png|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "Une semaine de cours suspendus, plusieurs dizaines de milliers de personnes dans la rue, et un avenir étudiant qui demeure incertain : la mobilisation étudiante contre l’austérité s’est achevée le vendredi 13 novembre dernier dans la confrontation, au centre-ville de Montréal. Au-delà de l’intervention policière, une inquiétude persiste. Pour les étudiants mobilisés, poursuivre ses études suppose de réussir ses cours, mais aussi de pouvoir financer la prochaine session.",
@@ -8067,7 +8074,7 @@
       "sourceImageCreditTriedAt": "2026-11-25T12:40:48.932Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/ARG.png|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/ARG.png|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années ou les jeux de meurtre et de mystère, dont la valeur au marché global va sûrement passer de 2,02 milliards en 2025 à 3,58 milliards de dollars américains en 2030 selon The Business Research Company, le public cherche des récits dans lesquels il peut s’immerger. Ce ne sont pourtant que des jeux, et ça, tout le monde le sait.",
@@ -8459,8 +8466,7 @@
       "leadExcerpt": "In 2023, the province's English-language universities became another front in the debate when the government announced it would raise tuition for new Canadian students from outside the province attending English-language universities. The hikes resulted in increases up to $12,000 a year, up from about $9,000. The increase took effect in fall 2024. International students have also faced substantially higher costs due to federal tuition increases, and former Quebec Premier François Legault defended the changes as part of a broader effort to rebalance the province’s university system and strengthen French-language institutions.",
       "imageLocal": "assets/news-images/bd0f11d00658ee1d.jpg",
       "imageLocalKey": "bd0f11d00658ee1d",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -8486,14 +8492,13 @@
       "sourceImageCreditTriedAt": "2026-11-24T14:11:22.849Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg|",
       "imageHealthAt": "2026-12-15T13:12:01.501Z",
       "leadExcerpt": "The Laval Rocket fell short against the Calgary Wranglers during their first-ever game at the Bell Centre on Nov. 22, losing 3-1 in a physical match-up.",
       "imageLocal": "assets/news-images/c33bf93fc28b2131.jpg",
       "imageLocalKey": "c33bf93fc28b2131",
-      "imageLocalVia": "origin",
-      "_retainedFromCache": true
+      "imageLocalVia": "origin"
     },
     {
       "source": "The Link",
@@ -9499,14 +9504,6 @@
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
       "leadExcerpt": "Montreal police (SPVM) arrested two former officers on Nov. 21 for alleged discriminatory and racist acts. Both officers were from Station 39 and were part of the seven police officers fired earlier this month, according to the SPVM. Five of the officers were from Station 39, and two were from Station 21, according to SPVM Chief Fady Dagher. They were let go due to allegations of racism, discrimination and misconduct. The two former officers from Station 39 were arrested following a warrant issued by the Director of Criminal and Penal Prosecutions (DPCP) and face charges of assault, criminal harassment and breach of trust, according to Montreal police.",
       "leadImageReady": false,
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Take_Back_the_Night_march%2C_Montpelier_May_2024.jpg",
-      "imageTitle": "Take Back the Night march, Montpelier May 2024",
-      "imageCredit": "Photo : Kenneth C. Zirkel / CC BY · Openverse",
-      "imageCreator": "Kenneth C. Zirkel",
-      "imageLicense": "by",
-      "imageProvider": "openverse",
-      "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=148282871",
-      "stockImageLocal": "assets/stock-images/c4ba6cfd62c20185.jpg",
       "_retainedFromCache": true
     },
     {
@@ -13783,9 +13780,9 @@
       "sourceImageCreditRev": 17,
       "leadImageReady": false,
       "leadImageCheckedKey": "|https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "|",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
       "leadExcerpt": "La COP 31 s’est amorcée ce lundi à Antalya, en Turquie, où plusieurs discussions autour des enjeux environnementaux seront mises sur la table. Pour une troisième année consécutive, des élèves du Cégep de Jonquière seront sur place pour faire parler la jeunesse. Elles sont trois étudiantes du Cégep à rejoindre la délégation jeunesse du Québec pour se rendre à Antalya. Durant cette semaine, les étudiantes pourront prendre part à différentes discussions sur la question climatique et rédiger des comptes rendus à la population.",
       "_retainedFromCache": true
     },
@@ -14626,6 +14623,60 @@
       "region": "Montréal",
       "type": "universite",
       "lang": "fr",
+      "title": "Élections de mi-mandat : l’Amérique résiste",
+      "link": "https://www.delitfrancais.com/2026/11/11/elections-de-mi-mandat-lamerique-resiste/",
+      "author": "Matteo Fracassi",
+      "date": "2026-11-11T07:00:00.000Z",
+      "excerpt": "Le souffle démocrate atteint même le Canada.",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png",
+      "featured": true,
+      "sourceImageCredit": "Photo : Catvy Tran",
+      "sourceImageCreator": "Catvy Tran",
+      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/elections-de-mi-mandat-lamerique-resiste/",
+      "sourceImageCreditFrom": "article",
+      "sourceImageCreditCited": true,
+      "sourceImageCreditImageKey": "matteo1.png",
+      "sourceImageCreditRev": 17,
+      "leadImageReady": true,
+      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
+      "imageHealthAt": "2026-12-15T15:11:16.241Z",
+      "leadExcerpt": "Mardi soir, dans les locaux de Gerts, le rideau est tiré. La question posée et le débat, lancé : qui devrait nous représenter ? Voici la question posée lors de l’édition de Pints and Politics du mardi 3 novembre, une organisation qui engage le débat politique sur le campus autour d’un breuvage. Habituellement structurée autour de trois questions, la discussion sur la représentation lancée par le club mcgillois a cette fois laissé place, pour sa dernière partie, à la projection d’une carte des États-Unis."
+    },
+    {
+      "source": "Le Délit",
+      "institution": "Université McGill",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "title": "« Génère-moi un cours »",
+      "link": "https://www.delitfrancais.com/2026/11/11/genere-moi-un-cours/",
+      "author": "Naomi Degueldre",
+      "date": "2026-11-11T07:00:00.000Z",
+      "excerpt": "L’IA : symptôme du néolibéralisme grandissant au sein des universités.",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png",
+      "featured": true,
+      "sourceImageCredit": "Photo : Catvy Tran",
+      "sourceImageCreator": "Catvy Tran",
+      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/genere-moi-un-cours/",
+      "sourceImageCreditFrom": "article",
+      "sourceImageCreditCited": true,
+      "sourceImageCreditImageKey": "naomi-catvy.png",
+      "sourceImageCreditRev": 17,
+      "leadImageReady": true,
+      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png|",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png|",
+      "imageHealthAt": "2026-12-15T15:11:16.241Z",
+      "leadExcerpt": "Évidemment, peu de choses laissent penser que l’utilisation de l’IA atteindra une telle ubiquité. Même si cette technologie est sporadiquement utilisée comme soutien, l’enseignement de contenus originaux est aujourd’hui la norme et le demeurera sûrement. Cependant, lorsque des professeur·e·s de McGill nous déclarent ouvertement avoir utilisé l’IA pour agrémenter leurs diapositives, ou bien pour générer leurs exemples pédagogiques, la question persiste : quelle devrait être la place de l’IA au sein de l’Université McGill ?"
+    },
+    {
+      "source": "Le Délit",
+      "institution": "Université McGill",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
       "title": "Il était une fois elles n’ont pas obéi",
       "link": "https://www.delitfrancais.com/2026/11/11/il-etait-une-fois-elles-nont-pas-obei/",
       "author": "Jiayuan Cao",
@@ -14646,7 +14697,8 @@
       "leadImageCheckedAt": "2026-12-15T06:09:57.104Z",
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/jiayuan-sans-background-transparent.png|",
       "imageHealthAt": "2026-12-15T15:11:16.241Z",
-      "leadExcerpt": "Femme tentée, femme punie. Deux noms viennent aussitôt à l’esprit, bien avant celui de la moindre héroïne de conte : Pandore et Ève. L’une a ouvert une jarre, l’autre a mangé un fruit, et tout le malheur du monde leur a été mis sur le dos. Certes, c’est un portrait bien réducteur de leurs histoires. Mais n’est-ce pas justement ce dont on se souvient ?"
+      "leadExcerpt": "Femme tentée, femme punie. Deux noms viennent aussitôt à l’esprit, bien avant celui de la moindre héroïne de conte : Pandore et Ève. L’une a ouvert une jarre, l’autre a mangé un fruit, et tout le malheur du monde leur a été mis sur le dos. Certes, c’est un portrait bien réducteur de leurs histoires. Mais n’est-ce pas justement ce dont on se souvient ?",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Délit",
@@ -14674,7 +14726,8 @@
       "imageProvider": "campus-bank",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:McGill%20University%20downtown%20campus%2036.JPG",
       "leadExcerpt": "Depuis que l’équipe éditoriale a choisi la résistance comme thème de cette édition, mon cerveau vit dans la plus grande agonie. Matin, midi et soir, sous la douche, à la vaisselle, du premier café à la dernière tisane, ma bouche ne peut s’empêcher de chantonner (et de hurler parfois) les mots de France Gall : « Résiste ! » Ce ne sont ni la Seconde Guerre mondiale ni aucun autre célèbre conte de résistance qui me sont venus à l’esprit. Ni l’Ukraine, la Palestine, le Soudan, le Congo, les manifestations contre la vie chère, la déforestation, le braconnage, les Rohingyas, l’Iran, la banalisation de l’extrême droite, le recul des droits à l’avortement et de la justice reproductive, les femmes en Afghanistan, la corporatisation de notre société, l’IA Non. C’est France Gall.",
-      "stockImageLocal": "assets/stock-images/b8015ca1350480ef.jpg"
+      "stockImageLocal": "assets/stock-images/b8015ca1350480ef.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Délit",
@@ -14702,62 +14755,6 @@
       "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/sanstexte.png|",
       "imageHealthAt": "2026-12-15T15:11:16.241Z",
       "leadExcerpt": "L’utilité de ce mot réside dans sa capacité à être assez vague et ouvert à différentes interprétations. Les personnes qui se disent queer n’ont pas forcément les mêmes explications sur la raison qui les pousse à utiliser ce terme. Il est même à l’origine de divisions au sein de la communauté. Il est donc compliqué de le définir de manière arrêtée, mais il est tout de même possible d’en comprendre les différents usages. Pour comprendre le sens actuel du terme, il faut revenir à son utilisation initiale. « Queer » est un terme anglais qui signifie « étrange ». Aux 19e et 20e siècle, il était utilisé comme une injure afin de qualifier les hommes homosexuels, ceux-ci étant donc considérés comme bizarres – « queer ». Ainsi, il s’agit bien à la base d’une insulte homophobe très péjorative, en tout cas dans la bouche de personnes qui n’étaient pas homosexuelles.",
-      "_retainedFromCache": true
-    },
-    {
-      "source": "Le Délit",
-      "institution": "Université McGill",
-      "region": "Montréal",
-      "type": "universite",
-      "lang": "fr",
-      "title": "Élections de mi-mandat : l’Amérique résiste",
-      "link": "https://www.delitfrancais.com/2026/11/11/elections-de-mi-mandat-lamerique-resiste/",
-      "author": "Matteo Fracassi",
-      "date": "2026-11-11T07:00:00.000Z",
-      "excerpt": "Le souffle démocrate atteint même le Canada.",
-      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png",
-      "featured": true,
-      "sourceImageCredit": "Photo : Catvy Tran",
-      "sourceImageCreator": "Catvy Tran",
-      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/elections-de-mi-mandat-lamerique-resiste/",
-      "sourceImageCreditFrom": "article",
-      "sourceImageCreditCited": true,
-      "sourceImageCreditImageKey": "matteo1.png",
-      "sourceImageCreditRev": 17,
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
-      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/matteo1.png|",
-      "imageHealthAt": "2026-12-15T15:11:16.241Z",
-      "leadExcerpt": "Mardi soir, dans les locaux de Gerts, le rideau est tiré. La question posée et le débat, lancé : qui devrait nous représenter ? Voici la question posée lors de l’édition de Pints and Politics du mardi 3 novembre, une organisation qui engage le débat politique sur le campus autour d’un breuvage. Habituellement structurée autour de trois questions, la discussion sur la représentation lancée par le club mcgillois a cette fois laissé place, pour sa dernière partie, à la projection d’une carte des États-Unis.",
-      "_retainedFromCache": true
-    },
-    {
-      "source": "Le Délit",
-      "institution": "Université McGill",
-      "region": "Montréal",
-      "type": "universite",
-      "lang": "fr",
-      "title": "« Génère-moi un cours »",
-      "link": "https://www.delitfrancais.com/2026/11/11/genere-moi-un-cours/",
-      "author": "Naomi Degueldre",
-      "date": "2026-11-11T07:00:00.000Z",
-      "excerpt": "L’IA : symptôme du néolibéralisme grandissant au sein des universités.",
-      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png",
-      "featured": true,
-      "sourceImageCredit": "Photo : Catvy Tran",
-      "sourceImageCreator": "Catvy Tran",
-      "sourceImageCreditUrl": "https://www.delitfrancais.com/2026/11/11/genere-moi-un-cours/",
-      "sourceImageCreditFrom": "article",
-      "sourceImageCreditCited": true,
-      "sourceImageCreditImageKey": "naomi-catvy.png",
-      "sourceImageCreditRev": 17,
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png|",
-      "leadImageCheckedAt": "2026-12-15T17:39:48.951Z",
-      "imageHealthKey": "https://www.delitfrancais.com/wp-content/uploads/2026/11/naomi-catvy.png|",
-      "imageHealthAt": "2026-12-15T15:11:16.241Z",
-      "leadExcerpt": "Évidemment, peu de choses laissent penser que l’utilisation de l’IA atteindra une telle ubiquité. Même si cette technologie est sporadiquement utilisée comme soutien, l’enseignement de contenus originaux est aujourd’hui la norme et le demeurera sûrement. Cependant, lorsque des professeur·e·s de McGill nous déclarent ouvertement avoir utilisé l’IA pour agrémenter leurs diapositives, ou bien pour générer leurs exemples pédagogiques, la question persiste : quelle devrait être la place de l’IA au sein de l’Université McGill ?",
       "_retainedFromCache": true
     },
     {
@@ -16460,7 +16457,7 @@
       "author": "Diego A. Pinto De Queiros",
       "date": "2026-11-09T20:55:37.000Z",
       "excerpt": "Elle a étudié le comportement des animaux marins comme la pieuvre pour s’inspirer (Photo : Diego Pinto de Queiros) L’artiste saguenéenne, Marie-Danielle Duval revient exposer dans la région où elle a grandi. Son exposition « Les mémoires d’une pieuvre » est présentée au Centre",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/DSC_7712-scaled.jpg",
+      "image": "",
       "sourceImageCreditTriedAt": "2026-11-17T10:05:05.468Z",
       "sourceImageCredit": "Photo : Diego Pinto de Queiros",
       "sourceImageCreator": "Diego Pinto de Queiros",
@@ -16469,12 +16466,20 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "dsc_7712.jpg",
       "sourceImageCreditRev": 17,
-      "leadImageReady": true,
+      "leadImageReady": false,
       "leadImageCheckedKey": "|https://upload.wikimedia.org/wikipedia/commons/4/4b/Exhibition_opening_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
-      "imageHealthKey": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/DSC_7712-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "_retainedFromCache": true
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
+      "imageHealthKey": "|https://upload.wikimedia.org/wikipedia/commons/4/4b/Exhibition_opening_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
+      "_retainedFromCache": true,
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Exhibition_opening_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageTitle": "File:Exhibition opening 15.jpg",
+      "imageCredit": "Photo : Rose Musyoki / CC0 · Wikimedia Commons",
+      "imageCreator": "Rose Musyoki",
+      "imageLicense": "CC0",
+      "imageProvider": "wikimedia",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Exhibition_opening_15.jpg",
+      "stockImageLocal": "assets/stock-images/61130b7f972b8ece.jpg"
     },
     {
       "source": "Quartier Libre",
@@ -16487,7 +16492,7 @@
       "author": "Josephine Dao Devenyns",
       "date": "2026-11-09T20:00:00.000Z",
       "excerpt": "Sur YouTube, dans les balados ou à la télévision, les affaires criminelles sont devenues des récits à consommer. Néanmoins, derrière chaque histoire d'un crime se trouvent des victimes, des proches et des événements bien réels. Entre intérêt du public, divertissement et respect",
-      "image": "https://quartierlibre.ca/wp-content/uploads/2026/11/9_True-crime-1024x646.jpg",
+      "image": "",
       "authorCheckedAt": "2026-12-15T13:08:41.480Z",
       "authorAttemptAt": "2026-12-15T13:08:41.480Z",
       "sourceImageCredit": "Illustration : Wendy Kim Pires",
@@ -16498,9 +16503,9 @@
       "sourceImageCreditImageKey": "9_true-crime.jpg",
       "sourceImageCreditRev": 17,
       "sourceImageCreditTriedAt": "2026-11-18T13:11:33.029Z",
-      "leadImageReady": true,
+      "leadImageReady": false,
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T16:40:34.937Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "https://quartierlibre.ca/wp-content/uploads/2026/11/9_True-crime-1024x646.jpg|",
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
       "leadExcerpt": "Sur YouTube, dans les balados ou à la télévision, les affaires criminelles sont devenues des récits à consommer. Néanmoins, derrière chaque histoire d’un crime se trouvent des victimes, des proches et des événements bien réels. Entre intérêt du public, divertissement et respect des personnes concernées, où placer la limite ? Raconter une affaire criminelle implique des choix : quelles informations retenir, quelles images montrer et quels détails laisser de côté. Pour la journaliste de faits divers à La Presse Mayssa Ferah, le premier critère reste l’intérêt public. « Tout ce qui aide les gens à comprendre pourquoi c’est arrivé » peut ainsi être pertinent, selon elle.",
@@ -17234,7 +17239,7 @@
       "date": "2026-11-07T02:49:45.000Z",
       "excerpt": "The Concordian is at a critical point in its history. A fee levy increase is the best way to ensure we can continue bringing you high-quality journalism and hold the institutions that impact our lives accountable for their actions.",
       "image": "https://theconcordian.com/wp-content/uploads/2026/11/combined-image-2.jpg",
-      "authorAttemptAt": "2026-12-15T19:08:12.298Z",
+      "authorAttemptAt": "2026-12-15T19:37:35.325Z",
       "leadImageReady": true,
       "leadImageCheckedKey": "https://theconcordian.com/wp-content/uploads/2026/11/combined-image-2.jpg|",
       "leadImageCheckedAt": "2026-12-15T11:42:21.770Z",
@@ -22893,13 +22898,13 @@
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
       "leadImageCheckedKey": "|https://upload.wikimedia.org/wikipedia/commons/1/15/2135-2149_Mackay_Street%2C_Montreal.JPG",
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/1/15/2135-2149_Mackay_Street%2C_Montreal.JPG",
       "imageCredit": "Photo : Thomas1313 / CC BY-SA 3.0 · Wikimedia Commons",
       "imageCreator": "Thomas1313",
       "imageLicense": "CC BY-SA 3.0",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2135-2149_Mackay_Street,_Montreal.JPG",
-      "stockImageLocal": "assets/stock-images/63b014a9599e54ad.jpg"
+      "stockImageLocal": "assets/stock-images/63b014a9599e54ad.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "The Concordian",
@@ -25699,13 +25704,13 @@
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
       "imageHealthKey": "|https://upload.wikimedia.org/wikipedia/commons/b/b8/Concordia_2003-07-09_campus_shuttle_Hall_bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "imageHealthAt": "2026-12-15T19:10:20.594Z",
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Concordia_2003-07-09_campus_shuttle_Hall_bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "imageCredit": "Photo : One of Many Tims / CC BY 4.0 · Wikimedia Commons",
       "imageCreator": "One of Many Tims",
       "imageLicense": "CC BY 4.0",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Concordia%202003-07-09%20campus%20shuttle%20Hall%20bldg.jpg",
-      "stockImageLocal": "assets/stock-images/4da8dda537f18de5.jpg"
+      "stockImageLocal": "assets/stock-images/4da8dda537f18de5.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -32382,9 +32387,9 @@
       "authorAttemptAt": "2026-12-15T06:08:23.710Z",
       "leadImageReady": false,
       "leadImageCheckedKey": "|https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "leadImageCheckedAt": "2026-12-15T19:39:13.084Z",
       "imageHealthKey": "|",
-      "imageHealthAt": "2026-12-15T19:10:20.594Z",
+      "imageHealthAt": "2026-12-15T19:39:40.683Z",
       "_retainedFromCache": true
     },
     {
@@ -33121,6 +33126,13 @@
       "leadImageCheckedKey": "https://www.exemplaire.com.ulaval.ca/wp-content/uploads/2026/09/2222-scaled-e1790714177232.jpeg|https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg",
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
       "sourceImageCreator": "",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg",
+      "imageTitle": "Pavillon Félix-Antoine-Savard",
+      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Cephas",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageProvider": "campus-bank",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg",
       "_retainedFromCache": true,
       "sourceImageCredit": "Photo : L'Exemplaire",
       "sourceImageCreditUrl": "https://www.exemplaire.com.ulaval.ca/a-la-une/le-radis-nourrit-a-petits-prix",
@@ -33129,14 +33141,7 @@
       "sourceImageCreditImageKey": "2222-scaled-e1790714177232.jpeg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:10:58.854Z",
-      "leadImageReady": true,
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg",
-      "imageTitle": "Pavillon Félix-Antoine-Savard",
-      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
-      "imageCreator": "Cephas",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg"
+      "leadImageReady": true
     },
     {
       "source": "L'Exemplaire",
@@ -33165,14 +33170,14 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "img_0051_oui.jpeg",
       "sourceImageCreditRev": 17,
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pavillon_Gene-H.-Kruger_02.jpg",
       "imageTitle": "Pavillon Gene-H.-Kruger",
       "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
       "imageCreator": "Cephas",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Gene-H.-Kruger_02.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Gene-H.-Kruger_02.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -33192,6 +33197,13 @@
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
       "sourceImageCreator": "Juliette Kot",
       "stockImageLocal": "assets/stock-images/b8f07607bcc60c0f.jpg",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Wooded_lawn_on_the_Universite_Laval_campus_at_dusk.jpg",
+      "imageTitle": "Park in Université Laval",
+      "imageCredit": "Photo : Wilfredor / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Wilfredor",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageProvider": "campus-bank",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wooded_lawn_on_the_Universite_Laval_campus_at_dusk.jpg",
       "_retainedFromCache": true,
       "sourceImageCredit": "Photo : Juliette Kot / L'Exemplaire",
       "sourceImageCreditUrl": "https://www.exemplaire.com.ulaval.ca/a-la-une/mobilisation-etudiante-massive-a-luniversite-laval-pour-le-debat-des-candidats-de-jean-talon",
@@ -33200,14 +33212,7 @@
       "sourceImageCreditImageKey": "img_0732-3-e1790710346154.jpeg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:11:00.514Z",
-      "leadImageReady": true,
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Wooded_lawn_on_the_Universite_Laval_campus_at_dusk.jpg",
-      "imageTitle": "Park in Université Laval",
-      "imageCredit": "Photo : Wilfredor / CC BY-SA 4.0 · Wikimedia Commons",
-      "imageCreator": "Wilfredor",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wooded_lawn_on_the_Universite_Laval_campus_at_dusk.jpg"
+      "leadImageReady": true
     },
     {
       "source": "La Pige",
@@ -33254,6 +33259,13 @@
       "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
       "sourceImageCreator": "Hermione Durocher",
       "stockImageLocal": "assets/stock-images/12253475a05cb15e.jpg",
+      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pavillon_Alexandre-Vachon_01.jpg",
+      "imageTitle": "Pavillon Alexandre-Vachon",
+      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
+      "imageCreator": "Cephas",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageProvider": "campus-bank",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Alexandre-Vachon_01.jpg",
       "_retainedFromCache": true,
       "sourceImageCredit": "Photo : Hermione Durocher / L’Exemplaire",
       "sourceImageCreditUrl": "https://www.exemplaire.com.ulaval.ca/a-la-une/le-patrimoine-religieux-de-quebec-un-financement-inegal",
@@ -33262,14 +33274,7 @@
       "sourceImageCreditImageKey": "825256892_2256056895249410_3022686307242620777_n1.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:11:02.324Z",
-      "leadImageReady": true,
-      "stockImage": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pavillon_Alexandre-Vachon_01.jpg",
-      "imageTitle": "Pavillon Alexandre-Vachon",
-      "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
-      "imageCreator": "Cephas",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_Alexandre-Vachon_01.jpg"
+      "leadImageReady": true
     },
     {
       "source": "L'Exemplaire",
@@ -33298,14 +33303,14 @@
       "sourceImageCreditCited": false,
       "sourceImageCreditImageKey": "813342404_976801722116962_8782921798672600353_n.jpg",
       "sourceImageCreditRev": 18,
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/5/54/Internal_street_in_the_Universit%C3%A9_Laval%2C_Quebec_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "imageTitle": "Internal street in the Université Laval, Quebec Canada",
       "imageCredit": "Photo : Wilfredor / CC0 · Wikimedia Commons",
       "imageCreator": "Wilfredor",
       "imageLicense": "CC0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Internal%20street%20in%20the%20Universit%C3%A9%20Laval%2C%20Quebec%20Canada.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Internal%20street%20in%20the%20Universit%C3%A9%20Laval%2C%20Quebec%20Canada.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "La Pige",
@@ -33515,14 +33520,14 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "farnell-morisset_victor-marchand.jpg",
       "sourceImageCreditRev": 17,
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pavillon_La_Laurentienne_ULaval.jpg",
       "imageTitle": "Pavillon La Laurentienne",
       "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
       "imageCreator": "Cephas",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_La_Laurentienne_ULaval.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_La_Laurentienne_ULaval.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -33551,14 +33556,14 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "etienne-grandmont_vincent-gosselin.png",
       "sourceImageCreditRev": 17,
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/7/79/Pavillon_d%27optique_photonique_laser_02.jpg",
       "imageTitle": "Pavillon d’optique-photonique",
       "imageCredit": "Photo : Cephas / CC BY-SA 4.0 · Wikimedia Commons",
       "imageCreator": "Cephas",
       "imageLicense": "CC BY-SA 4.0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_d%27optique_photonique_laser_02.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_d%27optique_photonique_laser_02.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "L'Exemplaire",
@@ -33672,14 +33677,14 @@
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "yannick-dufresne_jeremie-houle-e1790608354506.png",
       "sourceImageCreditRev": 17,
-      "_retainedFromCache": true,
       "stockImage": "https://upload.wikimedia.org/wikipedia/commons/7/78/University_building_at_Universite_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "imageTitle": "University building at Universite Laval",
       "imageCredit": "Photo : Wilfredor / CC0 · Wikimedia Commons",
       "imageCreator": "Wilfredor",
       "imageLicense": "CC0",
       "imageProvider": "campus-bank",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:University%20building%20at%20Universite%20Laval.jpg"
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:University%20building%20at%20Universite%20Laval.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "The McGill Daily",
@@ -39319,7 +39324,8 @@
       "imageLicense": "CC BY 2.0",
       "imageProvider": "wikimedia",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Newspaper_Stack_(8582618448).jpg",
-      "stockImageLocal": "assets/stock-images/19b331ef9a6cfae5.jpg"
+      "stockImageLocal": "assets/stock-images/19b331ef9a6cfae5.jpg",
+      "_retainedFromCache": true
     },
     {
       "source": "Le Collectif",
@@ -39938,6 +39944,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:39:25.842Z",
       "authorAttemptAt": "2026-12-15T11:39:25.842Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T08:09:54.195Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/news/mcgill-wellness-hub-reinstates-gac-for-trans-american-students-under-the-age-of-19-08092026/",
       "sourceImageCreditFrom": "media",
@@ -39945,11 +39956,7 @@
       "sourceImageCreditImageKey": "news-5-eliot-loose.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:11:34.726Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T08:09:54.195Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-5-Eliot-Loose-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -39969,7 +39976,8 @@
       "imageTitle": "Arts Building, McGill University",
       "imageProvider": "campus-bank",
       "leadImageCheckedKey": "|",
-      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z"
+      "leadImageCheckedAt": "2026-12-15T19:09:56.647Z",
+      "_retainedFromCache": true
     },
     {
       "source": "The Tribune",
@@ -39985,19 +39993,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png",
       "authorCheckedAt": "2026-12-15T11:39:29.088Z",
       "authorAttemptAt": "2026-12-15T11:39:29.088Z",
-      "sourceImageCredit": "Photo : Lilly Guilbeault",
       "sourceImageCreator": "Lilly Guilbeault",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png|",
+      "leadImageCheckedAt": "2026-12-15T11:42:21.770Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Lilly Guilbeault",
       "sourceImageCreditUrl": "https://thetribune.ca/sci-tech/reading-the-static-and-exploring-long-covids-impact-on-the-brains-electrical-rhythm-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "lilly-guilbeault-scitech-1-.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-29T19:09:52.961Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png|",
-      "leadImageCheckedAt": "2026-12-15T11:42:21.770Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Lilly-Guilbeault-Scitech-1-.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40013,6 +40022,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:39:31.297Z",
       "authorAttemptAt": "2026-12-15T11:39:31.297Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T13:11:21.104Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/student-life/tricky-transitions-how-mcgillians-are-adjusting-to-a-new-semester-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40020,11 +40034,7 @@
       "sourceImageCreditImageKey": "sl2-emiko-kamiya.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:11:36.010Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T13:11:21.104Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40040,21 +40050,22 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png",
       "authorCheckedAt": "2026-12-15T11:38:23.425Z",
       "authorAttemptAt": "2026-12-15T11:38:23.425Z",
-      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreator": "Gwen Heffernan",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png|",
+      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png",
+      "imageCropFocalY": 0.2,
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreditUrl": "https://thetribune.ca/sports/after-mcgill-athletics-cuts-teams-navigate-a-new-future-under-ssmu-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "sports-1-gwen-heffernan.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-27T12:09:49.155Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png|",
-      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z",
-      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png",
-      "imageCropFocalY": 0.2
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40070,6 +40081,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:38:24.547Z",
       "authorAttemptAt": "2026-12-15T11:38:24.547Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T13:11:21.104Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/news/amnas-challenges-mcgill-at-the-tribunal-administratif-du-travail-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40077,11 +40093,7 @@
       "sourceImageCreditImageKey": "news-2-claire-mccallum.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T08:11:37.221Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T13:11:21.104Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40097,6 +40109,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1.png",
       "authorCheckedAt": "2026-12-15T11:38:26.074Z",
       "authorAttemptAt": "2026-12-15T11:38:26.074Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1.png|",
+      "leadImageCheckedAt": "2026-12-15T13:41:41.719Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/news/mcgill-security-required-to-wear-identifiable-recognizable-badges-per-new-policy-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40104,11 +40121,7 @@
       "sourceImageCreditImageKey": "zoe-lee-news-1.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T10:11:58.866Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1.png|",
-      "leadImageCheckedAt": "2026-12-15T13:41:41.719Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40124,20 +40137,21 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg",
       "authorCheckedAt": "2026-12-15T13:08:45.225Z",
       "authorAttemptAt": "2026-12-15T13:08:45.225Z",
-      "sourceImageCredit": "Photo : Stina Baudin",
       "sourceImageCreator": "Stina Baudin",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Stina Baudin",
       "sourceImageCreditUrl": "https://thetribune.ca/a-e/art/know-your-artist-stina-baudin-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "ae-2-stina-baudin.jpg",
       "sourceImageCreditRev": 17,
       "sourceImageCreditTriedAt": "2026-11-19T21:14:20.092Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z",
-      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/AE-2-Stina-Baudin-scaled.jpg"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40153,19 +40167,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png",
       "authorCheckedAt": "2026-12-15T11:38:27.952Z",
       "authorAttemptAt": "2026-12-15T11:38:27.952Z",
-      "sourceImageCredit": "Photo : Zoe Lee",
       "sourceImageCreator": "Zoe Lee",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png|",
+      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Zoe Lee",
       "sourceImageCreditUrl": "https://thetribune.ca/sci-tech/mcgill-science-students-you-dont-need-to-know-where-youre-going-yet-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "scitech-3-zoe-lee-.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-27T12:09:51.707Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png|",
-      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40181,19 +40196,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg",
       "authorCheckedAt": "2026-12-15T13:08:46.749Z",
       "authorAttemptAt": "2026-12-15T13:08:46.749Z",
-      "sourceImageCredit": "Photo : Holden Callif",
       "sourceImageCreator": "Holden Callif",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T15:41:17.937Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Holden Callif",
       "sourceImageCreditUrl": "https://thetribune.ca/opinion/commentary/clear-bags-a-simple-remedy-for-montreals-lacklustre-composting-habits-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "op-2-holden-callif.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-14T15:06:40.478Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T15:41:17.937Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40209,19 +40225,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png",
       "authorCheckedAt": "2026-12-15T11:38:30.677Z",
       "authorAttemptAt": "2026-12-15T11:38:30.677Z",
-      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreator": "Gwen Heffernan",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png|",
+      "imageHealthAt": "2026-12-15T15:41:17.937Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreditUrl": "https://thetribune.ca/opinion/metas-18-billion-usd-settlement-is-just-loose-change08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "op-1-gwen-heffernan-e1788833430898.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-14T15:06:41.379Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png|",
-      "imageHealthAt": "2026-12-15T15:41:17.937Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40237,21 +40254,22 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png",
       "authorCheckedAt": "2026-12-15T11:38:50.862Z",
       "authorAttemptAt": "2026-12-15T11:38:50.862Z",
-      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreator": "Gwen Heffernan",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png|",
+      "imageHealthAt": "2026-12-15T15:41:17.937Z",
+      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png",
+      "imageCropFocalY": 0.2,
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Gwen Heffernan",
       "sourceImageCreditUrl": "https://thetribune.ca/sci-tech/hiv-care-informed-by-social-determinants-of-health-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "scitech-3-gwen-heffernan.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-14T15:06:42.276Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png|",
-      "imageHealthAt": "2026-12-15T15:41:17.937Z",
-      "imageCropSafe": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png",
-      "imageCropFocalY": 0.2
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40267,19 +40285,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose.png",
       "authorCheckedAt": "2026-12-15T11:38:53.765Z",
       "authorAttemptAt": "2026-12-15T11:38:53.765Z",
-      "sourceImageCredit": "Photo : Eliot Loose",
       "sourceImageCreator": "Eliot Loose",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose.png|",
+      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Eliot Loose",
       "sourceImageCreditUrl": "https://thetribune.ca/sports/cycling-world-championships-return-to-montreal-after-50-years-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "sports-2-eliot-loose.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-27T12:09:54.183Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose.png|",
-      "leadImageCheckedAt": "2026-12-14T23:39:17.844Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40295,6 +40314,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:38:56.565Z",
       "authorAttemptAt": "2026-12-15T11:38:56.565Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40302,11 +40326,7 @@
       "sourceImageCreditImageKey": "camila_sierra_ordonez_2_ek.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T10:12:00.413Z",
-      "leadImageReady": false,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": false
     },
     {
       "source": "The Tribune",
@@ -40322,19 +40342,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:38:58.398Z",
       "authorAttemptAt": "2026-12-15T11:38:58.398Z",
-      "sourceImageCredit": "Photo : Sophie Schuyler",
       "sourceImageCreator": "Sophie Schuyler",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T15:41:17.937Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Sophie Schuyler",
       "sourceImageCreditUrl": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "ae4-sophie-schuyler.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-14T15:06:43.367Z",
-      "leadImageReady": false,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T15:41:17.937Z"
+      "leadImageReady": false
     },
     {
       "source": "The Tribune",
@@ -40350,19 +40371,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE-3-Eliot-Loose-e1788834029314.png",
       "authorCheckedAt": "2026-12-15T11:38:59.453Z",
       "authorAttemptAt": "2026-12-15T11:38:59.453Z",
-      "sourceImageCredit": "Photo : Eliot Loose",
       "sourceImageCreator": "Eliot Loose",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-3-Eliot-Loose-e1788834029314.png|",
+      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-3-Eliot-Loose-e1788834029314.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Eliot Loose",
       "sourceImageCreditUrl": "https://thetribune.ca/a-e/remembering-oliver-jones08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "ae-3-eliot-loose-e1788834029314.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-30T16:41:00.294Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-3-Eliot-Loose-e1788834029314.png|",
-      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-3-Eliot-Loose-e1788834029314.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40378,6 +40400,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/SL-1-EMIKO-KAMIYA-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:39:01.004Z",
       "authorAttemptAt": "2026-12-15T11:39:01.004Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL-1-EMIKO-KAMIYA-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL-1-EMIKO-KAMIYA-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T15:41:17.937Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/student-life/the-five-stages-of-back-to-school-grief-how-to-be-cheap-while-you-grieve-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40385,11 +40412,7 @@
       "sourceImageCreditImageKey": "sl-1-emiko-kamiya.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T15:11:20.228Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL-1-EMIKO-KAMIYA-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/SL-1-EMIKO-KAMIYA-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T15:41:17.937Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40405,6 +40428,11 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/news3.png",
       "authorCheckedAt": "2026-12-15T11:39:03.113Z",
       "authorAttemptAt": "2026-12-15T11:39:03.113Z",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/news3.png|",
+      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/news3.png|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
       "sourceImageCredit": "Photo: The Tribune",
       "sourceImageCreditUrl": "https://thetribune.ca/news/the-tribune-explains/the-tribune-explains-how-to-vote-in-quebecs-2026-general-election-08092026/",
       "sourceImageCreditFrom": "media",
@@ -40412,11 +40440,7 @@
       "sourceImageCreditImageKey": "news3.png",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-12-15T10:12:01.990Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/news3.png|",
-      "leadImageCheckedAt": "2026-12-15T15:40:47.511Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/news3.png|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
@@ -40432,19 +40456,20 @@
       "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE-1-Julie-Raout-scaled.jpg",
       "authorCheckedAt": "2026-12-15T11:39:04.544Z",
       "authorAttemptAt": "2026-12-15T11:39:04.544Z",
-      "sourceImageCredit": "Photo : Julie Raout",
       "sourceImageCreator": "Julie Raout",
+      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-1-Julie-Raout-scaled.jpg|",
+      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
+      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-1-Julie-Raout-scaled.jpg|",
+      "imageHealthAt": "2026-12-15T18:40:08.360Z",
+      "_retainedFromCache": true,
+      "sourceImageCredit": "Photo : Julie Raout",
       "sourceImageCreditUrl": "https://thetribune.ca/a-e/the-riffo-gomez-brothers-immerse-audiences-in-a-poignant-exploration-of-belonging-08092026/",
       "sourceImageCreditFrom": "article",
       "sourceImageCreditCited": true,
       "sourceImageCreditImageKey": "ae-1-julie-raout.jpg",
       "sourceImageCreditRev": 18,
       "sourceImageCreditTriedAt": "2026-11-27T12:09:57.423Z",
-      "leadImageReady": true,
-      "leadImageCheckedKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-1-Julie-Raout-scaled.jpg|",
-      "leadImageCheckedAt": "2026-12-14T23:49:48.395Z",
-      "imageHealthKey": "https://thetribune.ca/wp-content/uploads/2026/09/AE-1-Julie-Raout-scaled.jpg|",
-      "imageHealthAt": "2026-12-15T18:40:08.360Z"
+      "leadImageReady": true
     },
     {
       "source": "The Tribune",
