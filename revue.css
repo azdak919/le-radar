@@ -354,6 +354,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
   border-radius: 10px;
   box-shadow: 0 8px 28px -12px rgba(0,0,0,0.35);
 }
+.revue-pdf__hint { font-family: var(--sans); font-size: 12.5px; line-height: 1.4; color: var(--muted); padding: 6px 10px 4px; max-width: 18rem; border-top: 1px solid var(--rule); margin-top: 4px; }
 .revue-pdf__list a {
   display: block;
   font-family: var(--sans);

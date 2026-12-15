@@ -615,7 +615,11 @@ function pdfBarHtml(model = {}) {
     // Lettre reste la version dans l'ordre, pour qui n'aime pas les livrets.
     ...(model.edition?.id === 'semaine' ? [['livret.pdf', 'Livret à plier (11 × 17, recto verso)']] : []),
   ];
-  const items = formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`).join('\n');
+  const items = [
+    ...formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`),
+    // Mode d'emploi du livret, comme dans la marge du PDF (revue-livret.mjs, foldNotes).
+    ...(model.edition?.id === 'semaine' ? ['        <li class="revue-pdf__hint">Livret : imprimez recto verso (retourner sur le bord court), glissez la feuille 2 dans la feuille 1, pliez au centre et agrafez au pli. Les pages semblent dans le désordre à l’écran : c’est normal.</li>'] : []),
+  ].join('\n');
   return [
     '      <div class="revue-pdf">',
     '        <details class="revue-pdf__box">',

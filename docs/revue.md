@@ -202,7 +202,9 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   `scripts/revue/revue-livret.mjs`) : toute l’édition, météo et radio comprises, en pages Lettre imposées deux par
   deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (8 pages : recto [8 | 1] et verso [2 | 7], puis
   [6 | 3] et [4 | 5]). Les lecteurs l’impriment recto verso et le plient, sans rien régler ; à l’écran, l’ordre des
-  pages est donc celui de l’imprimeur. Le **PDF Lettre** reste la version dans l’ordre, pour qui n’aime pas les
+  pages est donc celui de l’imprimeur. Chaque face porte dans la marge du haut sa consigne (feuille 1 ou 2, recto
+  ou verso, retourner sur le bord court, glisser la feuille 2 dans la feuille 1, plier, agrafer) et des repères de
+  pli en pointillé ; le menu PDF de la page répète ce mode d’emploi. Le **PDF Lettre** reste la version dans l’ordre, pour qui n’aime pas les
   livrets (15 déc. 2026). Un cahier compte un multiple de 4 pages : `revue-pdfs.mjs` part de la version la plus
   aérée (photos et texte plus grands, suites des articles) vers la plus serrée et garde la première qui tombe juste,
   pages pleines ; sinon la plus courte, complétée de pages blanches à la fin. Imposition vectorielle sans dépendance

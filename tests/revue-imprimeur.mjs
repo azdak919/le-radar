@@ -15,7 +15,7 @@ import { generate } from '../scripts/revue/revue-run.mjs';
 import { socialModel } from '../scripts/revue/revue-social-pick.mjs';
 import { pickWeekItems } from '../scripts/revue/revue-semaine.mjs';
 import { overlappingWords } from '../scripts/revue/revue-pdf-check.mjs';
-import { bookletOrder, imposeBooklet } from '../scripts/revue/revue-livret.mjs';
+import { bookletOrder, foldNotes, imposeBooklet } from '../scripts/revue/revue-livret.mjs';
 
 const require = createRequire(import.meta.url);
 const R = require('../scripts/revue/revue-render.js');
@@ -162,6 +162,7 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   // Deux offres pour la semaine (15 déc. 2026) : le PDF Lettre dans l'ordre, et le livret complet à plier (imposé).
   assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>Livret à plier \(11 × 17, recto verso\)</);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
+  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /revue-pdf__hint">Livret : imprimez recto verso[^<]*glissez la feuille 2 dans la feuille 1, pliez au centre/, 'mode d’emploi du livret sous le lien');
   const pdfs = fs.readFileSync('scripts/revue/revue-pdfs.mjs', 'utf8');
   assert.match(pdfs, /imposeBooklet\(chosen\.buf\)/, 'livret imposé pour le pliage');
   assert.doesNotMatch(pdfs, /livret-cut|LIVRET_MAX_CUT/, 'livret complet : aucun article, ni météo ni radio, retiré');
@@ -241,13 +242,20 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
       const bbox = execFileSync('pdftotext', ['-bbox', path.join(dir, 'l.pdf'), '-'], { encoding: 'utf8' });
       const pages = bbox.split('<page ').slice(1);
       assert.equal(pages.length, 2);
-      const where = (pg, t) => Number(new RegExp(`xMin="([\\d.]+)"[^>]*>${t}<`).exec(pg)?.[1]);
+      // Mots des pages (sous la marge du haut ; la consigne du livret y occupe les 20 premiers points).
+      const where = (pg, t) => Number([...pg.matchAll(/xMin="([\d.]+)" yMin="([\d.]+)"[^>]*>([^<]*)</g)].find((m) => Number(m[2]) > 30 && m[3] === t)?.[1]);
+      const text = (pg) => [...pg.matchAll(/>([^<]+)<\/word>/g)].map((m) => m[1]).join(' ');
+      assert.match(text(pages[0]), /Livret · feuille 1 sur 1 · recto\. Imprimez recto verso en retournant la feuille sur le bord court\./, 'consigne au recto');
+      assert.match(text(pages[1]), /verso\. Pliez au centre, sur les repères en pointillé, et agrafez au pli\./, 'consigne au verso');
       // Recto : [blanche | 1] ; verso : [2 | 3].
       assert.ok(where(pages[0], '1') > 612, 'page 1 à droite du recto');
       assert.ok(where(pages[1], '2') < 612 && where(pages[1], '3') > 612, 'pages 2 et 3 au verso');
     } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   }
   assert.throws(() => imposeBooklet(Buffer.from('%PDF-1.4\nrien\n')), /startxref/);
+  assert.deepEqual(foldNotes(2).map((t) => t.slice(0, 33)), ['Livret · feuille 1 sur 2 · recto.', 'Livret · feuille 1 sur 2 · verso.', 'Livret · feuille 2 sur 2 · recto.', 'Livret · feuille 2 sur 2 · verso.']);
+  assert.match(foldNotes(2)[1], /Glissez la feuille 2 dans la feuille 1, puis pliez au centre/);
+  assert.ok(!imposeBooklet(src, { notes: false }).toString('latin1').includes('/LvF'), 'sans consignes sur demande');
 }
 
 console.log('revue-imprimeur : OK');
