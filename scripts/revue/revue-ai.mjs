@@ -36,7 +36,9 @@ export function providers(env = process.env) {
     const base = `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai`;
     all.push({ id: 'workers', name: 'Cloudflare Workers AI', model, key: env.CLOUDFLARE_AI_TOKEN, neurons: true, gapMs: 0,
       native: model === MODEL, url: model === MODEL ? `${base}/run/${model}` : `${base}/v1/chat/completions`,
-      reasoning: /gpt-oss/.test(model) });
+      // GPT-OSS raisonne avant d'écrire : sans « low », le raisonnement mangeait tout le budget et la réponse revenait
+      // vide (banc d'essai du 15 déc. 2026, un lot de 4 perdu).
+      reasoning: /gpt-oss/.test(model), extra: /gpt-oss/.test(model) ? { reasoning_effort: 'low' } : undefined });
   }
   const only = String(env.REVUE_AI_PROVIDERS || '').split(',').map((x) => x.trim()).filter(Boolean);
   return only.length ? only.map((id) => all.find((p) => p.id === id)).filter(Boolean) : all;
@@ -82,7 +84,7 @@ export function itemsPrompt(batch) {
     // Banc d'essai du 15 déc. 2026 : GPT-OSS écrivait « cent six », « soixante-dix » (refusés par le garde-fou des
     // chiffres), en *italique*, et parfois au-delà de la longueur permise.
     'Écris tout nombre en chiffres comme dans le texte (106, 70), jamais en lettres, sans aucune mise en forme (ni astérisque ni italique), ' +
-    'au plus 500 caractères par article. ' +
+    'au plus 450 caractères par article. ' +
     'Un article en anglais est résumé en français. Garde comme sujet la personne ou l’organisation nommée dans le titre, ' +
     'ne la remplace jamais par une autre personne du chapô, et n’affirme rien que le texte ne dit pas. ' +
     'Choisis aussi un thème parmi : ' + TOPICS.join(', ') + '.\n' +
