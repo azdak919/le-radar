@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:37:14.936Z",
+  "updatedAt": "2026-12-15T14:37:31.681Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -29,52 +29,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T13:36:45.811Z"
+      "checkedAt": "2026-12-15T14:37:03.124Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La collation",
-        "source": "schedule",
-        "start": "08:00",
-        "end": "09:00",
-        "url": "https://cism893.ca/emissions/mix-collation"
-      },
-      "next": {
         "title": "Lentement mais sûrement",
         "source": "schedule",
         "start": "09:00",
         "end": "11:00",
         "url": "https://cism893.ca/emissions/lentement-mais-surement"
       },
+      "next": {
+        "title": "Les sentinelles de l'art",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/les-sentinelles-de-lart"
+      },
       "track": "",
-      "showTitle": "La collation",
+      "showTitle": "Lentement mais sûrement",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T13:36:47.192Z"
+      "checkedAt": "2026-12-15T14:37:04.481Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Tuesday Morning After Pt2",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "09:00"
-      },
-      "next": {
         "title": "Basa Basa",
         "source": "api-live",
         "start": "09:00",
         "end": "11:00"
       },
+      "next": {
+        "title": "Ecolibrium/Environment in Canada",
+        "source": "api-live",
+        "start": "11:00",
+        "end": "12:00"
+      },
       "track": "",
-      "showTitle": "Tuesday Morning After Pt2",
+      "showTitle": "Basa Basa",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,61 +82,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T13:36:49.876Z"
+      "checkedAt": "2026-12-15T14:37:08.141Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Hip's Time to Wake Hop",
-        "source": "schedule-live",
-        "start": "06:00",
-        "end": "09:00",
-        "url": "http://www.cjlo.com/shows/hips-time-to-wake-hop"
-      },
-      "next": {
         "title": "At The Movies",
         "source": "schedule-live",
         "start": "09:00",
         "end": "10:00",
         "url": "http://www.cjlo.com/shows/at-the-movies"
       },
+      "next": {
+        "title": "Democracy Now",
+        "source": "schedule-live",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "http://www.cjlo.com/shows/democracy-now"
+      },
       "track": "",
-      "showTitle": "Hip's Time to Wake Hop",
+      "showTitle": "At The Movies",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T13:37:04.683Z"
+      "checkedAt": "2026-12-15T14:37:21.905Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Palmarès CFAK",
-        "source": "schedule-live",
-        "start": "08:00",
-        "end": "08:59",
-        "url": "https://www.cfak.ca/balados/palmares-cfak"
-      },
+      "current": null,
       "next": {
         "title": "Le DOUZE",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/le-douze"
       },
       "track": "",
-      "showTitle": "Palmarès CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T13:37:05.681Z"
+      "checkedAt": "2026-12-15T14:37:22.874Z"
     },
     "choq": {
       "id": "choq",
@@ -149,7 +143,7 @@
         "end": "13:30",
         "slug": "uqam-en-info"
       },
-      "track": "Luna Elle - Come To Me",
+      "track": "Atamone - Carnival Games",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -160,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T13:37:14.586Z"
+      "checkedAt": "2026-12-15T14:37:31.330Z"
     }
   }
 }
