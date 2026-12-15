@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-15T21:38:51.932Z",
+  "updated": "2026-12-15T22:08:30.269Z",
   "total": 1411,
   "withPhoto": 1234,
-  "withStock": 146,
+  "withStock": 145,
   "withCampusBank": 119,
-  "fullyCovered": 1344,
-  "leadReadyPhotos": 1261,
-  "pageScraped": 4,
-  "photosRecovered": 4,
-  "imagesCleared": 4,
-  "stockSearches": 31,
-  "stockFound": 19,
+  "fullyCovered": 1343,
+  "leadReadyPhotos": 1262,
+  "pageScraped": 2,
+  "photosRecovered": 2,
+  "imagesCleared": 0,
+  "stockSearches": 6,
+  "stockFound": 16,
   "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "True Crime : jusqu’où aller pour raconter un crime ?",
-      "link": "https://quartierlibre.ca/raconter-un-crime/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Cancer du sein : la sensibilisation au-delà d’Octobre rose",
-      "link": "https://lapige.atmjonquiere.com/2026/10/26/cancer-du-sein-la-sensibilisation-au-dela-doctobre-rose",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -39,52 +27,16 @@
       "image": null
     },
     {
-      "title": "Les enfants, invités des pompiers pour la journée",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/les-enfants-invites-des-pompiers-pour-la-journee",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Des caméras pour lutter contre le vandalisme au centre-ville de Jonquière",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/des-cameras-pour-lutter-contre-le-vandalisme-au-centre-ville-de-jonquiere",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Journée mondiale de la maladie d’Alzheimer : l’importance de s’outiller",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/journee-mondiale-de-la-maladie-dalzheimer-limportance-de-soutiller",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "L’industrie maritime : « un moteur économique »",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/lindustrie-maritime-un-moteur-economique",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "La Marche du rein rassemble la communauté au parc Rivière-du-Moulin",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/la-marche-du-rein-rassemble-la-communaute-au-parc-riviere-du-moulin",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Les Saguenéens s’inclinent devant leurs rivaux",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/les-sagueneens-sinclinent-devant-leurs-rivaux",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Bulletin 21 septembre 11h30",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Battling Adversity",
+      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     }
   ]
 }
