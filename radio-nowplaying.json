@@ -1,35 +1,33 @@
 {
-  "updatedAt": "2026-12-15T14:37:31.681Z",
+  "updatedAt": "2026-12-15T15:37:33.633Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Mardi Groovy",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/mardi-champ-gauche-playlist-du-matin/"
-      },
-      "next": {
         "title": "L'art des Histoires",
         "source": "schedule",
         "start": "10:00",
         "end": "11:30",
         "url": "https://chyz.ca/emission/lart-des-histoires/"
       },
+      "next": {
+        "title": "Émission (presque) sérieuse",
+        "source": "schedule",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://chyz.ca/emission/emission-presque-serieuse/"
+      },
       "track": "",
-      "showTitle": "Mardi Groovy",
+      "showTitle": "L'art des Histoires",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live",
-        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T14:37:03.124Z"
+      "checkedAt": "2026-12-15T15:37:03.015Z"
     },
     "cism": {
       "id": "cism",
@@ -56,7 +54,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T14:37:04.481Z"
+      "checkedAt": "2026-12-15T15:37:04.385Z"
     },
     "ckut": {
       "id": "ckut",
@@ -82,34 +80,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T14:37:08.141Z"
+      "checkedAt": "2026-12-15T15:37:08.305Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "At The Movies",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/at-the-movies"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Mirror Journal",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/mirror-journal"
+      },
       "track": "",
-      "showTitle": "At The Movies",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T14:37:21.905Z"
+      "checkedAt": "2026-12-15T15:37:22.285Z"
     },
     "cfak": {
       "id": "cfak",
@@ -130,7 +128,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T14:37:22.874Z"
+      "checkedAt": "2026-12-15T15:37:23.300Z"
     },
     "choq": {
       "id": "choq",
@@ -143,7 +141,7 @@
         "end": "13:30",
         "slug": "uqam-en-info"
       },
-      "track": "Atamone - Carnival Games",
+      "track": "Loud Lary Ajust - Cendres ft. Fanny Bloom",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -154,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T14:37:31.330Z"
+      "checkedAt": "2026-12-15T15:37:33.283Z"
     }
   }
 }
