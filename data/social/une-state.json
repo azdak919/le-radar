@@ -1,152 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-23:matin": {
-  "key": "2026-11-23:matin",
-  "at": "2026-11-23T12:50:16.283Z",
-  "ids": [
-   "356cacaea2915331",
-   "3511ed8e294affd8",
-   "7d286ce6138b61f9",
-   "3679e4b0d3ff8fd9"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n▪️ Daniel Jones libéré : les Col… — Gabriel Naji · Le Club-École\n\nhttps://le-radar.ca/article/356cacaea2915331/\n\n#MédiasÉtudiants",
-   "mastodon": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n1. Daniel Jones libéré : les Colts d’Indianapolis tournent la page\n✍️ Gabriel Naji · Le Club-École\nhttps://le-radar.ca/article/356cacaea2915331/\n\n2. Le mont Apica dans la mire de l’éolien régional\n✍️ Charline Lachance · La Pige\nhttps://le-radar.ca/article/3511ed8e294affd8/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #CégepDeJonquière #UdeM #Québec",
-   "x": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n▪️ Daniel Jones libéré : les Colts d’Indianapolis tournent la… — Gabriel Naji · Le Club-École\n\nhttps://le-radar.ca/article/356cacaea2915331/\n\n#Société",
-   "tumblr": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n1. Daniel Jones libéré : les Colts d’Indianapolis tournent la page\n✍️ Gabriel Naji · Le Club-École\nhttps://le-radar.ca/article/356cacaea2915331/\n\n2. Le mont Apica dans la mire de l’éolien régional\n✍️ Charline Lachance · La Pige\nhttps://le-radar.ca/article/3511ed8e294affd8/\n\n3. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n4. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n1. Daniel Jones libéré : les Colts d’Indianapolis tournent la page\n✍️ Gabriel Naji · Le Club-École\nhttps://le-radar.ca/article/356cacaea2915331/\n\n2. Le mont Apica dans la mire de l’éolien régional\n✍️ Charline Lachance · La Pige\nhttps://le-radar.ca/article/3511ed8e294affd8/\n\n3. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n4. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nFolkswagen · CFAK 88,3 · lun. 23 nov. · 7 h\nI Think You Might Like This · CJLO 1690AM · lun. 23 nov. · 11 h\nOnde de CHOQ · CHOQ.ca · lun. 23 nov. · 13 h\nLittle Songs On The Prairie · CHYZ 94,3 · lun. 23 nov. · 14 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-23-matin/\n\n1. Daniel Jones libéré : les Colts d’Indianapolis tournent la page\n✍️ Gabriel Naji · Le Club-École\nhttps://le-radar.ca/article/356cacaea2915331/\n\n2. Le mont Apica dans la mire de l’éolien régional\n✍️ Charline Lachance · La Pige\nhttps://le-radar.ca/article/3511ed8e294affd8/\n\n3. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\nhttps://le-radar.ca/article/7d286ce6138b61f9/\n\n4. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\nhttps://le-radar.ca/article/3679e4b0d3ff8fd9/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nFolkswagen · CFAK 88,3 · lun. 23 nov. · 7 h\nI Think You Might Like This · CJLO 1690AM · lun. 23 nov. · 11 h\nOnde de CHOQ · CHOQ.ca · lun. 23 nov. · 13 h\nLittle Songs On The Prairie · CHYZ 94,3 · lun. 23 nov. · 14 h\nWhose Vibe Is It Anyway · CKUT 90,3 · lun. 23 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #CégepDeJonquière #Québec",
-   "instagram": "☀️ La une du matin du Radar · lundi 23 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Daniel Jones libéré : les Colts d’Indianapolis tournent la page\n✍️ Gabriel Naji · Le Club-École\n\n2. Le mont Apica dans la mire de l’éolien régional\n✍️ Charline Lachance · La Pige\n\n3. Cinq nouvelles de la semaine\n✍️ Samuel Girard · Quartier Libre\n\n4. Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale\n✍️ Léann Laquerre · Impact Campus\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nFolkswagen · CFAK 88,3 · 7 h\nI Think You Might Like This · CJLO 1690AM · 11 h\nOnde de CHOQ · CHOQ.ca · 13 h\nLittle Songs On The Prairie · CHYZ 94,3 · 14 h\nWhose Vibe Is It Anyway · CKUT 90,3 · 15 h\n\nToute la une : le-radar.ca\n\n📸 Image tirée du compte Instagram de la NFL\n\n#MédiasÉtudiants #CégepDeJonquière #UdeM #ULaval #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "le club-école",
-   "la pige",
-   "cégepdejonquière",
-   "quartier libre",
-   "udem"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, lundi 23 novembre. À la une : Daniel Jones libéré : les Colts d’Indianapolis tournent la page, par Gabriel Naji, Le Club-École. Aussi : Le mont Apica dans la mire de l’éolien régional (Charline Lachance, La Pige) ; Cinq nouvelles de la semaine (Samuel Girard, Quartier Libre) ; Le Tiers-Lieu : les premiers pas du chronically online sur la scène théâtrale (Léann Laquerre, Impact Campus). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/5aacbeed3654b802a299563401eef97c791e5b81/une/2026-11-23/matin-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/5aacbeed3654b802a299563401eef97c791e5b81/une/2026-11-23/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-23T12:50:19.124Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2y66nejrv23",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2y66nejrv23"
-   },
-   "mastodon": {
-    "at": "2026-11-23T12:50:20.950Z",
-    "url": "https://piaille.fr/@leradar/117665839240087277",
-    "id": "117665839240087277"
-   },
-   "x": {
-    "at": "2026-11-23T12:50:23.610Z",
-    "id": "6b04368d0d00264c1a3a62ae",
-    "status": ""
-   },
-   "tumblr": {
-    "at": "2026-11-23T12:50:24.483Z",
-    "url": "https://le-radar-ca.tumblr.com/post/834077431413489664",
-    "id": "834077431413489664"
-   },
-   "facebook": {
-    "at": "2026-11-23T12:50:29.937Z",
-    "id": "6b0436906b6de502825df31a",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-23T12:50:40.536Z",
-    "id": "6b043696e94d538757bc4fcf",
-    "status": ""
-   }
-  }
- },
- "2026-11-23:soir": {
-  "key": "2026-11-23:soir",
-  "at": "2026-11-24T00:37:42.554Z",
-  "ids": [
-   "926a8deeea0e24bf",
-   "a608ec798d6aa809",
-   "0ac42ddec9a1a8f3",
-   "279a8cf848470524"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · lundi 23 novembre\n\n▪️ Archivistique : Étudier le passé comme carrière d’avenir — Jeanne Le Goff · Quartier Libre\n▪️ Bulletins La Pige radio 23 novembre — Claudia Morissette · La Pige\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · lundi 23 novembre\n\n1. Archivistique : Étudier le passé comme carrière d’avenir\n✍️ Jeanne Le Goff · Quartier Libre\nhttps://le-radar.ca/article/926a8deeea0e24bf/\n\n2. Bulletins La Pige radio 23 novembre\n✍️ Claudia Morissette · La Pige\nhttps://le-radar.ca/article/a608ec798d6aa809/\n\n3. La coupe ou rien : les coulisses d’une conquête inoubliable\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/0ac42ddec9a1a8f3/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
-   "x": "🌙 La une du soir du Radar · lundi 23 novembre\n\n▪️ Archivistique : Étudier le passé comme carrière d’avenir — Jeanne Le Goff · Quartier Libre\n▪️ Bulletins La Pige radio 23 novembre — Claudia Morissette · La Pige\n\nhttps://le-radar.ca/\n\n#UQAM #Montréal #Culture",
-   "tumblr": "🌙 La une du soir du Radar · lundi 23 novembre\n\n1. Archivistique : Étudier le passé comme carrière d’avenir\n✍️ Jeanne Le Goff · Quartier Libre\nhttps://le-radar.ca/article/926a8deeea0e24bf/\n\n2. Bulletins La Pige radio 23 novembre\n✍️ Claudia Morissette · La Pige\nhttps://le-radar.ca/article/a608ec798d6aa809/\n\n3. La coupe ou rien : les coulisses d’une conquête inoubliable\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/0ac42ddec9a1a8f3/\n\n4. Photoreportage : Un doctorat d’exception pour Léonie Couture\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/279a8cf848470524/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · lundi 23 novembre\n\n1. Archivistique : Étudier le passé comme carrière d’avenir\n✍️ Jeanne Le Goff · Quartier Libre\nhttps://le-radar.ca/article/926a8deeea0e24bf/\n\n2. Bulletins La Pige radio 23 novembre\n✍️ Claudia Morissette · La Pige\nhttps://le-radar.ca/article/a608ec798d6aa809/\n\n3. La coupe ou rien : les coulisses d’une conquête inoubliable\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/0ac42ddec9a1a8f3/\n\n4. Photoreportage : Un doctorat d’exception pour Léonie Couture\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/279a8cf848470524/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nDykes on Mykes · CKUT 90,3 · lun. 23 nov. · 19 h\nMono Fred (en stéréo) · CISM 89,3 · lun. 23 nov. · 19 h\nLe terrain sportif · CFAK 88,3 · lun. 23 nov. · 20 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · lun. 23 nov. · 23 h\nMardi Groovy · CHYZ 94,3 · mar. 24 nov. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · lundi 23 novembre\n\n1. Archivistique : Étudier le passé comme carrière d’avenir\n✍️ Jeanne Le Goff · Quartier Libre\nhttps://le-radar.ca/article/926a8deeea0e24bf/\n\n2. Bulletins La Pige radio 23 novembre\n✍️ Claudia Morissette · La Pige\nhttps://le-radar.ca/article/a608ec798d6aa809/\n\n3. La coupe ou rien : les coulisses d’une conquête inoubliable\n✍️ Olivier Dubois · La Pige\nhttps://le-radar.ca/article/0ac42ddec9a1a8f3/\n\n4. Photoreportage : Un doctorat d’exception pour Léonie Couture\n✍️ Nihad Ferdaous Khetir · Montréal Campus\nhttps://le-radar.ca/article/279a8cf848470524/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final · dim. 22 nov.\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final · dim. 22 nov.\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final · sam. 21 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nDykes on Mykes · CKUT 90,3 · lun. 23 nov. · 19 h\nMono Fred (en stéréo) · CISM 89,3 · lun. 23 nov. · 19 h\nLe terrain sportif · CFAK 88,3 · lun. 23 nov. · 20 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · lun. 23 nov. · 23 h\nMardi Groovy · CHYZ 94,3 · mar. 24 nov. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "instagram": "🌙 La une du soir du Radar · lundi 23 novembre\n\n1. Archivistique : Étudier le passé comme carrière d’avenir\n✍️ Jeanne Le Goff · Quartier Libre\n\n2. Bulletins La Pige radio 23 novembre\n✍️ Claudia Morissette · La Pige\n\n3. La coupe ou rien : les coulisses d’une conquête inoubliable\n✍️ Olivier Dubois · La Pige\n\n4. Photoreportage : Un doctorat d’exception pour Léonie Couture\n✍️ Nihad Ferdaous Khetir · Montréal Campus\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Carabins (UdeM) 3-0 Citadins (UQAM) · Final\n🏒 Hockey (F) · Gaiters (Bishop’s) 9-3 Stingers (Concordia) · Final\n🏀 Basketball (H) · Rouge et Or (ULaval) 78-60 Redbirds (McGill) · Final\n🏐 Volleyball (F) · Nomades (Montmorency) visite Aigles (Ahuntsic) · mar. 24 nov. · 12 h 45\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nDykes on Mykes · CKUT 90,3 · 19 h\nMono Fred (en stéréo) · CISM 89,3 · 19 h\nLe terrain sportif · CFAK 88,3 · 20 h\nCJLO's Alternative Mega Mix · CJLO 1690AM · 23 h\nMardi Groovy · CHYZ 94,3 · mar. 24 nov. · 8 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Jeanne le Goff\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #UQAM #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem",
-   "la pige",
-   "cégepdejonquière",
-   "montréal campus"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, lundi 23 novembre. À la une : Archivistique : Étudier le passé comme carrière d’avenir, par Jeanne Le Goff, Quartier Libre. Aussi : Bulletins La Pige radio 23 novembre (Claudia Morissette, La Pige) ; La coupe ou rien : les coulisses d’une conquête inoubliable (Olivier Dubois, La Pige) ; Photoreportage : Un doctorat d’exception pour Léonie Couture (Nihad Ferdaous Khetir, Montréal Campus). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/485a383664a479fb4a239ba6a125739f1c09ace6/une/2026-11-23/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/485a383664a479fb4a239ba6a125739f1c09ace6/une/2026-11-23/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-24T00:37:44.627Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n2zfpmojb72q",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n2zfpmojb72q"
-   },
-   "mastodon": {
-    "at": "2026-11-24T00:37:46.547Z",
-    "url": "https://piaille.fr/@leradar/117668620953639133",
-    "id": "117668620953639133"
-   },
-   "x": {
-    "at": "2026-11-24T00:37:49.038Z",
-    "id": "6b04dc5ac43c1f2f5c757e31",
-    "status": ""
-   },
-   "tumblr": {
-    "failed": true,
-    "attempts": 3,
-    "error": "Tumblr POST /blog/le-radar-ca.tumblr.com/posts 401 [{\"title\":\"Unauthorized\",\"code\":1009,\"detail\":\"Unable to authorize\"}]",
-    "lastTry": "2026-11-24T01:07:20.709Z"
-   },
-   "facebook": {
-    "at": "2026-11-24T00:37:53.452Z",
-    "id": "6b04dc5d9a4bd32ca3dee984",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-24T00:38:03.847Z",
-    "id": "6b04dc619a4bd32ca3deea50",
-    "status": ""
-   }
-  }
- },
  "2026-11-24:matin": {
   "key": "2026-11-24:matin",
   "at": "2026-11-24T12:51:57.601Z",
@@ -1278,7 +1131,11 @@
   "2c6b45bb2add7a90",
   "4b594275407f6610",
   "94f4412f210412b8",
-  "e59e4019ce0f0c79"
+  "e59e4019ce0f0c79",
+  "0e89f5558b674a91",
+  "89d85e65ede9b5a4",
+  "3f9ae2a6908fa48a",
+  "908c274e1415f7f1"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3361,6 +3218,81 @@
    "instagram-story": {
     "at": "2026-12-14T12:53:45.873Z",
     "id": "6b1fe6d2ceeb3547732b2afd",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-14:soir": {
+  "key": "2026-12-14:soir",
+  "at": "2026-12-15T01:06:55.164Z",
+  "ids": [
+   "0e89f5558b674a91",
+   "89d85e65ede9b5a4",
+   "3f9ae2a6908fa48a",
+   "908c274e1415f7f1"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\n▪️ Cadeaux de Noël : faire plais… — Clément Pirotte · Quartier Libre\n\nhttps://le-radar.ca/article/0e89f5558b674a91/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\n1. Cadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\nhttps://le-radar.ca/article/0e89f5558b674a91/\n\n2. Les Treize : dans lescoulisses de Coco\n✍️ Julia Audet et Émie Lanteigne · L'Exemplaire\nhttps://le-radar.ca/article/89d85e65ede9b5a4/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #ULaval #Québec",
+   "x": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\nCadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#UdeM",
+   "tumblr": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\n1. Cadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\nhttps://le-radar.ca/article/0e89f5558b674a91/\n\n2. Les Treize : dans lescoulisses de Coco\n✍️ Julia Audet et Émie Lanteigne · L'Exemplaire\nhttps://le-radar.ca/article/89d85e65ede9b5a4/\n\n3. Les articles de seconde main : surconsommation ou nouvelle tendance ?\n✍️ Phoebé Bahlou et Élise Paré · L'Exemplaire\nhttps://le-radar.ca/article/3f9ae2a6908fa48a/\n\n4. Le canicross séduit de plus en plus\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/908c274e1415f7f1/\n\n📻 À l’écoute (radio étudiante) :\nPast Tense · CJLO 1690AM · lun. 14 déc. · 22 h\nDrastic Plastic · CKUT 90,3 FM · lun. 14 déc. · 22 h\n450DB · CISM 89,3 FM · mar. 15 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · mar. 15 déc. · 7 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\n1. Cadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\nhttps://le-radar.ca/article/0e89f5558b674a91/\n\n2. Les Treize : dans lescoulisses de Coco\n✍️ Julia Audet et Émie Lanteigne · L'Exemplaire\nhttps://le-radar.ca/article/89d85e65ede9b5a4/\n\n3. Les articles de seconde main : surconsommation ou nouvelle tendance ?\n✍️ Phoebé Bahlou et Élise Paré · L'Exemplaire\nhttps://le-radar.ca/article/3f9ae2a6908fa48a/\n\n4. Le canicross séduit de plus en plus\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/908c274e1415f7f1/\n\n📻 À l’écoute (radio étudiante) :\nPast Tense · CJLO 1690AM · lun. 14 déc. · 22 h\nDrastic Plastic · CKUT 90,3 FM · lun. 14 déc. · 22 h\n450DB · CISM 89,3 FM · mar. 15 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · mar. 15 déc. · 7 h\nMardi Groovy · CHYZ 94,3 FM · mar. 15 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Cadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\nhttps://le-radar.ca/article/0e89f5558b674a91/\n\n2. Les Treize : dans lescoulisses de Coco\n✍️ Julia Audet et Émie Lanteigne · L'Exemplaire\nhttps://le-radar.ca/article/89d85e65ede9b5a4/\n\n3. Les articles de seconde main : surconsommation ou nouvelle tendance ?\n✍️ Phoebé Bahlou et Élise Paré · L'Exemplaire\nhttps://le-radar.ca/article/3f9ae2a6908fa48a/\n\n4. Le canicross séduit de plus en plus\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/908c274e1415f7f1/\n\n📻 À l’écoute (radio étudiante) :\nPast Tense · CJLO 1690AM · lun. 14 déc. · 22 h\nDrastic Plastic · CKUT 90,3 FM · lun. 14 déc. · 22 h\n450DB · CISM 89,3 FM · mar. 15 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · mar. 15 déc. · 7 h\nMardi Groovy · CHYZ 94,3 FM · mar. 15 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-14-soir/\n\nCadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\n\nAussi à la une : Les Treize : dans lescoulisses de Coco · Les articles de seconde main : surconsommation ou nouvelle tendance ? · Le canicross séduit de plus en plus\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · lundi 14 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Cadeaux de Noël : faire plaisir à quel prix ?\n✍️ Clément Pirotte · Quartier Libre\n\n2. Les Treize : dans lescoulisses de Coco\n✍️ Julia Audet et Émie Lanteigne · L'Exemplaire\n\n3. Les articles de seconde main : surconsommation ou nouvelle tendance ?\n✍️ Phoebé Bahlou et Élise Paré · L'Exemplaire\n\n4. Le canicross séduit de plus en plus\n✍️ Frédérique Maysenhoelder · Le Collectif\n\n📻 À l’écoute (radio étudiante) :\n\nPast Tense · CJLO 1690AM · 22 h\nDrastic Plastic · CKUT 90,3 FM · 22 h\n450DB · CISM 89,3 FM · mar. 15 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · mar. 15 déc. · 7 h\nMardi Groovy · CHYZ 94,3 FM · mar. 15 déc. · 8 h\n\nToute la une : le-radar.ca\n\n📸 Unsplash / Mike Cox\n\n#MédiasÉtudiants #UdeM #ULaval #UdeS #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem",
+   "l'exemplaire",
+   "ulaval",
+   "le collectif"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, lundi 14 décembre. À la une : Cadeaux de Noël : faire plaisir à quel prix ?, par Clément Pirotte, Quartier Libre. Aussi : Les Treize : dans lescoulisses de Coco (Julia Audet et Émie Lanteigne, L'Exemplaire) ; Les articles de seconde main : surconsommation ou nouvelle tendance ? (Phoebé Bahlou et Élise Paré, L'Exemplaire) ; Le canicross séduit de plus en plus (Frédérique Maysenhoelder, Le Collectif). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/90772626f5a530da40d45539b10f7f70b57cdb1a/une/2026-12-14/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/90772626f5a530da40d45539b10f7f70b57cdb1a/une/2026-12-14/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/90772626f5a530da40d45539b10f7f70b57cdb1a/une/2026-12-14/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-15T01:06:57.036Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4ob56ui6u2n",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4ob56ui6u2n"
+   },
+   "mastodon": {
+    "at": "2026-12-15T01:06:59.119Z",
+    "url": "https://piaille.fr/@leradar/117787644330558487",
+    "id": "117787644330558487"
+   },
+   "x": {
+    "at": "2026-12-15T01:07:01.858Z",
+    "id": "6b2092b348a3319c550bfc79",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-15T01:07:11.635Z",
+    "id": "6b2092b6f00666398b9b1bc1",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-15T01:07:29.258Z",
+    "id": "6b2092cacc963722843f1207",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-15T01:07:36.611Z",
+    "id": "6b2092d1cc963722843f1334",
     "status": "sent"
    }
   }
