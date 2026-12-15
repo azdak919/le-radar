@@ -179,6 +179,11 @@ for (const [name, pg] of Object.entries(PAGES)) {
         // Les deux grilles de solution restent ensemble (même feuille).
         const sol = await page.evaluate(() => getComputedStyle(document.querySelector('.revue-solutions__flip') || document.body).breakInside);
         expect(sol, 'grilles de solution insécables').toBe('avoid');
+        // Solutions à l'envers (SVG tourné de l'intérieur) : style-chrome.css remet tout transform à none à l'impression,
+        // revue.css rétablit la rotation du groupe (15 déc. 2026). Les tableaux à l'endroit ne s'impriment plus.
+        const flip = await page.evaluate(() => { const g = document.querySelector('.revue-solutions__print > g'); return g ? [getComputedStyle(g.closest('svg')).display, getComputedStyle(g).transform] : null; });
+        expect(flip, 'solutions imprimées à l’envers').toEqual(['block', 'matrix(-1, 0, 0, -1, 0, 0)']);
+        expect(await page.evaluate(() => getComputedStyle(document.querySelector('.revue-solutions__flip')).display), 'tableaux de solutions à l’endroit masqués').toBe('none');
       }
     });
   }

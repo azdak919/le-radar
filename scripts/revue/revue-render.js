@@ -490,8 +490,41 @@ function meteoHtml(model) {
 const sudokuTable = (cells, cls) => `<table class="${cls}">${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(r => `<tr>${cells.slice(r * 9, r * 9 + 9).map(v => `<td>${v || ''}</td>`).join('')}</tr>`).join('')}</table>`;
 const lettersTable = (grid, cls) => `<table class="${cls}">${grid.map(row => `<tr>${row.map(ch => `<td>${ch || ''}</td>`).join('')}</tr>`).join('')}</table>`;
 /**
+ * Solutions à l'envers sur papier, comme dans un journal (15 déc. 2026) : dessinées dans un SVG et tournées à l'intérieur
+ * (<g transform="rotate(180)">). Une rotation CSS de la boîte, dans les colonnes, était dessinée au mauvais endroit par
+ * Chrome et chevauchait le texte voisin (28 nov. 2026) ; la boîte du SVG, elle, ne bouge pas. Texte vectoriel, noir pur.
+ */
+function solutionsSvg(g) {
+  const C = 10, GAP = 12, TOP = 13;
+  const parts = [], blocks = [];
+  const line = (cls, x1, y1, x2, y2) => `<line class="${cls}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+  const txt = (cls, x, y, v) => `<text class="${cls}" x="${x}" y="${y}">${esc(v)}</text>`;
+  let x = 0, h = 0;
+  const grid = (cols, rows, thick) => {
+    for (let i = 1; i < cols; i++) parts.push(line(thick && i % 3 === 0 ? 'rs-thick' : 'rs-thin', x + i * C, TOP, x + i * C, TOP + rows * C));
+    for (let j = 1; j < rows; j++) parts.push(line(thick && j % 3 === 0 ? 'rs-thick' : 'rs-thin', x, TOP + j * C, x + cols * C, TOP + j * C));
+    parts.push(`<rect class="rs-frame" x="${x}" y="${TOP}" width="${cols * C}" height="${rows * C}"/>`);
+  };
+  const answer = g.words?.answer || [];
+  if (answer.length) {
+    const rows = answer.length, cols = Math.max(...answer.map((r) => r.length));
+    grid(cols, rows, false);
+    answer.forEach((row, r) => row.forEach((ch, c) => { if (ch) parts.push(txt('rs-l', x + c * C + C / 2, TOP + r * C + C / 2, ch)); }));
+    blocks.push(cols * C); h = Math.max(h, rows * C); x += cols * C + GAP;
+  }
+  const sol = g.sudoku?.solution || [];
+  if (sol.length === 81) {
+    grid(9, 9, true);
+    sol.forEach((v, i) => parts.push(txt('rs-n', x + (i % 9) * C + C / 2, TOP + Math.floor(i / 9) * C + C / 2, v)));
+    blocks.push(9 * C); h = Math.max(h, 9 * C); x += 9 * C + GAP;
+  }
+  if (!blocks.length) return '';
+  const W = x - GAP, H = TOP + h;
+  return `<svg class="revue-solutions__print" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="rotate(180 ${W / 2} ${H / 2})" text-anchor="middle" dominant-baseline="central">${txt('rs-title', 0, 6, 'Solutions')}${parts.join('')}</g></svg>`;
+}
+/**
  * Sudoku et mots cachés de l'édition (déterministes), avec leurs solutions : à l'écran repliées (revue-web.js), sur
- * papier en petit sous les grilles. Le 14 déc. 2026, elles étaient renvoyées à l'édition suivante, comme dans un
+ * papier en petit et à l'envers sous les grilles (solutionsSvg). Le 14 déc. 2026, elles étaient renvoyées à l'édition suivante, comme dans un
  * quotidien ; mais un PDF s'imprime seul et la revue de la semaine n'imprimait plus aucune solution (15 déc. 2026).
  */
 function jeuxHtml(model) {
@@ -521,6 +554,7 @@ function jeuxHtml(model) {
     g.words ? `            ${lettersTable(g.words.answer, 'revue-mots revue-mots--sol')}` : '',
     g.sudoku ? `            ${sudokuTable(g.sudoku.solution, 'revue-sudoku revue-sudoku--sol')}` : '',
     '          </div>',
+    `          ${solutionsSvg(g)}`,
     '        </section>',
   ].filter(Boolean).join('\n');
   const jeux = ['        <section class="seo-section revue-section revue-jeux" id="jeux">', `          <h2>${emo('🧩')}Jeux</h2>`, ...parts, solutions, '        </section>'].join('\n');

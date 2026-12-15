@@ -178,7 +178,9 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
     (`--sans-meteo` ou `REVUE_WEATHER=0` pour s’en passer) ;
   - **jeux** : sudoku (solution unique) et mots cachés tirés des titres de l’édition, générés de façon déterministe à
     partir de la date et de l’édition (`scripts/revue/revue-games.js`). **Solutions** : celles de l’édition,
-    repliées à l’écran, en petit sous les grilles sur papier. Renvoyées à l’édition suivante comme dans un quotidien
+    repliées à l’écran ; sur papier, en petit **à l’envers** sous les grilles, comme dans un journal (SVG tourné de
+    l’intérieur, `solutionsSvg` ; la rotation est rétablie dans `revue.css` contre le `transform: none` global de
+    `style-chrome.css` ; une rotation CSS de la boîte entière se dessinait au mauvais endroit dans les colonnes). Renvoyées à l’édition suivante comme dans un quotidien
     (14 déc. 2026), elles manquaient dans un PDF imprimé seul ; la revue de la semaine du 12 déc. n’en avait aucune ;
   - **colophon** sobre, une seule fois à la fin : logo, « Le Réseau Académique de Découverte et d’Agrégation de
     Ressources », mention d’indépendance, nous joindre (azdak-qc@proton.me), code libre sous GNU AGPLv3, lien

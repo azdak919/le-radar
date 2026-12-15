@@ -158,12 +158,14 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   const jeux = R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8')));
   assert.match(jeux, /revue-jeux[\s\S]*<section class="revue-solutions"[\s\S]*revue-sudoku--sol/, 'solutions de l’édition sous les jeux');
   assert.doesNotMatch(jeux, /revue-solutions--prev|prochaine revue/, 'plus de solutions renvoyées à l’édition suivante');
+  assert.match(jeux, /<section class="revue-solutions"[\s\S]*<svg class="revue-solutions__print" viewBox="0 0 222 133"[^>]*><g transform="rotate\(180 111 66\.5\)"[\s\S]*<text class="rs-title"[^>]*>Solutions<\/text>[\s\S]*class="rs-n"/, 'solutions à l’envers dans un SVG');
   assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"/);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
   const css = fs.readFileSync('revue.css', 'utf8');
   assert.doesNotMatch(css, /revue-fit-2[^{]*revue-meteo__grid\s*\{\s*columns:\s*4/, 'plus de météo en 4 colonnes au calibrage (lignes superposées)');
   for (const rule of [/\.revue-item__qr \{ display: none !important; \}/, /\.revue-emoji \{ display: none !important; \}/, /revue-section--empty\) \{ display: none !important; \}/]) assert.match(css, rule);
   assert.doesNotMatch(css, /revue-solutions--prev|revue-jeu__next|:is\(details\.revue-solutions-box, section\.revue-solutions/, 'solutions de l’édition imprimées, plus celles de la précédente');
+  assert.match(css, /\.revue-solutions__print > g \{ transform: rotate\(180deg\) !important;/, 'rotation rétablie malgré style-chrome.css');
   // Photos d'article (15 déc. 2026) : sur toute la colonne au-dessus du titre, plus de vignette flottée qui écrasait le titre.
   const photos = css.slice(css.indexOf("Photos d'article à l'impression"));
   assert.ok(photos.length < css.length, 'bloc des photos d’article présent');

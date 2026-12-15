@@ -984,3 +984,20 @@ html[data-wide-preview] .seo-wire.revue-wire,
   :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig.is-tall img { max-height: 3cm !important; }
   :root:root:is(.revue-fit-air-1, .revue-fit-air-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 6cm !important; }
 }
+
+/* Solutions à l'envers (15 déc. 2026) : sur papier, le SVG tourné de l'intérieur (revue-render.js, solutionsSvg) remplace
+ * les tableaux ; une rotation CSS de la boîte, dans les colonnes, était dessinée au mauvais endroit par Chrome. */
+.revue-solutions__print { display: none; }
+@media print {
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__flip { display: none !important; }
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__print { display: block !important; width: 100%; max-width: 7.6cm; height: auto; margin: 3pt auto 0; break-inside: avoid; }
+  /* style-chrome.css remet tout transform à none à l'impression (body * { transform: none !important }) : la rotation du
+   * groupe interne est rétablie ici, autour du centre du viewBox (même effet que l'attribut rotate(180 W/2 H/2)). */
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__print > g { transform: rotate(180deg) !important; transform-box: view-box; transform-origin: 50% 50%; }
+  .revue-solutions__print text { font-family: var(--sans); fill: #000; }
+  .revue-solutions__print .rs-l { font-size: 6.2px; font-weight: 600; }
+  .revue-solutions__print .rs-n { font-size: 6.6px; font-weight: 700; }
+  .revue-solutions__print .rs-title { font-size: 6px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; text-anchor: start; }
+  .revue-solutions__print .rs-thin { stroke: #8a8a8a; stroke-width: .3; }
+  .revue-solutions__print :is(.rs-thick, .rs-frame) { stroke: #000; stroke-width: .7; fill: none; }
+}
