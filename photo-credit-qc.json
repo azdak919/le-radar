@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-15T04:10:28.295Z",
+  "updated": "2026-12-15T06:11:47.776Z",
   "total": 1405,
-  "withImage": 1243,
-  "withCredit": 1243,
+  "withImage": 1244,
+  "withCredit": 1244,
   "cited": 867,
-  "pending": 245,
+  "pending": 241,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 4,
+  "citedNew": 5,
+  "fallbackNew": 55,
   "samples": [
     {
       "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
@@ -32,6 +32,13 @@
       "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
     }
   ]
 }
