@@ -4,8 +4,8 @@
 //    dernière revue publiée si une édition a été sautée (au plus `maxLookbackHours`) ; jamais deux fois le même article ;
 //  - articles : news.json (médias étudiants seulement, sport pro exclu), TOUS les auteurs (front.authorNames), média, établissement
 //    en français avec son sigle, lien vers l'original, extrait court. Sous le plafond, rien n'est écarté. Au-delà, on coupe
-//    d'abord un deuxième titre du même média dans le même thème. « À la une » reste le plus récent de la fenêtre (liste plate
-//    par date). Dans chaque thème, un média ne revient qu'une fois que les autres médias du thème ont un titre ;
+//    d'abord un deuxième titre du même média dans le même thème. « À la une » : la meilleure note de pickUne (photo, sujet de
+//    campus, pas de banque d'images ; 14 déc. 2026), en tête de la liste ; le reste par date. Dans chaque thème, un média ne revient qu'une fois que les autres médias du thème ont un titre ;
 //  - radio étudiante : émissions originales de la période (radio-schedules.json) ;
 //  - sport étudiant : tous les résultats de la période et les prochains matchs (sports-masthead.json, même module que la une) ;
 //  - garde-fou : validateReview() refuse toute revue vide ou dont un lien, un auteur, un titre, une émission ou un score ne vient
@@ -14,7 +14,7 @@
 import { createRequire } from 'node:module';
 import { pickSports, frDay, frShort, frHour, institutionLabel, institutionSigle, siteImage, isStockOnlyImage, sportEmoji } from '../social/une-lib.mjs';
 import { detectLang } from '../social/lib.mjs';
-import { chapoExtract, cutAtLastSentence, extraFacts, resumeCoversFact, sentenceCount, sourceHasName, sourceHasNumber, titleSimilarity, TITLE_SIMILARITY_MAX, RESUME_MIN_CHARS, RESUME_MAX_CHARS } from './revue-quality.mjs';
+import { chapoExtract, cutAtLastSentence, extraFacts, redundantSentence, resumeCoversFact, sentenceCount, sourceHasName, sourceHasNumber, titleSimilarity, TITLE_SIMILARITY_MAX, RESUME_MIN_CHARS, RESUME_MAX_CHARS } from './revue-quality.mjs';
 
 const require = createRequire(import.meta.url);
 const front = require('../magazine-front-page-lib.js');
@@ -37,6 +37,9 @@ export const DEFAULT_CONFIG = {
   publish: false, editions: EDITIONS, refresh: { enabled: true, from: '23:00', to: '23:59' }, skipWithoutArticles: true, publishWithoutArticles: true,
   maxLookbackHours: 48, maxArticles: 40, radio: { maxPerStation: 4, windows: { matin: ['07:00', '17:00'], soir: ['19:15', '24:00'] } },
   sports: { upcomingDays: 3, upcomingFallbackDays: 7 }, ai: { enabled: true, maxCallsPerRun: 6, batchSize: 8 }, newsSitemapHours: 48, feedItems: 10,
+  // Plancher d'articles par édition (data/revue/config.json : matin 3 depuis le 14 déc. 2026). Sous le plancher, l'édition
+  // est sautée et la suivante reprend sa période (periodOf recule jusqu'à la dernière revue publiée).
+  minArticles: { matin: 0, soir: 0 },
 };
 /** Réglages : data/revue/config.json par-dessus les valeurs par défaut (publish reste false sauf true explicite). */
 export function mergeConfig(raw = {}) {
@@ -46,6 +49,7 @@ export function mergeConfig(raw = {}) {
   c.sports = { ...DEFAULT_CONFIG.sports, ...(raw.sports || {}) };
   c.ai = { ...DEFAULT_CONFIG.ai, ...(raw.ai || {}) };
   c.refresh = { ...DEFAULT_CONFIG.refresh, ...(raw.refresh || {}) };
+  c.minArticles = { ...DEFAULT_CONFIG.minArticles, ...(raw.minArticles || {}) };
   c.publish = raw.publish === true;
   return c;
 }
@@ -209,8 +213,14 @@ export function themeOf(it) {
  * Sport professionnel ou international (jamais dans la revue) : la liste de l'affiche (front.isProSportItem) plus les ligues et
  * compétitions pro vues dans les médias étudiants (NSL, AFC Toronto, Jeux olympiques, championnats du monde, IIHF…).
  */
-const REVUE_PRO_RE = /\b(afc toronto|toronto fc|\btfc\b|whitecaps|matheson|northern super league|super ligue du nord|\bnsl\b|iihf|\bfifa\b|\buefa\b|jeux olympiques|olympics?|olympiques?|coupe du monde|world cup|championnats? du monde|world championships?|comp[ée]titions internationales|ligue des champions|champions league|premier league|\bufc\b|\bpga\b|\batp\b|\bwta\b|nascar|tour de france|valkyries|oilers|canucks|senators d['’]ottawa|ottawa senators|bruins|golden knights|lakers|celtics|yankees)\b/i;
-export const isProSport = it => front.isProSportItem(it) || REVUE_PRO_RE.test(String(it?.title || ''));
+const REVUE_PRO_RE = /\b(afc toronto|toronto fc|\btfc\b|whitecaps|matheson|northern super league|super ligue du nord|\bnsl\b|iihf|\bfifa\b|\buefa\b|jeux olympiques|olympics?|olympiques?|coupe du monde|world cup|championnats? du monde|world championships?|comp[ée]titions internationales|ligue des champions|champions league|premier league|\bufc\b|\bpga\b|\batp\b|\bwta\b|nascar|moto ?gp|tour de france|valkyries|oilers|canucks|senators d['’]ottawa|ottawa senators|bruins|golden knights|lakers|celtics|yankees|troph[ée]e lombardi|lombardi trophy|browns de cleveland|cleveland browns|ligue nationale de (?:football|hockey)|ligue professionnelle de hockey f[ée]minin|\blphf\b|red wings|kraken de seattle|seattle kraken|new york sirens|sirens de new york|ottawa charge|charge d['’]ottawa|toronto sceptres|sceptres de toronto|boston fleet|minnesota frost|goldeneyes)\b/i;
+// Équipes pro nommées dans le chapô d'un titre qui ne les nomme pas (revue du soir du 14 déc. 2026 : « Opération au genou :
+// Marie-Philip Poulin ratera l'entièreté de la saison », Victoire de Montréal). Un article de sport étudiant qui les cite
+// en passant (RSEQ, U SPORTS, équipe de campus) reste.
+const PRO_TEAM_RE = /\b(victoire de montr[ée]al|canadiens? de montr[ée]al|alouettes de montr[ée]al|cf montr[ée]al|browns de cleveland|super bowl)\b/i;
+const STUDENT_SPORT_RE = /\b(rseq|u sports|carabins|rouge et or|vert (?:et|&) or|citadins|stingers|martlets|redbirds|gaiters|patriotes|universitaire|coll[ée]gial|varsity)\b/i;
+export const isProSport = it => front.isProSportItem(it) || REVUE_PRO_RE.test(String(it?.title || ''))
+  || (PRO_TEAM_RE.test(String(it?.leadExcerpt || it?.excerpt || '').slice(0, 400)) && !STUDENT_SPORT_RE.test(`${it?.title || ''} ${it?.leadExcerpt || it?.excerpt || ''}`));
 /**
  * Articles de la période (news.json) : date dans ]début, fin], pas encore repris, pas de sport pro, du plus récent au plus ancien.
  * Chaque article garde ses champs d'origine (titre, lien, média, TOUS les auteurs) : rien n'est réécrit.
@@ -240,6 +250,77 @@ export function selectArticles(news, period, { coveredIds = new Set(), max = 40 
   }
   return capRevueItems(pool, max);
 }
+// ── La une : règle d'éditeur ─────────────────────────────────────────────────
+/**
+ * Note de une (14 déc. 2026, décision de Charles ; remplace « la une = le plus récent », #462). Ce qu'un chef de pupitre
+ * regarde : une vraie photo assez grande pour la largeur d'une une (au moins UNE_MIN_PHOTO_PX), qui n'est pas une photo de
+ * banque (Unsplash, Pexels…) ; un sujet propre aux campus plutôt qu'une dépêche (international, politique fédérale) ; le
+ * français ; un auteur nommé. La fraîcheur ne départage qu'à la marge (−1 par tranche de 3 h, au plus −10).
+ * `width` : largeur réelle de la photo en pixels (0 = inconnue, admise sans bonus).
+ */
+export const UNE_MIN_PHOTO_PX = 800;
+const STOCK_CREDIT = /\b(unsplash|pexels|pixabay|shutterstock|istock(?:photo)?|adobe stock|freepik|canva|depositphotos|dreamstime|123rf)\b/i;
+const UNE_THEME = { 'Vie de campus': 15, Éducation: 10, Sport: 8, Culture: 6, Science: 6, Santé: 5, Société: 5, Environnement: 5, Politique: 0, Économie: 0, International: -15 };
+const CAMPUS_WORD = /(?<![\p{L}])(étudiant\p{L}*|student\p{L}*|campus|cégep\p{L}*|collégien\p{L}*|universitaires?)(?![\p{L}])/iu;
+/** Photo de l'article utilisable en une : vraie photo (pas de banque du site), pas trop petite si sa largeur est connue. */
+export const unePhotoOk = (x, width = 0) => !!x?.image && !x.imageStock && !(width > 0 && width < UNE_MIN_PHOTO_PX);
+export function uneScore(x, { width = 0, newest = Date.parse(x?.date || 0) } = {}) {
+  let s = 0;
+  if (unePhotoOk(x, width)) s += 40 + (width >= 1200 ? 5 : 0);
+  if (STOCK_CREDIT.test(String(x?.credit || ''))) s -= 20;
+  s += UNE_THEME[x?.theme] ?? 0;
+  if (CAMPUS_WORD.test(`${x?.title || ''} ${x?.excerpt || ''}`)) s += 10;
+  if (x?.lang !== 'en') s += 3;
+  if ((x?.authors || []).some(a => a && a !== 'la rédaction')) s += 3;
+  const ageH = (newest - Date.parse(x?.date || 0)) / 3600e3;
+  if (Number.isFinite(ageH)) s -= Math.min(10, Math.max(0, ageH) / 3);
+  return s;
+}
+/** Article à la une : la meilleure note ; à note égale, le plus récent. `photoWidth(x)` : largeur connue de sa photo, sinon 0. */
+export function pickUne(items = [], { photoWidth = () => 0 } = {}) {
+  if (!items.length) return null;
+  const newest = Math.max(...items.map(x => Date.parse(x.date || 0)).filter(Number.isFinite));
+  return items.map((x, i) => ({ x, i, s: uneScore(x, { width: photoWidth(x) || 0, newest }) }))
+    .sort((a, b) => b.s - a.s || Date.parse(b.x.date || 0) - Date.parse(a.x.date || 0) || a.i - b.i)[0].x;
+}
+/** La une en tête, puis le reste du plus récent au plus ancien (ordre de la page, de l'amorce et des carrousels). */
+export function uneFirst(items = [], { photoWidth = () => 0 } = {}) {
+  const une = pickUne(items, { photoWidth });
+  return une ? [une, ...items.filter(x => x !== une).sort((a, b) => Date.parse(b.date || 0) - Date.parse(a.date || 0))] : [...items];
+}
+/** Largeur d'une image JPEG, PNG ou WebP lue dans ses premiers octets ; 0 si inconnue. */
+export function imageWidthOf(b) {
+  if (!b || b.length < 30) return 0;
+  if (b[0] === 0x89 && b[1] === 0x50) return b.readUInt32BE(16);
+  if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+    const t = b.toString('ascii', 12, 16);
+    if (t === 'VP8X') return 1 + b.readUIntLE(24, 3);
+    if (t === 'VP8 ') return b.readUInt16LE(26) & 0x3fff;
+    if (t === 'VP8L') return (b.readUInt32LE(21) & 0x3fff) + 1;
+    return 0;
+  }
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    let i = 2;
+    while (i < b.length - 9) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return b.readUInt16BE(i + 7);
+      i += 2 + b.readUInt16BE(i + 2);
+    }
+  }
+  return 0;
+}
+/** Largeur de la photo d'un article si elle est dans le miroir du site (assets/…) sur ce disque ; 0 sinon. */
+export function localPhotoWidth(x, root = new URL('../../', import.meta.url).pathname) {
+  const m = String(x?.image || '').match(/^(?:https:\/\/le-radar\.ca\/)?(assets\/[^?#]+)$/);
+  if (!m) return 0;
+  try {
+    const fs = require('node:fs');
+    const fd = fs.openSync(root + m[1], 'r');
+    try { const buf = Buffer.alloc(65536); const n = fs.readSync(fd, buf, 0, buf.length, 0); return imageWidthOf(buf.subarray(0, n)); } finally { fs.closeSync(fd); }
+  } catch { return 0; }
+}
+
 /** Plafond : d'abord le plus récent de chaque média dans chaque thème, puis les répétitions par date. Liste plate par date. */
 function capRevueItems(pool, max) {
   const cap = Number(max);
@@ -317,9 +398,12 @@ const nextKey = r => `${r.date}|${r.time}|${r.sport}|${r.event || ''}|${r.teams.
  */
 export function periodSports(masthead, edition, { coveredKeys = new Set(), cfg = DEFAULT_CONFIG, at = '' } = {}) {
   const soir = edition.id === 'soir';
+  // `sportsDays` : 1 quand la revue du matin du même jour a été sautée (plancher d'articles) : le soir reprend alors les
+  // résultats de la veille que le matin aurait publiés. Sinon le soir ne prend que le jour même.
+  const days = soir ? (Number(edition.sportsDays) || 0) : 1;
   // Soir : les matchs du jour même qui commencent à l'heure de publication ou après (« ce soir », daté en absolu) puis les jours suivants.
   const keepNext = r => !soir || r.date > edition.day || (r.date === edition.day && !!at && !!r.time && r.time >= at);
-  const base = pickSports(masthead, edition.day, { max: 10000, days: soir ? 0 : 1, nextDays: cfg.sports.upcomingDays });
+  const base = pickSports(masthead, edition.day, { max: 10000, days, nextDays: cfg.sports.upcomingDays });
   const seen = new Set(), results = [];
   for (const r of base.results) { const key = resultKey(r); if (seen.has(key) || coveredKeys.has(key)) continue; seen.add(key); results.push({ ...r, key }); }
   let nextList = base.next.filter(keepNext);
@@ -401,7 +485,8 @@ export function titleNames(title, lang = 'fr') {
 // Méta-discours et banalités (revue du soir du 30 nov. 2026 : « Cet article explore… », « Il s'agit de repenser… »,
 // « …est un problème important qui nécessite une attention particulière ») : on préfère alors le chapô de la source.
 const META = /\b(?:cet|l['’])\s*article\b|\b(?:explore|aborde|met(?:tent)? en lumière|se penche(?:nt)? sur)\b|\bil s['’]agit\b|\bil est temps de\b|\b(?:est|sont) un (?:problème|enjeu) (?:important|majeur)\b|\bnécessite(?:nt)? une attention\b|\btout en (?:encourageant|soulignant)\b/i;
-const FILLER = /cherche(?:nt|r)? à comprendre|mieux comprendre|souhaite(?:nt)? ainsi|vise(?:nt)? à (?:recueillir|comprendre)|tient(?:nent)? le plus à cœur|quel(?:le)?s?\s+(?:est|sont|était|étaient)|on peut se demander|force est de|il (?:est|serait) (?:important|essentiel|intéressant)|cela (?:montre|illustre|rappelle)\b/i;
+// « semblables ou différentes de celles du Québec » (revue du matin du 14 déc. 2026) : une phrase qui ne dit rien.
+const FILLER = /(?:semblables?|similaires?|identiques?) ou (?:différent|distinct)\w*|cherche(?:nt|r)? à comprendre|mieux comprendre|souhaite(?:nt)? ainsi|vise(?:nt)? à (?:recueillir|comprendre)|tient(?:nent)? le plus à cœur|quel(?:le)?s?\s+(?:est|sont|était|étaient)|on peut se demander|force est de|il (?:est|serait) (?:important|essentiel|intéressant)|cela (?:montre|illustre|rappelle)\b/i;
 
 /**
  * Garde-fou d'un résumé d'article. Phrases finies, faits du chapô absents du titre, pas de question
@@ -419,6 +504,8 @@ export function itemReject(resume, x) {
   const n = sentenceCount(h);
   if (n < 2) return 'trop court';
   if (n > 3) return 'trop de phrases';
+  const dup = redundantSentence(h);
+  if (dup) return `phrase ${dup + 1} redondante`;
   const sim = titleSimilarity(h, x.title);
   if (sim >= TITLE_SIMILARITY_MAX) return `trop proche du titre (${sim.toFixed(2)})`;
   const bare = t => norm(t).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -449,10 +536,10 @@ const quoteTitle = t => {
 };
 const realAuthors = x => (x.authors || []).filter(a => a && a !== 'la rédaction');
 const lcFirst = s => String(s || '').replace(/^\p{Lu}(?!\p{Lu}|\))/u, c => c.toLowerCase());
-/** Articles mis en avant dans l'amorce : la une (photo) d'abord, puis d'autres médias, titres français de préférence. */
+/** Articles mis en avant dans l'amorce : la une (en tête de liste) d'abord, puis d'autres médias, titres français de préférence. */
 export function highlights(items, max = 3) {
   const out = [], media = new Set();
-  const lead = items.find(x => x.image);
+  const lead = items[0];
   const pool = [...(lead ? [lead] : []), ...items.filter(x => x !== lead && x.lang !== 'en'), ...items.filter(x => x !== lead && x.lang === 'en')];
   for (const x of pool) { if (out.length >= max) break; if (media.has(x.source)) continue; out.push(x); media.add(x.source); }
   for (const x of pool) { if (out.length >= max) break; if (!out.includes(x)) out.push(x); }
@@ -603,8 +690,8 @@ export function campusCover(edition, { sports = {}, radio = [] } = {}, photos = 
  * Modèle d'une revue (sans IA) : la page, le flux RSS et les sitemaps sont rendus depuis cet objet, stocké dans data/revue/.
  * `ai` (facultatif) : { chapeau, items: { id: { resume, theme } }, model } déjà validé par revue-ai.mjs.
  */
-export function buildModel({ edition, period, items, sports, radio, now, ai = null, published = null, previous = null }) {
-  const its = items.map(x => {
+export function buildModel({ edition, period, items, sports, radio, now, ai = null, published = null, previous = null, photoWidth = localPhotoWidth }) {
+  const all = items.map(x => {
     const a = ai?.items?.[x.id];
     const theme = a?.theme && THEMES.includes(a.theme) ? a.theme : x.theme;
     let resume = a?.resume || '';
@@ -621,11 +708,15 @@ export function buildModel({ edition, period, items, sports, radio, now, ai = nu
     }
     return { ...x, theme, excerpt, resume, resumeBy };
   });
-  const lead = its.find(x => x.image && !x.imageStock) || null;
+  // Une : règle d'éditeur (pickUne), en tête ; le reste par date. Même une partout : page, PDF, carrousels, vidéo, index.
+  const its = uneFirst(all, { photoWidth });
+  const une = its[0] || null;
+  // Photo de couverture : celle de la une seulement (jamais la photo d'un autre article sous le titre de la une).
+  const lead = une && unePhotoOk(une, photoWidth(une) || 0) ? une : null;
   const cover = lead ? { url: lead.image, credit: lead.credit, source: lead.source, title: lead.title, stock: !!lead.imageStock }
     : (!its.length ? campusCover(edition, { sports, radio }) : null);
   const m = {
-    version: 1, id: edition.key, edition: { id: edition.id, label: edition.label, emoji: edition.emoji, day: edition.day },
+    version: 1, id: edition.key, edition: { id: edition.id, label: edition.label, emoji: edition.emoji, day: edition.day, ...(edition.sportsDays ? { sportsDays: edition.sportsDays } : {}) },
     path: reviewPath(edition.day, edition.id), url: reviewUrl(edition.day, edition.id),
     period: { start: period.start, end: period.end },
     datePublished: published || new Date(now).toISOString(), dateModified: new Date(now).toISOString(),
@@ -670,7 +761,7 @@ export function validateReview(model, data) {
   // Sport : chaque résultat et chaque match à venir est recalculé depuis sports-masthead.json.
   if (model.sports && data.masthead) {
     const ed = { ...model.edition, ...EDITIONS[model.edition.id] };
-    const again = pickSports(data.masthead, model.edition.day, { max: 10000, days: ed.id === 'soir' ? 0 : 1, nextDays: 7 });
+    const again = pickSports(data.masthead, model.edition.day, { max: 10000, days: ed.id === 'soir' ? (Number(model.edition.sportsDays) || 0) : 1, nextDays: 7 });
     const rk = new Set(again.results.map(resultKey)), nk = new Set(again.next.map(nextKey));
     for (const r of model.sports.results || []) if (!rk.has(resultKey(r))) p.push(`résultat absent des données : ${resultText(r)}`);
     for (const r of model.sports.next || []) if (!nk.has(nextKey(r))) p.push(`match absent des données : ${nextText(r)}`);

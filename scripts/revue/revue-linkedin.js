@@ -16,7 +16,9 @@ const W = 1080, H = 1350;
 // Instagram (29 nov. 2026, Charles) : mêmes pages en 3:4 1080 × 1440, le format natif du fil (comme la grille de La une).
 const IG_W = 1080, IG_H = 1440;
 
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const { frSpaces, creditFr } = require('./revue-typo.js');
+// Espaces insécables du français (revue-typo.js) : « quel prix ? » ne laisse jamais « ? » seul en tête de ligne.
+const esc = (s) => frSpaces(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const frDate = (day) => {
   const d = new Date(`${day}T12:00:00Z`);
   return Number.isFinite(d.getTime()) ? new Intl.DateTimeFormat('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d) : '';
@@ -43,7 +45,7 @@ const REVUES_URL = 'https://le-radar.ca/revues/';
 const clip = (s, n) => { const t = String(s || '').trim(); return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; };
 
 function articlePage(it, i, total, model) {
-  const img = it.image ? `<div class="li-photo"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(it.credit)}</span>` : ''}</div>` : '';
+  const img = it.image ? `<div class="li-photo"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(creditFr(it.credit))}</span>` : ''}</div>` : '';
   const kicker = [it.theme, it.source, it.institution].filter(Boolean).map(esc).join(' · ');
   const text = it.resume || it.excerpt || '';
   return `<section class="li-page li-article${img ? '' : ' li-article--noimg'}">
@@ -159,7 +161,10 @@ function mediaInk(it) {
 function sommaireCover(model, items) {
   const lines = coverHighlights(items);
   const photos = coverPhotos(items);
-  const title = [model.edition?.emoji, model.edition?.label || 'La revue'].filter(Boolean).join(' ');
+  // Pas d'émoji d'édition sur les visuels (15 déc. 2026) : collé sous le logo, il passait pour un second logo, et dans le PDF
+  // LinkedIn certaines visionneuses le dessinaient sur un carré noir (image à masque de transparence). Les textes des
+  // publications gardent le leur (scripts/social/revue-post.mjs).
+  const title = model.edition?.label || 'La revue';
   const cards = photos.map((url) => `<figure class="li-card"><img src="${esc(url)}" alt="" /></figure>`).join('');
   const rows = lines.map((it) => `<li><span class="li-som-src" style="color:${mediaInk(it)}">${esc(it.source || it.theme || it.institution || '')}</span><span class="li-som-title">${esc(clip(it.title || '', 200))}</span></li>`).join('');
   return `<section class="li-page li-cover li-tt-cover" data-thumbs="${photos.length}">
@@ -196,7 +201,7 @@ function dropBrokenCoverCards() {
 }
 
 function tiktokArticlePage(it, model) {
-  const img = it.image ? `<div class="li-photo li-photo-full"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(it.credit)}</span>` : ''}</div>` : '';
+  const img = it.image ? `<div class="li-photo li-photo-full"><img src="${esc(it.image)}" alt="" />${it.credit ? `<span class="li-credit">${esc(creditFr(it.credit))}</span>` : ''}</div>` : '';
   const kicker = [it.theme, it.source, it.institution].filter(Boolean).map(esc).join(' · ');
   const text = it.resume || it.excerpt || '';
   return `<section class="li-page li-article${img ? '' : ' li-article--noimg'}">
@@ -450,7 +455,7 @@ function renderLinkedInCarousel(model = {}, { tiktok = false, instagram = false 
   <div class="li-cover__shade"></div>
   <div class="li-cover__content">
     <div class="li-brand"><img src="/assets/icon-512.png" alt="" /><span>LE\u2011RADAR.ca</span></div>
-    <p class="li-edition">${esc(model.edition?.emoji || '')} ${esc(model.edition?.label || 'La revue')}</p>
+    <p class="li-edition">${esc(model.edition?.label || 'La revue')}</p>
     <p class="li-date">${esc(frDate(model.edition?.day))}</p>
     ${lead.title ? `<p class="li-lead-k">À la une · ${esc(lead.source || '')}</p><h1 class="li-lead">${esc(clip(lead.title, 120))}</h1>` : ''}
     <p class="li-swipe${lead.title ? '' : ' li-swipe--quiet'}">${esc(swipe)} · glissez →</p>

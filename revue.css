@@ -164,7 +164,11 @@
   color: var(--muted);
   margin-left: 4px;
 }
-.revue-score { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.revue-score { font-weight: 400; color: var(--ink); font-variant-numeric: tabular-nums; }
+/* Agate (15 déc. 2026) : gagnant en gras, date courte devant la ligne si la rubrique couvre plusieurs jours. */
+.revue-res__win { font-weight: 700; }
+.revue-res__day { color: var(--muted); font-size: .88em; margin-right: .3em; font-variant-numeric: tabular-nums; }
+.revue-res__tie { color: var(--muted); }
 .revue-league { display: block; font-size: 12.5px; color: var(--muted); }
 .revue-sportname { color: var(--ink-soft); }
 .revue-wire .revue-empty { font-family: var(--sans); font-size: 14px; color: var(--muted); }
@@ -350,6 +354,7 @@ html[data-wide-preview] .seo-wire.revue-wire,
   border-radius: 10px;
   box-shadow: 0 8px 28px -12px rgba(0,0,0,0.35);
 }
+.revue-pdf__hint { font-family: var(--sans); font-size: 12px; line-height: 1.35; color: var(--muted); padding: 2px 10px 4px 22px; max-width: 17rem; }
 .revue-pdf__list a {
   display: block;
   font-family: var(--sans);
@@ -538,7 +543,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue .revue-item:not([data-une]) { display: flow-root !important; }
   .revue-wire .revue-flag p { margin: 0; border: 0 !important; padding: 0; background: none !important; }
   .revue-wire .revue-flag__ears { display: flex !important; justify-content: space-between; font: 600 6.5pt/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: #333; }
-  .revue-wire .revue-flag__etudiante { font-style: normal; font-weight: 800; color: var(--accent); letter-spacing: .2em; }
+  /* 700, la graisse réelle d'Inter : en 800, Chrome épaississait le 700 lui-même et l'accent de « É » disparaissait du PDF
+   * (15 déc. 2026). */
+  .revue-wire .revue-flag__etudiante { font-style: normal; font-weight: 700; color: var(--accent); letter-spacing: .2em; }
   .revue-wire .revue-flag__brand { display: flex !important; align-items: center; justify-content: center; gap: 9pt; margin: 3pt 0 1pt !important; }
   .revue-wire .revue-flag__logo { display: block; width: 34pt !important; height: 34pt !important; max-height: none !important; }
   .revue-wire .revue-flag__name { font: 700 40pt/1 var(--serif); letter-spacing: -.012em; color: #000; }
@@ -664,7 +671,9 @@ html[data-wide-preview] .seo-wire.revue-wire,
   .revue-wire .revue :is(.revue-results, .revue-next) .revue-league { display: inline !important; margin-left: 2pt; }
   .revue-wire .revue :is(.revue-sport, .revue-day) { font: 700 7.6pt/1.25 var(--serif) !important; margin: 5pt 0 0 !important; break-after: avoid; break-inside: avoid; }
   .revue-wire .revue-level, .revue-wire .revue-league { font-size: 6.5pt !important; color: #444 !important; }
-  .revue-wire .revue-score { font-weight: 600; }
+  .revue-wire .revue-score { font-weight: 400; }
+  .revue-wire .revue .revue-res__win { font-weight: 700 !important; }
+  .revue-wire .revue .revue-res__day { font: 400 6.6pt/1 var(--sans) !important; margin-right: 2pt; }
   .revue-wire .revue .revue-empty { font: 400 7.5pt/1.35 var(--serif) !important; color: #333 !important; margin: 2pt 0 !important; }
 
   /* La phrase sur l'IA vit dans le colophon à l'impression. */
@@ -839,7 +848,8 @@ html[data-wide-preview] .seo-wire.revue-wire,
 @media print and (min-width: 9in) {
   html.revue-fit-1 .revue-wire .revue-cover img, html.revue-fit-2 .revue-wire .revue-cover img { max-height: 10.5cm !important; }
   html.revue-fit-1 .revue-wire .revue .revue-item__fig--big img, html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 4.2cm !important; }
-  html.revue-fit-2 .revue-wire .revue-meteo__grid { columns: 4 !important; }
+  /* Plus de météo en 4 colonnes au calibrage fit-2 : le bloc est déjà en 1 colonne dans .revue-cols (règle plus bas),
+   * et ces 4 colonnes faisaient se chevaucher les lignes des villes (Tabloïd et A3, 12 au 14 déc. 2026). */
   html.revue-fit-2 .revue-wire .revue-cover img { max-height: 9cm !important; }
   html.revue-fit-2 .revue-wire .revue .revue-item__fig--big img { max-height: 3.6cm !important; }
 }
@@ -867,6 +877,14 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-air-2 .revue-wire .revue :is(.revue-item__resume, .revue-item__excerpt p) { font-size: 9.6pt !important; line-height: 1.45 !important; }
   html.revue-fit-air-2 .revue-wire .revue .revue-item { padding: 4pt 0 6pt !important; }
   html.revue-fit-air-1 .revue-wire .revue-sudoku, html.revue-fit-air-2 .revue-wire .revue-sudoku { max-width: min(100%, 6.4cm); }
+  /* Photo de une plus haute quand la page a de la place (15 déc. 2026 : un tiers de Tabloïd vide sous une une de 3 cm,
+   * revue du 13 déc. au matin). Elle reste recadrée par le haut (règle « Photo de une » plus bas). */
+  html.revue-fit-air-1 .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 8cm; }
+  html.revue-fit-air-2 .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 11cm; }
+}
+@media print and (min-width: 9in) {
+  html.revue-fit-air-1 .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 11cm; }
+  html.revue-fit-air-2 .revue-wire .revue-top .revue-cover:not([data-stock]) img { min-height: 15cm; }
 }
 
 /* Calibrage niveau 3 (avec le niveau 2) : une et vignettes nettement plus petites, résumés en 9 pt. */
@@ -920,4 +938,81 @@ html[data-wide-preview] .seo-wire.revue-wire,
   html.revue-fit-3 .revue-wire .revue .revue-jeu--sudoku { --sdk: .55; }
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku { width: calc(var(--sdk) * 100cqw) !important; max-width: none !important; height: auto !important; aspect-ratio: auto !important; margin-inline: auto; table-layout: fixed; }
   .revue-wire .revue .revue-jeu--sudoku table.revue-sudoku td { width: calc(var(--sdk) * 100cqw / 9); height: calc(var(--sdk) * 100cqw / 9); padding: 0 !important; font-size: calc(var(--sdk) * 100cqw / 9 * .5) !important; line-height: 1 !important; }
+}
+
+/* ══════════ Secrétariat de rédaction et prépresse (14 déc. 2026) ══════════
+ * Papier journal : texte en noir pur (un gris fin bave et pâlit à l'offset), légendes de photo à 6,5 pt au moins (le
+ * crédit est une obligation), un code QR par rubrique et celui de l'édition (plus un par article), aucun module vide
+ * (« Aucun nouveau résultat… »), aucun émoji en couleur. Spécificité haute (:root:root) : ces règles passent devant les calibrages fit-N.
+ * Vérifié par tests/print-formats.spec.mjs et tests/revue.mjs. */
+@media print {
+  :root:root .revue-wire .revue :is(.revue-top__qr, .revue-section__qr, .revue-flag__ears, .revue-flag__devise, .revue-une__byline,
+    .revue-cover figcaption, p.revue-lede, .revue-station__city, .seo-section__lead, .revue-item__inst, .revue-item__byline,
+    .revue-item__resume, .revue-item__excerpt p, .revue-item__fig figcaption, .revue-level, .revue-league, .revue-res__day, .revue-res__tie, .revue-colophon p,
+    .revue-meteo__table th, .revue-meteo__table td, .revue-meteo__when, .revue-meteo__src, .revue-jeu__rule, .revue-mots td,
+    .revue-mots__list, .revue-solutions__title, .revue-mots--sol td, .revue-sudoku--sol td, .revue-item__suite p) { color: #000 !important; }
+  :root:root .revue-wire .revue :is(.revue-item__fig figcaption, .revue-cover figcaption) { font-size: 6.5pt !important; }
+  :root:root .revue-wire .revue .revue-item__qr { display: none !important; }
+  :root:root .revue-wire .revue :is(.revue-empty, .revue-sub--empty, .revue-section--empty) { display: none !important; }
+  :root:root .revue-wire .revue .revue-emoji { display: none !important; }
+}
+
+/* ══════════ Photos d'article à l'impression (15 déc. 2026) ══════════
+ * Fini les vignettes de 3 cm flottées à droite : en Tabloïd et en A3, la colonne de 6 cm laissait au titre 2 cm, une
+ * syllabe par ligne (« Sherbro / oke »). Comme dans un journal : chaque photo sur toute la largeur de sa colonne, au-dessus
+ * du titre, recadrée au besoin (cadrage un peu vers le haut). Lettre et A4 (2 colonnes de 9 cm) : 2:1, puis 5:2 et 3:1 au
+ * calibrage serré ; Légal, Tabloïd et A3 (colonnes de 6 cm) : 16:9, puis 2:1 et 5:2. Photo verticale ou presque carrée
+ * (.is-tall, marquée par revue-pdfs.mjs : affiche, couverture, logo) entière et centrée, hauteur plafonnée.
+ * Un article avec photo peut passer d'une colonne à l'autre (photo, surtitre, titre et signature restent ensemble) :
+ * insécable, il laissait un trou d'une demi-page sous « Revue de presse » (Lettre, revue du soir du 14 déc.). */
+@media print {
+  :root:root .revue-wire .revue .revue-item--photo { display: block !important; break-inside: auto; }
+  :root:root .revue-wire .revue .revue-item--photo > :is(.revue-item__fig, .revue-item__media, .revue-item__title, .revue-item__byline) { break-after: avoid; break-inside: avoid; }
+  :root:root .revue-wire .revue .revue-item__fig { float: none !important; width: 100% !important; max-width: 100% !important; margin: 1pt 0 3pt !important; }
+  :root:root .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { display: block; width: 100% !important; max-width: 100% !important; height: auto !important; max-height: none !important; aspect-ratio: 2 / 1; object-fit: cover !important; object-position: center 30% !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 5 / 2; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 3 / 1; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall img { display: block; width: auto !important; max-width: 100% !important; height: auto !important; max-height: 4cm !important; margin: 0 auto !important; object-fit: contain !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 3.4cm !important; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig.is-tall img { max-height: 2.8cm !important; }
+  :root:root:is(.revue-fit-air-1, .revue-fit-air-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 5cm !important; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall figcaption { text-align: center; }
+}
+@media print and (min-height: 300mm) {
+  :root:root .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 16 / 9; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 2 / 1; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 5 / 2; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall img { max-height: 5cm !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 4cm !important; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig.is-tall img { max-height: 3cm !important; }
+  :root:root:is(.revue-fit-air-1, .revue-fit-air-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 6cm !important; }
+}
+
+/* Solutions à l'envers (15 déc. 2026) : sur papier, le SVG tourné de l'intérieur (revue-render.js, solutionsSvg) remplace
+ * les tableaux ; une rotation CSS de la boîte, dans les colonnes, était dessinée au mauvais endroit par Chrome. */
+.revue-solutions__print { display: none; }
+@media print {
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__flip { display: none !important; }
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__print { display: block !important; width: 100%; max-width: 7.6cm; height: auto; margin: 3pt auto 0; break-inside: avoid; }
+  /* style-chrome.css remet tout transform à none à l'impression (body * { transform: none !important }) : la rotation du
+   * groupe interne est rétablie ici, autour du centre du viewBox (même effet que l'attribut rotate(180 W/2 H/2)). */
+  :root:root .revue-wire .revue .revue-jeux .revue-solutions__print > g { transform: rotate(180deg) !important; transform-box: view-box; transform-origin: 50% 50%; }
+  .revue-solutions__print text { font-family: var(--sans); fill: #000; }
+  .revue-solutions__print .rs-l { font-size: 6.2px; font-weight: 600; }
+  .revue-solutions__print .rs-n { font-size: 6.6px; font-weight: 700; }
+  .revue-solutions__print .rs-title { font-size: 6px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; text-anchor: start; }
+  .revue-solutions__print .rs-thin { stroke: #8a8a8a; stroke-width: .3; }
+  .revue-solutions__print :is(.rs-thick, .rs-frame) { stroke: #000; stroke-width: .7; fill: none; }
+}
+
+/* Pied de page de la revue (15 déc. 2026) : la marge du bas (14 mm) est réservée sur chaque feuille, quel que soit le
+ * remplissage ; logo et mot-symbole y passent de 11 px et 7,5 pt gris (style-chrome.css, tout le site) à 26 px (7 mm)
+ * et 13 pt, en noir pur comme le reste du texte. Seulement les pages de la revue (@page revue). */
+@page revue {
+  @bottom-left {
+    content: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgZmlsbD0ibm9uZSI+PGRlZnM+PHJhZGlhbEdyYWRpZW50IGlkPSJiZyIgY3g9IjUwJSIgY3k9IjM2JSIgcj0iODQlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTExMTEzIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBBIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIzMiIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDAgMTQwKSBzY2FsZSgyNCkiPjxwYXRoIGZpbGw9IiM5OUFBQjUiIGQ9Ik0xMC43NDYgMjEuNTIxYzEuNjY4IDAgNy40MyA0LjM0NSA3LjQyNyA5LjcwMS4wMDMgNS4zNTgtMTQuODUzIDUuMzU4LTE0Ljg1NC0uMDAxLjAwMS01LjM1NiA1Ljc1OS05LjcgNy40MjctOS43eiIvPjxwYXRoIGZpbGw9IiNDQ0Q2REQiIGQ9Ik04LjU0MSAyNS4xODJjOC44MzkgOC44NCAxNy4zMzcgNS4xNjMgMjAuMDMzIDIuNDY5IDIuNjk1LTIuNjk2LS4xNTgtOS45MTYtNi4zNzEtMTYuMTI5QzE1Ljk4OCA1LjMwOCA4Ljc2NyAyLjQ1NSA2LjA3MiA1LjE1IDMuMzc3IDcuODQ1LS4yOTkgMTYuMzQzIDguNTQxIDI1LjE4MnoiLz48cGF0aCBmaWxsPSIjNjY3NTdGIiBkPSJNMTIuNDQzIDIxLjI3OGM2LjIxNCA2LjIxNCAxMy40MzQgOS4wNjYgMTYuMTMgNi4zNzIgMi42OTUtMi42OTYtLjE1OC05LjkxNi02LjM3MS0xNi4xMjlDMTUuOTg4IDUuMzA4IDguNzY3IDIuNDU1IDYuMDcyIDUuMTVjLTIuNjk1IDIuNjk1LjE1OCA5LjkxNiA2LjM3MSAxNi4xMjh6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIyLjIwMiAxMS41MjFjLjQ0My40NDQuNDQzIDEuMTYzIDAgMS42MDdsLTcuMjMzIDcuMjMxYy0uNDQ0LjQ0NC0xLjE2My40NDQtMS42MDcgMC0uNDQ0LS40NDMtLjQ0NC0xLjE2MyAwLTEuNjA3bDcuMjMyLTcuMjMxYy40NDUtLjQ0NCAxLjE2My0uNDQ0IDEuNjA4IDB6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIzLjgwOSA5LjkxNWMuODg3Ljg4Ny44ODcgMi4zMjcgMCAzLjIxNC0uODg4Ljg4OC0yLjMyNy44ODgtMy4yMTUgMC0uODg3LS44ODctLjg4Ny0yLjMyNyAwLTMuMjE0Ljg4Ny0uODg5IDIuMzI3LS44ODkgMy4yMTUgMHoiLz48cGF0aCBmaWxsPSIjRkZBQzMzIiBkPSJNMjguMjg3IDEzLjA3OGwtLjA1MS0uMDAxYy0uNTUyLS4wMjctLjk3Ni0uNDk3LS45NDktMS4wNDguMDAxLS4wMTYuMDYzLTIuMTU3LTEuNTgtMy44LTEuNjM4LTEuNjM3LTMuNzcyLTEuNTc5LTMuODAxLTEuNTgtLjU1LjAzMy0xLjAyMS0uMzk4LTEuMDQ5LS45NDgtLjAyNy0uNTUyLjM5Ny0xLjAyMi45NDktMS4wNDkuMTIyLS4wMTIgMy4wMjgtLjEyMyA1LjMxNCAyLjE2MyAyLjI4NyAyLjI4OCAyLjE3IDUuMTkxIDIuMTY0IDUuMzE0LS4wMjYuNTMzLS40NjguOTQ5LS45OTcuOTQ5eiIvPjxwYXRoIGZpbGw9IiNGRkFDMzMiIGQ9Ik0zMS44NDYgMTIuNTIyYy0uMTA5IDAtLjIyMS0uMDE5LS4zMy0uMDU3LS41MjEtLjE4My0uNzk2LS43NTMtLjYxMy0xLjI3NC4wMzQtLjEwNy44OTMtMi44NzYtMi4xOTUtNS45NjMtMy4xMjYtMy4xMjctNi4xMjYtMi40MTQtNi4yNTItMi4zODItLjUyOS4xMzctMS4wNzctLjE4NC0xLjIxNi0uNzE1LS4xNC0uNTMxLjE3Mi0xLjA3NC43MDEtMS4yMTcuMTctLjA0NiA0LjIwNS0xLjA3NyA4LjE4MSAyLjkwMSA0LjAxNiA0LjAxNCAyLjcyNiA3Ljg3NiAyLjY2OCA4LjAzOS0uMTQ0LjQxLS41MzEuNjY4LS45NDQuNjY4eiIvPjxwYXRoIGZpbGw9IiM2Njc1N0YiIGQ9Ik0xMC45MTQgMzIuNTIxYy0yLjkgMC01LjU0My0uNjU4LTcuNTY2LTEuNzM3LS4wMDguMTQ2LS4wMjkuMjktLjAyOS40MzguMDAxIDUuMzU5IDE0Ljg1NyA1LjM1OSAxNC44NTQuMDAxIDAtLjA5LS4wMTUtLjE3Ny0uMDE4LS4yNjYtMS45NzcuOTc2LTQuNDk2IDEuNTY0LTcuMjQxIDEuNTY0eiIvPjwvZz48L3N2Zz4=") "\00a0LE\2011RADAR.ca";
+    font: 700 13pt "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    color: #000;
+  }
+  @bottom-right { font: 9pt "Inter", system-ui, sans-serif; color: #000; }
 }

@@ -5,7 +5,7 @@
 // Échec, quota, 403 (modèle réservé au forfait payant), JSON invalide ou texte refusé
 // → extrait fidèle du chapô, article par article. Les secrets ne sont jamais écrits.
 import { aiEnabled as socialAiEnabled, parseAi, TOPICS } from '../social/ai-hook.mjs';
-import { itemReject, ledeReject, highlights, THEMES, chapoFallback } from './revue-lib.mjs';
+import { itemReject, ledeReject, highlights, THEMES, chapoFallback, uneFirst, localPhotoWidth } from './revue-lib.mjs';
 import { cutAtLastSentence, estimateNeurons, NEURON_BUDGET_PER_RUN } from './revue-quality.mjs';
 
 /** Libre sur le forfait Workers gratuit. Pas kimi-k2 ni glm-5.2 (réservés au forfait payant). */
@@ -61,7 +61,7 @@ export function chapeauPrompt(items, edition = 'soir') {
  * { chapeau, items: { id: { resume, theme, resumeBy } }, model, neurons, log } ; jamais d'exception.
  * `items` = articles de revue-lib.selectArticles (champ `body` = chapô).
  */
-export async function aiReview(items, { env = process.env, fetchImpl = fetch, batchSize = 4, maxCalls = 12, edition = 'soir', chapeau = true } = {}) {
+export async function aiReview(items, { env = process.env, fetchImpl = fetch, batchSize = 4, maxCalls = 12, edition = 'soir', chapeau = true, photoWidth = localPhotoWidth } = {}) {
   const out = { chapeau: '', items: {}, model: MODEL, neurons: 0, log: [] };
   const fillChapo = (x, why) => {
     const got = accept(x, '', '');
@@ -109,7 +109,8 @@ export async function aiReview(items, { env = process.env, fetchImpl = fetch, ba
   for (const x of items) if (!out.items[x.id]) fillChapo(x, quota ? 'plafond de neurones' : '');
   if (chapeau && items.length && calls < maxCalls && !quota) {
     try {
-      const pool = highlights(items, 12);
+      // La une (même règle et mêmes thèmes que buildModel) en tête : l'amorce ouvre sur le même article que la page et les carrousels.
+      const pool = highlights(uneFirst(items.map(x => ({ ...x, theme: out.items[x.id]?.theme || x.theme })), { photoWidth }), 12);
       const prompt = chapeauPrompt(pool, edition);
       const j = await call(prompt, 220);
       const c = typeof j?.chapeau === 'string' ? j.chapeau.replace(/\s+/g, ' ').trim() : '';

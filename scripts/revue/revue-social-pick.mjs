@@ -1,5 +1,5 @@
-// Articles du carrousel d'une revue (LinkedIn, Facebook, Instagram) : les meilleurs selon la note commune du social
-// (scripts/social/selection.mjs : rang sur la page d'accueil, photo, extrait, fraîcheur), au plus SOCIAL_MAX.
+// Articles du carrousel d'une revue (LinkedIn, Facebook, Instagram) : la une de la revue d'abord, puis les meilleurs selon
+// la note commune du social (scripts/social/selection.mjs : rang sur la page d'accueil, photo, extrait, fraîcheur), au plus SOCIAL_MAX.
 // Pour les réseaux seulement : la page de la revue sur le site et ses PDF d'impression restent complets, dans leur ordre.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -76,10 +76,14 @@ export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, not
   const now = Date.parse(model.datePublished || '') || Date.now();
   let ranks = new Map();
   try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
-  const items = pickSocialItems(model.items || [], { ranks, now, max });
-  // Couverture : la photo de l'article en tête du carrousel (pas celle de la revue complète), sinon celle de la revue.
-  const lead = items.find((it) => it.image && !it.imageStock);
-  const image = items[0] && lead === items[0] ? { url: lead.image, credit: lead.credit, source: lead.source, title: lead.title } : model.image;
+  // La une de la revue (model.items[0], règle de pickUne) ouvre le carrousel : même une que la page, les PDF et la vidéo
+  // (revue du soir du 14 déc. 2026 : « Cadeaux de Noël » à la une du PDF, le canicross en couverture LinkedIn). Les autres
+  // places vont aux meilleurs selon la note sociale.
+  const [une, ...rest] = model.items || [];
+  const items = une && max > 0 ? [{ ...une, title: cleanTitle(une.title, une.source) }, ...pickSocialItems(rest, { ranks, now, max: max - 1 })] : [];
+  // Couverture : la photo de la une si c'en est une vraie ; jamais la photo d'un autre article sous le titre de la une.
+  const image = une?.image && !une.imageStock ? { url: une.image, credit: une.credit, source: une.source, title: une.title }
+    : (une && model.image?.url && model.image.url !== une.image ? null : model.image);
   // Deux filtres : « rien de passé » à la publication réelle (+1 h, radio et matchs du jour) et pas commencé à la
   // dernière publication prévue (notBefore). Le complément (extra) passe par les deux.
   const at0 = Number.isFinite(at) ? at : firstPostMinute(model, { root });

@@ -20,6 +20,8 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { listEditionDirs, resolveEditionId } from './revue-pdf-id.mjs';
 import { socialModel, withVenues, latestPostTime, extraSports } from './revue-social-pick.mjs';
+import { pdfOverlaps } from './revue-pdf-check.mjs';
+import { imposeBooklet } from './revue-livret.mjs';
 import { publishRevueVideo } from './revue-video-encode.mjs';
 import { createRequire } from 'node:module';
 const { syncEditionPdfLinks } = createRequire(import.meta.url)('./revue-render.js');
@@ -50,7 +52,7 @@ function startServer() {
   });
 }
 
-async function printEdition(browser, id) {
+export async function printEdition(browser, id) {
   const pageUrl = `http://127.0.0.1:${PORT}/revues/${id}/`;
   const outDir = join(root, 'revues', id);
   mkdirSync(outDir, { recursive: true });
@@ -75,6 +77,8 @@ async function printEdition(browser, id) {
       if (im && !im.naturalWidth) { f.remove(); n++; continue; }
       // Photo en bande (plus de 2,2 fois plus large que haute) : imprimée sur toute la colonne (revue.css, .is-strip).
       if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight > 2.2) f.classList.add('is-strip');
+      // Photo verticale ou presque carrée (affiche, couverture de livre, logo) : entière et centrée, jamais recadrée en 16:9.
+      if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight < 1.15) f.classList.add('is-tall');
     }
     return n;
   });
@@ -111,8 +115,16 @@ async function printEdition(browser, id) {
     } catch { return []; } finally { rmSync(f, { force: true }); }
   };
   const lastPageFill = (buf) => { const p = pageFills(buf); return p.length ? p.at(-1).fill : 1; };
-  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.).
-  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85));
+  // Pages pleines avant la dernière, sans grand trou vertical nulle part (une demi-page vide sous la une, etc.), et
+  // aucun mot imprimé sur un autre (revue-pdf-check.mjs ; météo du Tabloïd et de l'A3 au calibrage fit-2, 12 au 14 déc. 2026).
+  const overlaps = (buf) => (pdfOverlaps(buf) || []).length;
+  const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85)) && !overlaps(buf);
+  // Écart à une mise en page pleine (0 si layoutOk) : somme des trous et des manques de remplissage ; infini si des mots se chevauchent.
+  const badness = (buf) => {
+    if (overlaps(buf)) return Infinity;
+    const p = pageFills(buf);
+    return p.reduce((s, q, i) => s + Math.max(0, (q.gap ?? 0) - 0.12 + 1e-9) + (i < p.length - 1 ? Math.max(0, 0.85 - (q.fill ?? 1) + 1e-9) : 0), 0);
+  };
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
     const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
@@ -126,7 +138,9 @@ async function printEdition(browser, id) {
     }
     // Dernière page remplie à moins de la moitié sans pouvoir la supprimer : version plus aérée (photos, texte) si elle
     // garde le même nombre de pages, pour répartir le contenu au lieu de laisser une fin de journal presque vide.
-    if (!fit && pagesOf(best) > 1 && lastPageFill(best) < 0.5) {
+    // Édition d'une seule page (peu d'articles) : aérée dès qu'il reste plus de 15 % de blanc en bas, la photo de une
+    // grandit (revue.css) ; un tiers de page restait vide sous une photo de 3 cm (Tabloïd du 13 déc. au matin).
+    if (!fit && lastPageFill(best) < (pagesOf(best) === 1 ? 0.85 : 0.5)) {
       for (const k of [2, 1]) {
         await setFit(`air-${k}`);
         const buf = await page.pdf(opts);
@@ -143,11 +157,16 @@ async function printEdition(browser, id) {
       // Article par article, en partant de la fin (près des vides) : on garde chaque suite qui ne coûte ni page ni
       // trou ; allonger un article de la page 1 pouvait renvoyer toute la revue de presse en page 2.
       const set = (on) => page.evaluate((ids) => { const list = [...document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)')]; list.forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, on);
+      // Mise en page déjà fautive (trou sous un article avec photo qui ne tenait plus en bas de colonne, A4, 15 déc.
+      // 2026) : une suite qui réduit le trou est gardée aussi ; jamais une qui l'agrandit ou fait chevaucher des mots.
       const on = [];
+      let worst = badness(best);
       for (let i = nSuite - 1; i >= 0; i--) {
         await set([...on, i]);
         const buf = await page.pdf(opts);
-        if (pagesOf(buf) === pagesOf(best) && layoutOk(buf)) { on.push(i); best = buf; }
+        if (pagesOf(buf) !== pagesOf(best)) continue;
+        const b = badness(buf);
+        if (b <= worst) { on.push(i); best = buf; worst = b; }
       }
       shown = on.length;
       await set([]);
@@ -155,11 +174,49 @@ async function printEdition(browser, id) {
     if (shown) console.log(`   ${fmt.file} : suite de ${shown} article(s) sur ${nSuite}`);
     await setFit(0);
     if (!layoutOk(best)) console.log(`::warning::${id} ${fmt.file} : trou vertical ou page incomplète avant la dernière (${JSON.stringify(pageFills(best).map((p) => [Math.round(p.fill * 100), Math.round(p.gap * 100)]))})`);
+    const crossed = pdfOverlaps(best) || [];
+    if (crossed.length) console.log(`::warning::${id} ${fmt.file} : ${crossed.length} mot(s) imprimé(s) sur d'autres, p. ${[...new Set(crossed.map((x) => x.page))].join(', ')} (ex. « ${crossed[0].a} » / « ${crossed[0].b} »)`);
     writeFileSync(dest, best);
     if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
     const longName = `le-radar-revue-${id}-${fmt.file}`;
     copyFileSync(dest, join(outDir, longName));
     console.log('  ', fmt.file, longName);
+  }
+  // Livret de la revue de la semaine (revue-livret.mjs) : toute l'édition, météo et radio comprises, en pages Lettre
+  // imposées deux par deux sur 11 × 17 dans l'ordre d'un cahier plié ; on l'imprime recto verso et on le plie, sans
+  // rien régler. Le PDF Lettre reste la version dans l'ordre, pour qui n'aime pas les livrets (15 déc. 2026).
+  // Un cahier compte un multiple de 4 pages : on part de la version la plus aérée (photos et texte plus grands, suites
+  // des articles) vers la plus serrée, et on garde la première qui tombe juste, pages pleines et sans mots superposés ;
+  // sinon la plus courte, complétée de pages blanches à la fin. Facultatif : un échec n'empêche rien d'autre.
+  if (/-semaine$/.test(id)) {
+    const files = [join(outDir, 'livret.pdf'), join(outDir, `le-radar-revue-${id}-livret.pdf`)];
+    try {
+      const opts = { format: 'Letter', printBackground: false, preferCSSPageSize: true };
+      const suites = (on) => page.evaluate((v) => document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)').forEach((el) => el.classList.toggle('suite-on', v)), on);
+      const tries = [['air-2', true], ['air-1', true], [0, true], ['air-2', false], ['air-1', false], [0, false], [1, false], [2, false], [3, false]];
+      let chosen = null, shortest = null;
+      for (const [f, withSuites] of tries) {
+        await setFit(f);
+        await suites(withSuites);
+        const buf = await page.pdf(opts);
+        if (overlaps(buf)) continue;
+        const t = { buf, n: pagesOf(buf), f, withSuites };
+        if (!shortest || t.n < shortest.n) shortest = t;
+        if (t.n % 4 === 0 && layoutOk(buf)) { chosen = t; break; }
+      }
+      chosen ||= shortest;
+      await suites(false);
+      await setFit(0);
+      if (!chosen) throw new Error('aucune version sans mots superposés');
+      writeFileSync(files[0], imposeBooklet(chosen.buf));
+      copyFileSync(files[0], files[1]);
+      const sheets = Math.ceil(chosen.n / 4), blank = sheets * 4 - chosen.n;
+      const how = [chosen.f ? `calibrage ${chosen.f}` : '', chosen.withSuites ? 'suites des articles' : '', blank ? `${blank} page(s) blanche(s) à la fin` : ''].filter(Boolean);
+      console.log(`   livret.pdf : ${chosen.n} p. Lettre sur ${sheets} feuille(s) 11 × 17${how.length ? ` (${how.join(', ')})` : ''}`);
+    } catch (e) {
+      for (const f of files) rmSync(f, { force: true });
+      console.log(`::warning::${id} livret.pdf non produit (${String(e?.message || e).slice(0, 160)}) ; les autres PDF restent.`);
+    }
   }
   await page.close();
 }
