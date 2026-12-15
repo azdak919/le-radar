@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-15T19:39:08.441Z",
-  "total": 1407,
-  "withPhoto": 1215,
-  "withStock": 143,
+  "updated": "2026-12-15T20:39:33.524Z",
+  "total": 1411,
+  "withPhoto": 1246,
+  "withStock": 141,
   "withCampusBank": 119,
-  "fullyCovered": 1323,
-  "leadReadyPhotos": 1241,
-  "pageScraped": 2,
-  "photosRecovered": 2,
+  "fullyCovered": 1353,
+  "leadReadyPhotos": 1272,
+  "pageScraped": 32,
+  "photosRecovered": 32,
   "imagesCleared": 2,
-  "stockSearches": 7,
-  "stockFound": 16,
-  "campusBankFound": 13,
+  "stockSearches": 8,
+  "stockFound": 17,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "True Crime : jusqu’où aller pour raconter un crime ?",
-      "link": "https://quartierlibre.ca/raconter-un-crime/",
+      "title": "Remettre un classique au goût du jour",
+      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,10 +51,16 @@
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Le Cégep de Jonquière au cœur de la COP31",
-      "link": "https://lapige.atmjonquiere.com/2026/11/13/le-cegep-de-jonquiere-au-coeur-de-la-cop31/?utm_source=rss&utm_medium=rss&utm_campaign=le-cegep-de-jonquiere-au-coeur-de-la-cop31",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg"
+      "title": "Bulletins La Pige radio 26 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
+      "reason": "no-stock-match",
+      "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif"
     }
   ]
 }

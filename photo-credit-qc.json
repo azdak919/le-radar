@@ -1,23 +1,58 @@
 {
-  "updated": "2026-12-15T19:40:14.392Z",
-  "total": 1407,
-  "withImage": 1214,
-  "withCredit": 1214,
-  "cited": 841,
-  "pending": 242,
+  "updated": "2026-12-15T20:42:01.422Z",
+  "total": 1411,
+  "withImage": 1236,
+  "withCredit": 1236,
+  "cited": 860,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 6,
+  "citedNew": 4,
+  "fallbackNew": 56,
   "samples": [
+    {
+      "title": "Les illustrateurs en danger en raison de l’IA",
+      "source": "La Pige",
+      "credit": "Photo : Dominic Delude",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un futur dans la photographie avec l’IA",
+      "source": "La Pige",
+      "credit": "Photo : Dominic Delude",
+      "cited": true,
+      "method": "body-line"
+    },
     {
       "title": "Un bébé? Pas tout de suite !",
       "source": "Montréal Campus",
       "credit": "Photo : Jade Trudelle",
       "cited": true,
       "method": "figcaption-mention"
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
     }
   ]
 }
