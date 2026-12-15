@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:37:54.948Z",
+  "updatedAt": "2026-12-15T17:37:58.076Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T16:37:15.484Z"
+      "checkedAt": "2026-12-15T17:37:18.218Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T16:37:28.805Z"
+      "checkedAt": "2026-12-15T17:37:31.787Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Ecolibrium/Environment in Canada",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "next": {
         "title": "Universal Break",
         "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
-      "track": "",
-      "showTitle": "Ecolibrium/Environment in Canada",
+      "next": {
+        "title": "Voice of Korea",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "15:00"
+      },
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Universal Break",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,55 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T16:37:31.221Z"
+      "checkedAt": "2026-12-15T17:37:34.087Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Mirror Journal",
-        "source": "schedule-live",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/mirror-journal"
-      },
-      "next": {
         "title": "World Beat News",
         "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/world-beat-news"
       },
+      "next": {
+        "title": "Shaking the Habitual",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/shaking-the-habitual"
+      },
       "track": "",
-      "showTitle": "Mirror Journal",
+      "showTitle": "World Beat News",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T16:37:45.380Z"
+      "checkedAt": "2026-12-15T17:37:48.018Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le DOUZE",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/le-douze"
       },
+      "next": {
+        "title": "Ciné-Histoire (En rediffusion)",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "14:59",
+        "url": "https://www.cfak.ca/balados/cine-histoire-en-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le DOUZE",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-15T16:37:46.483Z"
+      "checkedAt": "2026-12-15T17:37:49.506Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +141,7 @@
         "end": "13:30",
         "slug": "uqam-en-info"
       },
-      "track": "Peaches - Fuck The Pain Away",
+      "track": "JORDANN - Time Will Tell",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -146,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-15T16:37:54.598Z"
+      "checkedAt": "2026-12-15T17:37:57.726Z"
     }
   }
 }
