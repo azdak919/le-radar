@@ -137,7 +137,7 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
 - Impression de la revue : **un vrai journal**. Manchette (logo du Radar à gauche de LE‑RADAR.ca, devise, filet
   double, ligne de folio : édition, date, heure de publication ; dans l’oreille gauche, accent typographique sur « Étudiante »), article **à la une** (surtitre, grand titre, tous les
   auteurs, photo, résumé) avec l’amorce « Dans cette édition », puis les rubriques en **colonnes séparées par des
-  filets** : 2 colonnes en Lettre et A4 (photo à gauche, texte à droite), 3 en Légal, 4 en Tabloïd et A3, où la une
+  filets** : 2 colonnes en Lettre et A4, 3 en Légal, 4 en Tabloïd et A3, où la une
   gagne un **encadré « En bref »** (résultats ou prochains matchs, une régate si l’édition en a une, émissions de
   radio). Texte à empattements justifié avec césure française, grilles de radio en agate, aucun lien « Lire… », aucun
   élément d’interface ; page nommée `@page revue`, mises en page choisies par `@media print` selon la
@@ -150,9 +150,13 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
     #111 à #666, qui bave et pâlit sur papier journal), légendes de photo à 6,5 pt au moins, un code QR par rubrique
     (sport, radio) et celui de l’édition, plus un par article ; aucun module vide (« Aucun nouveau résultat… », rubrique
     sans résultat ni match, radio sans émission : classes `revue-empty`, `revue-sub--empty`, `revue-section--empty`) ;
-  - **vignettes** des autres articles, comme à l’accueil : photo entière (jamais rognée), crédit discret, images du
-    Radar seulement ; petites à droite en Lettre et A4, plus grandes en Légal, Tabloïd et A3 (première photo de chaque
-    rubrique pleine colonne) ;
+  - **photos** des autres articles (images du Radar seulement, crédit discret) : comme dans un journal, sur toute la
+    largeur de la colonne, au-dessus du surtitre et du titre (15 déc. 2026 ; les vignettes de 3 cm flottées à droite
+    écrasaient le titre en Tabloïd, « Sherbro / oke »). Paysage recadré en 2:1 en Lettre et A4 (colonnes de 9 cm), en
+    16:9 en Légal, Tabloïd et A3 (colonnes de 6 cm), plus aplati au calibrage serré ; photo verticale ou presque carrée
+    (affiche, couverture, logo : `is-tall`, marquée par `revue-pdfs.mjs`) entière et centrée, 4 à 5 cm de haut. Un
+    article avec photo peut continuer dans la colonne suivante ; photo, surtitre, titre et signature restent ensemble.
+    Une suite d’article qui réduit un trou de mise en page est gardée même si la page n’est pas encore parfaite ;
   - **titres cliquables** dans le PDF (vrais `<a href>` vers l’article d’origine, URL jamais affichée) ;
   - **météo** : prévisions publiques d’Environnement et Changement climatique Canada (Datamart MSC, fichiers
     « citypage » XML), lues **au moment de produire l’édition** (`scripts/revue/revue-weather.mjs`, stockées dans le

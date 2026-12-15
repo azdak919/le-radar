@@ -146,6 +146,14 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   const css = fs.readFileSync('revue.css', 'utf8');
   assert.doesNotMatch(css, /revue-fit-2[^{]*revue-meteo__grid\s*\{\s*columns:\s*4/, 'plus de météo en 4 colonnes au calibrage (lignes superposées)');
   for (const rule of [/\.revue-item__qr \{ display: none !important; \}/, /\.revue-emoji \{ display: none !important; \}/, /revue-section--empty\) \{ display: none !important; \}/, /section\.revue-solutions:not\(\.revue-solutions--prev\)\) \{ display: none !important; \}/]) assert.match(css, rule);
+  // Photos d'article (15 déc. 2026) : sur toute la colonne au-dessus du titre, plus de vignette flottée qui écrasait le titre.
+  const photos = css.slice(css.indexOf("Photos d'article à l'impression"));
+  assert.ok(photos.length < css.length, 'bloc des photos d’article présent');
+  assert.match(photos, /\.revue-item__fig \{ float: none !important; width: 100% !important;/, 'photo sur toute la colonne');
+  assert.match(photos, /\.revue-item__fig:not\(\.is-tall, \.is-strip\) img \{[^}]*aspect-ratio: 2 \/ 1;/, 'paysage 2:1 en Lettre et A4');
+  assert.match(photos, /min-height: 300mm\) \{\s*:root:root \.revue-wire \.revue \.revue-item__fig:not\(\.is-tall, \.is-strip\) img \{ aspect-ratio: 16 \/ 9; \}/, 'paysage 16:9 en Légal, Tabloïd, A3');
+  assert.match(photos, /\.revue-item--photo > :is\(\.revue-item__fig, \.revue-item__media, \.revue-item__title, \.revue-item__byline\) \{ break-after: avoid;/, 'photo, surtitre, titre et signature ensemble');
+  assert.match(fs.readFileSync('scripts/revue/revue-pdfs.mjs', 'utf8'), /naturalHeight < 1\.15\) f\.classList\.add\('is-tall'\)/, 'photo verticale marquée is-tall');
 }
 
 // ── Mots imprimés les uns sur les autres (pdftotext -bbox) ──

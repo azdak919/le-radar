@@ -79,6 +79,8 @@ export async function printEdition(browser, id) {
       if (im && !im.naturalWidth) { f.remove(); n++; continue; }
       // Photo en bande (plus de 2,2 fois plus large que haute) : imprimée sur toute la colonne (revue.css, .is-strip).
       if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight > 2.2) f.classList.add('is-strip');
+      // Photo verticale ou presque carrée (affiche, couverture de livre, logo) : entière et centrée, jamais recadrée en 16:9.
+      if (im && f.classList.contains('revue-item__fig') && im.naturalWidth / im.naturalHeight < 1.15) f.classList.add('is-tall');
     }
     return n;
   });
@@ -119,6 +121,12 @@ export async function printEdition(browser, id) {
   // aucun mot imprimé sur un autre (revue-pdf-check.mjs ; météo du Tabloïd et de l'A3 au calibrage fit-2, 12 au 14 déc. 2026).
   const overlaps = (buf) => (pdfOverlaps(buf) || []).length;
   const layoutOk = (buf) => pageFills(buf).every((p, i, a) => p.gap < 0.12 && (i === a.length - 1 || p.fill > 0.85)) && !overlaps(buf);
+  // Écart à une mise en page pleine (0 si layoutOk) : somme des trous et des manques de remplissage ; infini si des mots se chevauchent.
+  const badness = (buf) => {
+    if (overlaps(buf)) return Infinity;
+    const p = pageFills(buf);
+    return p.reduce((s, q, i) => s + Math.max(0, (q.gap ?? 0) - 0.12 + 1e-9) + (i < p.length - 1 ? Math.max(0, 0.85 - (q.fill ?? 1) + 1e-9) : 0), 0);
+  };
   for (const fmt of FORMATS) {
     const dest = join(outDir, fmt.file);
     const opts = { format: fmt.format, printBackground: false, preferCSSPageSize: true };
@@ -149,11 +157,16 @@ export async function printEdition(browser, id) {
       // Article par article, en partant de la fin (près des vides) : on garde chaque suite qui ne coûte ni page ni
       // trou ; allonger un article de la page 1 pouvait renvoyer toute la revue de presse en page 2.
       const set = (on) => page.evaluate((ids) => { const list = [...document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)')]; list.forEach((el, i) => el.classList.toggle('suite-on', ids.includes(i))); }, on);
+      // Mise en page déjà fautive (trou sous un article avec photo qui ne tenait plus en bas de colonne, A4, 15 déc.
+      // 2026) : une suite qui réduit le trou est gardée aussi ; jamais une qui l'agrandit ou fait chevaucher des mots.
       const on = [];
+      let worst = badness(best);
       for (let i = nSuite - 1; i >= 0; i--) {
         await set([...on, i]);
         const buf = await page.pdf(opts);
-        if (pagesOf(buf) === pagesOf(best) && layoutOk(buf)) { on.push(i); best = buf; }
+        if (pagesOf(buf) !== pagesOf(best)) continue;
+        const b = badness(buf);
+        if (b <= worst) { on.push(i); best = buf; worst = b; }
       }
       shown = on.length;
       await set([]);

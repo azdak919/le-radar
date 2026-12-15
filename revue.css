@@ -943,3 +943,34 @@ html[data-wide-preview] .seo-wire.revue-wire,
   :root:root .revue-wire .revue .revue-jeu__next { display: block !important; font: italic 400 6.6pt/1.3 var(--serif) !important; margin: 3pt 0 0 !important; }
 }
 .revue-wire .revue-jeu__next { display: none; }
+
+/* ══════════ Photos d'article à l'impression (15 déc. 2026) ══════════
+ * Fini les vignettes de 3 cm flottées à droite : en Tabloïd et en A3, la colonne de 6 cm laissait au titre 2 cm, une
+ * syllabe par ligne (« Sherbro / oke »). Comme dans un journal : chaque photo sur toute la largeur de sa colonne, au-dessus
+ * du titre, recadrée au besoin (cadrage un peu vers le haut). Lettre et A4 (2 colonnes de 9 cm) : 2:1, puis 5:2 et 3:1 au
+ * calibrage serré ; Légal, Tabloïd et A3 (colonnes de 6 cm) : 16:9, puis 2:1 et 5:2. Photo verticale ou presque carrée
+ * (.is-tall, marquée par revue-pdfs.mjs : affiche, couverture, logo) entière et centrée, hauteur plafonnée.
+ * Un article avec photo peut passer d'une colonne à l'autre (photo, surtitre, titre et signature restent ensemble) :
+ * insécable, il laissait un trou d'une demi-page sous « Revue de presse » (Lettre, revue du soir du 14 déc.). */
+@media print {
+  :root:root .revue-wire .revue .revue-item--photo { display: block !important; break-inside: auto; }
+  :root:root .revue-wire .revue .revue-item--photo > :is(.revue-item__fig, .revue-item__media, .revue-item__title, .revue-item__byline) { break-after: avoid; break-inside: avoid; }
+  :root:root .revue-wire .revue .revue-item__fig { float: none !important; width: 100% !important; max-width: 100% !important; margin: 1pt 0 3pt !important; }
+  :root:root .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { display: block; width: 100% !important; max-width: 100% !important; height: auto !important; max-height: none !important; aspect-ratio: 2 / 1; object-fit: cover !important; object-position: center 30% !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 5 / 2; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 3 / 1; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall img { display: block; width: auto !important; max-width: 100% !important; height: auto !important; max-height: 4cm !important; margin: 0 auto !important; object-fit: contain !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 3.4cm !important; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig.is-tall img { max-height: 2.8cm !important; }
+  :root:root:is(.revue-fit-air-1, .revue-fit-air-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 5cm !important; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall figcaption { text-align: center; }
+}
+@media print and (min-height: 300mm) {
+  :root:root .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 16 / 9; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 2 / 1; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig:not(.is-tall, .is-strip) img { aspect-ratio: 5 / 2; }
+  :root:root .revue-wire .revue .revue-item__fig.is-tall img { max-height: 5cm !important; }
+  :root:root:is(.revue-fit-1, .revue-fit-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 4cm !important; }
+  :root:root.revue-fit-3 .revue-wire .revue .revue-item__fig.is-tall img { max-height: 3cm !important; }
+  :root:root:is(.revue-fit-air-1, .revue-fit-air-2) .revue-wire .revue .revue-item__fig.is-tall img { max-height: 6cm !important; }
+}
