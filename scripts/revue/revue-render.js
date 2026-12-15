@@ -343,7 +343,7 @@ function flagHtml(model) {
   const ed = model.edition.label || (model.edition.id === 'soir' ? 'La revue du soir' : 'La revue du matin');
   return [
     '      <header class="revue-flag" aria-hidden="true">',
-    '        <p class="revue-flag__ears"><span>Revue de presse <em class="revue-flag__etudiante">étudiante</em></span><span>Gratuit · le-radar.ca/revue</span></p>',
+    '        <p class="revue-flag__ears"><span>Revue de presse <em class="revue-flag__etudiante">étudiante</em></span><span>Gratuit · le-radar.ca/revues</span></p>',
     '        <p class="revue-flag__brand"><img class="revue-flag__logo" src="../../assets/icon.svg" width="44" height="44" alt="" /><span class="revue-flag__name notranslate" translate="no">LE-RADAR.ca</span></p>',
     '        <p class="revue-flag__devise">Médias, radios et sport étudiants du Québec</p>',
     `        <p class="revue-flag__folio"><span class="revue-flag__ed">${ed}</span><span class="revue-flag__date">${esc(cap(frDayYear(model.edition.day)))}</span><span class="revue-flag__time">Publiée à ${esc(frClock(pub))}, heure de Montréal${weatherLine(model, 'revue-wx--flag')}</span></p>`,
@@ -611,8 +611,9 @@ function pdfBarHtml(model = {}) {
     ['tabloid.pdf', 'Tabloïd'],
     ['a4.pdf', 'A4'],
     ['a3.pdf', 'A3'],
-    // Revue de la semaine : livret à imprimer recto verso sur 11 × 17 et à plier (revue-livret.mjs).
-    ...(model.edition?.id === 'semaine' ? [['livret.pdf', 'Livret 11 × 17 à plier']] : []),
+    // Revue de la semaine : toute l'édition en livret à plier, pages imposées (revue-pdfs.mjs, revue-livret.mjs). Le PDF
+    // Lettre reste la version dans l'ordre, pour qui n'aime pas les livrets.
+    ...(model.edition?.id === 'semaine' ? [['livret.pdf', 'Livret à plier (11 × 17, recto verso)']] : []),
   ];
   const items = formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`).join('\n');
   return [

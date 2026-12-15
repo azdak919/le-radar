@@ -20,7 +20,7 @@ auteurs crédités. Sport étudiant et médias étudiants seulement, jamais de s
 | `scripts/revue/revue-weather.mjs` | Prévisions ECCC (Datamart MSC, fichiers citypage XML) lues à la production de l’édition. |
 | `scripts/revue/revue-games.js` | Sudoku et mots cachés déterministes (graine = date + édition), avec solutions. |
 | `scripts/revue/revue-pdf-check.mjs` | Prépresse : mots imprimés les uns sur les autres dans un PDF (`pdftotext -bbox`). |
-| `scripts/revue/revue-livret.mjs` | Livret 11 × 17 de la revue de la semaine : imposition des pages Lettre, sans dépendance. |
+| `scripts/revue/revue-livret.mjs` | Livret à plier de la revue de la semaine : imposition des pages Lettre sur 11 × 17, sans dépendance. |
 | `tests/revue-imprimeur.mjs` | Une, sport pro, résumés redondants, plancher du matin, impression, chevauchements, livret. |
 | `scripts/revue/revue-run.mjs` | CLI : `--gate`, `--edition`, `--day`, `--sample --out`, `--refresh`, `--rebuild`, `--sans-meteo`. |
 | `scripts/revue/revue-sample.sh`, `revue-screenshots.mjs` | Exemples matin + soir, captures (mobile 390 px, ordinateur 1280 px, clair/sombre) et PDF d’impression Letter, Legal, Tabloid, A4, A3 (`captures/impression/`). |
@@ -198,13 +198,16 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
   en hauteur et 30 % en largeur) et l’avertit sinon. Du 12 au 14 déc. 2026, la règle fit-2 du Tabloïd et de l’A3
   mettait la météo en 4 colonnes et superposait les lignes des villes (56 à 118 mots par PDF) ; règle retirée.
   Sans `pdftotext`, aucun contrôle, jamais un blocage.
-- **Livret de la revue de la semaine** (`livret.pdf`, `scripts/revue/revue-livret.mjs`) : les pages Lettre imposées
-  deux par deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (4 pages : recto [4 | 1], verso
-  [2 | 3]) : une imprimerie de quartier ou une photocopieuse 11 × 17 recto verso le sort tel quel, il se plie au
-  centre. Il vise 4 pages pleines : au besoin, la météo (une prévision de 36 h dans un livret lu toute la semaine) puis
-  jusqu’à 6 des articles les plus anciens en sortent (jamais de la page ni des autres PDF) ; sinon 8 pages. Imposition
-  vectorielle sans dépendance (chaque page devient un XObject de formulaire, mise à jour incrémentale du PDF de
-  Chromium). Un échec laisse les autres PDF et la page en ligne, avec un avertissement.
+- **Livret à plier de la revue de la semaine** (`livret.pdf`, bouton « Livret à plier (11 × 17, recto verso) »,
+  `scripts/revue/revue-livret.mjs`) : toute l’édition, météo et radio comprises, en pages Lettre imposées deux par
+  deux sur 11 × 17 po à l’italienne, dans l’ordre d’un cahier plié (8 pages : recto [8 | 1] et verso [2 | 7], puis
+  [6 | 3] et [4 | 5]). Les lecteurs l’impriment recto verso et le plient, sans rien régler ; à l’écran, l’ordre des
+  pages est donc celui de l’imprimeur. Le **PDF Lettre** reste la version dans l’ordre, pour qui n’aime pas les
+  livrets (15 déc. 2026). Un cahier compte un multiple de 4 pages : `revue-pdfs.mjs` part de la version la plus
+  aérée (photos et texte plus grands, suites des articles) vers la plus serrée et garde la première qui tombe juste,
+  pages pleines ; sinon la plus courte, complétée de pages blanches à la fin. Imposition vectorielle sans dépendance
+  (chaque page devient un XObject de formulaire, mise à jour incrémentale du PDF de Chromium). Un échec laisse les
+  autres PDF et la page en ligne, avec un avertissement.
 
 ## Garde-fous (jamais de revue vide ni inventée)
 

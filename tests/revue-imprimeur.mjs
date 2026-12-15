@@ -1,7 +1,7 @@
 // Avis d'éditeur et d'imprimeur sur les revues du 13 et du 14 déc. 2026 : la une choisie par une règle d'éditeur et la
 // même partout, sport pro écarté aussi par le chapô, résumés redondants refusés, revue du matin sautée sous 3 articles,
 // impression sans module vide ni émoji ni QR par article, solutions sous les jeux, contrôle des mots qui se
-// chevauchent (météo du Tabloïd) et livret 11 × 17 de la revue de la semaine.
+// chevauchent (météo du Tabloïd) et livret complet à plier de la revue de la semaine.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -128,7 +128,7 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.deepEqual(items.map((x) => x.id), ['c'], 'sport pro retiré de la semaine aussi');
 }
 
-// ── Impression : modules vides, solutions sous les jeux, livret au menu de la semaine ──
+// ── Impression : modules vides, solutions sous les jeux, livret de la semaine ──
 {
   const empty = R.sportHtml({ edition: { id: 'soir', day: '2026-12-14' }, sports: { results: [], next: [] } });
   assert.match(empty, /revue-section revue-section--empty/, 'rubrique sport vide : marquée, jamais imprimée');
@@ -159,13 +159,20 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.match(jeux, /revue-jeux[\s\S]*<section class="revue-solutions"[\s\S]*revue-sudoku--sol/, 'solutions de l’édition sous les jeux');
   assert.doesNotMatch(jeux, /revue-solutions--prev|prochaine revue/, 'plus de solutions renvoyées à l’édition suivante');
   assert.match(jeux, /<section class="revue-solutions"[\s\S]*<svg class="revue-solutions__print" viewBox="0 0 222 133"[^>]*><g transform="rotate\(180 111 66\.5\)"[\s\S]*<text class="rs-title"[^>]*>Solutions<\/text>[\s\S]*class="rs-n"/, 'solutions à l’envers dans un SVG');
-  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"/);
+  // Deux offres pour la semaine (15 déc. 2026) : le PDF Lettre dans l'ordre, et le livret complet à plier (imposé).
+  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>Livret à plier \(11 × 17, recto verso\)</);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
+  const pdfs = fs.readFileSync('scripts/revue/revue-pdfs.mjs', 'utf8');
+  assert.match(pdfs, /imposeBooklet\(chosen\.buf\)/, 'livret imposé pour le pliage');
+  assert.doesNotMatch(pdfs, /livret-cut|LIVRET_MAX_CUT/, 'livret complet : aucun article, ni météo ni radio, retiré');
   const css = fs.readFileSync('revue.css', 'utf8');
   assert.doesNotMatch(css, /revue-fit-2[^{]*revue-meteo__grid\s*\{\s*columns:\s*4/, 'plus de météo en 4 colonnes au calibrage (lignes superposées)');
   for (const rule of [/\.revue-item__qr \{ display: none !important; \}/, /\.revue-emoji \{ display: none !important; \}/, /revue-section--empty\) \{ display: none !important; \}/]) assert.match(css, rule);
   assert.doesNotMatch(css, /revue-solutions--prev|revue-jeu__next|:is\(details\.revue-solutions-box, section\.revue-solutions/, 'solutions de l’édition imprimées, plus celles de la précédente');
   assert.match(css, /\.revue-solutions__print > g \{ transform: rotate\(180deg\) !important;/, 'rotation rétablie malgré style-chrome.css');
+  assert.match(css, /\.revue-flag__etudiante \{[^}]*font-weight: 700;/, '« Étudiante » en 700 : en 800 synthétique, l’accent du É disparaissait du PDF');
+  assert.doesNotMatch(css, /font-weight: [89]00/, 'aucune graisse absente des polices du site');
+  assert.match(R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8'))), /Gratuit · le-radar\.ca\/revues</, 'adresse des revues : /revues');
   // Photos d'article (15 déc. 2026) : sur toute la colonne au-dessus du titre, plus de vignette flottée qui écrasait le titre.
   const photos = css.slice(css.indexOf("Photos d'article à l'impression"));
   assert.ok(photos.length < css.length, 'bloc des photos d’article présent');
