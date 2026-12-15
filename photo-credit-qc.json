@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-15T17:46:30.364Z",
-  "total": 1405,
-  "withImage": 1206,
-  "withCredit": 1206,
-  "cited": 835,
-  "pending": 241,
+  "updated": "2026-12-15T18:41:06.790Z",
+  "total": 1406,
+  "withImage": 1213,
+  "withCredit": 1213,
+  "cited": 840,
+  "pending": 242,
   "missingHero": 0,
   "ok": false,
-  "checked": 37,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 37,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 5,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Cinéma : Le pari coûteux de réaliser avec l’IA",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Gracieuseté de Gabriel Brien",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Crise en France : quand l’actualité pèse sur le moral des jeunes",
+      "source": "Quartier Libre",
+      "credit": "Photo : Clément Souchet",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
