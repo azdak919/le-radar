@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-30T19:45:27.420Z",
+  "updated": "2026-12-15T02:36:48.925Z",
   "healthy": true,
   "needsHuman": false,
   "pipeline": [
     {
       "step": "Quebec masthead landscape bank",
       "ok": true,
-      "ms": 169937
+      "ms": 269709
     },
     {
       "step": "Quebec masthead university bank",
       "ok": true,
-      "ms": 61178
+      "ms": 43483
     },
     {
       "step": "Quebec pomo landscape bank",
       "ok": true,
-      "ms": 90531
+      "ms": 101422
     },
     {
       "step": "Quebec nations/Inuit bank (shared)",
       "ok": true,
-      "ms": 112173
+      "ms": 92651
     }
   ],
   "summary": {
@@ -29,28 +29,28 @@
     "news": {
       "active": 21,
       "dead": 0,
-      "stale": 5,
+      "stale": 3,
       "candidates": 5,
-      "articles": 1207,
-      "withAuthor": 1207,
-      "withExcerpt": 1199,
+      "articles": 1405,
+      "withAuthor": 1405,
+      "withExcerpt": 1396,
       "authorQc": {
         "ok": true,
-        "mismatches": 60
+        "mismatches": 65
       },
       "leadImageQc": {
-        "fullyCovered": 1179,
-        "withPhoto": 1085,
-        "withStock": 118,
-        "leadReadyPhotos": 1166,
-        "pageScraped": 7,
+        "fullyCovered": 1357,
+        "withPhoto": 1253,
+        "withStock": 136,
+        "leadReadyPhotos": 1311,
+        "pageScraped": 15,
         "mainPageLeadReady": true
       },
       "photoCreditQc": {
         "ok": false,
-        "withCredit": 1078,
-        "cited": 778,
-        "pending": 189,
+        "withCredit": 1243,
+        "cited": 867,
+        "pending": 249,
         "missingHero": 0
       }
     },
@@ -114,11 +114,6 @@
     {
       "level": "info",
       "code": "stale_news_feed",
-      "message": "Flux inactif : Zone Campus — dernier article 2026-05-08"
-    },
-    {
-      "level": "info",
-      "code": "stale_news_feed",
       "message": "Flux inactif : L'Oisif — dernier article 2019-08-23"
     },
     {
@@ -133,23 +128,23 @@
     },
     {
       "level": "info",
-      "code": "stale_news_feed",
-      "message": "Flux inactif : Impact Campus — dernier article 2026-11-25"
-    },
-    {
-      "level": "warn",
-      "code": "stale_news_cache",
-      "message": "Cache conservé : Impact Campus — flux indisponible, articles frais du run précédent"
-    },
-    {
-      "level": "info",
       "code": "news_coverage_gap",
       "message": "9 universités sans journal étudiant répertorié"
     },
     {
       "level": "info",
       "code": "lead_stock_gap",
-      "message": "3+ articles sans photo vedette (banques libres consultées)"
+      "message": "8+ articles sans photo vedette (banques libres consultées)"
+    },
+    {
+      "level": "info",
+      "code": "schedule_drift",
+      "message": "Hors programmation : cism (+1 −3), ckut (+8 −9)"
+    },
+    {
+      "level": "warn",
+      "code": "schedule_overhaul",
+      "message": "Grille refaite : choq (+13 −18) — relancer fetch-radio-schedules.js --update"
     }
   ]
 }
