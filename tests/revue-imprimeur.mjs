@@ -55,6 +55,8 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
 {
   assert.equal(L.isProSport({ title: 'À qui reviendra le trophée Lombardi ?' }), true);
   assert.equal(L.isProSport({ title: 'Emmy Fecteau released by the New York Sirens' }), true);
+  assert.equal(L.isProSport({ title: 'Marc Márquez quitte la Moto GP en grand champion' }), true, 'MotoGP (revue de la semaine du 12 déc.)');
+  assert.equal(L.isProSport({ title: 'Normand Legault raconte l’épopée de Gilles Villeneuve' }), false, 'histoire de la F1 racontée sur un campus : gardée');
   assert.equal(L.isProSport({ title: 'Opération au genou : Marie-Philip Poulin ratera l’entièreté de la saison', excerpt: 'La capitaine de la Victoire de Montréal sera opérée au genou.' }), true, 'équipe pro nommée dans le chapô');
   assert.equal(L.isProSport({ title: 'Les Carabins l’emportent', excerpt: 'Une ancienne des Carabins, aujourd’hui avec la Victoire de Montréal, était dans les gradins (RSEQ).' }), false, 'sport étudiant qui cite une équipe pro en passant : gardé');
   assert.equal(L.isProSport({ title: 'Le canicross séduit de plus en plus' }), false);

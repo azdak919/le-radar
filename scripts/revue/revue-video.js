@@ -144,7 +144,8 @@ function slideAttrs(kind, segs, index, duration, light) {
 function coverPage(model, picked, segs, index, total) {
   const photos = coverPhotos(picked).slice(0, MAX_THUMBS);
   const ed = model.edition || {};
-  const title = [ed.emoji, ed.label || 'La revue'].filter(Boolean).join(' ');
+  // Sans émoji d'édition, comme les carrousels (revue-linkedin.js, 15 déc. 2026).
+  const title = ed.label || 'La revue';
   const cards = photos.map((url) => `<figure class="rv-card"><img src="${esc(url)}" alt="" /></figure>`).join('');
   const rows = picked.map((it) => `<li><span class="rv-src" style="color:${videoInk(it, COVER_BG, 7)}">${esc(it.source || it.theme || it.institution || '')}</span><span class="rv-stitle">${esc(it.title || '')}</span></li>`).join('');
   const media = dayMedia(model, picked);

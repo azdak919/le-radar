@@ -249,7 +249,7 @@ console.log('revue-linkedin (genre et TikTok 9:16) : ok');
   {
     const full = render({ edition, totalItems: 9, items: [art(0, 'https://img/a.jpg'), art(1, 'https://img/a.jpg'), art(2, 'https://img/b.jpg'), art(3, 'https://img/logo.png'), art(4, 'https://img/c.jpg', { imageStock: true }), art(5, 'https://img/d.jpg'), art(6, 'https://img/e.jpg')] });
     const cover = coverOf(full);
-    assert.match(cover, /<h1 class="li-edition">🌙 La revue du soir<\/h1>/, 'titre d’édition, pas le titre de l’article');
+    assert.match(cover, /<h1 class="li-edition">La revue du soir<\/h1>/, 'titre d’édition, pas le titre de l’article');
     assert.doesNotMatch(cover, /li-lead|li-cover__img|li-cover__shade|À la une/, 'plus de photo pleine ni de manchette d’article');
     assert.match(cover, /li-cover/, 'couverture sommaire');
     assert.match(full, /background-color: #0c0d10/);
@@ -306,6 +306,7 @@ console.log('revue-linkedin (genre et TikTok 9:16) : ok');
   assert.match(feedCover, /li-cover__shade/, '4:5 : voile de la couverture magazine');
   assert.match(feedCover, /À la une/);
   assert.match(feedCover, /<h1 class="li-lead">/);
+  assert.match(feedCover, /<p class="li-edition">[^<\p{Extended_Pictographic}]+<\/p>/u, '4:5 : titre d’édition sans émoji (carré noir dans certaines visionneuses PDF)');
   assert.doesNotMatch(feedCover, /li-sommaire|li-strip|li-tt-cover|Glissez/, '4:5 : pas le sommaire TikTok');
   const soir = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
   const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
