@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:13:38.969Z",
+  "updated": "2026-12-16T07:36:35.039Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8002,10 +8002,10 @@
   "stats": {
     "total": 1397,
     "lastRun": {
-      "saved": 2,
+      "saved": 0,
       "skipped": 0,
-      "failed": 5,
-      "stoppedEarly": true
+      "failed": 20,
+      "stoppedEarly": false
     }
   },
   "sources": {
@@ -8099,7 +8099,8 @@
     "Le Club-École": {
       "host": "leclubecole.com",
       "pages": 7,
-      "checkedAt": "2026-12-08T21:33:33.750Z"
+      "checkedAt": "2026-12-08T21:33:33.750Z",
+      "stale": true
     }
   }
 }
