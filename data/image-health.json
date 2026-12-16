@@ -1,12 +1,24 @@
 {
-  "at": "2026-12-16T16:43:25.062Z",
+  "at": "2026-12-16T17:11:43.458Z",
   "cards": 1417,
-  "probedCards": 123,
+  "probedCards": 16,
   "queueDeferred": 0,
-  "urls": 110,
-  "broken": 3,
-  "repaired": 2,
+  "urls": 14,
+  "broken": 6,
+  "repaired": 3,
   "items": [
+    {
+      "source": "The Concordian",
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "field": "image",
+      "variant": "",
+      "url": "https://theconcordian.com/wp-content/uploads/2026/09/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-hieu-truong-truong-dai-hoc-concordia-cua-cannada.avif",
+      "status": 403,
+      "type": "text/html; charset=utf-8",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "Le Club-École",
       "title": "Paris met fin à l’invincibilité barcelonaise",
@@ -15,6 +27,28 @@
       "variant": "",
       "url": "https://leclubecole.com/wp-content/uploads/2026/10/image-19.jpeg",
       "status": 0,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Déjà une pagaille entre Bruno Marchand et le Parti conservateur",
+      "link": "https://lecollectif.ca/a-la-une/deja-une-pagaille-entre-bruno-marchand-et-le-parti-conservateur",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/SOCIETE_Deja-une-pagaille-entre-Bruno-Marchand-et-le-Parti-conservateur_CDPQ-Infra.png",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Une semaine pour sensibiliser aux violences sexuelles à l’UdeS",
+      "link": "https://lecollectif.ca/a-la-une/une-semaine-pour-sensibiliser-aux-violences-sexuelles-a-ludes",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/CAMPUS_SemaineDeSensibilisationEtPreventionDesViolencesSexuelles_CreditFEUS-819x1024.jpg",
+      "status": 415,
       "type": "",
       "transient": true
     },
