@@ -160,9 +160,35 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.doesNotMatch(jeux, /revue-solutions--prev|prochaine revue/, 'plus de solutions renvoyées à l’édition suivante');
   assert.match(jeux, /<section class="revue-solutions"[\s\S]*<svg class="revue-solutions__print" viewBox="0 0 222 133"[^>]*><g transform="rotate\(180 111 66\.5\)"[\s\S]*<text class="rs-title"[^>]*>Solutions<\/text>[\s\S]*class="rs-n"/, 'solutions à l’envers dans un SVG');
   // Deux offres pour la semaine (15 déc. 2026) : le PDF Lettre dans l'ordre, et le livret complet à plier (imposé).
-  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>Livret à plier \(11 × 17, recto verso\)</);
+  const bar = R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } });
+  assert.match(bar, /href="livret\.pdf"[^>]*><span class="revue-pdf__name">Livret à plier<\/span> <span class="revue-pdf__note">2 feuilles 11 × 17, recto verso</);
   assert.doesNotMatch(R.pdfBarHtml({ id: '2026-12-14-soir', edition: { id: 'soir' } }), /livret/);
-  assert.match(R.pdfBarHtml({ id: '2026-12-12-semaine', edition: { id: 'semaine' } }), /href="livret\.pdf"[^>]*>[^<]*<\/a><\/li>\s*<li class="revue-pdf__hint">Recto verso, bord court[ \u00a0]; feuille 2 dans la feuille 1, plier, agrafer\./, 'mode d’emploi du livret sous le lien');
+  assert.match(bar, /href="livret\.pdf"[^>]*>.*?<\/a><\/li>\s*<li class="revue-pdf__hint">Recto verso, bord court[  ]; feuille 2 dans la feuille 1, plier, agrafer\./, 'mode d’emploi du livret sous le lien');
+  // Menu par usage, dimensions à côté du nom (15 déc. 2026).
+  assert.deepEqual([...bar.matchAll(/revue-pdf__group">([^<]+)</g)].map((m) => m[1]), ['Imprimer chez soi', 'Livret de 8 pages', 'Grand format', 'À lire sur téléphone']);
+  assert.match(bar, /<summary class="revue-pdf__btn">Imprimer ou télécharger<\/summary>/);
+  assert.match(bar, /href="lettre\.pdf"[^>]*><span class="revue-pdf__name">Lettre<\/span> <span class="revue-pdf__note">8½ × 11 po/);
+  assert.match(bar, /href="linkedin\.pdf" download="le-radar-revue-2026-12-12-semaine-linkedin\.pdf"/);
+  {
+    // syncEditionPdfLinks : fichier absent → lien retiré ; groupe vide → intertitre retiré ; sans livret, pas de mode d'emploi.
+    const os = require('os'), path = require('path');
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'revue-sync-'));
+    fs.writeFileSync(path.join(dir, 'index.html'), `<main>\n${bar}\n</main>`);
+    for (const f of ['lettre.pdf', 'legal.pdf', 'a4.pdf']) fs.writeFileSync(path.join(dir, f), '%PDF');
+    assert.equal(R.syncEditionPdfLinks(dir), 3);
+    const out = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    assert.deepEqual([...out.matchAll(/revue-pdf__group">([^<]+)</g)].map((m) => m[1]), ['Imprimer chez soi'], 'groupes vides retirés');
+    assert.doesNotMatch(out, /revue-pdf__hint|livret|tabloid|linkedin/);
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+  // Page des revues : les façons de lire, chacune avec son lien.
+  const idx = R.renderIndexPage([
+    { id: '2026-12-15-soir', day: '2026-12-15', path: 'revues/2026-12-15-soir/', edition: 'soir', datePublished: '2026-12-16T00:30:00Z', headline: 'x' },
+    { id: '2026-12-12-semaine', day: '2026-12-12', path: 'revues/2026-12-12-semaine/', edition: 'semaine', datePublished: '2026-12-12T12:00:00Z', headline: 'y' },
+  ]);
+  assert.match(idx, /<h2 id="revue-offers-h">Lire les revues à votre façon<\/h2>/);
+  assert.match(idx, /Le livret du samedi[\s\S]*?href="\.\/2026-12-12-semaine\/"/, 'livret : dernière revue de la semaine');
+  assert.match(idx, /href="https:\/\/le-radar\.ca\/revues\/feed\.xml">Flux RSS des revues</);
   const pdfs = fs.readFileSync('scripts/revue/revue-pdfs.mjs', 'utf8');
   assert.match(pdfs, /imposeBooklet\(chosen\.buf\)/, 'livret imposé pour le pliage');
   assert.doesNotMatch(pdfs, /livret-cut|LIVRET_MAX_CUT/, 'livret complet : aucun article, ni météo ni radio, retiré');

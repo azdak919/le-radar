@@ -605,37 +605,47 @@ function syncEditionPdfLinks(dir) {
   const htmlPath = path.join(dir, 'index.html');
   if (!fs.existsSync(htmlPath)) return false;
   let html = fs.readFileSync(htmlPath, 'utf8');
-  const files = ['lettre.pdf', 'legal.pdf', 'tabloid.pdf', 'a4.pdf', 'a3.pdf', 'livret.pdf'];
+  const files = ['lettre.pdf', 'legal.pdf', 'tabloid.pdf', 'a4.pdf', 'a3.pdf', 'livret.pdf', 'linkedin.pdf'];
   let present = 0;
   for (const file of files) {
     if (fs.existsSync(path.join(dir, file))) { present += 1; continue; }
     html = html.replace(new RegExp(`\\s*<li><a href="${file}"[\\s\\S]*?</a></li>`), '');
   }
+  // Livret absent : son mode d'emploi part avec lui ; un groupe sans fichier perd son intertitre.
+  if (!fs.existsSync(path.join(dir, 'livret.pdf'))) html = html.replace(/\s*<li class="revue-pdf__hint">[\s\S]*?<\/li>/, '');
+  html = html.replace(/\s*<li class="revue-pdf__group">[^<]*<\/li>(?=\s*(?:<li class="revue-pdf__group">|<\/ul>))/g, '');
   if (!present) html = html.replace(/\s*<div class="revue-pdf">[\s\S]*?<\/div>/, '');
   fs.writeFileSync(htmlPath, html);
   return present;
 }
 
+/** Offres de l'édition, regroupées par usage avec leurs dimensions (15 déc. 2026 : la liste nue « Lettre, Légal… » ne
+ * disait ni à quoi servait chaque format ni lequel choisir). syncEditionPdfLinks retire ensuite les fichiers absents. */
+const PDF_GROUPS = [
+  ['Imprimer chez soi', [['lettre.pdf', 'Lettre', '8½ × 11 po · imprimantes d’ici'], ['legal.pdf', 'Légal', '8½ × 14 po'], ['a4.pdf', 'A4', '210 × 297 mm']]],
+  ['Grand format', [['tabloid.pdf', 'Tabloïd', '11 × 17 po'], ['a3.pdf', 'A3', '297 × 420 mm']]],
+];
 function pdfBarHtml(model = {}) {
-  const formats = [
-    ['lettre.pdf', 'Lettre'],
-    ['legal.pdf', 'Légal'],
-    ['tabloid.pdf', 'Tabloïd'],
-    ['a4.pdf', 'A4'],
-    ['a3.pdf', 'A3'],
+  const weekly = model.edition?.id === 'semaine';
+  const li = ([file, label, note]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}"><span class="revue-pdf__name">${label}</span> <span class="revue-pdf__note">${note}</span></a></li>`;
+  const groups = [
+    PDF_GROUPS[0],
     // Revue de la semaine : toute l'édition en livret à plier, pages imposées (revue-pdfs.mjs, revue-livret.mjs). Le PDF
     // Lettre reste la version dans l'ordre, pour qui n'aime pas les livrets.
-    ...(model.edition?.id === 'semaine' ? [['livret.pdf', 'Livret à plier (11 × 17, recto verso)']] : []),
+    ...(weekly ? [['Livret de 8 pages', [['livret.pdf', 'Livret à plier', '2 feuilles 11 × 17, recto verso']]]] : []),
+    PDF_GROUPS[1],
+    ['À lire sur téléphone', [['linkedin.pdf', 'Carrousel', 'diapos carrées, une nouvelle par page']]],
   ];
-  const items = [
-    ...formats.map(([file, label]) => `        <li><a href="${file}" download="${pdfDownloadName(model.id, file)}">${label}</a></li>`),
+  const items = groups.flatMap(([head, list]) => [
+    `        <li class="revue-pdf__group">${head}</li>`,
+    ...list.map(li),
     // Mode d'emploi du livret, comme dans la marge du PDF (revue-livret.mjs, foldNotes).
-    ...(model.edition?.id === 'semaine' ? ['        <li class="revue-pdf__hint">Recto verso, bord court ; feuille 2 dans la feuille 1, plier, agrafer. Pages mélangées à l’écran : c’est voulu.</li>'] : []),
-  ].join('\n');
+    ...(list.some(([f]) => f === 'livret.pdf') ? ['        <li class="revue-pdf__hint">Recto verso, bord court ; feuille 2 dans la feuille 1, plier, agrafer. Pages mélangées à l’écran : c’est voulu.</li>'] : []),
+  ]).join('\n');
   return [
     '      <div class="revue-pdf">',
     '        <details class="revue-pdf__box">',
-    '          <summary class="revue-pdf__btn">Télécharger le PDF</summary>',
+    '          <summary class="revue-pdf__btn">Imprimer ou télécharger</summary>',
     `          <ul class="revue-pdf__list">\n${items}`,
     '          </ul>',
     '        </details>',
@@ -768,6 +778,25 @@ function legacyRedirectPage(url) {
 `;
 }
 
+/** Page des revues : les façons de lire une revue, chacune avec son lien (15 déc. 2026). Le PDF et le livret mènent à la
+ * dernière revue qui les a ; le détail des formats est dans le menu « Imprimer ou télécharger » de chaque revue. */
+function offersHtml(index = []) {
+  const href = (r) => r ? `./${esc(r.path.replace(/^revues?\//, ''))}` : '';
+  const last = [...index].sort(byPublishedDesc)[0];
+  const weekly = [...index].filter((r) => /-semaine\/?$/.test(r.id || r.path || '')).sort(byPublishedDesc)[0];
+  const card = (title, text, link, label) => `          <li class="revue-offer"><h3 class="revue-offer__title">${title}</h3><p class="revue-offer__text">${text}</p>${link ? `<a class="revue-offer__link" href="${link}">${label}</a>` : ''}</li>`;
+  return [
+    '      <section class="seo-section revue-section revue-offers" aria-labelledby="revue-offers-h"><h2 id="revue-offers-h">Lire les revues à votre façon</h2>',
+    '        <ul class="revue-offers__list">',
+    card('À l’écran', 'Chaque article résumé, avec le lien vers son média, les radios et le sport du jour.', href(last), 'Ouvrir la dernière revue'),
+    card('En PDF à imprimer', 'Une mise en page de journal : Lettre, Légal, A4, Tabloïd ou A3. Menu « Imprimer ou télécharger » de chaque revue.', href(last), 'Choisir un format'),
+    card('Le livret du samedi', 'La revue de la semaine en 8 pages : 2 feuilles 11 × 17 recto verso, pliées et agrafées.', href(weekly), 'Voir la dernière revue de la semaine'),
+    card('Dans votre lecteur de flux', 'Chaque revue arrive dès sa publication, matin, soir et samedi.', `${SITE}/revues/feed.xml`, 'Flux RSS des revues'),
+    '        </ul>',
+    '      </section>',
+  ].join('\n');
+}
+
 function renderIndexPage(index = []) {
   const byDay = new Map();
   for (const r of index) { if (!byDay.has(r.day)) byDay.set(r.day, []); byDay.get(r.day).push(r); }
@@ -798,7 +827,7 @@ function renderIndexPage(index = []) {
     bodyHtml: [
       '      <p class="seo-lead">Deux fois par jour, La revue du matin et La revue du soir rassemblent les articles des médias étudiants du Québec, les émissions des radios étudiantes et les résultats du sport étudiant. Le samedi matin, La revue de la semaine reprend le meilleur des sept derniers jours.</p>',
       featured,
-      `      <p class="revue-more"><a href="${SITE}/revues/feed.xml">Flux RSS des revues</a></p>`,
+      offersHtml(index),
       rows.length ? `      <section class="seo-section revue-section"><h2>Archives</h2>\n      <ul class="revue-archive">\n${rows.join('\n')}\n      </ul>\n      </section>` : '',
       index.length ? '' : '      <p class="revue-empty">Aucune revue publiée pour le moment.</p>',
       '      <p class="revue-disclosure">Revues préparées automatiquement par Le Radar à partir des sources citées ; chaque article renvoie à son média d’origine et nomme tous ses auteurs.</p>',

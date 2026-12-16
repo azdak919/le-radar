@@ -58,7 +58,7 @@ const EDITION_EDGE_SELECTORS = [
   '.revue-item__title', '.revue-nav', '#meteo', '#jeux', '.revue-section > h2',
 ];
 const INDEX_EDGE_SELECTORS = [
-  '.seo-crumbs', '.seo-eyebrow', '.seo-title', '.seo-lead', '.revue-more',
+  '.seo-crumbs', '.seo-eyebrow', '.seo-title', '.seo-lead', '.revue-offers',
   '.revue-section > h2', '.revue-archive', '.revue-archive__day h3',
   '.revue-disclosure',
 ];
