@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:07:26.653Z",
+  "updatedAt": "2026-12-16T16:14:03.827Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,7 +27,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:06:59.013Z"
+      "checkedAt": "2026-12-16T16:13:31.622Z"
     },
     "cism": {
       "id": "cism",
@@ -54,7 +54,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:07:01.002Z"
+      "checkedAt": "2026-12-16T16:13:32.907Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:07:03.336Z"
+      "checkedAt": "2026-12-16T16:13:35.145Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Code Switch",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "11:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/code-switch"
       },
       "next": {
         "title": "North-South Hockey",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/north-south-hockey"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Code Switch",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:07:16.825Z"
+      "checkedAt": "2026-12-16T16:13:59.175Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:07:17.804Z"
+      "checkedAt": "2026-12-16T16:14:01.064Z"
     },
     "choq": {
       "id": "choq",
@@ -159,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-16T16:07:26.302Z"
+      "checkedAt": "2026-12-16T16:14:03.476Z"
     }
   }
 }
