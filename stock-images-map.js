@@ -1,7 +1,7 @@
 /* LE RADAR — miroir local des photos de repli Wikimedia (généré).
  * Régénéré par : node scripts/mirror-stock-images.js --update
  * Clé : URL de l'original Commons (sans requête) → vignette 500 px servie par le site. */
-var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pavillon_DKN%2C_Universit%C3%A9_Laval_06.jpg":"assets/stock-images/394d452d38b98964.jpg",
+var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg":"assets/stock-images/364c184501fed794.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/60/Pavillon_Palasis-Prince_10.jpg":"assets/stock-images/afa99a753be46bd2.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/94/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%281%29.jpg":"assets/stock-images/e02c43fbba64df8b.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pavillon_DKN%2C_Universit%C3%A9_Laval_12.jpg":"assets/stock-images/7bea08ba58d91237.jpg",
@@ -12,7 +12,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pa
 "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pavillon_Adrien-Pouliot_02.jpg":"assets/stock-images/b5d04c7f47bceb5c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dawson_College_6.jpg":"assets/stock-images/78f3bcaf5b02baf0.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Roddick_Gates_closed%2C_McGill_University%2C_July_17%2C_2024.jpg":"assets/stock-images/3b4417fae26393d1.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/7/79/Pavillon_d%27optique_photonique_laser_02.jpg":"assets/stock-images/539b5adacc45f50d.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/0/08/Charles-Eug%C3%A8ne-Marchand_05.jpg":"assets/stock-images/9312d68b533a55b8.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a8/McGill_University_downtown_campus_13.JPG":"assets/stock-images/bdfe9b689240959e.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/5/54/McGill_University_downtown_campus_37.JPG":"assets/stock-images/4cea2e251d8ecdca.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/1d/4_McGill_University%2C_Montreal%2CQuebec_2009.jpg":"assets/stock-images/aefcb1ff0c0aec6b.jpg",
@@ -118,7 +118,6 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pa
 "https://upload.wikimedia.org/wikipedia/commons/2/20/01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg":"assets/stock-images/57e462cbe5308286.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/7/77/Henry_F._Hall_Building_05.JPG":"assets/stock-images/642bdd299ec74285.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/0/08/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%286%29.jpg":"assets/stock-images/1316b8df3f45dbbe.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/b/b7/Detail%2C_Kollhoff_Tower_and_BahnTower%2C_Potsdamer_Platz%2C_Berlin%2C_Germany-3380.jpg":"assets/stock-images/070256fe4e0b74e2.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/af/Campus_de_Longueuil_-_Universite_de_Sherbrooke_09.jpg":"assets/stock-images/912fa583aa5bad54.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/f/ff/Universit%C3%A9_de_Sherbrooke_-_Centre_culturel.jpg":"assets/stock-images/d846ed7f5c330571.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bicycle_crossing_over_Brigittenauer_L%C3%A4nde.jpeg":"assets/stock-images/b161bacb02a27ee9.jpg",
@@ -130,7 +129,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pa
 "https://upload.wikimedia.org/wikipedia/commons/9/96/Pavillon_Adrien-Pouliot_03.jpg":"assets/stock-images/91b8560ff50f0291.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pavillon_DKN%2C_Universit%C3%A9_Laval_03.jpg":"assets/stock-images/573487065f7368a2.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg":"assets/stock-images/b5ddec82ff714881.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg":"assets/stock-images/364c184501fed794.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pavillon_DKN%2C_Universit%C3%A9_Laval_06.jpg":"assets/stock-images/394d452d38b98964.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pavillon_Judith-Jasmin_UQAM_15.JPG":"assets/stock-images/d0eec221cb26b5a7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG":"assets/stock-images/d40f9225945dbe10.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/2/24/Pavillon_Judith-Jasmin_UQAM_2.jpg":"assets/stock-images/4829bcbe90c60248.jpg",
@@ -162,7 +161,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/a/a7/Pa
 "https://upload.wikimedia.org/wikipedia/commons/a/a0/Grand_Axe_ULaval.jpg":"assets/stock-images/638f8d74ce92f23a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/68/Pavillon_Agathe-Lacerte_03.jpg":"assets/stock-images/85b4eff16b7ff90a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/7/70/Pavillon_Alexandre-Vachon_01.jpg":"assets/stock-images/12253475a05cb15e.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/0/08/Charles-Eug%C3%A8ne-Marchand_05.jpg":"assets/stock-images/9312d68b533a55b8.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/7/79/Pavillon_d%27optique_photonique_laser_02.jpg":"assets/stock-images/539b5adacc45f50d.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/9d/Pavillon_de_M%C3%A9decine_dentaire_01.jpg":"assets/stock-images/a7235a00dd7907ee.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/2/2c/Pavillon_Envirotron_UL_01.jpg":"assets/stock-images/801a58f945524a6f.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg":"assets/stock-images/b967cbb339969cfd.jpg",
