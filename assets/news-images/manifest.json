@@ -408,16 +408,6 @@
       "via": "resize-proxy",
       "nameKey": "img_2273-1.jpg"
     },
-    "c33bf93fc28b2131": {
-      "local": "assets/news-images/c33bf93fc28b2131.jpg",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 209452,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-24T14:10:56.773Z",
-      "via": "origin",
-      "nameKey": "yann_rfd-32.jpg"
-    },
     "cac5f6dc7f8fb835": {
       "local": "assets/news-images/cac5f6dc7f8fb835.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/SSA_26_1112_Men_s_BB_8930_900_600_90.jpg",
@@ -3368,9 +3358,19 @@
       "updatedAt": "2026-12-16T09:03:35.848Z",
       "via": "resize-proxy",
       "nameKey": "campus_femme-en-science-udes_source-udes.jpg"
+    },
+    "9dd2a91e93a3af16": {
+      "local": "assets/news-images/9dd2a91e93a3af16.jpg",
+      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_690_460_90.jpg",
+      "host": "thelinknewspaper.ca",
+      "bytes": 144103,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-16T16:43:00.383Z",
+      "via": "origin",
+      "nameKey": "yann_rfd-32.jpg"
     }
   },
-  "updatedAt": "2026-12-16T16:11:36.568Z",
+  "updatedAt": "2026-12-16T16:43:00.387Z",
   "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6969,10 +6969,6 @@
     "04e763212c1bbe8f": {
       "reason": "budget",
       "at": "2026-12-16T10:09:28.157Z"
-    },
-    "0643aa7bb9059a64": {
-      "reason": "failed",
-      "at": "2026-12-16T16:11:27.326Z"
     },
     "997a9d263b13c703": {
       "reason": "budget",
