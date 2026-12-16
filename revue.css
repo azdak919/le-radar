@@ -348,13 +348,19 @@ html[data-wide-preview] .seo-wire.revue-wire,
   margin: 0;
   padding: 6px;
   list-style: none;
-  min-width: 12rem;
+  min-width: 17rem;
+  max-width: min(22rem, calc(100vw - 32px));
   background: var(--bg);
   border: 1px solid var(--rule);
   border-radius: 10px;
   box-shadow: 0 8px 28px -12px rgba(0,0,0,0.35);
 }
-.revue-pdf__hint { font-family: var(--sans); font-size: 12px; line-height: 1.35; color: var(--muted); padding: 2px 10px 4px 22px; max-width: 17rem; }
+.revue-pdf__hint { font-family: var(--sans); font-size: 12px; line-height: 1.35; color: var(--muted); padding: 0 10px 4px; }
+/* Intertitres du menu : à quoi sert chaque groupe de formats. */
+.revue-pdf__group { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 10px 2px; }
+.revue-pdf__group:first-child { padding-top: 4px; }
+.revue-pdf__name { font-weight: 600; }
+.revue-pdf__note { font-weight: 400; font-size: 13px; color: var(--muted); }
 .revue-pdf__list a {
   display: block;
   font-family: var(--sans);
@@ -368,6 +374,14 @@ html[data-wide-preview] .seo-wire.revue-wire,
 @media (hover: hover) and (pointer: fine) {
   .revue-pdf__list a:hover { background: var(--bg-soft); color: var(--accent); }
 }
+
+/* Page des revues : les façons de lire, en cartes (2 colonnes dès 560 px). */
+.revue-offers__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
+@media (min-width: 560px) { .revue-offers__list { grid-template-columns: 1fr 1fr; } }
+.revue-offer { border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.revue-wire .revue-offer__title { font-family: var(--serif); font-size: 1.05rem; font-weight: 700; margin: 0; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.revue-offer__text { font-family: var(--sans); font-size: 14px; line-height: 1.4; color: var(--ink-soft); margin: 0; flex: 1; }
+.revue-offer__link { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--accent); margin-top: 4px; }
 
 /* Météo et jeux à l'écran. */
 .revue-wire .revue-meteo,
