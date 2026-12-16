@@ -17,6 +17,9 @@ import { frenchCheck } from './revue-langue.mjs';
 
 /** Modèle de Workers AI (natif, éprouvé) ; les autres passent par la route compatible OpenAI de Cloudflare. */
 export const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+/** Modèle par défaut sur Workers AI : GPT-OSS 120B, 9 résumés sur 11 retenus au banc d'essai du 15 déc. 2026 (Llama : 7,
+ * Mistral Small : 6), plus rapide et un tiers de neurones en moins. MODEL (Llama, route native) reste nommable. */
+export const WORKERS_MODEL = '@cf/openai/gpt-oss-120b';
 const num = (v, d) => (Number.isFinite(Number(v)) && String(v) !== '' ? Number(v) : d);
 
 /** Fournisseurs actifs, dans l'ordre de la cascade. */
@@ -32,7 +35,7 @@ export function providers(env = process.env) {
       url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', gapMs: num(env.REVUE_GOOGLE_GAP_MS, 4000) });
   }
   if (env.CLOUDFLARE_AI_TOKEN && env.CLOUDFLARE_ACCOUNT_ID) {
-    const model = env.REVUE_WORKERS_MODEL || MODEL;
+    const model = env.REVUE_WORKERS_MODEL || WORKERS_MODEL;
     const base = `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai`;
     all.push({ id: 'workers', name: 'Cloudflare Workers AI', model, key: env.CLOUDFLARE_AI_TOKEN, neurons: true, gapMs: 0,
       native: model === MODEL, url: model === MODEL ? `${base}/run/${model}` : `${base}/v1/chat/completions`,
@@ -108,7 +111,7 @@ export function chapeauPrompt(items, edition = 'soir') {
  */
 export async function aiReview(items, { env = process.env, fetchImpl = fetch, batchSize = 4, maxCalls = 12, edition = 'soir', chapeau = true, photoWidth = localPhotoWidth, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
   const list = providers(env);
-  const out = { chapeau: '', items: {}, model: MODEL, models: [], neurons: 0, log: [] };
+  const out = { chapeau: '', items: {}, model: WORKERS_MODEL, models: [], neurons: 0, log: [] };
   const fillChapo = (x, why) => {
     const got = accept(x, '', '');
     out.items[x.id] = { resume: got.resume, theme: out.items[x.id]?.theme || '', resumeBy: got.resumeBy, modelText: '', why: why || got.why };
