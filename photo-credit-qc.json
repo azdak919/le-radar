@@ -1,24 +1,17 @@
 {
-  "updated": "2026-12-16T03:40:29.827Z",
+  "updated": "2026-12-16T04:29:00.262Z",
   "total": 1417,
-  "withImage": 1241,
-  "withCredit": 1241,
-  "cited": 864,
+  "withImage": 1242,
+  "withCredit": 1242,
+  "cited": 865,
   "pending": 246,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 7,
-  "citedNew": 3,
-  "fallbackNew": 57,
+  "updatedCount": 4,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
-    {
-      "title": "S’installer à Montréal : essentiel pour les artistes?",
-      "source": "La Pige",
-      "credit": "Photo : courtoisie",
-      "cited": true,
-      "method": "body-line"
-    },
     {
       "title": "Émotions politiques : une militante inuk se raconte",
       "source": "Quartier Libre",
@@ -34,13 +27,6 @@
       "method": "figcaption-mention"
     },
     {
-      "title": "L’UdeM se mobilise-t-elle moins ?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
-    },
-    {
       "title": "Que faire à Montréal en décembre ?",
       "source": "Quartier Libre",
       "credit": "Photo : Quartier Libre",
@@ -53,13 +39,6 @@
       "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
-    },
-    {
-      "title": "Le prix des pièces d’ordinateur en forte hausse",
-      "source": "La Pige",
-      "credit": "Photo : Noah Thomas",
-      "cited": true,
-      "method": "figcaption-paren-kind"
     }
   ]
 }

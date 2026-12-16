@@ -2617,16 +2617,6 @@
       "via": "disk",
       "nameKey": "photo-gstp-1.jpg"
     },
-    "61e714cc105bfbb2": {
-      "local": "assets/news-images/61e714cc105bfbb2.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/20261107_141856-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 244260,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-14T11:40:28.829Z",
-      "via": "resize-proxy",
-      "nameKey": "20261107_141856.jpg"
-    },
     "1477266ce236d071": {
       "local": "assets/news-images/1477266ce236d071.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/10-11_sensations-fortes_josephine.jpg",
@@ -3359,9 +3349,19 @@
       "updatedAt": "2026-12-16T03:39:36.406Z",
       "via": "resize-proxy",
       "nameKey": "20261118_234444954_ios-scaled-e1795203912425.jpg"
+    },
+    "0a5b3a7556fcc541": {
+      "local": "assets/news-images/0a5b3a7556fcc541.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_4293-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 103193,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-16T04:28:10.519Z",
+      "via": "resize-proxy",
+      "nameKey": "img_4293.jpg"
     }
   },
-  "updatedAt": "2026-12-16T03:39:36.410Z",
+  "updatedAt": "2026-12-16T04:28:10.526Z",
   "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6964,6 +6964,10 @@
     "a92e8d7472119823": {
       "reason": "budget",
       "at": "2026-12-15T23:50:30.417Z"
+    },
+    "61e714cc105bfbb2": {
+      "reason": "budget",
+      "at": "2026-12-16T04:28:10.524Z"
     }
   }
 }
