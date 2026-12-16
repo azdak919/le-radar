@@ -1,37 +1,19 @@
 {
-  "updated": "2026-12-16T17:10:59.909Z",
+  "updated": "2026-12-16T17:38:43.151Z",
   "total": 1417,
   "withPhoto": 1243,
-  "withStock": 154,
+  "withStock": 153,
   "withCampusBank": 125,
-  "fullyCovered": 1359,
-  "leadReadyPhotos": 1260,
+  "fullyCovered": 1358,
+  "leadReadyPhotos": 1262,
   "pageScraped": 4,
   "photosRecovered": 4,
-  "imagesCleared": 7,
-  "stockSearches": 44,
-  "stockFound": 31,
-  "campusBankFound": 25,
+  "imagesCleared": 0,
+  "stockSearches": 10,
+  "stockFound": 23,
+  "campusBankFound": 20,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Vendredi fou ou achat local : où va l’argent des consommateurs ?",
-      "link": "https://lapige.atmjonquiere.com/2026/11/06/vendredi-fou-ou-achat-local-ou-va-largent-des-consommateurs",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Une 20e saison positive pour le quai des croisières de La Baie",
-      "link": "https://lapige.atmjonquiere.com/2026/11/06/une-20e-saison-positive-pour-le-quai-des-croisieres-de-la-baie",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Editorial: Lowering immigration, but at what cost?",
-      "link": "https://thelinknewspaper.ca/article/16517",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -39,20 +21,20 @@
       "image": null
     },
     {
+      "title": "Stingers men’s soccer team earns first win of the season",
+      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "reason": "no-stock-match",
+      "image": "https://theconcordian.com/wp-content/uploads/2026/09/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-hieu-truong-truong-dai-hoc-concordia-cua-cannada.avif"
+    },
+    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "De la rue aux égouts : le parcours de l’eau",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/de-la-rue-aux-egouts-le-parcours-de-leau",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Beauté sur mesure, à quel prix?",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/beaute-sur-mesure-a-quel-prix",
       "reason": "no-stock-match",
       "image": null
     },
@@ -63,28 +45,28 @@
       "image": null
     },
     {
-      "title": "Les étudiants de l’UQAC en grève pour la rémunération des stages",
-      "link": "https://lapige.atmjonquiere.com/2026/11/09/les-etudiants-de-luqac-en-greve-pour-la-remuneration-des-stages",
+      "title": "Élections provinciales : les résultats généraux",
+      "link": "https://lecollectif.ca/societe/elections-provinciales-les-resultats-generaux",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/10/SOCIETE_Elections-provinciales-les-resultats-generaux_Page-Facebook-de-Paul-St-Pierre-Plamondon.jpg"
     },
     {
-      "title": "La Ligue Frontière à Saguenay: un dossier fermé",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/la-ligue-frontiere-a-saguenay-un-dossier-ferme",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Festivals: Québec envoie des millions de dollars aux États-Unis",
+      "link": "https://lapige.atmjonquiere.com/2026/10/07/festivals-quebec-envoie-des-millions-de-dollars-aux-etats-unis",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/5181/5637742306_9a17ca67f5_b.jpg"
     },
     {
-      "title": "Gardes du corps des politiciens : les « gardiens de la démocratie »",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/gardes-du-corps-des-politiciens-les-gardiens-de-la-democratie",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Battling Adversity",
+      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "On a fait du pouce entre Jonquière et Chicoutimi",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/on-a-fait-du-pouce-entre-jonquiere-et-chicoutimi",
+      "title": "Les Griffons reprennent où ils avaient laissé !",
+      "link": "https://journallagriffe.ca/2026/09/les-griffons-reprennent-ou-ils-avaient-laisse/",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://journallagriffe.ca/wp-content/uploads/2026/09/ND260830053-scaled.jpg"
     }
   ]
 }
