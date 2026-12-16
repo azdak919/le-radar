@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:07:28.817Z",
+  "updatedAt": "2026-12-16T11:07:19.985Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T10:06:59.586Z"
+      "checkedAt": "2026-12-16T11:06:48.215Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le Séismix",
-        "source": "schedule",
-        "start": "04:00",
-        "end": "06:00",
-        "url": "https://cism893.ca/emissions/le-seismix"
-      },
-      "next": {
         "title": "Club classique",
         "source": "schedule",
         "start": "06:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/club-classique"
       },
+      "next": {
+        "title": "La collation",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
+      },
       "track": "",
-      "showTitle": "Le Séismix",
+      "showTitle": "Club classique",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T10:07:01.123Z"
+      "checkedAt": "2026-12-16T11:06:49.653Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,35 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T10:07:04.758Z"
+      "checkedAt": "2026-12-16T11:06:52.726Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO Late Night",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
-      },
-      "next": {
         "title": "Morning Electro-shock",
         "source": "schedule-live",
         "start": "06:00",
         "end": "08:00",
         "url": "http://www.cjlo.com/shows/morning-electro-shock"
       },
+      "next": {
+        "title": "CJLO's Alternative Mega Mix",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
+      },
       "track": "",
-      "showTitle": "CJLO Late Night",
+      "showTitle": "Morning Electro-shock",
       "host": "",
       "source": "schedule-live",
       "sources": [
-        "schedule-live"
+        "schedule-live",
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T10:07:18.872Z"
+      "checkedAt": "2026-12-16T11:07:07.392Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +129,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T10:07:19.885Z"
+      "checkedAt": "2026-12-16T11:07:08.416Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +142,7 @@
         "end": "12:00",
         "slug": "miroirs-dorient"
       },
-      "track": "Méli Sicar - Le haut vs le bas",
+      "track": "Chanelle Salinger - 6 PM",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-16T10:07:28.467Z"
+      "checkedAt": "2026-12-16T11:07:19.635Z"
     }
   }
 }
