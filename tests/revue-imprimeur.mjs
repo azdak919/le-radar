@@ -173,6 +173,13 @@ const T = (iso) => new Date(Date.parse(iso)).toISOString();
   assert.match(css, /\.revue-solutions__print > g \{ transform: rotate\(180deg\) !important;/, 'rotation rétablie malgré style-chrome.css');
   assert.match(css, /\.revue-flag__etudiante \{[^}]*font-weight: 700;/, '« Étudiante » en 700 : en 800 synthétique, l’accent du É disparaissait du PDF');
   assert.doesNotMatch(css, /font-weight: [89]00/, 'aucune graisse absente des polices du site');
+  // Marque (logo + nom) comme au pied du site : tracée en vectoriel au pied de page, coupe titrage dans l'ours.
+  assert.match(css, /@bottom-left \{[^}]*content: url\("assets\/revue-marque\.svg"\)/, 'pied de page : la marque du site, pas logo + texte');
+  assert.ok(fs.existsSync('assets/revue-marque.svg') && /<path/.test(fs.readFileSync('assets/revue-marque.svg', 'utf8')), 'marque vectorielle présente');
+  assert.match(css, /\.revue-colophon__brand \{[^}]*font-variation-settings: "opsz" 48;[^}]*letter-spacing: \.01em;/, 'ours : nom en coupe titrage');
+  assert.match(css, /\.revue-colophon__logo \{[^}]*width: 1\.05em[^}]*margin-right: \.32em; vertical-align: -\.12em;/, 'ours : logo aux proportions du site');
+  assert.match(css, /p\.revue-colophon__devise \{ font: 400 6\.3pt\/1\.35 var\(--sans\)/, 'ours : devise en Inter, pas en italique');
+  assert.match(css, /h2 \+ \.revue-section__qr \+ :is\(h3\.revue-sub, h3\.revue-station\)/, 'rubrique avec QR : un seul filet sous le titre');
   assert.match(css, /\.revue-flag__ears \{[^}]*font: 600 6\.5pt\/1\.5 [^}]*padding-top: 2pt;/, 'bandeau, première ligne de la page : de l’air au-dessus, sinon l’accent du É est rogné à l’impression');
   assert.match(R.renderReviewPage(JSON.parse(fs.readFileSync('data/revue/reviews/2026-12-12-semaine.json', 'utf8'))), /Gratuit · le-radar\.ca\/revues</, 'adresse des revues : /revues');
   // Typographie française (15 déc. 2026, relecture des PDF) : espaces insécables, crédits, guillemets.

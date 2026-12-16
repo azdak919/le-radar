@@ -111,6 +111,9 @@ marque (radar) et la fusion des couleurs nationales (le pourpre).
 - PNG d'app : `assets/icon-192.png`, `assets/icon-512.png` (plein-cadre, compatibles *maskable*)
 - Le motif (fleur de lys + anneaux) tient dans ~70 % central → sûr pour le masquage Android.
 - Mot-symbole : **LE-RADAR** en Source Serif 4, 700, lettres capitales.
+- Marque complète (pied du site) : logo à 1,05 em du nom, 0,32 em d’air, 0,12 em sous la ligne de base ; nom en
+  coupe titrage (`opsz` 48), +0,01 em ; devise en Inter normal dessous. Au pied des PDF de la revue, Chrome ignore
+  `font-variation-settings` : on imprime [`assets/revue-marque.svg`](../assets/revue-marque.svg), la même marque tracée en vectoriel.
 
 **À faire / à éviter**
 - ✅ Fleur de lys blanche sur pourpre ; conserver l'air autour du motif.

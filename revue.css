@@ -625,7 +625,11 @@ html[data-wide-preview] .seo-wire.revue-wire,
     border-top: .75pt solid #000; padding-top: 2pt !important; margin: 8pt 0 0 !important; break-after: avoid; break-inside: avoid;
   }
   .revue-wire .revue-section > h2 + h3.revue-theme, .revue-wire .revue-section > h2 + h3.revue-sub,
-  .revue-wire .revue-section > h2 + .seo-section__lead + h3.revue-station, .revue-wire .revue-section > h2 + h3.revue-station { border-top: 0; margin-top: 0 !important; padding-top: 0 !important; }
+  .revue-wire .revue-section > h2 + .seo-section__lead + h3.revue-station, .revue-wire .revue-section > h2 + h3.revue-station,
+  /* Le petit QR flotte entre le titre et la première sous-rubrique : sans ces sélecteurs, « Résultats » gardait son filet
+   * sous celui du titre (deux lignes, sport du 12 déc. 2026). */
+  .revue-wire .revue-section > h2 + .revue-section__qr + :is(h3.revue-sub, h3.revue-station),
+  .revue-wire .revue-section > h2 + .revue-section__qr + .seo-section__lead + h3.revue-station { border-top: 0; margin-top: 0 !important; padding-top: 0 !important; }
   .revue-wire .revue-station a, .revue-wire .revue-show a { color: inherit !important; text-decoration: none !important; }
   .revue-wire .revue .revue-inst-c { color: var(--inst) !important; }
   .revue-wire .revue .revue-station__city { font-size: 6pt; font-weight: 400; letter-spacing: .04em; text-transform: none; color: #555 !important; }
@@ -685,9 +689,11 @@ html[data-wide-preview] .seo-wire.revue-wire,
    * aligné à gauche ; jamais coupé. Réunit éditeur, méthode, sources, contact et adresse en ligne. */
   .revue-wire .revue .revue-colophon { display: block !important; column-span: none; break-inside: auto; break-before: auto; margin: 10pt 0 0; padding: 4pt 0 3pt; border-top: 2pt solid #000; border-bottom: .75pt solid #000; font: 400 6.3pt/1.35 var(--sans) !important; color: #222 !important; text-align: left; }
   .revue-wire .revue .revue-colophon p { margin: 0 0 2.5pt; text-align: left; hyphens: manual; font: 400 6.3pt/1.35 var(--sans) !important; color: #222 !important; }
-  .revue-wire .revue p.revue-colophon__brand { display: flex !important; align-items: center; gap: 3pt; font: 700 10pt/1 var(--serif) !important; color: #000 !important; margin: 0 0 1pt !important; break-after: avoid; }
-  .revue-wire .revue .revue-colophon__logo { width: 11pt !important; height: 11pt !important; max-height: none !important; }
-  .revue-wire .revue p.revue-colophon__devise { font: italic 400 6.3pt/1.3 var(--serif) !important; color: #000 !important; padding-bottom: 3pt; border-bottom: .4pt solid #999; margin-bottom: 3pt !important; break-after: avoid; }
+  /* Marque comme au pied du site (.site-foot__wordmark, docs/identite-visuelle.md) : Source Serif 4 700 en coupe titrage,
+   * logo à 1,05 em, 0,32 em d'air, 0,12 em sous la ligne de base ; devise en Inter normal, pas en italique. */
+  .revue-wire .revue p.revue-colophon__brand { display: block !important; font: 700 13pt/1.1 var(--serif) !important; font-optical-sizing: none; font-variation-settings: "opsz" 48; letter-spacing: .01em; white-space: nowrap; color: #000 !important; margin: 0 0 2pt !important; break-after: avoid; }
+  .revue-wire .revue .revue-colophon__logo { display: inline-block; width: 1.05em !important; height: 1.05em !important; max-height: none !important; margin-right: .32em; vertical-align: -.12em; }
+  .revue-wire .revue p.revue-colophon__devise { font: 400 6.3pt/1.35 var(--sans) !important; color: #333 !important; padding-bottom: 3pt; border-bottom: .4pt solid #999; margin-bottom: 3pt !important; break-after: avoid; }
   .revue-wire .revue p.revue-colophon__text { color: #333 !important; }
   .revue-wire .revue .revue-colophon b { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 5.6pt !important; margin-right: 2pt; color: #000 !important; }
   .revue-wire .revue p.revue-colophon__ia { color: #555 !important; font-size: 5.8pt !important; padding-top: 2pt; border-top: .4pt dotted #999; }
@@ -1008,13 +1014,14 @@ html[data-wide-preview] .seo-wire.revue-wire,
 }
 
 /* Pied de page de la revue (15 déc. 2026) : la marge du bas (14 mm) est réservée sur chaque feuille, quel que soit le
- * remplissage ; logo et mot-symbole y passent de 11 px et 7,5 pt gris (style-chrome.css, tout le site) à 26 px (7 mm)
- * et 13 pt, en noir pur comme le reste du texte. Seulement les pages de la revue (@page revue). */
+ * remplissage ; la marque y passe de 7,5 pt gris (style-chrome.css, tout le site) à 13 pt,
+ * en noir pur comme le reste du texte. Seulement les pages de la revue (@page revue). */
 @page revue {
   @bottom-left {
-    content: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgZmlsbD0ibm9uZSI+PGRlZnM+PHJhZGlhbEdyYWRpZW50IGlkPSJiZyIgY3g9IjUwJSIgY3k9IjM2JSIgcj0iODQlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTExMTEzIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBBIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIzMiIgZmlsbD0idXJsKCNiZykiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDAgMTQwKSBzY2FsZSgyNCkiPjxwYXRoIGZpbGw9IiM5OUFBQjUiIGQ9Ik0xMC43NDYgMjEuNTIxYzEuNjY4IDAgNy40MyA0LjM0NSA3LjQyNyA5LjcwMS4wMDMgNS4zNTgtMTQuODUzIDUuMzU4LTE0Ljg1NC0uMDAxLjAwMS01LjM1NiA1Ljc1OS05LjcgNy40MjctOS43eiIvPjxwYXRoIGZpbGw9IiNDQ0Q2REQiIGQ9Ik04LjU0MSAyNS4xODJjOC44MzkgOC44NCAxNy4zMzcgNS4xNjMgMjAuMDMzIDIuNDY5IDIuNjk1LTIuNjk2LS4xNTgtOS45MTYtNi4zNzEtMTYuMTI5QzE1Ljk4OCA1LjMwOCA4Ljc2NyAyLjQ1NSA2LjA3MiA1LjE1IDMuMzc3IDcuODQ1LS4yOTkgMTYuMzQzIDguNTQxIDI1LjE4MnoiLz48cGF0aCBmaWxsPSIjNjY3NTdGIiBkPSJNMTIuNDQzIDIxLjI3OGM2LjIxNCA2LjIxNCAxMy40MzQgOS4wNjYgMTYuMTMgNi4zNzIgMi42OTUtMi42OTYtLjE1OC05LjkxNi02LjM3MS0xNi4xMjlDMTUuOTg4IDUuMzA4IDguNzY3IDIuNDU1IDYuMDcyIDUuMTVjLTIuNjk1IDIuNjk1LjE1OCA5LjkxNiA2LjM3MSAxNi4xMjh6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIyLjIwMiAxMS41MjFjLjQ0My40NDQuNDQzIDEuMTYzIDAgMS42MDdsLTcuMjMzIDcuMjMxYy0uNDQ0LjQ0NC0xLjE2My40NDQtMS42MDcgMC0uNDQ0LS40NDMtLjQ0NC0xLjE2MyAwLTEuNjA3bDcuMjMyLTcuMjMxYy40NDUtLjQ0NCAxLjE2My0uNDQ0IDEuNjA4IDB6Ii8+PHBhdGggZmlsbD0iI0NDRDZERCIgZD0iTTIzLjgwOSA5LjkxNWMuODg3Ljg4Ny44ODcgMi4zMjcgMCAzLjIxNC0uODg4Ljg4OC0yLjMyNy44ODgtMy4yMTUgMC0uODg3LS44ODctLjg4Ny0yLjMyNyAwLTMuMjE0Ljg4Ny0uODg5IDIuMzI3LS44ODkgMy4yMTUgMHoiLz48cGF0aCBmaWxsPSIjRkZBQzMzIiBkPSJNMjguMjg3IDEzLjA3OGwtLjA1MS0uMDAxYy0uNTUyLS4wMjctLjk3Ni0uNDk3LS45NDktMS4wNDguMDAxLS4wMTYuMDYzLTIuMTU3LTEuNTgtMy44LTEuNjM4LTEuNjM3LTMuNzcyLTEuNTc5LTMuODAxLTEuNTgtLjU1LjAzMy0xLjAyMS0uMzk4LTEuMDQ5LS45NDgtLjAyNy0uNTUyLjM5Ny0xLjAyMi45NDktMS4wNDkuMTIyLS4wMTIgMy4wMjgtLjEyMyA1LjMxNCAyLjE2MyAyLjI4NyAyLjI4OCAyLjE3IDUuMTkxIDIuMTY0IDUuMzE0LS4wMjYuNTMzLS40NjguOTQ5LS45OTcuOTQ5eiIvPjxwYXRoIGZpbGw9IiNGRkFDMzMiIGQ9Ik0zMS44NDYgMTIuNTIyYy0uMTA5IDAtLjIyMS0uMDE5LS4zMy0uMDU3LS41MjEtLjE4My0uNzk2LS43NTMtLjYxMy0xLjI3NC4wMzQtLjEwNy44OTMtMi44NzYtMi4xOTUtNS45NjMtMy4xMjYtMy4xMjctNi4xMjYtMi40MTQtNi4yNTItMi4zODItLjUyOS4xMzctMS4wNzctLjE4NC0xLjIxNi0uNzE1LS4xNC0uNTMxLjE3Mi0xLjA3NC43MDEtMS4yMTcuMTctLjA0NiA0LjIwNS0xLjA3NyA4LjE4MSAyLjkwMSA0LjAxNiA0LjAxNCAyLjcyNiA3Ljg3NiAyLjY2OCA4LjAzOS0uMTQ0LjQxLS41MzEuNjY4LS45NDQuNjY4eiIvPjxwYXRoIGZpbGw9IiM2Njc1N0YiIGQ9Ik0xMC45MTQgMzIuNTIxYy0yLjkgMC01LjU0My0uNjU4LTcuNTY2LTEuNzM3LS4wMDguMTQ2LS4wMjkuMjktLjAyOS40MzguMDAxIDUuMzU5IDE0Ljg1NyA1LjM1OSAxNC44NTQuMDAxIDAtLjA5LS4wMTUtLjE3Ny0uMDE4LS4yNjYtMS45NzcuOTc2LTQuNDk2IDEuNTY0LTcuMjQxIDEuNTY0eiIvPjwvZz48L3N2Zz4=") "\00a0LE\2011RADAR.ca";
-    font: 700 13pt "Source Serif 4", "Source Serif Pro", Georgia, serif;
-    color: #000;
+    /* Marque du site (logo + « LE-RADAR.ca ») tracée en vectoriel depuis .site-foot__wordmark : Source Serif 4 700 en coupe
+     * titrage (opsz 48), logo à 1,05 em, 0,32 em d’air, 0,12 em sous la ligne de base. Les marges de page de Chrome
+     * ignorent font-variation-settings : en texte, le nom sortait 10 % plus large et plus gras que sur le site. */
+    content: url("assets/revue-marque.svg");
   }
   @bottom-right { font: 9pt "Inter", system-ui, sans-serif; color: #000; }
 }
