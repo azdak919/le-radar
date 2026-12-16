@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:36:35.039Z",
+  "updated": "2026-12-16T19:44:48.534Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -7997,15 +7997,51 @@
       "via": "save-page-now",
       "source": "Le Club-École",
       "snapshot": "https://web.archive.org/web/20261215121218/https://leclubecole.com/le-championnat-mondial-junior-approche-a-grands-pas/"
+    },
+    "https://journallagriffe.ca/2026/12/le-civisme-sajoute-aux-objets-perdus-des-ecoles-primaires/": {
+      "at": "2026-12-16T19:38:41.739Z",
+      "via": "save-page-now",
+      "source": "La Griffe",
+      "snapshot": "https://web.archive.org/web/20261216193826/https://journallagriffe.ca/2026/12/le-civisme-sajoute-aux-objets-perdus-des-ecoles-primaires/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/changements-dans-les-medias-quand-lia-sinvite-dans-les-salles-de-nouvelles/": {
+      "at": "2026-12-16T19:39:04.547Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261216193849/https://lapige.atmjonquiere.com/2026/12/15/changements-dans-les-medias-quand-lia-sinvite-dans-les-salles-de-nouvelles/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/changements-dans-les-medias-comment-choisir-les-bons-mots/": {
+      "at": "2026-12-16T19:39:33.914Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261216193913/https://lapige.atmjonquiere.com/2026/12/15/changements-dans-les-medias-comment-choisir-les-bons-mots/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/les-illustrateurs-en-danger-en-raison-de-lia/": {
+      "at": "2026-12-16T19:39:56.926Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261216193941/https://lapige.atmjonquiere.com/2026/12/15/les-illustrateurs-en-danger-en-raison-de-lia/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/un-futur-dans-la-photographie-avec-lia/": {
+      "at": "2026-12-16T19:40:20.224Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261216194004/https://lapige.atmjonquiere.com/2026/12/15/un-futur-dans-la-photographie-avec-lia/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/live-nation-le-geant-americain-qui-simpose-au-quebec/": {
+      "at": "2026-12-16T19:41:25.526Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261216194108/https://lapige.atmjonquiere.com/2026/12/15/live-nation-le-geant-americain-qui-simpose-au-quebec/"
     }
   },
   "stats": {
-    "total": 1397,
+    "total": 1403,
     "lastRun": {
-      "saved": 0,
+      "saved": 6,
       "skipped": 0,
-      "failed": 20,
-      "stoppedEarly": false
+      "failed": 9,
+      "stoppedEarly": true
     }
   },
   "sources": {
@@ -8088,8 +8124,7 @@
     "The Concordian": {
       "host": "theconcordian.com",
       "pages": 122,
-      "checkedAt": "2026-12-06T22:28:46.824Z",
-      "stale": true
+      "checkedAt": "2026-12-16T19:38:07.705Z"
     },
     "La Griffe": {
       "host": "journallagriffe.ca",
@@ -8099,8 +8134,7 @@
     "Le Club-École": {
       "host": "leclubecole.com",
       "pages": 7,
-      "checkedAt": "2026-12-08T21:33:33.750Z",
-      "stale": true
+      "checkedAt": "2026-12-16T19:38:21.000Z"
     }
   }
 }
