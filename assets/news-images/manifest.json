@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "426e8bffe1cefa87": {
-      "local": "assets/news-images/426e8bffe1cefa87.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/10/IMG_0876.jpeg",
-      "host": "montrealcampus.ca",
-      "bytes": 229727,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:14.879Z",
-      "via": "resize-proxy",
-      "nameKey": "img_0876.jpeg"
-    },
     "28c9110a5a1f5364": {
       "local": "assets/news-images/28c9110a5a1f5364.webp",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/11/image00449.jpeg",
@@ -3378,9 +3368,19 @@
       "updatedAt": "2026-12-16T19:10:18.896Z",
       "via": "photon-resize",
       "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
+    },
+    "aa85ca01e27e4b13": {
+      "local": "assets/news-images/aa85ca01e27e4b13.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/CouvertureMC2026-e1797361873389.png",
+      "host": "montrealcampus.ca",
+      "bytes": 44056,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-16T19:25:47.850Z",
+      "via": "resize-proxy",
+      "nameKey": "couverturemc2026-e1797361873389.png"
     }
   },
-  "updatedAt": "2026-12-16T19:10:25.860Z",
+  "updatedAt": "2026-12-16T19:25:48.955Z",
   "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -7059,6 +7059,14 @@
     "dfa87a6c98ec0c16": {
       "reason": "budget",
       "at": "2026-12-16T19:10:25.859Z"
+    },
+    "d4d626163206ca3e": {
+      "reason": "budget",
+      "at": "2026-12-16T19:25:48.950Z"
+    },
+    "426e8bffe1cefa87": {
+      "reason": "budget",
+      "at": "2026-12-16T19:25:48.953Z"
     }
   }
 }
