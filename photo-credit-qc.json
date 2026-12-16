@@ -1,17 +1,24 @@
 {
-  "updated": "2026-12-16T07:49:32.988Z",
+  "updated": "2026-12-16T09:05:17.769Z",
   "total": 1417,
-  "withImage": 1239,
-  "withCredit": 1239,
-  "cited": 863,
-  "pending": 240,
+  "withImage": 1241,
+  "withCredit": 1241,
+  "cited": 865,
+  "pending": 242,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
+  "updatedCount": 4,
   "citedNew": 5,
   "fallbackNew": 55,
   "samples": [
+    {
+      "title": "Émotions politiques : une militante inuk se raconte",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
     {
       "title": "Un bébé? Pas tout de suite !",
       "source": "Montréal Campus",
@@ -20,11 +27,18 @@
       "method": "figcaption-mention"
     },
     {
-      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
-      "source": "The Plant",
-      "credit": "Image via Pinterest",
-      "cited": true,
-      "method": "via-attribution"
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
     }
   ]
 }
