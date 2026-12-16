@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T11:38:42.101Z",
+  "updated": "2026-12-16T13:11:20.793Z",
   "total": 1417,
-  "withPhoto": 1252,
+  "withPhoto": 1251,
   "withStock": 144,
   "withCampusBank": 119,
-  "fullyCovered": 1359,
-  "leadReadyPhotos": 1252,
+  "fullyCovered": 1358,
+  "leadReadyPhotos": 1251,
   "pageScraped": 15,
   "photosRecovered": 15,
-  "imagesCleared": 2,
-  "stockSearches": 6,
+  "imagesCleared": 3,
+  "stockSearches": 7,
   "stockFound": 14,
   "campusBankFound": 13,
   "mainPageLeadReady": true,
@@ -23,6 +23,12 @@
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Stingers men’s soccer team earns first win of the season",
+      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
       "reason": "no-stock-match",
       "image": null
     },
