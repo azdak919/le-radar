@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:02:36.840Z",
+  "updatedAt": "2026-12-16T19:15:16.946Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -339,7 +339,7 @@
       ],
       "checkedAt": "2026-12-14T00:24:42.714Z",
       "verifiedWeekOf": "2026-12-07",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 37,
@@ -379,13 +379,6 @@
         {
           "day": 0,
           "start": "09:00",
-          "end": "10:00",
-          "title": "Ya Raï",
-          "url": "https://cism893.ca/emissions/ya-rai"
-        },
-        {
-          "day": 0,
-          "start": "10:00",
           "end": "11:00",
           "title": "Effets sonores",
           "url": "https://cism893.ca/emissions/effets-sonores"
@@ -1122,9 +1115,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-12-16T04:02:36.840Z",
+      "checkedAt": "2026-12-16T19:15:16.946Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1735,9 +1728,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-12-16T04:02:36.840Z",
+      "checkedAt": "2026-12-16T19:15:16.946Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2595,9 +2588,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-12-16T04:02:36.840Z",
+      "checkedAt": "2026-12-16T19:15:16.946Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2993,9 +2986,9 @@
         "cfak:https://www.cfak.ca/programmation/",
         "published-page-data:https://www.cfak.ca/_nuxt/static/1796843318/programmation/payload.js"
       ],
-      "checkedAt": "2026-12-16T04:02:36.840Z",
+      "checkedAt": "2026-12-16T19:15:16.946Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 58
@@ -3195,9 +3188,9 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-12-16T04:02:36.840Z",
+      "checkedAt": "2026-12-16T19:15:16.946Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-16T04:02:36.840Z",
+      "attemptedAt": "2026-12-16T19:15:16.946Z",
       "id": "choq",
       "name": "CHOQ.ca",
       "coveragePercent": 16
