@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-16T22:07:44.183Z",
+  "updated": "2026-12-16T23:40:28.302Z",
   "total": 1421,
   "withAuthor": 1421,
-  "mismatches": 66,
+  "mismatches": 65,
   "ok": true,
   "samples": [
-    {
-      "title": "Un Noël sans débat politique, ça existe ?",
-      "link": "https://quartierlibre.ca/un-noel-sans-debat-politique-ca-existe/",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Louise Chonier",
-      "reason": "page-byline"
-    },
     {
       "title": "Polytechnique : 37 ans plus tard, le combat continue",
       "link": "https://lecollectif.ca/societe/polytechnique-37-ans-plus-tard-le-combat-continue/",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 65
 }
