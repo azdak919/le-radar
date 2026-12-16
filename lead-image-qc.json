@@ -1,22 +1,34 @@
 {
-  "updated": "2026-12-16T06:08:39.783Z",
+  "updated": "2026-12-16T07:47:59.112Z",
   "total": 1417,
-  "withPhoto": 1241,
-  "withStock": 147,
-  "withCampusBank": 121,
-  "fullyCovered": 1351,
-  "leadReadyPhotos": 1254,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 1,
-  "stockSearches": 6,
-  "stockFound": 16,
+  "withPhoto": 1240,
+  "withStock": 146,
+  "withCampusBank": 120,
+  "fullyCovered": 1349,
+  "leadReadyPhotos": 1243,
+  "pageScraped": 2,
+  "photosRecovered": 2,
+  "imagesCleared": 2,
+  "stockSearches": 17,
+  "stockFound": 18,
   "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
-      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "title": "Les femmes en sciences : où en est-on?",
+      "link": "https://lecollectif.ca/edition-papier/les-femmes-en-sciences-ou-en-est-on",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Étudiant·e·s en cinéma, entre inquiétudes et ambitions",
+      "link": "https://quartierlibre.ca/etudiantes-en-cinema-inquietudes-ambitions",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Editorial: Lowering immigration, but at what cost?",
+      "link": "https://thelinknewspaper.ca/article/16517",
       "reason": "no-stock-match",
       "image": null
     },
@@ -33,22 +45,46 @@
       "image": null
     },
     {
+      "title": "CSU byelections fee levy campaign: Art Matters",
+      "link": "https://theconcordian.com/2026/11/csu-byelections-art-matters",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "On a testé le nouveau Centre Pickleball Saguenay",
-      "link": "https://lapige.atmjonquiere.com/2026/11/20/on-a-teste-le-nouveau-centre-pickleball-saguenay/?utm_source=rss&utm_medium=rss&utm_campaign=on-a-teste-le-nouveau-centre-pickleball-saguenay",
+      "title": "La dégringolade continue pour les Canadiens de Montréal",
+      "link": "https://leclubecole.com/la-degringolade-continue-pour-les-canadiens-de-montreal/?utm_source=rss&utm_medium=rss&utm_campaign=la-degringolade-continue-pour-les-canadiens-de-montreal",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://leclubecole.com/wp-content/uploads/2026/12/HZOaSonaUAA813i-1-scaled.jpeg"
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+      "title": "Le Canada commence bien la Coupe du monde féminine de water-polo",
+      "link": "https://leclubecole.com/le-canada-commence-bien-la-coupe-du-monde-feminine-de-water-polo/?utm_source=rss&utm_medium=rss&utm_campaign=le-canada-commence-bien-la-coupe-du-monde-feminine-de-water-polo",
+      "reason": "no-stock-match",
+      "image": "https://leclubecole.com/wp-content/uploads/2026/12/image-5.png"
+    },
+    {
+      "title": "Bon matin Chuck et Bonne nuit Chuck : un coup de cœur à rattraper",
+      "link": "https://lecollectif.ca/culture/bon-matin-chuck-et-bonne-nuit-chuck-un-coup-de-coeur-a-rattraper/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_BonMatinChuck_CharlesLagace-Bell-media.jpg"
+    },
+    {
+      "title": "Sélection de cadeaux culturels pour soutenir nos artistes et compagnies d’ici",
+      "link": "https://lecollectif.ca/culture/selection-de-cadeaux-culturels-pour-soutenir-nos-artistes-et-compagnies-dici/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CULTURE_Cadeaux-culturels_IMAGE_Magnific_persona-sosteniendo-caja-regalo-navidad-frente-arbol-decora-edited.png"
+    },
+    {
+      "title": "Trois chaires de recherche pour répondre aux défis de demain",
+      "link": "https://lecollectif.ca/a-la-une/trois-chaires-de-recherche-pour-repondre-aux-defis-de-demain",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_3-chaires-de-recherche-a-ludes_Source-UdeS-1.jpg"
     }
   ]
 }
