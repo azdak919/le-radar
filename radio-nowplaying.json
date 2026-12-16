@@ -1,125 +1,126 @@
 {
-  "updatedAt": "2026-12-16T16:14:03.827Z",
+  "updatedAt": "2026-12-16T23:10:54.698Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Question de savoir",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "11:30",
-        "url": "https://chyz.ca/emission/question-de-savoir/"
+        "title": "Les Arshitechs du Son",
+        "source": "api-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
       "next": {
-        "title": "Radio-Ciné",
+        "title": "3600 secondes d'histoire",
         "source": "schedule",
-        "start": "14:00",
-        "end": "14:30",
-        "url": "https://chyz.ca/emission/radio-cine/"
+        "start": "18:30",
+        "end": "19:30",
+        "url": "https://chyz.ca/emission/3600-secondes-dhistoire/"
       },
       "track": "",
-      "showTitle": "Question de savoir",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:13:31.622Z"
+      "checkedAt": "2026-12-16T23:10:20.274Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La carte cadeau",
+        "title": "Effets sonores (reprise)",
         "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/la-carte-cadeau"
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/effets-sonores"
       },
       "next": {
-        "title": "Le palmarès",
+        "title": "Jeunesse cosmique",
         "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
       },
       "track": "",
-      "showTitle": "La carte cadeau",
+      "showTitle": "Effets sonores (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:13:32.907Z"
+      "checkedAt": "2026-12-16T23:10:33.571Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Free City Radio",
+        "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
         "source": "api-live",
-        "start": "11:00",
-        "end": "11:30"
+        "start": "18:00",
+        "end": "19:00"
       },
       "next": {
-        "title": "If You Got Ears",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "14:00"
+        "title": "Harbinger Showcase",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:00"
       },
       "track": "",
-      "showTitle": "Free City Radio",
+      "showTitle": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "stream",
-        "schedule"
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:13:35.145Z"
+      "checkedAt": "2026-12-16T23:10:36.048Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Code Switch",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/code-switch"
+        "title": "The New Consonance",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-new-consonance"
       },
       "next": {
-        "title": "North-South Hockey",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/north-south-hockey"
+        "title": "BVST",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/bvst"
       },
       "track": "",
-      "showTitle": "Code Switch",
+      "showTitle": "The New Consonance",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:13:59.175Z"
+      "checkedAt": "2026-12-16T23:10:49.851Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": null,
       "next": {
-        "title": "Le DOUZE",
+        "title": "Mangue, Goyave et Reggae (En rediffusion)",
         "source": "schedule",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/le-douze"
+        "start": "19:00",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
       },
       "track": "",
       "showTitle": "",
@@ -129,27 +130,21 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T16:14:01.064Z"
+      "checkedAt": "2026-12-16T23:10:51.264Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Miroirs d’Orient",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "slug": "miroirs-dorient"
-      },
+      "current": null,
       "next": {
-        "title": "Effet Philo",
+        "title": "Les Amazones",
         "source": "api-live",
-        "start": "17:00",
-        "end": "18:00",
-        "slug": "effet-philo"
+        "start": "19:00",
+        "end": "20:00",
+        "slug": "les-amazones"
       },
-      "track": "al - Andalusepisode9dernier",
-      "showTitle": "Miroirs d’Orient",
+      "track": "Fontaines D.C. - Marianne",
+      "showTitle": "",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -159,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-16T16:14:03.476Z"
+      "checkedAt": "2026-12-16T23:10:54.347Z"
     }
   }
 }
