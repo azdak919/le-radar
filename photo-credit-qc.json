@@ -1,23 +1,93 @@
 {
-  "updated": "2026-12-16T17:39:56.609Z",
-  "total": 1417,
-  "withImage": 1241,
-  "withCredit": 1241,
-  "cited": 867,
-  "pending": 243,
+  "updated": "2026-12-16T19:12:05.913Z",
+  "total": 1419,
+  "withImage": 1263,
+  "withCredit": 1263,
+  "cited": 883,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "checked": 40,
+  "updatedCount": 11,
+  "citedNew": 5,
+  "fallbackNew": 35,
   "samples": [
+    {
+      "title": "Jessymaude Drapeau signs with Victoire",
+      "source": "The Concordian",
+      "credit": "Photo: The Concordian",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Émotions politiques : une militante inuk se raconte",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
     {
       "title": "Un bébé? Pas tout de suite !",
       "source": "Montréal Campus",
       "credit": "Photo : Jade Trudelle",
       "cited": true,
       "method": "figcaption-mention"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "source": "The Tribune",
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "HIV care informed by social determinants of health",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "What we liked this summer break",
+      "source": "The Tribune",
+      "credit": "Photo : Sophie Schuyler",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "The five stages of back-to-school grief: How to be cheap while you grieve",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "‘The Tribune’ Explains: How to vote in Quebec’s 2026 general election",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
     }
   ]
 }

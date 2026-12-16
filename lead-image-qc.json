@@ -1,36 +1,42 @@
 {
-  "updated": "2026-12-16T17:38:43.151Z",
-  "total": 1417,
-  "withPhoto": 1243,
-  "withStock": 153,
-  "withCampusBank": 125,
-  "fullyCovered": 1358,
-  "leadReadyPhotos": 1262,
-  "pageScraped": 4,
-  "photosRecovered": 4,
-  "imagesCleared": 0,
-  "stockSearches": 10,
-  "stockFound": 23,
-  "campusBankFound": 20,
+  "updated": "2026-12-16T19:09:43.705Z",
+  "total": 1419,
+  "withPhoto": 1271,
+  "withStock": 144,
+  "withCampusBank": 120,
+  "fullyCovered": 1378,
+  "leadReadyPhotos": 1302,
+  "pageScraped": 32,
+  "photosRecovered": 32,
+  "imagesCleared": 2,
+  "stockSearches": 9,
+  "stockFound": 17,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
-    },
-    {
-      "title": "Stingers men’s soccer team earns first win of the season",
-      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
-      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
-      "reason": "no-stock-match",
-      "image": "https://theconcordian.com/wp-content/uploads/2026/09/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-hieu-truong-truong-dai-hoc-concordia-cua-cannada.avif"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
@@ -45,16 +51,10 @@
       "image": null
     },
     {
-      "title": "Élections provinciales : les résultats généraux",
-      "link": "https://lecollectif.ca/societe/elections-provinciales-les-resultats-generaux",
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
       "reason": "no-stock-match",
-      "image": "https://lecollectif.ca/wp-content/uploads/2026/10/SOCIETE_Elections-provinciales-les-resultats-generaux_Page-Facebook-de-Paul-St-Pierre-Plamondon.jpg"
-    },
-    {
-      "title": "Festivals: Québec envoie des millions de dollars aux États-Unis",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/festivals-quebec-envoie-des-millions-de-dollars-aux-etats-unis",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/5181/5637742306_9a17ca67f5_b.jpg"
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
@@ -63,10 +63,10 @@
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Les Griffons reprennent où ils avaient laissé !",
-      "link": "https://journallagriffe.ca/2026/09/les-griffons-reprennent-ou-ils-avaient-laisse/",
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
       "reason": "no-stock-match",
-      "image": "https://journallagriffe.ca/wp-content/uploads/2026/09/ND260830053-scaled.jpg"
+      "image": null
     }
   ]
 }

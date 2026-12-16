@@ -3349,16 +3349,6 @@
       "via": "disk",
       "nameKey": "img_4293.jpg"
     },
-    "dfa87a6c98ec0c16": {
-      "local": "assets/news-images/dfa87a6c98ec0c16.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/CAMPUS_femme-en-science-udes_Source-UdeS.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 79775,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-16T09:03:35.848Z",
-      "via": "resize-proxy",
-      "nameKey": "campus_femme-en-science-udes_source-udes.jpg"
-    },
     "9dd2a91e93a3af16": {
       "local": "assets/news-images/9dd2a91e93a3af16.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_690_460_90.jpg",
@@ -3368,10 +3358,30 @@
       "updatedAt": "2026-12-16T16:43:00.383Z",
       "via": "origin",
       "nameKey": "yann_rfd-32.jpg"
+    },
+    "d29b6a77b3a55111": {
+      "local": "assets/news-images/d29b6a77b3a55111.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/03/Stingers-11-scaled.jpg",
+      "host": "theconcordian.com",
+      "bytes": 71988,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-16T19:10:16.345Z",
+      "via": "photon-resize",
+      "nameKey": "stingers-11.jpg"
+    },
+    "1bbdbb92e7b09cbf": {
+      "local": "assets/news-images/1bbdbb92e7b09cbf.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-9.jpg",
+      "host": "theconcordian.com",
+      "bytes": 127194,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-16T19:10:18.896Z",
+      "via": "photon-resize",
+      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
     }
   },
-  "updatedAt": "2026-12-16T17:39:14.415Z",
-  "count": 345,
+  "updatedAt": "2026-12-16T19:10:25.860Z",
+  "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6966,9 +6976,89 @@
       "reason": "budget",
       "at": "2026-12-16T16:11:36.565Z"
     },
-    "0643aa7bb9059a64": {
-      "reason": "failed",
-      "at": "2026-12-16T17:11:22.241Z"
+    "a80f5d612c8133a8": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.826Z"
+    },
+    "2b91e66ab49a7130": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.830Z"
+    },
+    "624ad2b7cf167032": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.831Z"
+    },
+    "d20e9f77b2f85d5b": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.833Z"
+    },
+    "570cf7df0e8b25bc": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.835Z"
+    },
+    "581ab3d9884a6f7c": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.837Z"
+    },
+    "408757762aeabae1": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.838Z"
+    },
+    "36d58a17f72a876f": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.840Z"
+    },
+    "a6782ab720a5abe2": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.842Z"
+    },
+    "9d808d482f592d1e": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.843Z"
+    },
+    "038358175fa1276b": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.845Z"
+    },
+    "78cb505a5bac6865": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.846Z"
+    },
+    "0b2fb5917dff863f": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.848Z"
+    },
+    "18a929eaf237f35a": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.849Z"
+    },
+    "d945bb2305a91b78": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.851Z"
+    },
+    "811589f0131a6b58": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.853Z"
+    },
+    "06309460b49e047b": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.854Z"
+    },
+    "e029e0f0a67c73fe": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.855Z"
+    },
+    "8f79d63125f50263": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.857Z"
+    },
+    "8330f0c3cf5422ec": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.858Z"
+    },
+    "dfa87a6c98ec0c16": {
+      "reason": "budget",
+      "at": "2026-12-16T19:10:25.859Z"
     }
   }
 }
