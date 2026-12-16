@@ -13,8 +13,8 @@ const outDir = path.resolve(process.argv[2] || 'apercu-ia');
 
 /** Candidats : le modèle actuel, deux autres modèles de Workers AI (même jeton), Groq et Google si leurs secrets sont posés. */
 const CANDIDATES = [
-  { label: 'Llama 3.3 70B · Workers AI (actuel)', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: MODEL } },
-  { label: 'GPT-OSS 120B · Workers AI', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' } },
+  { label: 'Llama 3.3 70B · Workers AI (avant)', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: MODEL } },
+  { label: 'GPT-OSS 120B · Workers AI (actuel)', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' } },
   { label: 'Mistral Small 3.1 24B · Workers AI', env: { REVUE_AI_PROVIDERS: 'workers', REVUE_WORKERS_MODEL: '@cf/mistralai/mistral-small-3.1-24b-instruct' } },
   { label: 'GPT-OSS 120B · Groq', env: { REVUE_AI_PROVIDERS: 'groq' } },
   { label: 'Gemma 4 31B · Google AI Studio', env: { REVUE_AI_PROVIDERS: 'google' } },

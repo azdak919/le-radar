@@ -15,7 +15,7 @@ auteurs crédités. Sport étudiant et médias étudiants seulement, jamais de s
 | --- | --- |
 | `data/revue/config.json` | Interrupteur `publish`, heures des éditions, fenêtres, limites (articles, radio, sport, IA). |
 | `scripts/revue/revue-lib.mjs` | Fenêtres horaires (heure de Montréal, DST), sélection des articles, thèmes, radio, sport, garde anti-hallucination, validation. |
-| `scripts/revue/revue-ai.mjs` | Résumés de deux ou trois phrases et amorce éditoriale : cascade d’IA à poids ouverts, forfaits gratuits seulement (Groq GPT-OSS 120B, Google Gemma 4 31B, Workers AI Llama 3.3 70B), puis chapô. |
+| `scripts/revue/revue-ai.mjs` | Résumés de deux ou trois phrases et amorce éditoriale : cascade d’IA à poids ouverts, forfaits gratuits seulement (Groq GPT-OSS 120B, Google Gemma 4 31B, Workers AI GPT-OSS 120B), puis chapô. |
 | `scripts/revue/revue-langue.mjs` | Relecture du français des résumés par LanguageTool (libre, service Docker du workflow) : accords corrigés, mot hors du français refusé. |
 | `scripts/revue/revue-textes-apercu.mjs` | Banc d’essai : les mêmes articles résumés par chaque modèle disponible, côte à côte en commentaire de PR. |
 | `scripts/revue/revue-render.js` | Page (chrome du site), index des archives, JSON-LD `NewsArticle`, sitemap Google News, entrées RSS. |
@@ -243,10 +243,11 @@ réductions, on retire la ligne plutôt que de couper l’accroche ou les auteur
    - **Google AI Studio, Gemma 4 31B** (poids ouverts) — secret `GEMINI_API_KEY` (aistudio.google.com, sans carte).
      Quota par projet, affiché dans AI Studio. Au forfait gratuit, Google peut se servir des requêtes pour ses
      produits : ce sont des extraits d’articles déjà publiés.
-   - **Cloudflare Workers AI, Llama 3.3 70B** — secrets `CLOUDFLARE_AI_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`, comme
-     avant. Un passage s’arrête à 1 800 neurones estimés (10 000 par jour). `REVUE_WORKERS_MODEL` peut nommer un
-     autre modèle (GPT-OSS 120B ou Mistral Small 3.1 coûtent 3 à 4 fois moins de neurones), par la route
-     compatible OpenAI de Cloudflare.
+   - **Cloudflare Workers AI, GPT-OSS 120B** (raisonnement léger) — secrets `CLOUDFLARE_AI_TOKEN` et
+     `CLOUDFLARE_ACCOUNT_ID`, comme avant. Banc d’essai du 15 déc. 2026 : 9 résumés retenus sur 11, contre 7 pour
+     Llama 3.3 70B (l’ancien défaut) et 6 pour Mistral Small 3.1, en 20 s et ~550 neurones. Un passage s’arrête à
+     1 800 neurones estimés (10 000 par jour). `REVUE_WORKERS_MODEL` peut nommer un autre modèle ; Llama 3.3 70B
+     garde la route native de Cloudflare.
 
    Quota (429), forfait (402/403) ou deux échecs : fournisseur suivant pour le reste du passage. Un résumé refusé
    par les garde-fous est redemandé une fois au fournisseur suivant. Tous en échec : chapô, comme avant. Le modèle

@@ -90,7 +90,7 @@ const compassion = {
 assert.match(L.itemReject('Le texte évoque 2 populations civiles concernées par le conflit. Une seconde phrase décrit le cadre du cours sans autre invention.', compassion), /chiffre absent \(2\)/);
 assert.equal(sourceHasNumber('two civilian populations', '2'), true);
 assert.doesNotMatch(itemsPrompt([sag]), /Reprends au moins un chiffre|au moins un chiffre, une date/, 'le prompt n’ordonne pas d’insérer un chiffre');
-assert.match(itemsPrompt([sag]), /Écris tout nombre en chiffres .*jamais en lettres, sans aucune mise en forme.*au plus 500 caractères/, 'banc d’essai : chiffres, pas de markdown, longueur');
+assert.match(itemsPrompt([sag]), /Écris tout nombre en chiffres .*jamais en lettres, sans aucune mise en forme.*au plus 450 caractères/, 'banc d’essai : chiffres, pas de markdown, longueur');
 
 const kept = await aiReview([{ ...csu, id: 'csu' }], {
   env: { CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c' },
@@ -128,7 +128,10 @@ assert.ok(down.log.some(l => /429|quota/.test(l)));
 const ALL = { GROQ_API_KEY: 'g-secret', GEMINI_API_KEY: 'k-secret', CLOUDFLARE_AI_TOKEN: 't-secret', CLOUDFLARE_ACCOUNT_ID: 'c' };
 assert.deepEqual(providers(ALL).map((p) => p.id), ['groq', 'google', 'workers'], 'ordre : la meilleure d’abord');
 assert.deepEqual(providers({ ...ALL, REVUE_AI_PROVIDERS: 'workers,groq' }).map((p) => p.id), ['workers', 'groq'], 'restreindre et réordonner');
-assert.deepEqual(providers({ CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c' }).map((p) => p.model), ['@cf/meta/llama-3.3-70b-instruct-fp8-fast'], 'sans nouveau secret : comme avant');
+assert.deepEqual(providers({ CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c' }).map((p) => p.model), ['@cf/openai/gpt-oss-120b'], 'sans nouveau secret : GPT-OSS sur Workers');
+assert.equal(providers({ CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c' })[0].extra?.reasoning_effort, 'low', 'GPT-OSS par défaut : raisonnement léger');
+assert.match(providers({ CLOUDFLARE_AI_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'c', REVUE_WORKERS_MODEL: '@cf/meta/llama-3.3-70b-instruct-fp8-fast' })[0].url, /\/ai\/run\/@cf\/meta\/llama/, 'Llama reste nommable, route native');
+assert.deepEqual(providers({ ...ALL, REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' }).at(-1).extra, { reasoning_effort: 'low' }, 'GPT-OSS sur Workers : raisonnement léger');
 assert.equal(providers({ ...ALL, REVUE_WORKERS_MODEL: '@cf/openai/gpt-oss-120b' }).at(-1).url, 'https://api.cloudflare.com/client/v4/accounts/c/ai/v1/chat/completions', 'autre modèle Workers : route compatible OpenAI');
 assert.ok(estimateNeurons(4200, 1250, '@cf/openai/gpt-oss-120b') < estimateNeurons(4200, 1250) / 2, 'GPT-OSS sur Workers : moins de la moitié des neurones');
 {
