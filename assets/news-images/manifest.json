@@ -2078,16 +2078,6 @@
       "via": "origin",
       "nameKey": "06_ops_intercity_travel_mira_de_koven_690_521.png"
     },
-    "e5c3f3e9b896ed9f": {
-      "local": "assets/news-images/e5c3f3e9b896ed9f.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/10_11_greve-photo-2.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 191467,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-07T22:08:53.420Z",
-      "via": "resize-proxy",
-      "nameKey": "10_11_greve-photo-2.jpg"
-    },
     "ea0f3a951c047729": {
       "local": "assets/news-images/ea0f3a951c047729.jpg",
       "remote": "https://thelinknewspaper.ca/images/articles/_resized/WF269824.jpg",
@@ -2176,16 +2166,6 @@
       "updatedAt": "2026-12-08T17:09:14.779Z",
       "via": "resize-proxy",
       "nameKey": "auclair_photoreportage_1.jpg"
-    },
-    "514f00c5b6365f7a": {
-      "local": "assets/news-images/514f00c5b6365f7a.webp",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/20-21_noel-dans-le-parc-1.webp",
-      "host": "quartierlibre.ca",
-      "bytes": 29316,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-08T22:39:06.894Z",
-      "via": "origin",
-      "nameKey": "20-21_noel-dans-le-parc-1.webp"
     },
     "0c57868f6cefe762": {
       "local": "assets/news-images/0c57868f6cefe762.jpg",
@@ -3357,10 +3337,20 @@
       "updatedAt": "2026-12-17T05:08:56.192Z",
       "via": "disk",
       "nameKey": "20261120_011146889_ios.jpg"
+    },
+    "c02bd3fe2d9c4f05": {
+      "local": "assets/news-images/c02bd3fe2d9c4f05.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/10-11_greve-photo-3.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 102622,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-17T07:10:45.723Z",
+      "via": "photon-resize",
+      "nameKey": "10-11_greve-photo-3.jpg"
     }
   },
-  "updatedAt": "2026-12-17T05:08:56.535Z",
-  "count": 345,
+  "updatedAt": "2026-12-17T07:10:47.301Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7014,6 +7004,10 @@
     "51e38be6a7d49590": {
       "reason": "budget",
       "at": "2026-12-17T05:08:56.532Z"
+    },
+    "b3d5c04cf54eeb03": {
+      "reason": "failed",
+      "at": "2026-12-17T07:10:47.295Z"
     }
   }
 }
