@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:32:33.368Z",
+  "updatedAt": "2026-12-17T21:41:20.057Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -339,7 +339,7 @@
       ],
       "checkedAt": "2026-12-14T00:24:42.714Z",
       "verifiedWeekOf": "2026-12-07",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 37,
@@ -1115,9 +1115,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-12-17T15:32:33.368Z",
+      "checkedAt": "2026-12-17T21:41:20.057Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1728,9 +1728,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-12-17T15:32:33.368Z",
+      "checkedAt": "2026-12-17T21:41:20.057Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2588,9 +2588,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-12-17T15:32:33.368Z",
+      "checkedAt": "2026-12-17T21:41:20.057Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2984,11 +2984,11 @@
       ],
       "sources": [
         "cfak:https://www.cfak.ca/programmation/",
-        "published-page-data:https://www.cfak.ca/_nuxt/static/1796843318/programmation/payload.js"
+        "published-page-data:https://www.cfak.ca/_nuxt/static/1797529028/programmation/payload.js"
       ],
-      "checkedAt": "2026-12-17T15:32:33.368Z",
+      "checkedAt": "2026-12-17T21:41:20.057Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 58
@@ -3188,9 +3188,9 @@
       "sources": [
         "choq:https://www.choq.ca/api/graphql"
       ],
-      "checkedAt": "2026-12-17T15:32:33.368Z",
+      "checkedAt": "2026-12-17T21:41:20.057Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-17T15:32:33.368Z",
+      "attemptedAt": "2026-12-17T21:41:20.057Z",
       "id": "choq",
       "name": "CHOQ.ca",
       "coveragePercent": 16
