@@ -1,80 +1,78 @@
 {
-  "updatedAt": "2026-12-16T23:10:54.698Z",
+  "updatedAt": "2026-12-17T03:25:33.181Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+        "title": "Blasphème",
+        "source": "schedule",
+        "start": "21:30",
+        "end": "22:30",
+        "url": "https://chyz.ca/emission/blaspheme/"
       },
       "next": {
-        "title": "3600 secondes d'histoire",
+        "title": "Nocturne",
         "source": "schedule",
-        "start": "18:30",
-        "end": "19:30",
-        "url": "https://chyz.ca/emission/3600-secondes-dhistoire/"
+        "start": "22:30",
+        "end": "00:00",
+        "url": "https://chyz.ca/emission/nocturne/"
       },
       "track": "",
-      "showTitle": "Les Arshitechs du Son",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-16T23:10:20.274Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Effets sonores (reprise)",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/effets-sonores"
-      },
-      "next": {
-        "title": "Jeunesse cosmique",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
-      },
-      "track": "",
-      "showTitle": "Effets sonores (reprise)",
+      "showTitle": "Blasphème",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T23:10:33.571Z"
+      "checkedAt": "2026-12-17T03:25:01.025Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Mix Anglo",
+        "source": "schedule",
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
+      },
+      "next": {
+        "title": "La carte cadeau (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/la-carte-cadeau"
+      },
+      "track": "",
+      "showTitle": "Mix Anglo",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-17T03:25:14.177Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
+        "title": "Lo Signal - 3rd Wed Of The Week",
         "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
+        "start": "22:00",
+        "end": "00:00"
       },
       "next": {
-        "title": "Harbinger Showcase",
+        "title": "Off The Hook",
         "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
+        "start": "00:00",
+        "end": "02:00"
       },
       "track": "",
-      "showTitle": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
+      "showTitle": "Lo Signal - 3rd Wed Of The Week",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,45 +80,45 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T23:10:36.048Z"
+      "checkedAt": "2026-12-17T03:25:16.667Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The New Consonance",
+        "title": "Sippin' On Sound",
         "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/the-new-consonance"
+        "start": "22:00",
+        "end": "23:00",
+        "url": "http://www.cjlo.com/shows/sippin-on-sound"
       },
       "next": {
-        "title": "BVST",
+        "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/bvst"
+        "start": "23:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "track": "",
-      "showTitle": "The New Consonance",
+      "showTitle": "Sippin' On Sound",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T23:10:49.851Z"
+      "checkedAt": "2026-12-17T03:25:29.949Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": null,
       "next": {
-        "title": "Mangue, Goyave et Reggae (En rediffusion)",
+        "title": "Les nuits CFAK",
         "source": "schedule",
-        "start": "19:00",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
       "showTitle": "",
@@ -130,20 +128,20 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-16T23:10:51.264Z"
+      "checkedAt": "2026-12-17T03:25:30.995Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Les Amazones",
+        "title": "Opération beurre de cinoche",
         "source": "api-live",
-        "start": "19:00",
-        "end": "20:00",
-        "slug": "les-amazones"
+        "start": "11:30",
+        "end": "12:30",
+        "slug": "box-sophisme"
       },
-      "track": "Fontaines D.C. - Marianne",
+      "track": "Les Shirley - Death of Me",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -154,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-16T23:10:54.347Z"
+      "checkedAt": "2026-12-17T03:25:32.831Z"
     }
   }
 }
