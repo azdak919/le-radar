@@ -1,141 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-25:matin": {
-  "key": "2026-11-25:matin",
-  "at": "2026-11-25T12:46:23.343Z",
-  "ids": [
-   "2c86a7654331cbdf",
-   "5f701f9d775195a1",
-   "fcf8746ff3d2ff07",
-   "747658340ecee2e4"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · mercredi 25 novembre\n\n▪️ L’AELIÉS en référendum pour un regroupement avec la CADEUL — Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\n\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\n#MédiasÉtudiants",
-   "mastodon": "☀️ La une du matin du Radar · mercredi 25 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-matin/\n\n1. L’AELIÉS en référendum pour un regroupement avec la CADEUL\n✍️ Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #ULaval #Concordia #Québec",
-   "x": "☀️ La une du matin du Radar · mercredi 25 novembre\n\n▪️ L’AELIÉS en référendum pour un regroupement avec la CADEUL — Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\n\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\n#Concordia",
-   "tumblr": "☀️ La une du matin du Radar · mercredi 25 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-matin/\n\n1. L’AELIÉS en référendum pour un regroupement avec la CADEUL\n✍️ Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\n2. Canada-Union européenne : quelle suite au sommet ?\n✍️ Hermione Durocher et Raphaël Bédard · L'Exemplaire\nhttps://le-radar.ca/article/5f701f9d775195a1/\n\n3. L’Université Concordia à la croisée des chemins\n✍️ Lisa Mizan · The Link\nhttps://le-radar.ca/article/fcf8746ff3d2ff07/\n\n4. L’Université Concordia pourrait se rendre complice de violations des droits humains si ses recherches sont utilisées pour « réprimer les droits humains », a déclaré le directeur de Human Rights Watch pour l’Asie\n✍️ Aidan Raynor · The Concordian\nhttps://le-radar.ca/article/747658340ecee2e4/\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · mercredi 25 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-matin/\n\n1. L’AELIÉS en référendum pour un regroupement avec la CADEUL\n✍️ Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\n2. Canada-Union européenne : quelle suite au sommet ?\n✍️ Hermione Durocher et Raphaël Bédard · L'Exemplaire\nhttps://le-radar.ca/article/5f701f9d775195a1/\n\n3. L’Université Concordia à la croisée des chemins\n✍️ Lisa Mizan · The Link\nhttps://le-radar.ca/article/fcf8746ff3d2ff07/\n\n4. L’Université Concordia pourrait se rendre complice de violations des droits humains si ses recherches sont utilisées pour « réprimer les droits humains », a déclaré le directeur de Human Rights Watch pour l’Asie\n✍️ Aidan Raynor · The Concordian\nhttps://le-radar.ca/article/747658340ecee2e4/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nCJLO's Alternative Mega Mix · CJLO 1690AM · mer. 25 nov. · 8 h\nThe Sleepy King/Terminal 5 · CKUT 90,3 · mer. 25 nov. · 9 h\nLa 13 · CISM 89,3 · mer. 25 nov. · 9 h\nPalmarès CHOQ.ca · CHOQ.ca · mer. 25 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · mercredi 25 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-matin/\n\n1. L’AELIÉS en référendum pour un regroupement avec la CADEUL\n✍️ Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\nhttps://le-radar.ca/article/2c86a7654331cbdf/\n\n2. Canada-Union européenne : quelle suite au sommet ?\n✍️ Hermione Durocher et Raphaël Bédard · L'Exemplaire\nhttps://le-radar.ca/article/5f701f9d775195a1/\n\n3. L’Université Concordia à la croisée des chemins\n✍️ Lisa Mizan · The Link\nhttps://le-radar.ca/article/fcf8746ff3d2ff07/\n\n4. L’Université Concordia pourrait se rendre complice de violations des droits humains si ses recherches sont utilisées pour « réprimer les droits humains », a déclaré le directeur de Human Rights Watch pour l’Asie\n✍️ Aidan Raynor · The Concordian\nhttps://le-radar.ca/article/747658340ecee2e4/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nCJLO's Alternative Mega Mix · CJLO 1690AM · mer. 25 nov. · 8 h\nThe Sleepy King/Terminal 5 · CKUT 90,3 · mer. 25 nov. · 9 h\nLa 13 · CISM 89,3 · mer. 25 nov. · 9 h\nPalmarès CHOQ.ca · CHOQ.ca · mer. 25 nov. · 15 h\nLe SEIZE · CFAK 88,3 · mer. 25 nov. · 16 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #ULaval #Québec",
-   "instagram": "☀️ La une du matin du Radar · mercredi 25 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. L’AELIÉS en référendum pour un regroupement avec la CADEUL\n✍️ Marie Tremblay, cheffe de pupitre actualités. · Impact Campus\n\n2. Canada-Union européenne : quelle suite au sommet ?\n✍️ Hermione Durocher et Raphaël Bédard · L'Exemplaire\n\n3. L’Université Concordia à la croisée des chemins\n✍️ Lisa Mizan · The Link\n\n4. L’Université Concordia pourrait se rendre complice de violations des droits humains si ses recherches sont utilisées pour « réprimer les droits humains », a déclaré le directeur de Human Rights Watch pour l’Asie\n✍️ Aidan Raynor · The Concordian\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nCJLO's Alternative Mega Mix · CJLO 1690AM · 8 h\nThe Sleepy King/Terminal 5 · CKUT 90,3 · 9 h\nLa 13 · CISM 89,3 · 9 h\nPalmarès CHOQ.ca · CHOQ.ca · 15 h\nLe SEIZE · CFAK 88,3 · 16 h\n\nToute la une : le-radar.ca\n\n📸 Impact Campus\n\n#MédiasÉtudiants #ULaval #Concordia #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "impact campus",
-   "ulaval",
-   "l'exemplaire",
-   "the link",
-   "concordia"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, mercredi 25 novembre. À la une : L’AELIÉS en référendum pour un regroupement avec la CADEUL, par Marie Tremblay, cheffe de pupitre actualités., Impact Campus. Aussi : Canada-Union européenne : quelle suite au sommet ? (Hermione Durocher et Raphaël Bédard, L'Exemplaire) ; L’Université Concordia à la croisée des chemins (Lisa Mizan, The Link) ; L’Université Concordia pourrait se rendre complice de violations des droits humains si ses recherches sont utilisées pour « réprimer les droits humains », a déclaré le directeur de Human Rights Watch pour l’Asie (Aidan Raynor, The Concordian). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b68f469073e9ccbb69ec483e643c02fbe676a15e/une/2026-11-25/matin-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b68f469073e9ccbb69ec483e643c02fbe676a15e/une/2026-11-25/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-25T12:46:25.485Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n356vjqrut2i",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n356vjqrut2i"
-   },
-   "mastodon": {
-    "at": "2026-11-25T12:46:27.554Z",
-    "url": "https://piaille.fr/@leradar/117677148564916433",
-    "id": "117677148564916433"
-   },
-   "x": {
-    "at": "2026-11-25T12:46:30.430Z",
-    "id": "6b06d8a4dfcc141a2abe1270",
-    "status": ""
-   },
-   "facebook": {
-    "at": "2026-11-25T12:46:36.022Z",
-    "id": "6b06d8a62d40217a7d551b32",
-    "status": ""
-   },
-   "linkedin": {
-    "at": "2026-11-25T12:46:46.947Z",
-    "id": "6b06d8acd06905498b771d90",
-    "status": ""
-   }
-  }
- },
- "2026-11-25:soir": {
-  "key": "2026-11-25:soir",
-  "at": "2026-11-26T00:37:05.772Z",
-  "ids": [
-   "56ad86f54727f5f0",
-   "86bcaf1c57c45215",
-   "d0adb45f57fdfb9f",
-   "98f6b2367c145316"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n▪️ Porter la voix de Gaza : la c… — Louise Chonier · Quartier Libre\n\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n#MédiasÉtudiants",
-   "mastodon": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n1. Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n2. 🏈 Le Sénégal champion d’Afrique, encore\n✍️ Marc Olivier Edoine · Le Club-École\nhttps://le-radar.ca/article/86bcaf1c57c45215/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #McGill #Québec",
-   "x": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n▪️ Porter la voix de Gaza : la chance d’un journalisme éveillé… — Louise Chonier · Quartier Libre\n\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n#UdeM",
-   "tumblr": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n1. Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n2. 🏈 Le Sénégal champion d’Afrique, encore\n✍️ Marc Olivier Edoine · Le Club-École\nhttps://le-radar.ca/article/86bcaf1c57c45215/\n\n3. Que pouvons-nous vraiment savoir, même lorsque nous voyons tout ? - Le Quotidien de McGill\n✍️ Sophie Kuah · The McGill Daily\nhttps://le-radar.ca/article/d0adb45f57fdfb9f/\n\n4. La vache arrive au cinéma chinois\n✍️ Austin Witter · Le Délit\nhttps://le-radar.ca/article/98f6b2367c145316/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n1. Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n2. 🏈 Le Sénégal champion d’Afrique, encore\n✍️ Marc Olivier Edoine · Le Club-École\nhttps://le-radar.ca/article/86bcaf1c57c45215/\n\n3. Que pouvons-nous vraiment savoir, même lorsque nous voyons tout ? - Le Quotidien de McGill\n✍️ Sophie Kuah · The McGill Daily\nhttps://le-radar.ca/article/d0adb45f57fdfb9f/\n\n4. La vache arrive au cinéma chinois\n✍️ Austin Witter · Le Délit\nhttps://le-radar.ca/article/98f6b2367c145316/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nJeunesse cosmique · CISM 89,3 · mer. 25 nov. · 19 h\nBVST · CJLO 1690AM · mer. 25 nov. · 19 h\nJazz Euphorium · CKUT 90,3 · mer. 25 nov. · 20 h\nNocturne · CHYZ 94,3 · mer. 25 nov. · 22 h 30\nFolkswagen · CFAK 88,3 · jeu. 26 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revue/2026-11-25-soir/\n\n1. Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/56ad86f54727f5f0/\n\n2. 🏈 Le Sénégal champion d’Afrique, encore\n✍️ Marc Olivier Edoine · Le Club-École\nhttps://le-radar.ca/article/86bcaf1c57c45215/\n\n3. Que pouvons-nous vraiment savoir, même lorsque nous voyons tout ? - Le Quotidien de McGill\n✍️ Sophie Kuah · The McGill Daily\nhttps://le-radar.ca/article/d0adb45f57fdfb9f/\n\n4. La vache arrive au cinéma chinois\n✍️ Austin Witter · Le Délit\nhttps://le-radar.ca/article/98f6b2367c145316/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nJeunesse cosmique · CISM 89,3 · mer. 25 nov. · 19 h\nBVST · CJLO 1690AM · mer. 25 nov. · 19 h\nJazz Euphorium · CKUT 90,3 · mer. 25 nov. · 20 h\nNocturne · CHYZ 94,3 · mer. 25 nov. · 22 h 30\nFolkswagen · CFAK 88,3 · jeu. 26 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "instagram": "🌙 La une du soir du Radar · mercredi 25 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal\n✍️ Louise Chonier · Quartier Libre\n\n2. 🏈 Le Sénégal champion d’Afrique, encore\n✍️ Marc Olivier Edoine · Le Club-École\n\n3. Que pouvons-nous vraiment savoir, même lorsque nous voyons tout ? - Le Quotidien de McGill\n✍️ Sophie Kuah · The McGill Daily\n\n4. La vache arrive au cinéma chinois\n✍️ Austin Witter · Le Délit\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nJeunesse cosmique · CISM 89,3 · 19 h\nBVST · CJLO 1690AM · 19 h\nJazz Euphorium · CKUT 90,3 · 20 h\nNocturne · CHYZ 94,3 · 22 h 30\nFolkswagen · CFAK 88,3 · jeu. 26 nov. · 7 h\n\nToute la une : le-radar.ca\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #McGill #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem",
-   "le club-école",
-   "the mcgill daily",
-   "mcgill"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, mercredi 25 novembre. À la une : Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal, par Louise Chonier, Quartier Libre. Aussi : Le Sénégal champion d’Afrique, encore (Marc Olivier Edoine, Le Club-École) ; Que pouvons-nous vraiment savoir, même lorsque nous voyons tout ? - Le Quotidien de McGill (Sophie Kuah, The McGill Daily) ; La vache arrive au cinéma chinois (Austin Witter, Le Délit). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/230619e4a5480f3c87a6c1a9c489e9bba5517f48/une/2026-11-25/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/230619e4a5480f3c87a6c1a9c489e9bba5517f48/une/2026-11-25/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-26T00:37:07.886Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n36gmek55r2o",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n36gmek55r2o"
-   },
-   "mastodon": {
-    "at": "2026-11-26T00:37:09.685Z",
-    "url": "https://piaille.fr/@leradar/117679943161470119",
-    "id": "117679943161470119"
-   },
-   "x": {
-    "at": "2026-11-26T00:37:12.473Z",
-    "id": "6b077f36a791bea1b23d4b27",
-    "status": "sent"
-   },
-   "facebook": {
-    "at": "2026-11-26T00:37:16.880Z",
-    "id": "6b077f3807071a60673ef1d4",
-    "status": "sent"
-   },
-   "linkedin": {
-    "at": "2026-11-26T00:37:27.566Z",
-    "id": "6b077f3da791bea1b23d4e17",
-    "status": "sending"
-   }
-  }
- },
  "2026-11-26:matin": {
   "key": "2026-11-26:matin",
   "at": "2026-11-26T12:38:49.769Z",
@@ -999,7 +863,11 @@
   "851d610b80028fb5",
   "c54bbbcd275e820d",
   "9b788da8b00736e8",
-  "59b9fa53fb2270a5"
+  "59b9fa53fb2270a5",
+  "3bc3baa70835cde8",
+  "f3c923f63c2ca0a2",
+  "e6bbdb592b6ded9d",
+  "3665804cd6f71a9d"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3422,6 +3290,81 @@
     "at": "2026-12-16T12:37:21.813Z",
     "id": "6b2285f9510f451b2dcba4d8",
     "status": "sent"
+   }
+  }
+ },
+ "2026-12-16:soir": {
+  "key": "2026-12-16:soir",
+  "at": "2026-12-17T01:06:45.202Z",
+  "ids": [
+   "3bc3baa70835cde8",
+   "f3c923f63c2ca0a2",
+   "e6bbdb592b6ded9d",
+   "3665804cd6f71a9d"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · mercredi 16 décembre\n\n▪️ Un Noël sans débat politique, ça existe ? — Louise Chonier · Quartier Libre\n\nhttps://le-radar.ca/article/3bc3baa70835cde8/\n\n#MédiasÉtudiants #Québec",
+   "mastodon": "🌙 La une du soir du Radar · mercredi 16 décembre\n\n1. Un Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/3bc3baa70835cde8/\n\n2. Éditorial : Pour des cours à la hauteur de nos attentes !\n✍️ Élodie Bréniel, Élise Lécaudé et Juliette Fournier · Montréal Campus\nhttps://le-radar.ca/article/f3c923f63c2ca0a2/\n\n3. 🏒 Jessymaude Drapeau signe avec Victoire\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/e6bbdb592b6ded9d/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #UQAM #Québec",
+   "x": "🌙 La une du soir du Radar · mercredi 16 décembre\n\nUn Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#polqc #UdeM",
+   "tumblr": "🌙 La une du soir du Radar · mercredi 16 décembre\n\n1. Un Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/3bc3baa70835cde8/\n\n2. Éditorial : Pour des cours à la hauteur de nos attentes !\n✍️ Élodie Bréniel, Élise Lécaudé et Juliette Fournier · Montréal Campus\nhttps://le-radar.ca/article/f3c923f63c2ca0a2/\n\n3. 🏒 Jessymaude Drapeau signe avec Victoire\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/e6bbdb592b6ded9d/\n\n4. Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir\n✍️ Hannah Nobile · The Concordian\nhttps://le-radar.ca/article/3665804cd6f71a9d/\n\n📻 À l’écoute (radio étudiante) :\nSippin' On Sound · CJLO 1690AM · mer. 16 déc. · 22 h\nLo Signal - 3rd Wed Of The Week · CKUT 90,3 FM · mer. 16 déc. · 22 h\nNocturne · CHYZ 94,3 FM · mer. 16 déc. · 22 h 30\nJimmy et Neutron · CISM 89,3 FM · jeu. 17 déc. · 7 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · mercredi 16 décembre\n\n1. Un Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/3bc3baa70835cde8/\n\n2. Éditorial : Pour des cours à la hauteur de nos attentes !\n✍️ Élodie Bréniel, Élise Lécaudé et Juliette Fournier · Montréal Campus\nhttps://le-radar.ca/article/f3c923f63c2ca0a2/\n\n3. 🏒 Jessymaude Drapeau signe avec Victoire\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/e6bbdb592b6ded9d/\n\n4. Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir\n✍️ Hannah Nobile · The Concordian\nhttps://le-radar.ca/article/3665804cd6f71a9d/\n\n📻 À l’écoute (radio étudiante) :\nSippin' On Sound · CJLO 1690AM · mer. 16 déc. · 22 h\nLo Signal - 3rd Wed Of The Week · CKUT 90,3 FM · mer. 16 déc. · 22 h\nNocturne · CHYZ 94,3 FM · mer. 16 déc. · 22 h 30\nJimmy et Neutron · CISM 89,3 FM · jeu. 17 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · jeu. 17 déc. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · mercredi 16 décembre\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Un Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\nhttps://le-radar.ca/article/3bc3baa70835cde8/\n\n2. Éditorial : Pour des cours à la hauteur de nos attentes !\n✍️ Élodie Bréniel, Élise Lécaudé et Juliette Fournier · Montréal Campus\nhttps://le-radar.ca/article/f3c923f63c2ca0a2/\n\n3. 🏒 Jessymaude Drapeau signe avec Victoire\n✍️ Florence Hamel · The Concordian\nhttps://le-radar.ca/article/e6bbdb592b6ded9d/\n\n4. Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir\n✍️ Hannah Nobile · The Concordian\nhttps://le-radar.ca/article/3665804cd6f71a9d/\n\n📻 À l’écoute (radio étudiante) :\nSippin' On Sound · CJLO 1690AM · mer. 16 déc. · 22 h\nLo Signal - 3rd Wed Of The Week · CKUT 90,3 FM · mer. 16 déc. · 22 h\nNocturne · CHYZ 94,3 FM · mer. 16 déc. · 22 h 30\nJimmy et Neutron · CISM 89,3 FM · jeu. 17 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · jeu. 17 déc. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · mercredi 16 décembre\n\nUn Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\n\nAussi à la une : Éditorial : Pour des cours à la hauteur de nos attentes ! · Jessymaude Drapeau signe avec Victoire · Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · mercredi 16 décembre\n\n1. Un Noël sans débat politique, ça existe ?\n✍️ Louise Chonier · Quartier Libre\n\n2. Éditorial : Pour des cours à la hauteur de nos attentes !\n✍️ Élodie Bréniel, Élise Lécaudé et Juliette Fournier · Montréal Campus\n\n3. 🏒 Jessymaude Drapeau signe avec Victoire\n✍️ Florence Hamel · The Concordian\n\n4. Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir\n✍️ Hannah Nobile · The Concordian\n\n📻 À l’écoute (radio étudiante) :\n\nSippin' On Sound · CJLO 1690AM · 22 h\nLo Signal - 3rd Wed Of The Week · CKUT 90,3 FM · 22 h\nNocturne · CHYZ 94,3 FM · 22 h 30\nJimmy et Neutron · CISM 89,3 FM · jeu. 17 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · jeu. 17 déc. · 7 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Frédéric Deligne\n\n#MédiasÉtudiants #UdeM #UQAM #Concordia #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem",
+   "montréal campus",
+   "uqam",
+   "the concordian"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, mercredi 16 décembre. À la une : Un Noël sans débat politique, ça existe ?, par Louise Chonier, Quartier Libre. Aussi : Éditorial : Pour des cours à la hauteur de nos attentes ! (Élodie Bréniel, Élise Lécaudé et Juliette Fournier, Montréal Campus) ; Jessymaude Drapeau signe avec Victoire (Florence Hamel, The Concordian) ; Les scènes intimes de la Favorite Library offrent un foyer aux artistes locaux pour s'épanouir (Hannah Nobile, The Concordian). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/57447a60b4ac4b1240f13246f288017239134e63/une/2026-12-16/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/57447a60b4ac4b1240f13246f288017239134e63/une/2026-12-16/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/57447a60b4ac4b1240f13246f288017239134e63/une/2026-12-16/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-17T01:06:47.217Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4tc2qeu7d25",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4tc2qeu7d25"
+   },
+   "mastodon": {
+    "at": "2026-12-17T01:06:49.285Z",
+    "url": "https://piaille.fr/@leradar/117798968305083688",
+    "id": "117798968305083688"
+   },
+   "x": {
+    "at": "2026-12-17T01:06:52.146Z",
+    "id": "6b2335a9b6be098f59468eea",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-17T01:06:59.669Z",
+    "id": "6b2335ac55ab2eb5f0314f4b",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-17T01:07:17.023Z",
+    "id": "6b2335bf5124c03760f3a2dd",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-17T01:07:27.532Z",
+    "id": "6b2335c555ab2eb5f0315a6f",
+    "status": "sending"
    }
   }
  }
