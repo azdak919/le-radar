@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-17T19:39:24.633Z",
+  "updated": "2026-12-17T20:08:48.458Z",
   "total": 1426,
   "withPhoto": 1253,
   "withStock": 139,
   "withCampusBank": 120,
-  "fullyCovered": 1359,
-  "leadReadyPhotos": 1284,
-  "pageScraped": 27,
-  "photosRecovered": 27,
+  "fullyCovered": 1360,
+  "leadReadyPhotos": 1287,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 2,
-  "stockSearches": 9,
-  "stockFound": 22,
-  "campusBankFound": 20,
+  "stockSearches": 7,
+  "stockFound": 17,
+  "campusBankFound": 16,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "La femme parfaite est un objet",
-      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -33,20 +27,14 @@
       "image": null
     },
     {
-      "title": "Stingers men’s soccer team earns first win of the season",
-      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Henry_F._Hall_Building_10.jpg"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Un projet de loi à saveur de protectionnisme pour la NCAA",
-      "link": "https://lecollectif.ca/a-la-une/un-projet-de-loi-a-saveur-de-protectionnisme-pour-la-ncaa/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -61,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
