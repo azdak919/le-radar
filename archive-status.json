@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:57:42.554Z",
+  "updated": "2026-12-17T10:30:40.921Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8056,9 +8056,9 @@
   "stats": {
     "total": 1406,
     "lastRun": {
-      "saved": 3,
+      "saved": 0,
       "skipped": 0,
-      "failed": 4,
+      "failed": 3,
       "stoppedEarly": true
     }
   },
@@ -8111,8 +8111,7 @@
     "Zone Campus": {
       "host": "zonecampus.ca",
       "pages": 18,
-      "checkedAt": "2026-12-10T00:21:06.765Z",
-      "stale": true
+      "checkedAt": "2026-12-17T10:30:05.820Z"
     },
     "Exil": {
       "host": "exilecvm.wordpress.com",
@@ -8137,8 +8136,7 @@
     "Impact Campus": {
       "host": "impactcampus.ca",
       "pages": 42,
-      "checkedAt": "2026-12-07T14:10:20.567Z",
-      "stale": true
+      "checkedAt": "2026-12-17T10:30:00.208Z"
     },
     "The Concordian": {
       "host": "theconcordian.com",
