@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-17T22:07:35.849Z",
-  "total": 1429,
-  "withAuthor": 1429,
-  "mismatches": 66,
+  "updated": "2026-12-17T22:37:45.780Z",
+  "total": 1433,
+  "withAuthor": 1433,
+  "mismatches": 65,
   "ok": true,
   "samples": [
-    {
-      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
-      "link": "https://quartierlibre.ca/discussion-martine-delvaux-complaire-dans-silence/",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Carla Roche",
-      "reason": "page-byline"
-    },
     {
       "title": "Polytechnique : 37 ans plus tard, le combat continue",
       "link": "https://lecollectif.ca/societe/polytechnique-37-ans-plus-tard-le-combat-continue/",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 65
 }

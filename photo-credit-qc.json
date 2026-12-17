@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-17T22:09:38.369Z",
-  "total": 1429,
-  "withImage": 1249,
-  "withCredit": 1249,
-  "cited": 866,
-  "pending": 248,
+  "updated": "2026-12-17T22:40:27.735Z",
+  "total": 1433,
+  "withImage": 1253,
+  "withCredit": 1253,
+  "cited": 869,
+  "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 6,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
+      "title": "Risquer sa candidature à cause des réseaux sociaux",
+      "source": "La Pige",
+      "credit": "Photo : Julianne Landry",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Quand surpartager sème des embuches",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
       "cited": false,
       "method": null
+    },
+    {
+      "title": "Quelle est vraiment l’ampleur du mouvement étudiant québécois actuel ?",
+      "source": "La Pige",
+      "credit": "Photo : Juliette Pain",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Quel est l’état du système d’enseignement québécois ?",
+      "source": "La Pige",
+      "credit": "Photo : Marylène Nellya Bouanga",
+      "cited": true,
+      "method": "body-line"
     },
     {
       "title": "Que faire à Montréal en décembre ?",
