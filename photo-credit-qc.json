@@ -1,30 +1,23 @@
 {
-  "updated": "2026-12-17T16:10:26.960Z",
-  "total": 1424,
-  "withImage": 1237,
-  "withCredit": 1237,
-  "cited": 859,
-  "pending": 245,
+  "updated": "2026-12-17T17:13:10.501Z",
+  "total": 1425,
+  "withImage": 1223,
+  "withCredit": 1223,
+  "cited": 846,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 0,
-  "fallbackNew": 60,
+  "updatedCount": 1,
+  "citedNew": 1,
+  "fallbackNew": 59,
   "samples": [
     {
-      "title": "Que faire à Montréal en décembre ?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
+      "title": "Chronique : Message à tous les Français(es)",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
     }
   ]
 }
