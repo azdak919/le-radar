@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-16T23:47:17.220Z",
+  "updated": "2026-12-17T01:17:07.260Z",
   "total": 1421,
-  "withImage": 1239,
-  "withCredit": 1239,
-  "cited": 866,
-  "pending": 238,
+  "withImage": 1243,
+  "withCredit": 1243,
+  "cited": 867,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 1,
+  "checked": 58,
+  "updatedCount": 3,
   "citedNew": 1,
-  "fallbackNew": 59,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Un bébé? Pas tout de suite !",
-      "source": "Montréal Campus",
-      "credit": "Photo : Jade Trudelle",
+      "title": "Un Noël sans débat politique, ça existe ?",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Frédéric Deligne",
       "cited": true,
-      "method": "figcaption-mention"
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
     }
   ]
 }
