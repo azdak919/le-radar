@@ -3338,19 +3338,37 @@
       "via": "disk",
       "nameKey": "20261120_011146889_ios.jpg"
     },
-    "c02bd3fe2d9c4f05": {
-      "local": "assets/news-images/c02bd3fe2d9c4f05.webp",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/10-11_greve-photo-3.jpg",
+    "514f00c5b6365f7a": {
+      "local": "assets/news-images/514f00c5b6365f7a.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/20-21_noel-dans-le-parc-1.webp",
       "host": "quartierlibre.ca",
-      "bytes": 102622,
-      "contentType": "image/webp",
-      "updatedAt": "2026-12-17T07:10:45.723Z",
-      "via": "photon-resize",
-      "nameKey": "10-11_greve-photo-3.jpg"
+      "bytes": 29316,
+      "updatedAt": "2026-12-17T08:45:55.665Z",
+      "via": "disk",
+      "nameKey": "20-21_noel-dans-le-parc-1.webp"
+    },
+    "e5c3f3e9b896ed9f": {
+      "local": "assets/news-images/e5c3f3e9b896ed9f.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/10_11_greve-photo-2.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 191467,
+      "updatedAt": "2026-12-17T08:45:55.668Z",
+      "via": "disk",
+      "nameKey": "10_11_greve-photo-2.jpg"
+    },
+    "fdc9e1923de14731": {
+      "local": "assets/news-images/fdc9e1923de14731.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/image2.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 82687,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-17T08:45:55.840Z",
+      "via": "origin",
+      "nameKey": "image2.jpg"
     }
   },
-  "updatedAt": "2026-12-17T07:10:47.301Z",
-  "count": 344,
+  "updatedAt": "2026-12-17T08:45:55.846Z",
+  "count": 346,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7004,10 +7022,6 @@
     "51e38be6a7d49590": {
       "reason": "budget",
       "at": "2026-12-17T05:08:56.532Z"
-    },
-    "b3d5c04cf54eeb03": {
-      "reason": "failed",
-      "at": "2026-12-17T07:10:47.295Z"
     }
   }
 }
