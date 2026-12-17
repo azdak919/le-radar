@@ -11,26 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "63eeda217342819e": {
-      "local": "assets/news-images/63eeda217342819e.jpg",
-      "remote": "https://thelinknewspaper.ca/images/articles/_resized/HEADLINE.jpg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 249498,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:10.089Z",
-      "via": "resize-proxy",
-      "nameKey": "headline.jpg"
-    },
-    "31ff621cb45bae6e": {
-      "local": "assets/news-images/31ff621cb45bae6e.jpg",
-      "remote": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/Mirror_Lake_on_Muskoka_Line_I0021644.jpeg",
-      "host": "www.mcgilldaily.com",
-      "bytes": 200952,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:08.615Z",
-      "via": "origin",
-      "nameKey": "mirror_lake_on_muskoka_line_i0021644.jpeg"
-    },
     "97d23e97e2696bf1": {
       "local": "assets/news-images/97d23e97e2696bf1.webp",
       "remote": "https://theconcordian.com/wp-content/uploads/2026/10/P1144151RaynorAidan_2.9.2026_PSPP.PQ_.QC_.Election_Vol44.jpeg",
@@ -3354,9 +3334,29 @@
       "updatedAt": "2026-12-17T20:09:17.557Z",
       "via": "disk",
       "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
+    },
+    "28c26fe714ab0b29": {
+      "local": "assets/news-images/28c26fe714ab0b29.jpg",
+      "remote": "https://zonecampus.ca/wp-content/uploads/2026/12/Manifestion-2012-fiche-36-redim.jpg",
+      "host": "zonecampus.ca",
+      "bytes": 117364,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-17T21:39:09.828Z",
+      "via": "origin",
+      "nameKey": "manifestion-2012-fiche-36-redim.jpg"
+    },
+    "33ab171570348b60": {
+      "local": "assets/news-images/33ab171570348b60.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/20261207_002031146_iOS-scaled-e1797371635354.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 297428,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-17T21:39:09.838Z",
+      "via": "origin",
+      "nameKey": "20261207_002031146_ios-scaled-e1797371635354.jpg"
     }
   },
-  "updatedAt": "2026-12-17T21:09:24.663Z",
+  "updatedAt": "2026-12-17T21:39:11.014Z",
   "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6967,6 +6967,18 @@
     "d50b07ecb7f44311": {
       "reason": "budget",
       "at": "2026-12-17T20:41:23.516Z"
+    },
+    "06a5f6c992fb6e7f": {
+      "reason": "budget",
+      "at": "2026-12-17T21:39:11.008Z"
+    },
+    "63eeda217342819e": {
+      "reason": "budget",
+      "at": "2026-12-17T21:39:11.010Z"
+    },
+    "31ff621cb45bae6e": {
+      "reason": "budget",
+      "at": "2026-12-17T21:39:11.013Z"
     }
   }
 }
