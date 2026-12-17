@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-17T15:10:39.489Z",
+  "updated": "2026-12-17T15:23:37.967Z",
   "total": 1423,
-  "withImage": 1221,
-  "withCredit": 1221,
-  "cited": 849,
-  "pending": 239,
+  "withImage": 1236,
+  "withCredit": 1236,
+  "cited": 859,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Reading the static and exploring long COVID’s impact on the brain’s electrical rhythm",
+      "source": "The Tribune",
+      "credit": "Photo : Lilly Guilbeault",
+      "cited": true,
+      "method": "figcaption-attribution"
+    }
+  ]
 }
