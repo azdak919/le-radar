@@ -1,23 +1,51 @@
 {
-  "updated": "2026-12-17T01:17:07.260Z",
-  "total": 1421,
-  "withImage": 1243,
-  "withCredit": 1243,
-  "cited": 867,
-  "pending": 244,
+  "updated": "2026-12-17T01:26:26.465Z",
+  "total": 1423,
+  "withImage": 1255,
+  "withCredit": 1255,
+  "cited": 876,
+  "pending": 247,
   "missingHero": 0,
   "ok": false,
-  "checked": 58,
-  "updatedCount": 3,
-  "citedNew": 1,
-  "fallbackNew": 57,
+  "checked": 60,
+  "updatedCount": 7,
+  "citedNew": 5,
+  "fallbackNew": 55,
   "samples": [
     {
-      "title": "Un Noël sans débat politique, ça existe ?",
-      "source": "Quartier Libre",
-      "credit": "Illustration : Frédéric Deligne",
+      "title": "L’étau se resserre autour du don d’organes",
+      "source": "La Pige",
+      "credit": "Photo : Laury-Ann Savard",
       "cited": true,
-      "method": "figcaption-trailing-fr"
+      "method": "body-line"
+    },
+    {
+      "title": "Le consentement des familles au don d’organes recule dans la région",
+      "source": "La Pige",
+      "credit": "Photo : Laury-Ann Savard",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Changements dans les médias : quand l’IA s’invite dans les salles de nouvelles",
+      "source": "La Pige",
+      "credit": "Photo : Pivot",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Changements dans les médias : comment choisir les bons mots ?",
+      "source": "La Pige",
+      "credit": "Photo : Zachary Rivard",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un bébé? Pas tout de suite !",
+      "source": "Montréal Campus",
+      "credit": "Photo : Jade Trudelle",
+      "cited": true,
+      "method": "figcaption-mention"
     },
     {
       "title": "Que faire à Montréal en décembre ?",
