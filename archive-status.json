@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:44:48.534Z",
+  "updated": "2026-12-17T01:57:42.554Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8033,14 +8033,32 @@
       "via": "save-page-now",
       "source": "La Pige",
       "snapshot": "https://web.archive.org/web/20261216194108/https://lapige.atmjonquiere.com/2026/12/15/live-nation-le-geant-americain-qui-simpose-au-quebec/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/sinstaller-a-montreal-essentiel-pour-les-artistes/": {
+      "at": "2026-12-17T01:55:50.009Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261217015534/https://lapige.atmjonquiere.com/2026/12/15/sinstaller-a-montreal-essentiel-pour-les-artistes/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/la-culture-en-region-un-ecosysteme-qui-fait-face-a-plusieurs-enjeux/": {
+      "at": "2026-12-17T01:56:12.598Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261217015557/https://lapige.atmjonquiere.com/2026/12/15/la-culture-en-region-un-ecosysteme-qui-fait-face-a-plusieurs-enjeux/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/15/reprendre-le-controle-de-la-culture-une-scene-a-la-fois/": {
+      "at": "2026-12-17T01:56:41.565Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261217015620/https://lapige.atmjonquiere.com/2026/12/15/reprendre-le-controle-de-la-culture-une-scene-a-la-fois/"
     }
   },
   "stats": {
-    "total": 1403,
+    "total": 1406,
     "lastRun": {
-      "saved": 6,
+      "saved": 3,
       "skipped": 0,
-      "failed": 9,
+      "failed": 4,
       "stoppedEarly": true
     }
   },
@@ -8093,7 +8111,8 @@
     "Zone Campus": {
       "host": "zonecampus.ca",
       "pages": 18,
-      "checkedAt": "2026-12-10T00:21:06.765Z"
+      "checkedAt": "2026-12-10T00:21:06.765Z",
+      "stale": true
     },
     "Exil": {
       "host": "exilecvm.wordpress.com",
