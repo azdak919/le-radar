@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T05:09:14.594Z",
+  "updated": "2026-12-18T06:37:35.430Z",
   "total": 1437,
   "withAuthor": 1437,
-  "mismatches": 66,
+  "mismatches": 65,
   "ok": true,
   "samples": [
     {
@@ -94,14 +94,6 @@
       "reason": "no-author-source"
     },
     {
-      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
-      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Sonia Berman et Justin Friedberg",
-      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
-      "reason": "page-byline-overrides-rss"
-    },
-    {
       "title": "Embracing Uncertainty",
       "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
       "source": "The McGill Daily",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Mark Carney dévoile ses ambitions économiques",
+      "link": "https://lecollectif.ca/societe/politique-canadienne/mark-carney-devoile-ses-ambitions-economiques/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 65
 }
