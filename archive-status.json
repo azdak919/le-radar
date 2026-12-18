@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:02:44.767Z",
+  "updated": "2026-12-18T20:09:06.835Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8087,15 +8087,63 @@
       "via": "save-page-now",
       "source": "La Pige",
       "snapshot": "https://web.archive.org/web/20261218100150/https://lapige.atmjonquiere.com/2026/12/17/quel-est-letat-du-systeme-denseignement-quebecois/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/17/course-a-pied-le-corps-a-lepreuve-des-terrains/": {
+      "at": "2026-12-18T20:01:41.295Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261218200120/https://lapige.atmjonquiere.com/2026/12/17/course-a-pied-le-corps-a-lepreuve-des-terrains/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/17/cross-country-des-athletes-qui-courent-apres-la-reconnaissance/": {
+      "at": "2026-12-18T20:02:04.059Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261218200149/https://lapige.atmjonquiere.com/2026/12/17/cross-country-des-athletes-qui-courent-apres-la-reconnaissance/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/17/risquer-sa-candidature-a-cause-des-reseaux-sociaux/": {
+      "at": "2026-12-18T20:02:27.785Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261218200213/https://lapige.atmjonquiere.com/2026/12/17/risquer-sa-candidature-a-cause-des-reseaux-sociaux/"
+    },
+    "https://lecollectif.ca/a-la-une/un-frein-aux-boissons-energisantes/": {
+      "at": "2026-12-18T20:07:25.655Z",
+      "via": "save-page-now",
+      "source": "Le Collectif",
+      "snapshot": "https://web.archive.org/web/20261218200710/https://lecollectif.ca/a-la-une/un-frein-aux-boissons-energisantes/"
+    },
+    "https://montrealcampus.ca/2026/12/18/levaluation-de-lenseignement-reste-t-elle-lettre-morte/": {
+      "at": "2026-12-18T20:07:48.912Z",
+      "via": "save-page-now",
+      "source": "Montréal Campus",
+      "snapshot": "https://web.archive.org/web/20261218200734/https://montrealcampus.ca/2026/12/18/levaluation-de-lenseignement-reste-t-elle-lettre-morte/"
+    },
+    "https://lecollectif.ca/a-la-une/operation-nez-rouge-un-retour-sans-danger/": {
+      "at": "2026-12-18T20:08:15.285Z",
+      "via": "save-page-now",
+      "source": "Le Collectif",
+      "snapshot": "https://web.archive.org/web/20261218200800/https://lecollectif.ca/a-la-une/operation-nez-rouge-un-retour-sans-danger/"
+    },
+    "https://lecollectif.ca/a-la-une/ecj-jouera-sans-feuille-derable/": {
+      "at": "2026-12-18T20:08:37.718Z",
+      "via": "save-page-now",
+      "source": "Le Collectif",
+      "snapshot": "https://web.archive.org/web/20261218200822/https://lecollectif.ca/a-la-une/ecj-jouera-sans-feuille-derable/"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/18/la-contrebande-du-homard-met-en-peril-toute-la-legalite-du-circuit/": {
+      "at": "2026-12-18T20:09:06.835Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261218200845/https://lapige.atmjonquiere.com/2026/12/18/la-contrebande-du-homard-met-en-peril-toute-la-legalite-du-circuit/"
     }
   },
   "stats": {
-    "total": 1412,
+    "total": 1420,
     "lastRun": {
-      "saved": 3,
+      "saved": 8,
       "skipped": 0,
-      "failed": 3,
-      "stoppedEarly": true
+      "failed": 12,
+      "stoppedEarly": false
     }
   },
   "sources": {
@@ -8117,7 +8165,7 @@
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
       "pages": 235,
-      "checkedAt": "2026-12-11T11:08:34.395Z"
+      "checkedAt": "2026-12-18T20:01:10.046Z"
     },
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
@@ -8132,7 +8180,8 @@
     "Quartier Libre": {
       "host": "quartierlibre.ca",
       "pages": 40,
-      "checkedAt": "2026-12-11T11:08:22.796Z"
+      "checkedAt": "2026-12-11T11:08:22.796Z",
+      "stale": true
     },
     "The Plant": {
       "host": "theplantnews.com",
@@ -8152,7 +8201,8 @@
     "Exil": {
       "host": "exilecvm.wordpress.com",
       "pages": 1,
-      "checkedAt": "2026-12-11T11:08:28.800Z"
+      "checkedAt": "2026-12-11T11:08:28.800Z",
+      "stale": true
     },
     "The Campus": {
       "host": "thebucampus.ca",
