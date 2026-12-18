@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T02:10:57.087Z",
+  "updated": "2026-12-18T03:40:11.253Z",
   "total": 1437,
   "withImage": 1279,
   "withCredit": 1279,
-  "cited": 892,
+  "cited": 893,
   "pending": 252,
   "missingHero": 0,
   "ok": false,
@@ -12,13 +12,6 @@
   "citedNew": 1,
   "fallbackNew": 59,
   "samples": [
-    {
-      "title": "Parti Québécois extends 3% university tuition increase cap",
-      "source": "The Concordian",
-      "credit": "Photo: Sabina Bellisario-Giglio",
-      "cited": true,
-      "method": "wp-media-caption"
-    },
     {
       "title": "Que faire à Montréal en décembre ?",
       "source": "Quartier Libre",
@@ -32,6 +25,13 @@
       "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
+    },
+    {
+      "title": "Un bébé? Pas tout de suite !",
+      "source": "Montréal Campus",
+      "credit": "Photo : Jade Trudelle",
+      "cited": true,
+      "method": "figcaption-mention"
     }
   ]
 }

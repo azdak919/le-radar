@@ -2964,16 +2964,6 @@
       "via": "resize-proxy",
       "nameKey": "20261216_171422558_ios-1-1.jpg"
     },
-    "6b9c8bc6141de3d6": {
-      "local": "assets/news-images/6b9c8bc6141de3d6.gif",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/01_Ban_728x90px_Polyscope_CafeCampus_260803.gif",
-      "host": "montrealcampus.ca",
-      "bytes": 269413,
-      "contentType": "image/gif",
-      "updatedAt": "2026-12-17T02:40:15.188Z",
-      "via": "origin",
-      "nameKey": "01_ban_728x90px_polyscope_cafecampus_260803.gif"
-    },
     "a566f4affe081b00": {
       "local": "assets/news-images/a566f4affe081b00.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/parc.jpg",
@@ -3318,9 +3308,18 @@
       "updatedAt": "2026-12-18T02:09:49.696Z",
       "via": "photon-resize",
       "nameKey": "img_9078-1.jpg"
+    },
+    "43472c2adc2f741d": {
+      "local": "assets/news-images/43472c2adc2f741d.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/Bebe_JadeTrudelle.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 24948,
+      "updatedAt": "2026-12-18T03:39:00.099Z",
+      "via": "disk",
+      "nameKey": "bebe_jadetrudelle.jpg"
     }
   },
-  "updatedAt": "2026-12-18T02:09:49.700Z",
+  "updatedAt": "2026-12-18T03:39:00.136Z",
   "count": 341,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
