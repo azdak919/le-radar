@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:45:08.815Z",
+  "updatedAt": "2026-12-18T12:00:32.430Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,113 +21,114 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T05:44:40.753Z"
+      "checkedAt": "2026-12-18T11:59:56.799Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La grande ludothèque (reprise)",
+        "title": "Quartier libre",
         "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
+        "start": "07:00",
+        "end": "08:00",
+        "url": "https://cism893.ca/emissions/quartier-libre"
       },
       "next": {
-        "title": "Mix franco",
+        "title": "La collation",
         "source": "schedule",
-        "start": "01:00",
-        "end": "02:00",
-        "url": "https://cism893.ca/emissions/mix-franco"
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/mix-collation"
       },
       "track": "",
-      "showTitle": "La grande ludothèque (reprise)",
+      "showTitle": "Quartier libre",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T05:44:53.794Z"
+      "checkedAt": "2026-12-18T12:00:10.184Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "L'aire du Diable",
+        "title": "Morning Detour",
         "source": "api-live",
-        "start": "23:00",
-        "end": "01:00"
+        "start": "07:00",
+        "end": "09:00"
       },
       "next": {
-        "title": "Listen! You Smell Something?",
+        "title": "Jazz Amuck",
         "source": "api-live",
-        "start": "01:00",
-        "end": "04:00"
+        "start": "09:00",
+        "end": "11:00"
       },
       "track": "",
-      "showTitle": "L'aire du Diable",
+      "showTitle": "Morning Detour",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T05:44:56.581Z"
+      "checkedAt": "2026-12-18T12:00:19.178Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Finally Midnight",
+        "title": "Wake up Folks!",
         "source": "schedule-live",
-        "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/finally-midnight"
+        "start": "06:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/wake-up-folks"
       },
       "next": {
-        "title": "CJLO Late Night",
+        "title": "CJLO News Hour",
         "source": "schedule-live",
-        "start": "02:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+        "start": "09:00",
+        "end": "10:00",
+        "url": "http://www.cjlo.com/shows/cjlo-news-hour"
       },
       "track": "",
-      "showTitle": "Finally Midnight",
+      "showTitle": "Wake up Folks!",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T05:44:58.518Z"
+      "checkedAt": "2026-12-18T12:00:21.885Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T05:44:59.869Z"
+      "checkedAt": "2026-12-18T12:00:22.859Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +141,7 @@
         "end": "12:30",
         "slug": "box-sophisme"
       },
-      "track": "Cancer Bats - Give Me Dirt",
+      "track": "PuuubUB - MC-20261",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-18T05:45:08.464Z"
+      "checkedAt": "2026-12-18T12:00:32.080Z"
     }
   }
 }
