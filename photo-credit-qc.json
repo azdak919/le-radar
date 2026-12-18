@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T00:11:03.209Z",
-  "total": 1434,
-  "withImage": 1275,
-  "withCredit": 1275,
-  "cited": 888,
-  "pending": 249,
+  "updated": "2026-12-18T01:36:48.063Z",
+  "total": 1436,
+  "withImage": 1278,
+  "withCredit": 1278,
+  "cited": 891,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
@@ -13,9 +13,16 @@
   "fallbackNew": 58,
   "samples": [
     {
-      "title": "La Victoire de Montréal surprise à Boston",
-      "source": "Le Collectif",
-      "credit": "Photo : sports",
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Cross-country : des athlètes qui courent après la reconnaissance",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
       "cited": true,
       "method": "body-line"
     },
@@ -32,13 +39,6 @@
       "credit": "Photo : Quartier Libre",
       "cited": false,
       "method": null
-    },
-    {
-      "title": "Fou Art : un franc succès cette année à La Baie",
-      "source": "La Pige",
-      "credit": "Photo : Mathieu Bisson",
-      "cited": true,
-      "method": "body-line"
     }
   ]
 }

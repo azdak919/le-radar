@@ -11,16 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "7490ddecee78fec1": {
-      "local": "assets/news-images/7490ddecee78fec1.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/IMG_6761-1.jpeg",
-      "host": "theconcordian.com",
-      "bytes": 160150,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:05.716Z",
-      "via": "resize-proxy",
-      "nameKey": "img_6761-1.jpeg"
-    },
     "b77c63977f985bc0": {
       "local": "assets/news-images/b77c63977f985bc0.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2025/11/CSU-BY-ELECTIONS.jpg",
@@ -70,15 +60,6 @@
       "updatedAt": "2026-11-21T18:10:27.487Z",
       "via": "origin",
       "nameKey": "tiers-lieu-photo-1.jpg"
-    },
-    "2aa26da9b941c49c": {
-      "local": "assets/news-images/2aa26da9b941c49c.png",
-      "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_FRINGE_NAZA_Tolganay_Medet_690_482.png",
-      "host": "thelinknewspaper.ca",
-      "bytes": 348817,
-      "updatedAt": "2026-11-22T16:09:56.377Z",
-      "via": "disk",
-      "nameKey": "05_fringe_naza_tolganay_medet_690_482.png"
     },
     "e7cd290b049807c1": {
       "local": "assets/news-images/e7cd290b049807c1.jpg",
@@ -158,15 +139,6 @@
       "updatedAt": "2026-11-23T06:36:16.421Z",
       "via": "disk",
       "nameKey": "screenshot-2025-10-30-at-12.13.29-am.png"
-    },
-    "793e627e4bf94406": {
-      "local": "assets/news-images/793e627e4bf94406.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/KlempanEric_171126_NDPRally_Vol44_-5.jpg",
-      "host": "theconcordian.com",
-      "bytes": 76197,
-      "updatedAt": "2026-11-23T06:36:16.422Z",
-      "via": "disk",
-      "nameKey": "klempaneric_171126_ndprally_vol44_-5.jpg"
     },
     "90ea2da1431400f5": {
       "local": "assets/news-images/90ea2da1431400f5.jpg",
@@ -872,16 +844,6 @@
       "updatedAt": "2026-11-29T01:09:48.006Z",
       "via": "disk",
       "nameKey": "medecinsimage.png"
-    },
-    "327e758e97253639": {
-      "local": "assets/news-images/327e758e97253639.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-44.png",
-      "host": "leclubecole.com",
-      "bytes": 42943,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-29T06:10:37.022Z",
-      "via": "resize-proxy",
-      "nameKey": "image-44.png"
     },
     "65b8163047cd85f0": {
       "local": "assets/news-images/65b8163047cd85f0.jpg",
@@ -3228,15 +3190,6 @@
       "via": "disk",
       "nameKey": "photo-gstp-1.jpg"
     },
-    "1477266ce236d071": {
-      "local": "assets/news-images/1477266ce236d071.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/10-11_sensations-fortes_josephine.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 134849,
-      "updatedAt": "2026-12-17T15:39:25.774Z",
-      "via": "disk",
-      "nameKey": "10-11_sensations-fortes_josephine.jpg"
-    },
     "c33bf93fc28b2131": {
       "local": "assets/news-images/c33bf93fc28b2131.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/Yann_Rfd-32_900_600_90.jpg",
@@ -3335,10 +3288,30 @@
       "updatedAt": "2026-12-18T00:09:48.299Z",
       "via": "resize-proxy",
       "nameKey": "sport-la_victoire_de_montreal_surprise_a_boston-olivier_boivin-1.avif"
+    },
+    "ad7a3d278691b138": {
+      "local": "assets/news-images/ad7a3d278691b138.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/IMG_0152-scaled.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 214939,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T01:35:55.839Z",
+      "via": "resize-proxy",
+      "nameKey": "img_0152.jpeg"
+    },
+    "8de59194914a535e": {
+      "local": "assets/news-images/8de59194914a535e.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/0E8A0600-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 275167,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T01:35:56.032Z",
+      "via": "resize-proxy",
+      "nameKey": "0e8a0600.jpg"
     }
   },
-  "updatedAt": "2026-12-18T00:09:53.115Z",
-  "count": 343,
+  "updatedAt": "2026-12-18T01:36:04.598Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6573,10 +6546,6 @@
       "reason": "budget",
       "at": "2026-12-14T22:10:32.640Z"
     },
-    "166a364774d63a8c": {
-      "reason": "failed",
-      "at": "2026-12-17T01:14:36.340Z"
-    },
     "5007dc647d800cb4": {
       "reason": "budget",
       "at": "2026-12-15T18:40:02.500Z"
@@ -7076,6 +7045,34 @@
     "4cf424c2e96d52b0": {
       "reason": "budget",
       "at": "2026-12-18T00:09:53.113Z"
+    },
+    "50f82f1020330c8b": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.580Z"
+    },
+    "166a364774d63a8c": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.583Z"
+    },
+    "1477266ce236d071": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.586Z"
+    },
+    "7490ddecee78fec1": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.589Z"
+    },
+    "327e758e97253639": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.591Z"
+    },
+    "793e627e4bf94406": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.594Z"
+    },
+    "2aa26da9b941c49c": {
+      "reason": "budget",
+      "at": "2026-12-18T01:36:04.597Z"
     }
   }
 }
