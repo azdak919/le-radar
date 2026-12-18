@@ -1,25 +1,19 @@
 {
-  "updated": "2026-12-18T11:44:06.882Z",
+  "updated": "2026-12-18T13:15:00.897Z",
   "total": 1437,
-  "withPhoto": 1288,
+  "withPhoto": 1285,
   "withStock": 135,
-  "withCampusBank": 120,
-  "fullyCovered": 1394,
-  "leadReadyPhotos": 1347,
-  "pageScraped": 16,
-  "photosRecovered": 16,
+  "withCampusBank": 119,
+  "fullyCovered": 1392,
+  "leadReadyPhotos": 1345,
+  "pageScraped": 8,
+  "photosRecovered": 8,
   "imagesCleared": 2,
-  "stockSearches": 22,
-  "stockFound": 19,
-  "campusBankFound": 17,
+  "stockSearches": 8,
+  "stockFound": 16,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "“Decolonization”",
-      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -31,6 +25,12 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "La série de victoires des Sags s’arrête à trois",
+      "link": "https://lapige.atmjonquiere.com/2026/11/09/la-serie-de-victoires-des-sags-sarrete-a-trois",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-9.jpg"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
@@ -45,46 +45,16 @@
       "image": null
     },
     {
-      "title": "A moment for community solidarity with Palestine",
-      "link": "https://thelinknewspaper.ca/article/16621",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/WF269824_690_460_90.jpg"
-    },
-    {
-      "title": "Hundreds gather outside Montreal City Hall for Kraft Dinner protest",
-      "link": "https://thelinknewspaper.ca/article/16613",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/085A0492_690_460_90.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Montreal’s anti-fascist black metal festival returns for a second year",
-      "link": "https://thelinknewspaper.ca/article/16615",
+      "title": "CSU byelections fee levy campaign: Art Matters",
+      "link": "https://theconcordian.com/2026/11/csu-byelections-art-matters",
       "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/085A1487_690_460_90.jpg"
-    },
-    {
-      "title": "Stepping into Théâtre Paradoxe for VPS Student Boxing Night",
-      "link": "https://thelinknewspaper.ca/article/16622",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/DSC_0641_690_460_90.jpg"
-    },
-    {
-      "title": "Iranian diaspora theatre takes the stage at Concordia",
-      "link": "https://thelinknewspaper.ca/article/16608",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/01_Fallahi_WhereIsHere_Nov28_690_460_90.jpg"
-    },
-    {
-      "title": "Concordia campus security apprehends student following arrest",
-      "link": "https://thelinknewspaper.ca/article/16611",
-      "reason": "no-stock-match",
-      "image": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_Concordia_IMG_5725_690_460_90.jpg"
+      "image": null
     }
   ]
 }
