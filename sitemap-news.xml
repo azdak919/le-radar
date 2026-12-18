@@ -2,6 +2,14 @@
 <!-- Généré par scripts/revue/revue-run.mjs : revues des 48 dernières heures (Google News). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://le-radar.ca/revues/2026-12-17-soir/</loc>
+    <news:news>
+      <news:publication><news:name>Le Radar</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-17T19:22:00-05:00</news:publication_date>
+      <news:title>La revue du soir du jeudi 17 décembre 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://le-radar.ca/revues/2026-12-16-soir/</loc>
     <news:news>
       <news:publication><news:name>Le Radar</news:name><news:language>fr</news:language></news:publication>
@@ -15,14 +23,6 @@
       <news:publication><news:name>Le Radar</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-15T19:30:00-05:00</news:publication_date>
       <news:title>La revue du soir du mardi 15 décembre 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://le-radar.ca/revues/2026-12-15-matin/</loc>
-    <news:news>
-      <news:publication><news:name>Le Radar</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15T06:55:00-05:00</news:publication_date>
-      <news:title>La revue du matin du mardi 15 décembre 2026</news:title>
     </news:news>
   </url>
 </urlset>
