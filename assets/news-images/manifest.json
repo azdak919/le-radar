@@ -81,16 +81,6 @@
       "via": "resize-proxy",
       "nameKey": "image-29.png"
     },
-    "609d7e773659b0da": {
-      "local": "assets/news-images/609d7e773659b0da.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/HAFzHq2XUAA6FcF-edited-scaled.jpg",
-      "host": "leclubecole.com",
-      "bytes": 164409,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-22T20:08:04.178Z",
-      "via": "resize-proxy",
-      "nameKey": "hafzhq2xuaa6fcf-edited.jpg"
-    },
     "1bb0e8f17234eaff": {
       "local": "assets/news-images/1bb0e8f17234eaff.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_OPS_McGill_Law_Isobel_Budding_900_1305.png",
@@ -3301,15 +3291,6 @@
       "via": "origin",
       "nameKey": "image.png"
     },
-    "5df5508bcf99dfd3": {
-      "local": "assets/news-images/5df5508bcf99dfd3.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-8.jpg",
-      "host": "theconcordian.com",
-      "bytes": 75618,
-      "updatedAt": "2026-12-18T17:39:58.495Z",
-      "via": "disk",
-      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-8.jpg"
-    },
     "23b2a5ac60ee0541": {
       "local": "assets/news-images/23b2a5ac60ee0541.jpg",
       "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/Fleet_MTL_Dec162026204-scaled.jpeg",
@@ -3359,10 +3340,19 @@
       "updatedAt": "2026-12-18T19:38:58.259Z",
       "via": "resize-proxy",
       "nameKey": "operation-nez-rouge-facebook.jpg"
+    },
+    "1bbdbb92e7b09cbf": {
+      "local": "assets/news-images/1bbdbb92e7b09cbf.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-9.jpg",
+      "host": "theconcordian.com",
+      "bytes": 127194,
+      "updatedAt": "2026-12-18T20:39:52.980Z",
+      "via": "disk",
+      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
     }
   },
-  "updatedAt": "2026-12-18T19:38:58.285Z",
-  "count": 345,
+  "updatedAt": "2026-12-18T20:39:53.014Z",
+  "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6869,69 +6859,9 @@
       "reason": "budget",
       "at": "2026-12-17T15:22:17.640Z"
     },
-    "87949e689661a9f5": {
-      "reason": "budget",
-      "at": "2026-12-17T18:30:32.453Z"
-    },
-    "ff2a027f77211631": {
-      "reason": "budget",
-      "at": "2026-12-17T18:30:32.457Z"
-    },
     "7cf05a7d604767e7": {
       "reason": "budget",
       "at": "2026-12-17T18:30:32.461Z"
-    },
-    "b68f228ae6b1ce1d": {
-      "reason": "budget",
-      "at": "2026-12-17T18:30:32.465Z"
-    },
-    "5bd396d4e457afa0": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.469Z"
-    },
-    "15a582defe534769": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.474Z"
-    },
-    "ae56777f1a6fdc38": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.477Z"
-    },
-    "568ebdd145e2ffce": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.481Z"
-    },
-    "20e7f4e8b9cc0d90": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.485Z"
-    },
-    "c7ee27d5b0e51e4b": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.488Z"
-    },
-    "91fd472b664ad732": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.492Z"
-    },
-    "8bc5115f270474b1": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.497Z"
-    },
-    "3aebef8eeff37e65": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.501Z"
-    },
-    "8a93592c64947734": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.506Z"
-    },
-    "3c66bad9e3ec3bb3": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.509Z"
-    },
-    "ddb53bf134cefce8": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.512Z"
     },
     "c799f42dc83a4431": {
       "reason": "budget",
@@ -6944,10 +6874,6 @@
     "fafdf0a33ef79228": {
       "reason": "budget",
       "at": "2026-12-17T19:40:06.521Z"
-    },
-    "d62e6e687179b0e5": {
-      "reason": "budget",
-      "at": "2026-12-17T19:40:06.525Z"
     },
     "13150d2a762ecf9a": {
       "reason": "budget",
@@ -7236,6 +7162,10 @@
     "b77c63977f985bc0": {
       "reason": "budget",
       "at": "2026-12-18T19:38:58.283Z"
+    },
+    "609d7e773659b0da": {
+      "reason": "budget",
+      "at": "2026-12-18T20:39:53.013Z"
     }
   }
 }
