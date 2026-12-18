@@ -3350,16 +3350,6 @@
       "via": "resize-proxy",
       "nameKey": "img_0602.jpeg"
     },
-    "d0fd580b70c3a618": {
-      "local": "assets/news-images/d0fd580b70c3a618.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/20261026_190024677_iOS-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 325100,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-18T15:11:05.790Z",
-      "via": "origin",
-      "nameKey": "20261026_190024677_ios.jpg"
-    },
     "f66d2fb02f175b5f": {
       "local": "assets/news-images/f66d2fb02f175b5f.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_9646-scaled.jpg",
@@ -3370,17 +3360,27 @@
       "via": "resize-proxy",
       "nameKey": "img_9646.jpg"
     },
-    "1bbdbb92e7b09cbf": {
-      "local": "assets/news-images/1bbdbb92e7b09cbf.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-9.jpg",
+    "5df5508bcf99dfd3": {
+      "local": "assets/news-images/5df5508bcf99dfd3.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-8.jpg",
       "host": "theconcordian.com",
-      "bytes": 127194,
-      "updatedAt": "2026-12-18T15:53:24.284Z",
+      "bytes": 75618,
+      "updatedAt": "2026-12-18T16:08:59.648Z",
       "via": "disk",
-      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
+      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-8.jpg"
+    },
+    "db60b4a75a4b99a0": {
+      "local": "assets/news-images/db60b4a75a4b99a0.png",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/image.png",
+      "host": "lecollectif.ca",
+      "bytes": 182971,
+      "contentType": "image/png",
+      "updatedAt": "2026-12-18T16:09:00.117Z",
+      "via": "origin",
+      "nameKey": "image.png"
     }
   },
-  "updatedAt": "2026-12-18T15:53:24.315Z",
+  "updatedAt": "2026-12-18T16:09:00.129Z",
   "count": 347,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -7203,6 +7203,10 @@
     "39882f3a889a680e": {
       "reason": "budget",
       "at": "2026-12-18T15:11:11.101Z"
+    },
+    "d0fd580b70c3a618": {
+      "reason": "budget",
+      "at": "2026-12-18T16:09:00.125Z"
     }
   }
 }

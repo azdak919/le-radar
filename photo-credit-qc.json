@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-18T15:53:53.623Z",
-  "total": 1438,
-  "withImage": 1300,
-  "withCredit": 1300,
-  "cited": 910,
-  "pending": 256,
+  "updated": "2026-12-18T16:09:48.553Z",
+  "total": 1439,
+  "withImage": 1301,
+  "withCredit": 1301,
+  "cited": 911,
+  "pending": 257,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 1,
+  "fallbackNew": 59,
+  "samples": [
+    {
+      "title": "ÉCJ jouera sans feuille d’érable",
+      "source": "Le Collectif",
+      "credit": "Photo : @canadasportsempire (Instagram",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
