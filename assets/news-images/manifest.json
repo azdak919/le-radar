@@ -2432,16 +2432,6 @@
       "via": "disk",
       "nameKey": "media.jpg"
     },
-    "26d20587c79d5dc8": {
-      "local": "assets/news-images/26d20587c79d5dc8.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/shared-image-1.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 329177,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-14T21:09:26.396Z",
-      "via": "origin",
-      "nameKey": "shared-image-1.jpg"
-    },
     "94786b14769f55f6": {
       "local": "assets/news-images/94786b14769f55f6.jpg",
       "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/ENVIRONNEMENT_BatimentAEnergieNetteZero_Credit-China-Yu-Pexels.jpg",
@@ -3035,24 +3025,6 @@
       "via": "disk",
       "nameKey": "dsc03688.jpg"
     },
-    "4003bfe57fea9104": {
-      "local": "assets/news-images/4003bfe57fea9104.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_DeuilParSuicide_Source-Hope-Cope.jpg",
-      "host": "lecollectif.ca",
-      "bytes": 36339,
-      "updatedAt": "2026-12-17T15:22:14.889Z",
-      "via": "disk",
-      "nameKey": "societe_deuilparsuicide_source-hope-cope.jpg"
-    },
-    "28d6c81f4e3c292e": {
-      "local": "assets/news-images/28d6c81f4e3c292e.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Photo-GSTP-1-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 214162,
-      "updatedAt": "2026-12-17T15:22:14.889Z",
-      "via": "disk",
-      "nameKey": "photo-gstp-1.jpg"
-    },
     "8ad7ba119f25669a": {
       "local": "assets/news-images/8ad7ba119f25669a.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/Photo-Cours-Heelogy-Credit-photo-_-Zelia-Letullier-.jpeg",
@@ -3341,17 +3313,47 @@
       "via": "resize-proxy",
       "nameKey": "operation-nez-rouge-facebook.jpg"
     },
-    "1bbdbb92e7b09cbf": {
-      "local": "assets/news-images/1bbdbb92e7b09cbf.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-9.jpg",
+    "5df5508bcf99dfd3": {
+      "local": "assets/news-images/5df5508bcf99dfd3.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-8.jpg",
       "host": "theconcordian.com",
-      "bytes": 127194,
-      "updatedAt": "2026-12-18T20:39:52.980Z",
+      "bytes": 75618,
+      "updatedAt": "2026-12-18T22:09:25.768Z",
       "via": "disk",
-      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
+      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-8.jpg"
+    },
+    "fd227f7fe343081b": {
+      "local": "assets/news-images/fd227f7fe343081b.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/16_occupation-double.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 42987,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T22:09:25.958Z",
+      "via": "origin",
+      "nameKey": "16_occupation-double.jpg"
+    },
+    "6476b33f82a866ab": {
+      "local": "assets/news-images/6476b33f82a866ab.jpg",
+      "remote": "https://zonecampus.ca/wp-content/uploads/2026/12/0038528679_10.jpg",
+      "host": "zonecampus.ca",
+      "bytes": 289661,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T22:09:26.110Z",
+      "via": "origin",
+      "nameKey": "0038528679_10.jpg"
+    },
+    "2eccba3cef3a7ee4": {
+      "local": "assets/news-images/2eccba3cef3a7ee4.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/18-19_martine-delvaux-portrait.png",
+      "host": "quartierlibre.ca",
+      "bytes": 181754,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T22:09:27.685Z",
+      "via": "resize-proxy",
+      "nameKey": "18-19_martine-delvaux-portrait.png"
     }
   },
-  "updatedAt": "2026-12-18T20:39:53.014Z",
+  "updatedAt": "2026-12-18T22:09:27.707Z",
   "count": 344,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6899,10 +6901,6 @@
       "reason": "budget",
       "at": "2026-12-17T21:39:11.013Z"
     },
-    "2eccba3cef3a7ee4": {
-      "reason": "failed",
-      "at": "2026-12-17T22:08:55.427Z"
-    },
     "0cc7c7f7051edb11": {
       "reason": "budget",
       "at": "2026-12-17T22:39:30.764Z"
@@ -7166,6 +7164,34 @@
     "609d7e773659b0da": {
       "reason": "budget",
       "at": "2026-12-18T20:39:53.013Z"
+    },
+    "87949e689661a9f5": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.690Z"
+    },
+    "ff2a027f77211631": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.693Z"
+    },
+    "2719afd9c3e402ca": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.695Z"
+    },
+    "b68f228ae6b1ce1d": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.699Z"
+    },
+    "28d6c81f4e3c292e": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.701Z"
+    },
+    "4003bfe57fea9104": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.704Z"
+    },
+    "26d20587c79d5dc8": {
+      "reason": "budget",
+      "at": "2026-12-18T22:09:27.706Z"
     }
   }
 }
