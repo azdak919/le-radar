@@ -3370,18 +3370,28 @@
       "via": "origin",
       "nameKey": "image.png"
     },
-    "1bbdbb92e7b09cbf": {
-      "local": "assets/news-images/1bbdbb92e7b09cbf.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-9.jpg",
+    "5df5508bcf99dfd3": {
+      "local": "assets/news-images/5df5508bcf99dfd3.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_221126_FavouriteLibrary_VOL44-8.jpg",
       "host": "theconcordian.com",
-      "bytes": 127194,
-      "updatedAt": "2026-12-18T17:09:02.355Z",
+      "bytes": 75618,
+      "updatedAt": "2026-12-18T17:39:58.495Z",
       "via": "disk",
-      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-9.jpg"
+      "nameKey": "hannahnobile_221126_favouritelibrary_vol44-8.jpg"
+    },
+    "064dba47b70cb096": {
+      "local": "assets/news-images/064dba47b70cb096.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/10/22_jeux-videos.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 275035,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T17:39:58.815Z",
+      "via": "origin",
+      "nameKey": "22_jeux-videos.jpeg"
     }
   },
-  "updatedAt": "2026-12-18T17:09:02.396Z",
-  "count": 347,
+  "updatedAt": "2026-12-18T17:40:00.382Z",
+  "count": 348,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7207,6 +7217,30 @@
     "d0fd580b70c3a618": {
       "reason": "budget",
       "at": "2026-12-18T16:09:00.125Z"
+    },
+    "0643aa7bb9059a64": {
+      "reason": "failed",
+      "at": "2026-12-18T17:39:58.686Z"
+    },
+    "997a9d263b13c703": {
+      "reason": "budget",
+      "at": "2026-12-18T17:40:00.365Z"
+    },
+    "08c687fe51942fcb": {
+      "reason": "budget",
+      "at": "2026-12-18T17:40:00.369Z"
+    },
+    "9899259d309e64fc": {
+      "reason": "budget",
+      "at": "2026-12-18T17:40:00.372Z"
+    },
+    "52b3b173fc6c8e5b": {
+      "reason": "budget",
+      "at": "2026-12-18T17:40:00.376Z"
+    },
+    "4c62b76b1492bda6": {
+      "reason": "budget",
+      "at": "2026-12-18T17:40:00.380Z"
     }
   }
 }
