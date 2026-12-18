@@ -1,218 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-26:matin": {
-  "key": "2026-11-26:matin",
-  "at": "2026-11-26T12:38:49.769Z",
-  "ids": [
-   "61e3d980bee0740d",
-   "d27de41d19be4d57",
-   "63c112abc264db0a",
-   "90372ae971cb8c2c"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · jeudi 26 novembre\n\n▪️ Le geai moqueur parmi nous — Rose Langlois · Le Délit\n▪️ Le Projet Sapin des Fêtes de retour à l’UdeS — Frédérique Maysenhoelder · Le Collectif\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "☀️ La une du matin du Radar · jeudi 26 novembre\n\n1. Le geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\nhttps://le-radar.ca/article/61e3d980bee0740d/\n\n2. Le Projet Sapin des Fêtes de retour à l’UdeS\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/d27de41d19be4d57/\n\n3. L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève\n✍️ Sonia Berman et Justin Friedberg · The McGill Daily\nhttps://le-radar.ca/article/63c112abc264db0a/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #McGill #UdeS #Québec",
-   "x": "☀️ La une du matin du Radar · jeudi 26 novembre\n\nLe geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#McGill #Montréal",
-   "tumblr": "☀️ La une du matin du Radar · jeudi 26 novembre\n\n1. Le geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\nhttps://le-radar.ca/article/61e3d980bee0740d/\n\n2. Le Projet Sapin des Fêtes de retour à l’UdeS\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/d27de41d19be4d57/\n\n3. L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève\n✍️ Sonia Berman et Justin Friedberg · The McGill Daily\nhttps://le-radar.ca/article/63c112abc264db0a/\n\n4. Vendre sa personnalité pour payer un stage ?\n✍️ Lana Ladki · Quartier Libre\nhttps://le-radar.ca/article/90372ae971cb8c2c/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · jeudi 26 novembre\n\n1. Le geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\nhttps://le-radar.ca/article/61e3d980bee0740d/\n\n2. Le Projet Sapin des Fêtes de retour à l’UdeS\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/d27de41d19be4d57/\n\n3. L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève\n✍️ Sonia Berman et Justin Friedberg · The McGill Daily\nhttps://le-radar.ca/article/63c112abc264db0a/\n\n4. Vendre sa personnalité pour payer un stage ?\n✍️ Lana Ladki · Quartier Libre\nhttps://le-radar.ca/article/90372ae971cb8c2c/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nPalmarès CFAK · CFAK 88,3 · jeu. 26 nov. · 8 h\nPrésentement à l'écoute · CISM 89,3 · jeu. 26 nov. · 10 h\nDemocracy Now · CJLO 1690AM · jeu. 26 nov. · 10 h\nOnde de CHOQ · CHOQ.ca · jeu. 26 nov. · 13 h\nPositive Vibes · CKUT 90,3 · jeu. 26 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · jeudi 26 novembre\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Le geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\nhttps://le-radar.ca/article/61e3d980bee0740d/\n\n2. Le Projet Sapin des Fêtes de retour à l’UdeS\n✍️ Frédérique Maysenhoelder · Le Collectif\nhttps://le-radar.ca/article/d27de41d19be4d57/\n\n3. L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève\n✍️ Sonia Berman et Justin Friedberg · The McGill Daily\nhttps://le-radar.ca/article/63c112abc264db0a/\n\n4. Vendre sa personnalité pour payer un stage ?\n✍️ Lana Ladki · Quartier Libre\nhttps://le-radar.ca/article/90372ae971cb8c2c/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nPalmarès CFAK · CFAK 88,3 · jeu. 26 nov. · 8 h\nPrésentement à l'écoute · CISM 89,3 · jeu. 26 nov. · 10 h\nDemocracy Now · CJLO 1690AM · jeu. 26 nov. · 10 h\nOnde de CHOQ · CHOQ.ca · jeu. 26 nov. · 13 h\nPositive Vibes · CKUT 90,3 · jeu. 26 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "☀️ La une du matin du Radar · jeudi 26 novembre\n\nLe geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\n\nAussi à la une : Le Projet Sapin des Fêtes de retour à l’UdeS · L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève · Vendre sa personnalité pour payer un stage ?\n\nhttps://le-radar.ca/",
-   "instagram": "☀️ La une du matin du Radar · jeudi 26 novembre\n\n1. Le geai moqueur parmi nous\n✍️ Rose Langlois · Le Délit\n\n2. Le Projet Sapin des Fêtes de retour à l’UdeS\n✍️ Frédérique Maysenhoelder · Le Collectif\n\n3. L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève\n✍️ Sonia Berman et Justin Friedberg · The McGill Daily\n\n4. Vendre sa personnalité pour payer un stage ?\n✍️ Lana Ladki · Quartier Libre\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · 18 h\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nPalmarès CFAK · CFAK 88,3 · 8 h\nPrésentement à l'écoute · CISM 89,3 · 10 h\nDemocracy Now · CJLO 1690AM · 10 h\nOnde de CHOQ · CHOQ.ca · 13 h\nPositive Vibes · CKUT 90,3 · 15 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Ana Camila Torchia et Félix Fournier\n\n#MédiasÉtudiants #McGill #UdeS #UdeM #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "le délit",
-   "mcgill",
-   "le collectif",
-   "udes",
-   "the mcgill daily"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, jeudi 26 novembre. À la une : Le geai moqueur parmi nous, par Rose Langlois, Le Délit. Aussi : Le Projet Sapin des Fêtes de retour à l’UdeS (Frédérique Maysenhoelder, Le Collectif) ; L'Association des professeurs de la Faculté des arts de McGill (AMPFA) confirme une grève (Sonia Berman et Justin Friedberg, The McGill Daily) ; Vendre sa personnalité pour payer un stage ? (Lana Ladki, Quartier Libre). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b63cd0e3a764bbbd8e125c2b142a4d48abe97186/une/2026-11-26/matin-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b63cd0e3a764bbbd8e125c2b142a4d48abe97186/une/2026-11-26/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-26T12:38:51.315Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n37owwd7xi25",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n37owwd7xi25"
-   },
-   "mastodon": {
-    "at": "2026-11-26T12:38:53.409Z",
-    "url": "https://piaille.fr/@leradar/117682781113659584",
-    "id": "117682781113659584"
-   },
-   "x": {
-    "at": "2026-11-26T12:38:56.344Z",
-    "id": "6b08285e4aca0afdbb9b750f",
-    "status": "sent"
-   },
-   "facebook": {
-    "at": "2026-11-26T12:39:02.799Z",
-    "id": "6b082860b21b5d99c5cc4496",
-    "status": "sent"
-   },
-   "linkedin": {
-    "at": "2026-11-26T12:39:13.643Z",
-    "id": "6b082867c2de4fa232141303",
-    "status": "sending"
-   },
-   "threads": {
-    "at": "2026-11-26T12:39:23.214Z",
-    "id": "6b0828711ee5febf3edeecc5",
-    "status": "sent"
-   }
-  }
- },
- "2026-11-26:jourdematch": {
-  "key": "2026-11-26:jourdematch",
-  "at": "2026-11-26T16:31:35.762Z",
-  "ids": [],
-  "texts": {
-   "bluesky": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 18 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "x": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\nhttps://le-radar.ca/",
-   "tumblr": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 18 h\n🏀 Basketball (H) · Redbirds (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 20 h\n🏀 Basketball (H) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 20 h\n🏀 Basketball (F) · Couguars (Chicoutimi) reçoit Gaillards (Cégep de Jonquière) · jeu. 26 nov. · 20 h\n\n📻 À l’écoute (radio étudiante) :\nÀ nous le futur · CFAK 88,3 FM · jeu. 26 nov. · 11 h\nLe palmarès · CISM 89,3 FM · jeu. 26 nov. · 13 h\nWhat's Happening in NDG · CJLO 1690AM · jeu. 26 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · jeu. 26 nov. · 13 h\nPositive Vibes · CKUT 90,3 FM · jeu. 26 nov. · 15 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 18 h\n🏀 Basketball (H) · Redbirds (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 20 h\n🏀 Basketball (H) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 20 h\n🏀 Basketball (F) · Couguars (Chicoutimi) reçoit Gaillards (Cégep de Jonquière) · jeu. 26 nov. · 20 h\n\n📻 À l’écoute (radio étudiante) :\nÀ nous le futur · CFAK 88,3 FM · jeu. 26 nov. · 11 h\nLe palmarès · CISM 89,3 FM · jeu. 26 nov. · 13 h\nWhat's Happening in NDG · CJLO 1690AM · jeu. 26 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · jeu. 26 nov. · 13 h\nPositive Vibes · CKUT 90,3 FM · jeu. 26 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🏟️ Jour de match du Radar · jeudi 26 novembre\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 18 h\n🏀 Basketball (H) · Redbirds (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 20 h\n🏀 Basketball (H) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 20 h\n🏀 Basketball (F) · Couguars (Chicoutimi) reçoit Gaillards (Cégep de Jonquière) · jeu. 26 nov. · 20 h\n\n📻 À l’écoute (radio étudiante) :\nÀ nous le futur · CFAK 88,3 FM · jeu. 26 nov. · 11 h\nLe palmarès · CISM 89,3 FM · jeu. 26 nov. · 13 h\nWhat's Happening in NDG · CJLO 1690AM · jeu. 26 nov. · 13 h\nOnde de CHOQ · CHOQ.ca · jeu. 26 nov. · 13 h\nPositive Vibes · CKUT 90,3 FM · jeu. 26 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · jeu. 26 nov. · 18 h\n🏀 Basketball (H) · Redbirds (McGill) reçoit Stingers (Concordia) · jeu. 26 nov. · 20 h\n\nhttps://le-radar.ca/",
-   "instagram": "🏟️ Jour de match du Radar · jeudi 26 novembre\n\nLes matchs du sport étudiant aujourd’hui\nAujourd’hui sur les terrains du sport étudiant, et à l’écoute des radios étudiantes.\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (F) · Martlets (McGill) reçoit Stingers (Concordia) · 18 h\n🏀 Basketball (F) · Citadins (UQAM) visite Gaiters (Bishop’s) · 18 h\n🏀 Basketball (H) · Redbirds (McGill) reçoit Stingers (Concordia) · 20 h\n🏀 Basketball (H) · Citadins (UQAM) visite Gaiters (Bishop’s) · 20 h\n🏀 Basketball (F) · Couguars (Chicoutimi) reçoit Gaillards (Cégep de Jonquière) · 20 h\n\n📻 À l’écoute (radio étudiante) :\n\nÀ nous le futur · CFAK 88,3 FM · 11 h\nLe palmarès · CISM 89,3 FM · 13 h\nWhat's Happening in NDG · CJLO 1690AM · 13 h\nOnde de CHOQ · CHOQ.ca · 13 h\nPositive Vibes · CKUT 90,3 FM · 15 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #Québec #VieÉtudiante"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités"
-  ],
-  "alt": "Affiche « Jour de match » du Radar, jeudi 26 novembre. À la une : Les matchs du sport étudiant aujourd’hui, par . Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/890a6315b890f16f72c49eb139cbed5a5dbac7d2/une/2026-11-26/jourdematch-portrait.jpg",
-   "story": "https://raw.githubusercontent.com/azdak919/le-radar/890a6315b890f16f72c49eb139cbed5a5dbac7d2/une/2026-11-26/jourdematch-story.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/890a6315b890f16f72c49eb139cbed5a5dbac7d2/une/2026-11-26/jourdematch-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-26T16:31:37.892Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3a3x5hhzi2g",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3a3x5hhzi2g"
-   },
-   "mastodon": {
-    "at": "2026-11-26T16:31:39.524Z",
-    "url": "https://piaille.fr/@leradar/117683696398284397",
-    "id": "117683696398284397"
-   },
-   "x": {
-    "at": "2026-11-26T16:31:42.594Z",
-    "id": "6b085eec0fa46ab04fd5fa67",
-    "status": "sent"
-   },
-   "facebook": {
-    "at": "2026-11-26T16:31:47.027Z",
-    "id": "6b085eee9f3ae7d165803e68",
-    "status": "sent"
-   },
-   "linkedin": {
-    "at": "2026-11-26T16:31:57.644Z",
-    "id": "6b085ef3783dfaf962b269ed",
-    "status": "sending"
-   },
-   "threads": {
-    "at": "2026-11-26T16:32:06.062Z",
-    "id": "6b085efd16d047f1fa6dbab5",
-    "status": "sent"
-   },
-   "facebook-story": {
-    "at": "2026-11-26T16:32:27.453Z",
-    "id": "6b085f114e32cfdd2307aefc",
-    "status": "sending"
-   },
-   "instagram-story": {
-    "at": "2026-11-26T16:32:37.903Z",
-    "id": "6b085f1b783dfaf962b27980",
-    "status": "sending"
-   }
-  }
- },
- "2026-11-26:soir": {
-  "key": "2026-11-26:soir",
-  "at": "2026-11-27T01:07:20.375Z",
-  "ids": [
-   "d034b5575c8d2796",
-   "c27e28cb3c9c19df",
-   "fcf8736ff3d2fd54",
-   "d5ceb586d2ab08f3"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\n▪️ Juste une visite – pour les q… — Lorin Kamaci · The McGill Daily\n\nhttps://le-radar.ca/article/d034b5575c8d2796/\n\n#MédiasÉtudiants",
-   "mastodon": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\n1. Juste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\nhttps://le-radar.ca/article/d034b5575c8d2796/\n\n2. Un nouveau défi commence : le PSG fait match nul face à la Roma\n✍️ Axel Kapwasa · Le Club-École\nhttps://le-radar.ca/article/c27e28cb3c9c19df/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #McGill #Concordia #Québec",
-   "x": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\nJuste une visite – pour les quatre proc…\n✍️ Lorin Kamaci · The McGill Daily\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#McGill",
-   "tumblr": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\n1. Juste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\nhttps://le-radar.ca/article/d034b5575c8d2796/\n\n2. Un nouveau défi commence : le PSG fait match nul face à la Roma\n✍️ Axel Kapwasa · Le Club-École\nhttps://le-radar.ca/article/c27e28cb3c9c19df/\n\n3. Cinema Politica projette un documentaire sur Jocelyne Saab\n✍️ James Bossinakis · The Link\nhttps://le-radar.ca/article/fcf8736ff3d2fd54/\n\n4. Levée de cours au Cégep de Chicoutimi : 200 étudiants réclament des stages rémunérés en santé\n✍️ Félix Parenteau · La Pige\nhttps://le-radar.ca/article/d5ceb586d2ab08f3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) 61-50 Stingers (Concordia) · Final · jeu. 26 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\n1. Juste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\nhttps://le-radar.ca/article/d034b5575c8d2796/\n\n2. Un nouveau défi commence : le PSG fait match nul face à la Roma\n✍️ Axel Kapwasa · Le Club-École\nhttps://le-radar.ca/article/c27e28cb3c9c19df/\n\n3. Cinema Politica projette un documentaire sur Jocelyne Saab\n✍️ James Bossinakis · The Link\nhttps://le-radar.ca/article/fcf8736ff3d2fd54/\n\n4. Levée de cours au Cégep de Chicoutimi : 200 étudiants réclament des stages rémunérés en santé\n✍️ Félix Parenteau · La Pige\nhttps://le-radar.ca/article/d5ceb586d2ab08f3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) 61-50 Stingers (Concordia) · Final · jeu. 26 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 78-66 Citadins (UQAM) · Final · jeu. 26 nov.\n🏒 Hockey (F) · Stingers (Concordia) visite Carabins (UdeM) · ven. 27 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nLe grand maître des jeux · CHOQ.ca · jeu. 26 nov. · 21 h\nMix Anglo · CISM 89,3 FM · jeu. 26 nov. · 21 h\nCrooch Control · CHYZ 94,3 FM · jeu. 26 nov. · 21 h\nHow Did We Get Here? · CJLO 1690AM · jeu. 26 nov. · 22 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Juste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\nhttps://le-radar.ca/article/d034b5575c8d2796/\n\n2. Un nouveau défi commence : le PSG fait match nul face à la Roma\n✍️ Axel Kapwasa · Le Club-École\nhttps://le-radar.ca/article/c27e28cb3c9c19df/\n\n3. Cinema Politica projette un documentaire sur Jocelyne Saab\n✍️ James Bossinakis · The Link\nhttps://le-radar.ca/article/fcf8736ff3d2fd54/\n\n4. Levée de cours au Cégep de Chicoutimi : 200 étudiants réclament des stages rémunérés en santé\n✍️ Félix Parenteau · La Pige\nhttps://le-radar.ca/article/d5ceb586d2ab08f3/\n\n🏟️ Sport étudiant :\n🏀 Basketball (F) · Martlets (McGill) 61-50 Stingers (Concordia) · Final · jeu. 26 nov.\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final · mar. 24 nov.\n🏀 Basketball (F) · Gaiters (Bishop’s) 78-66 Citadins (UQAM) · Final · jeu. 26 nov.\n🏒 Hockey (F) · Stingers (Concordia) visite Carabins (UdeM) · ven. 27 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\nLe grand maître des jeux · CHOQ.ca · jeu. 26 nov. · 21 h\nMix Anglo · CISM 89,3 FM · jeu. 26 nov. · 21 h\nCrooch Control · CHYZ 94,3 FM · jeu. 26 nov. · 21 h\nHow Did We Get Here? · CJLO 1690AM · jeu. 26 nov. · 22 h\nYou Need A Heart To Live 2 · CKUT 90,3 FM · jeu. 26 nov. · 23 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-26-soir/\n\nJuste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\n\nAussi à la une : Un nouveau défi commence : le PSG fait match nul face à la Roma · Cinema Politica projette un documentaire sur Jocelyne Saab\n\nhttps://le-radar.ca/",
-   "instagram": "🌙 La une du soir du Radar · jeudi 26 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Juste une visite – pour les quatre prochaines années\n✍️ Lorin Kamaci · The McGill Daily\n\n2. Un nouveau défi commence : le PSG fait match nul face à la Roma\n✍️ Axel Kapwasa · Le Club-École\n\n3. Cinema Politica projette un documentaire sur Jocelyne Saab\n✍️ James Bossinakis · The Link\n\n4. Levée de cours au Cégep de Chicoutimi : 200 étudiants réclament des stages rémunérés en santé\n✍️ Félix Parenteau · La Pige\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (F) · Martlets (McGill) 61-50 Stingers (Concordia) · Final\n🏐 Volleyball (F) · Nomades (Montmorency) 2-0 Aigles (Ahuntsic) · Final\n🏀 Basketball (F) · Gaiters (Bishop’s) 78-66 Citadins (UQAM) · Final\n🏒 Hockey (F) · Stingers (Concordia) visite Carabins (UdeM) · ven. 27 nov.\n🏐 Volleyball (F) · Carabins (UdeM) reçoit Rouge et Or (ULaval) · ven. 27 nov. · 18 h\n\n📻 À l’écoute (radio étudiante) :\n\nLe grand maître des jeux · CHOQ.ca · 21 h\nMix Anglo · CISM 89,3 FM · 21 h\nCrooch Control · CHYZ 94,3 FM · 21 h\nHow Did We Get Here? · CJLO 1690AM · 22 h\nYou Need A Heart To Live 2 · CKUT 90,3 FM · 23 h\n\nToute la une : le-radar.ca\n\n📸 The McGill Daily\n\n#MédiasÉtudiants #McGill #Concordia #CégepDeJonquière #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the mcgill daily",
-   "mcgill",
-   "le club-école",
-   "the link",
-   "concordia"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, jeudi 26 novembre. À la une : Juste une visite – pour les quatre prochaines années, par Lorin Kamaci, The McGill Daily. Aussi : Un nouveau défi commence : le PSG fait match nul face à la Roma (Axel Kapwasa, Le Club-École) ; Cinema Politica projette un documentaire sur Jocelyne Saab (James Bossinakis, The Link) ; Levée de cours au Cégep de Chicoutimi : 200 étudiants réclament des stages rémunérés en santé (Félix Parenteau, La Pige). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/0629be541971429f675e1bad50b9a4f1e39490c6/une/2026-11-26/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/0629be541971429f675e1bad50b9a4f1e39490c6/une/2026-11-26/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-27T01:07:22.475Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3ayrepzk42n",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3ayrepzk42n"
-   },
-   "mastodon": {
-    "at": "2026-11-27T01:07:24.164Z",
-    "url": "https://piaille.fr/@leradar/117685724384576553",
-    "id": "117685724384576553"
-   },
-   "x": {
-    "at": "2026-11-27T01:07:26.765Z",
-    "id": "6b08d7cc9131f7416c609cd3",
-    "status": "sent"
-   },
-   "threads": {
-    "at": "2026-11-27T01:07:37.251Z",
-    "id": "6b08d7cf8899c4e77904ce51",
-    "status": "sending"
-   }
-  }
- },
  "2026-11-27:matin": {
   "key": "2026-11-27:matin",
   "at": "2026-11-27T12:39:48.461Z",
@@ -871,7 +658,11 @@
   "1709b35f15220348",
   "136aef260e830c92",
   "5c4e68e95df51d34",
-  "9ab1c85098ad535a"
+  "9ab1c85098ad535a",
+  "6bec3b2fd85b2a3b",
+  "adadfe014adf44dd",
+  "85fbe1f671084e8e",
+  "706173c03d13236e"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3463,6 +3254,81 @@
     "at": "2026-12-17T12:51:54.611Z",
     "id": "6b23dae32e1d1485994994b6",
     "status": "sent"
+   }
+  }
+ },
+ "2026-12-17:soir": {
+  "key": "2026-12-17:soir",
+  "at": "2026-12-18T01:07:05.232Z",
+  "ids": [
+   "6bec3b2fd85b2a3b",
+   "adadfe014adf44dd",
+   "85fbe1f671084e8e",
+   "706173c03d13236e"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\n▪️ Risquer sa candidature à cause des rése… — Julianne Landry · La Pige\n\nhttps://le-radar.ca/article/6bec3b2fd85b2a3b/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\n1. Risquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\nhttps://le-radar.ca/article/6bec3b2fd85b2a3b/\n\n2. Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »\n✍️ Carla Roche · Quartier Libre\nhttps://le-radar.ca/article/adadfe014adf44dd/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #CégepDeJonquière #UQAM #Québec",
+   "x": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\nRisquer sa candidature à cause des rése…\n✍️ Julianne Landry · La Pige\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#CégepDeJonquière",
+   "tumblr": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\n1. Risquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\nhttps://le-radar.ca/article/6bec3b2fd85b2a3b/\n\n2. Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »\n✍️ Carla Roche · Quartier Libre\nhttps://le-radar.ca/article/adadfe014adf44dd/\n\n3. Les stages non rémunérés : vers un projet de grève à l’UQTR ?\n✍️ Lia Hoffman · Zone Campus\nhttps://le-radar.ca/article/85fbe1f671084e8e/\n\n4. Danse heels : Prendre sa place depuis ses talons hauts\n✍️ Zéllia Letullier · Montréal Campus\nhttps://le-radar.ca/article/706173c03d13236e/\n\n📻 À l’écoute (radio étudiante) :\nHow Did We Get Here? · CJLO 1690AM · jeu. 17 déc. · 22 h\nL'aire du Diable · CKUT 90,3 FM · jeu. 17 déc. · 23 h\nQuartier libre · CISM 89,3 FM · ven. 18 déc. · 7 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\n1. Risquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\nhttps://le-radar.ca/article/6bec3b2fd85b2a3b/\n\n2. Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »\n✍️ Carla Roche · Quartier Libre\nhttps://le-radar.ca/article/adadfe014adf44dd/\n\n3. Les stages non rémunérés : vers un projet de grève à l’UQTR ?\n✍️ Lia Hoffman · Zone Campus\nhttps://le-radar.ca/article/85fbe1f671084e8e/\n\n4. Danse heels : Prendre sa place depuis ses talons hauts\n✍️ Zéllia Letullier · Montréal Campus\nhttps://le-radar.ca/article/706173c03d13236e/\n\n📻 À l’écoute (radio étudiante) :\nHow Did We Get Here? · CJLO 1690AM · jeu. 17 déc. · 22 h\nL'aire du Diable · CKUT 90,3 FM · jeu. 17 déc. · 23 h\nQuartier libre · CISM 89,3 FM · ven. 18 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · ven. 18 déc. · 7 h\nVendredi Nostalgie · CHYZ 94,3 FM · ven. 18 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Risquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\nhttps://le-radar.ca/article/6bec3b2fd85b2a3b/\n\n2. Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »\n✍️ Carla Roche · Quartier Libre\nhttps://le-radar.ca/article/adadfe014adf44dd/\n\n3. Les stages non rémunérés : vers un projet de grève à l’UQTR ?\n✍️ Lia Hoffman · Zone Campus\nhttps://le-radar.ca/article/85fbe1f671084e8e/\n\n4. Danse heels : Prendre sa place depuis ses talons hauts\n✍️ Zéllia Letullier · Montréal Campus\nhttps://le-radar.ca/article/706173c03d13236e/\n\n📻 À l’écoute (radio étudiante) :\nHow Did We Get Here? · CJLO 1690AM · jeu. 17 déc. · 22 h\nL'aire du Diable · CKUT 90,3 FM · jeu. 17 déc. · 23 h\nQuartier libre · CISM 89,3 FM · ven. 18 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · ven. 18 déc. · 7 h\nVendredi Nostalgie · CHYZ 94,3 FM · ven. 18 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-17-soir/\n\nRisquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\n\nAussi à la une : Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence » · Les stages non rémunérés : vers un projet de grève à l’UQTR ? · Danse heels : Prendre sa place depuis ses talons hauts\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · jeudi 17 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Risquer sa candidature à cause des réseaux sociaux\n✍️ Julianne Landry · La Pige\n\n2. Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »\n✍️ Carla Roche · Quartier Libre\n\n3. Les stages non rémunérés : vers un projet de grève à l’UQTR ?\n✍️ Lia Hoffman · Zone Campus\n\n4. Danse heels : Prendre sa place depuis ses talons hauts\n✍️ Zéllia Letullier · Montréal Campus\n\n📻 À l’écoute (radio étudiante) :\n\nHow Did We Get Here? · CJLO 1690AM · 22 h\nL'aire du Diable · CKUT 90,3 FM · 23 h\nQuartier libre · CISM 89,3 FM · ven. 18 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · ven. 18 déc. · 7 h\nVendredi Nostalgie · CHYZ 94,3 FM · ven. 18 déc. · 8 h\n\nToute la une : le-radar.ca\n\n📸 Julianne Landry\n\n#MédiasÉtudiants #CégepDeJonquière #UQAM #UQTR #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "la pige",
+   "cégepdejonquière",
+   "quartier libre",
+   "uqam",
+   "zone campus"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, jeudi 17 décembre. À la une : Risquer sa candidature à cause des réseaux sociaux, par Julianne Landry, La Pige. Aussi : Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence » (Carla Roche, Quartier Libre) ; Les stages non rémunérés : vers un projet de grève à l’UQTR ? (Lia Hoffman, Zone Campus) ; Danse heels : Prendre sa place depuis ses talons hauts (Zéllia Letullier, Montréal Campus). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/4a18141c2e8eb95e3b19d2b7167247b1745e2482/une/2026-12-17/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/4a18141c2e8eb95e3b19d2b7167247b1745e2482/une/2026-12-17/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/4a18141c2e8eb95e3b19d2b7167247b1745e2482/une/2026-12-17/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-18T01:07:07.963Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n4vskbkv4n25",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n4vskbkv4n25"
+   },
+   "mastodon": {
+    "at": "2026-12-18T01:07:09.997Z",
+    "url": "https://piaille.fr/@leradar/117804631974591798",
+    "id": "117804631974591798"
+   },
+   "x": {
+    "at": "2026-12-18T01:07:12.877Z",
+    "id": "6b24873e51188606e604f5b8",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-18T01:07:23.454Z",
+    "id": "6b248741c0c7ba1de169aa02",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-18T01:07:40.246Z",
+    "id": "6b24875651188606e604fc97",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-18T01:07:50.779Z",
+    "id": "6b24875cfe56bf747cdbc25a",
+    "status": "sending"
    }
   }
  }
