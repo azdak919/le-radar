@@ -1,15 +1,44 @@
 {
-  "updated": "2026-12-17T22:48:48.167Z",
-  "total": 1433,
-  "withImage": 1253,
-  "withCredit": 1253,
-  "cited": 869,
+  "updated": "2026-12-18T00:11:03.209Z",
+  "total": 1434,
+  "withImage": 1275,
+  "withCredit": 1275,
+  "cited": 888,
   "pending": 249,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 4,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "La Victoire de Montréal surprise à Boston",
+      "source": "Le Collectif",
+      "credit": "Photo : sports",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Fou Art : un franc succès cette année à La Baie",
+      "source": "La Pige",
+      "credit": "Photo : Mathieu Bisson",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
