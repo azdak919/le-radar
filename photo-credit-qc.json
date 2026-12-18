@@ -1,23 +1,51 @@
 {
-  "updated": "2026-12-18T19:10:03.035Z",
-  "total": 1439,
-  "withImage": 1307,
-  "withCredit": 1307,
-  "cited": 917,
+  "updated": "2026-12-18T19:39:55.396Z",
+  "total": 1442,
+  "withImage": 1311,
+  "withCredit": 1311,
+  "cited": 921,
   "pending": 257,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 3,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 7,
+  "citedNew": 5,
+  "fallbackNew": 55,
   "samples": [
     {
-      "title": "La Victoire de Montréal surprise à Boston",
+      "title": "Un frein aux boissons énergisantes",
       "source": "Le Collectif",
-      "credit": "Photo : LPHF",
+      "credit": "Photo : Pixabay",
       "cited": true,
       "method": "body-tail"
+    },
+    {
+      "title": "L’évaluation de l’enseignement reste-t-elle lettre morte?",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fanny Lécaudé",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Opération Nez rouge : un retour sans danger",
+      "source": "Le Collectif",
+      "credit": "Photo : Page Facebook Opération Nez Rouge",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Un projet de loi à saveur de protectionnisme pour la NCAA",
+      "source": "Le Collectif",
+      "credit": "Photo : C. Morgan Engel/NCAA Photos via Getty Images",
+      "cited": true,
+      "method": "json-ld"
     },
     {
       "title": "Que faire à Montréal en décembre ?",

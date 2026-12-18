@@ -11,26 +11,6 @@
       "via": "resize-proxy",
       "nameKey": "image12.png"
     },
-    "b77c63977f985bc0": {
-      "local": "assets/news-images/b77c63977f985bc0.jpg",
-      "remote": "https://theconcordian.com/wp-content/uploads/2025/11/CSU-BY-ELECTIONS.jpg",
-      "host": "theconcordian.com",
-      "bytes": 99399,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-20T17:57:04.387Z",
-      "via": "origin",
-      "nameKey": "csu-by-elections.jpg"
-    },
-    "4210f9716074015a": {
-      "local": "assets/news-images/4210f9716074015a.webp",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/IMG_0264.png",
-      "host": "theconcordian.com",
-      "bytes": 151394,
-      "contentType": "image/webp",
-      "updatedAt": "2026-11-20T17:57:07.072Z",
-      "via": "photon-resize",
-      "nameKey": "img_0264.png"
-    },
     "f9237cadac1b922a": {
       "local": "assets/news-images/f9237cadac1b922a.jpg",
       "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/SOCIETE_CommunicationPolitiquePQ_SourcePageFacebookDePaulSt-PierrePlamondon.jpg",
@@ -130,15 +110,6 @@
       "updatedAt": "2026-11-23T02:38:33.117Z",
       "via": "origin",
       "nameKey": "image-33.png"
-    },
-    "d3b6becf2af8f54d": {
-      "local": "assets/news-images/d3b6becf2af8f54d.png",
-      "remote": "https://theconcordian.com/wp-content/uploads/2026/11/Screenshot-2025-10-30-at-12.13.29-AM.png",
-      "host": "theconcordian.com",
-      "bytes": 90626,
-      "updatedAt": "2026-11-23T06:36:16.421Z",
-      "via": "disk",
-      "nameKey": "screenshot-2025-10-30-at-12.13.29-am.png"
     },
     "90ea2da1431400f5": {
       "local": "assets/news-images/90ea2da1431400f5.jpg",
@@ -3300,26 +3271,6 @@
       "via": "origin",
       "nameKey": "nst26_concordia_img_5725.jpg"
     },
-    "346e1f8df27b48e6": {
-      "local": "assets/news-images/346e1f8df27b48e6.jpg",
-      "remote": "https://thelinknewspaper.ca/images/articles/_resized/05_OPS_Nostalgia__dvd_Lola_McCarthy.jpeg",
-      "host": "thelinknewspaper.ca",
-      "bytes": 129255,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-18T11:44:42.066Z",
-      "via": "origin",
-      "nameKey": "05_ops_nostalgia__dvd_lola_mccarthy.jpeg"
-    },
-    "8d5971182e6712dd": {
-      "local": "assets/news-images/8d5971182e6712dd.jpg",
-      "remote": "https://thelinknewspaper.ca/images/articles/_resized/05_FRINGE_NAZA_Tolganay_Medet.png",
-      "host": "thelinknewspaper.ca",
-      "bytes": 80176,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-18T11:44:42.745Z",
-      "via": "resize-proxy",
-      "nameKey": "05_fringe_naza_tolganay_medet.png"
-    },
     "ef0e929bff777fe2": {
       "local": "assets/news-images/ef0e929bff777fe2.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/NST26_1111_SPVM_6365_900_600_90.jpg",
@@ -3339,16 +3290,6 @@
       "updatedAt": "2026-12-18T14:11:23.991Z",
       "via": "resize-proxy",
       "nameKey": "img_0602.jpeg"
-    },
-    "f66d2fb02f175b5f": {
-      "local": "assets/news-images/f66d2fb02f175b5f.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_9646-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 190242,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-18T15:11:07.021Z",
-      "via": "resize-proxy",
-      "nameKey": "img_9646.jpg"
     },
     "db60b4a75a4b99a0": {
       "local": "assets/news-images/db60b4a75a4b99a0.png",
@@ -3378,10 +3319,50 @@
       "updatedAt": "2026-12-18T19:09:10.367Z",
       "via": "resize-proxy",
       "nameKey": "fleet_mtl_dec162026204.jpeg"
+    },
+    "cd477f70c42e6b89": {
+      "local": "assets/news-images/cd477f70c42e6b89.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/EvaluationEnseigmenetnt_Fanny-e1797362862913.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 57585,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T19:38:53.724Z",
+      "via": "origin",
+      "nameKey": "evaluationenseigmenetnt_fanny-e1797362862913.jpg"
+    },
+    "958e2ba409c2bea6": {
+      "local": "assets/news-images/958e2ba409c2bea6.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/societe-boisson-energisante-sourcePixabay-scaled.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 190111,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T19:38:54.055Z",
+      "via": "origin",
+      "nameKey": "societe-boisson-energisante-sourcepixabay.jpg"
+    },
+    "f643d1bf86c7036b": {
+      "local": "assets/news-images/f643d1bf86c7036b.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/E040433_1__1_.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 265227,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T19:38:56.404Z",
+      "via": "resize-proxy",
+      "nameKey": "e040433_1__1_.jpg"
+    },
+    "64ed1e052c895b47": {
+      "local": "assets/news-images/64ed1e052c895b47.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/Operation-Nez-rouge-Facebook.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 339605,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-18T19:38:58.259Z",
+      "via": "resize-proxy",
+      "nameKey": "operation-nez-rouge-facebook.jpg"
     }
   },
-  "updatedAt": "2026-12-18T19:09:10.376Z",
-  "count": 347,
+  "updatedAt": "2026-12-18T19:38:58.285Z",
+  "count": 345,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7231,6 +7212,30 @@
     "064dba47b70cb096": {
       "reason": "budget",
       "at": "2026-12-18T19:09:10.374Z"
+    },
+    "f66d2fb02f175b5f": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.265Z"
+    },
+    "346e1f8df27b48e6": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.269Z"
+    },
+    "8d5971182e6712dd": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.273Z"
+    },
+    "4210f9716074015a": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.277Z"
+    },
+    "d3b6becf2af8f54d": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.280Z"
+    },
+    "b77c63977f985bc0": {
+      "reason": "budget",
+      "at": "2026-12-18T19:38:58.283Z"
     }
   }
 }
