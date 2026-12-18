@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-18T22:08:54.555Z",
+  "updated": "2026-12-18T22:19:22.240Z",
   "total": 1444,
-  "withPhoto": 1309,
-  "withStock": 134,
-  "withCampusBank": 119,
-  "fullyCovered": 1413,
-  "leadReadyPhotos": 1372,
-  "pageScraped": 16,
-  "photosRecovered": 16,
-  "imagesCleared": 1,
-  "stockSearches": 8,
-  "stockFound": 17,
-  "campusBankFound": 16,
+  "withPhoto": 1275,
+  "withStock": 146,
+  "withCampusBank": 125,
+  "fullyCovered": 1391,
+  "leadReadyPhotos": 1335,
+  "pageScraped": 1,
+  "photosRecovered": 1,
+  "imagesCleared": 27,
+  "stockSearches": 46,
+  "stockFound": 29,
+  "campusBankFound": 22,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Vieillissement de la population: les centres funéraires doivent s’adapter",
+      "link": "https://lapige.atmjonquiere.com/2026/12/02/vieillissement-de-la-population-es-centres-funeraires-doivent-sadapter/?utm_source=rss&utm_medium=rss&utm_campaign=vieillissement-de-la-population-es-centres-funeraires-doivent-sadapter",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Maltraitance animale : un sujet qui fait parler",
+      "link": "https://lapige.atmjonquiere.com/2026/12/01/maltraitance-animale-un-sujet-qui-fait-parler/?utm_source=rss&utm_medium=rss&utm_campaign=maltraitance-animale-un-sujet-qui-fait-parler",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,20 +33,14 @@
       "image": null
     },
     {
-      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
-      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
-      "reason": "no-stock-match",
-      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
-    },
-    {
-      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Virage improvisé : La Traversée fait vibrer Jonquière",
+      "link": "https://lapige.atmjonquiere.com/2026/11/14/virage-improvise-la-traversee-fait-vibrer-jonquiere/?utm_source=rss&utm_medium=rss&utm_campaign=virage-improvise-la-traversee-fait-vibrer-jonquiere",
       "reason": "no-stock-match",
       "image": null
     },
@@ -51,16 +51,40 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
-      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "title": "Après le sport, apprendre à se redéfinir",
+      "link": "https://quartierlibre.ca/apres-le-sport-apprendre-a-se-redefinir/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Mal à l’épaule, mal au dos : et si c’était votre travail ?",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/mal-a-lepaule-mal-au-dos-et-si-cetait-votre-travail",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "La guitare s’invite dans les résidences pour ainés de la région.",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/la-guitare-sinvite-dans-les-residences-pour-aines-de-la-region/?utm_source=rss&utm_medium=rss&utm_campaign=la-guitare-sinvite-dans-les-residences-pour-aines-de-la-region",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-17/",
+      "reason": "stock-too-small",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Take_Back_the_Night_march%2C_Montpelier_May_2024.jpg"
     }
   ]
 }
