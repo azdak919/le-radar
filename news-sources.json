@@ -27,12 +27,12 @@
         }
       },
       "_note": "WordPress + Elementor — byline dans elementor-post-info « Par … » (pas le JSON-LD Rank Math / compte WP Carla Roche). og:title se termine par « - Quartier Libre » (strip). Photos dans theme-post-featured-image ; légendes souvent descriptives sans photographe → crédit média.",
-      "_lastChecked": "2026-12-18T17:36:30.038Z",
+      "_lastChecked": "2026-12-18T18:36:30.363Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-17T22:00:00.000Z",
       "popularity": 1,
-      "_lastFetchOk": "2026-12-18T17:36:30.038Z"
+      "_lastFetchOk": "2026-12-18T18:36:30.363Z"
     },
     {
       "name": "Montréal Campus",
@@ -42,12 +42,12 @@
       "lang": "fr",
       "url": "https://montrealcampus.ca/feed/",
       "site": "https://montrealcampus.ca/",
-      "_lastChecked": "2026-12-18T17:36:30.902Z",
+      "_lastChecked": "2026-12-18T18:36:30.855Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-17T19:15:49.000Z",
       "popularity": 3,
-      "_lastFetchOk": "2026-12-18T17:36:30.902Z"
+      "_lastFetchOk": "2026-12-18T18:36:30.855Z"
     },
     {
       "name": "Le Délit",
@@ -60,12 +60,12 @@
       "wpFeaturedCategories": [
         "slider"
       ],
-      "_lastChecked": "2026-12-18T17:36:33.165Z",
+      "_lastChecked": "2026-12-18T18:36:33.144Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-11-25T21:04:15.000Z",
       "popularity": 2,
-      "_lastFetchOk": "2026-12-18T17:36:33.165Z"
+      "_lastFetchOk": "2026-12-18T18:36:33.144Z"
     },
     {
       "name": "The McGill Daily",
@@ -96,12 +96,12 @@
         }
       },
       "_note": "Flux RSS : dc:creator « Coordinating » (compte WP) — ignoreRssAuthor + forcePageAuthor. Byline Neve : meta name=author + .meta.author.vcard / rel=author (souvent hors du corps entry-content). og:image / featured souvent logo Daily.png ou bannière editorial_* — rejeter. preferFirstContentImage : vraie photo du corps, pas la meta Yoast. « Screenshot-AAAA-MM-JJ » est le nom d'export de leurs vraies photos (concert Fortner, festival de jazz) : demote, pas reject — le rejet dur envoyait l'article vers une photo libre hors-sujet.",
-      "_lastChecked": "2026-12-18T17:36:33.747Z",
+      "_lastChecked": "2026-12-18T18:36:33.651Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-11-30T17:00:21.000Z",
       "popularity": 4,
-      "_lastFetchOk": "2026-12-18T17:36:33.747Z"
+      "_lastFetchOk": "2026-12-18T18:36:33.651Z"
     },
     {
       "name": "The Link",
@@ -125,13 +125,13 @@
           ]
         }
       },
-      "_lastChecked": "2026-12-18T17:36:34.647Z",
+      "_lastChecked": "2026-12-18T18:36:34.823Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-08T05:33:00.000Z",
       "popularity": 7,
       "_note": "Journal indépendant de Concordia (EE). Byline : .byline a[href*=/author/]. Graphique générique CSU (abeille, fichier 00.graphics.CSU.Naya_Hachwa sans suffixe d'article) réutilisé — à rejeter. Les autres images d'article sont utilisables : crop CE Image _300_200_*_s_c1 à promouvoir, graphique ou photo au nom « Prénom Nom » / légende « Graphic Nom » à garder. Légendes « Photo Prénom Nom » / « Graphic … » en fin de figcaption.",
-      "_lastFetchOk": "2026-12-18T17:36:34.647Z"
+      "_lastFetchOk": "2026-12-18T18:36:34.823Z"
     },
     {
       "name": "Zone Campus",
@@ -141,12 +141,12 @@
       "lang": "fr",
       "url": "https://www.zonecampus.ca/feed/",
       "site": "https://www.zonecampus.ca/",
-      "_lastChecked": "2026-12-18T17:36:35.605Z",
+      "_lastChecked": "2026-12-18T18:36:35.808Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-17T21:20:47.000Z",
       "popularity": 9,
-      "_lastFetchOk": "2026-12-18T17:36:35.605Z",
+      "_lastFetchOk": "2026-12-18T18:36:35.808Z",
       "_dormantNote": "2026-10-25 : pause estivale annoncée (8 mai–8 sept. 2026), aucun article ni infolettre depuis; même flux https://www.zonecampus.ca/feed/."
     },
     {
@@ -176,12 +176,12 @@
           "rev": 1
         }
       },
-      "_lastChecked": "2026-12-18T17:36:37.629Z",
+      "_lastChecked": "2026-12-18T18:36:37.862Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-14T19:12:51.000Z",
       "popularity": 5,
-      "_lastFetchOk": "2026-12-18T17:36:37.629Z"
+      "_lastFetchOk": "2026-12-18T18:36:37.862Z"
     },
     {
       "name": "Le Collectif",
@@ -191,12 +191,12 @@
       "lang": "fr",
       "url": "https://lecollectif.ca/feed/",
       "site": "https://lecollectif.ca/",
-      "_lastChecked": "2026-12-18T17:36:38.542Z",
+      "_lastChecked": "2026-12-18T18:36:38.886Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-18T15:44:28.000Z",
       "popularity": 6,
-      "_lastFetchOk": "2026-12-18T17:36:38.542Z"
+      "_lastFetchOk": "2026-12-18T18:36:38.886Z"
     },
     {
       "name": "Exil",
@@ -207,12 +207,12 @@
       "url": "https://exilecvm.ca/feed/",
       "site": "https://exilecvm.ca/",
       "historyWordpressComSite": "exilecvm.wordpress.com",
-      "_lastChecked": "2026-12-18T17:36:39.091Z",
+      "_lastChecked": "2026-12-18T18:36:39.349Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-11-24T18:02:12.000Z",
       "popularity": 10,
-      "_lastFetchOk": "2026-12-18T17:36:39.091Z",
+      "_lastFetchOk": "2026-12-18T18:36:39.349Z",
       "botHints": {
         "images": {
           "rejectPathPatterns": [
@@ -249,12 +249,12 @@
           "articleBodySelector": "itemprop=articleBody"
         }
       },
-      "_lastChecked": "2026-12-18T17:36:39.829Z",
+      "_lastChecked": "2026-12-18T18:36:40.218Z",
       "_failCount": 0,
       "_status": "ok",
       "_lastItemDate": "2026-12-18T13:39:20.000Z",
       "popularity": 11,
-      "_lastFetchOk": "2026-12-18T17:36:39.829Z"
+      "_lastFetchOk": "2026-12-18T18:36:40.218Z"
     },
     {
       "name": "Le Polyscope",
@@ -294,10 +294,10 @@
       },
       "_status": "ok",
       "_failCount": 0,
-      "_lastChecked": "2026-12-18T17:36:40.833Z",
+      "_lastChecked": "2026-12-18T18:36:41.036Z",
       "_lastItemDate": "2026-12-10T14:10:24.833Z",
       "_note": "SPA React + Firestore public. Extrait = description ou début de body HTML. Lecture REST publique ou clé FIREBASE_POLYSCOPE_API_KEY.",
-      "_lastFetchOk": "2026-12-18T17:36:40.833Z"
+      "_lastFetchOk": "2026-12-18T18:36:41.036Z"
     },
     {
       "name": "The Tribune",
@@ -320,10 +320,10 @@
       "_note": "Flux RSS : dc:creator « Admin ». Byline réelle : ?tribune_author= (ancien thème), lien entry-author si ce n'est pas Admin, signature « Nom, Staff Writer » dans le corps, sinon data/byline-ledger.json (ne pas réécrire une byline déjà prouvée quand le thème redevient Admin).",
       "_status": "ok",
       "_lastItemDate": "2026-09-08T15:35:43.000Z",
-      "_lastChecked": "2026-12-18T17:36:50.707Z",
+      "_lastChecked": "2026-12-18T18:36:45.909Z",
       "_failCount": 0,
       "popularity": 8,
-      "_lastFetchOk": "2026-12-18T17:36:50.707Z"
+      "_lastFetchOk": "2026-12-18T18:36:45.909Z"
     },
     {
       "name": "The Campus",
@@ -363,11 +363,11 @@
       },
       "_status": "ok",
       "_failCount": 0,
-      "_lastChecked": "2026-12-18T17:36:51.305Z",
+      "_lastChecked": "2026-12-18T18:36:46.379Z",
       "site": "https://thebucampus.ca/",
       "_note": "WordPress — byline réelle en tête d'article (« Nom – Sports Editor »), pas le compte WP « The Campus ». Crédit photo souvent dans le nom de fichier (_cred-prenom-nom), pas dans data-image-title d'une autre image. Flux : fusion news/sports/opinions/arts-culture",
       "_lastItemDate": "2026-12-07T18:12:59.000Z",
-      "_lastFetchOk": "2026-12-18T17:36:51.305Z"
+      "_lastFetchOk": "2026-12-18T18:36:46.379Z"
     },
     {
       "name": "The Plant",
@@ -407,9 +407,9 @@
       "_note": "Journal étudiant du Dawson College (cégep, anglais). WordPress — dc:creator souvent « theplantnews » ; byline = paragraphe « By Name » ou « Name » + rôle (News Editor, Managing Editor…). Rejeter logo/stock plant. Repli images : banque campus Dawson (Wikimedia).",
       "_status": "ok",
       "_failCount": 0,
-      "_lastChecked": "2026-12-18T17:36:51.511Z",
+      "_lastChecked": "2026-12-18T18:36:46.572Z",
       "_lastItemDate": "2026-12-07T09:55:30.000Z",
-      "_lastFetchOk": "2026-12-18T17:36:51.511Z"
+      "_lastFetchOk": "2026-12-18T18:36:46.572Z"
     },
     {
       "name": "L'Oisif",
@@ -423,9 +423,9 @@
       "_status": "stale",
       "_lastItemDate": "2019-08-23T18:43:43.000Z",
       "_note": "Flux RSS de la rubrique Journal étudiant L'Oisif du Cégep de Chicoutimi. Les articles historiques sont conservés dans le catalogue; la règle de fraîcheur les exclut naturellement du fil vivant.",
-      "_lastChecked": "2026-12-18T17:36:52.890Z",
+      "_lastChecked": "2026-12-18T18:36:47.928Z",
       "_failCount": 0,
-      "_lastFetchOk": "2026-12-18T17:36:52.890Z",
+      "_lastFetchOk": "2026-12-18T18:36:47.928Z",
       "_dormantSince": "2026-10-25T17:15:41.159Z"
     },
     {
@@ -446,9 +446,9 @@
       "_status": "stale",
       "_lastItemDate": "2018-05-19T20:19:20.000Z",
       "_note": "Flux RSS WordPress du journal étudiant du Collège Lionel-Groulx. Le compte RSS « lagifleblog » est technique : la signature visible de chaque article prévaut. Les articles historiques sont conservés dans le catalogue; la règle de fraîcheur les exclut naturellement du fil vivant.",
-      "_lastChecked": "2026-12-18T17:36:53.311Z",
+      "_lastChecked": "2026-12-18T18:36:48.109Z",
       "_failCount": 0,
-      "_lastFetchOk": "2026-12-18T17:36:53.311Z",
+      "_lastFetchOk": "2026-12-18T18:36:48.109Z",
       "_dormantSince": "2026-10-25T17:15:41.159Z"
     },
     {
@@ -469,9 +469,9 @@
           "forcePageAuthor": true
         }
       },
-      "_lastChecked": "2026-12-18T17:36:54.242Z",
+      "_lastChecked": "2026-12-18T18:36:49.183Z",
       "_failCount": 0,
-      "_lastFetchOk": "2026-12-18T17:36:54.242Z",
+      "_lastFetchOk": "2026-12-18T18:36:49.183Z",
       "_dormantSince": "2026-10-25T17:15:41.159Z"
     },
     {
@@ -484,10 +484,10 @@
       "site": "https://theconcordian.com/",
       "_note": "Réactivé (2026-10) — flux WordPress du site theconcordian.com/feed/ (pas Substack).",
       "_status": "ok",
-      "_lastChecked": "2026-12-18T17:36:54.572Z",
+      "_lastChecked": "2026-12-18T18:36:49.436Z",
       "_failCount": 0,
       "_lastItemDate": "2026-12-18T01:37:27.000Z",
-      "_lastFetchOk": "2026-12-18T17:36:54.572Z"
+      "_lastFetchOk": "2026-12-18T18:36:49.436Z"
     },
     {
       "name": "Impact Campus",
@@ -498,10 +498,10 @@
       "url": "https://impactcampus.ca/feed/",
       "site": "https://impactcampus.ca/",
       "_note": "Journal étudiant généraliste ULaval — flux WordPress /feed/.",
-      "_lastChecked": "2026-12-18T17:36:56.073Z",
+      "_lastChecked": "2026-12-18T18:36:52.476Z",
       "_lastItemDate": "2026-12-13T04:11:51.000Z",
       "_failCount": 0,
-      "_lastFetchOk": "2026-12-18T17:36:56.073Z",
+      "_lastFetchOk": "2026-12-18T18:36:52.476Z",
       "_status": "ok"
     },
     {
@@ -537,8 +537,8 @@
       "_status": "ok",
       "_failCount": 0,
       "_lastItemDate": "2026-12-15T22:00:33.000Z",
-      "_lastChecked": "2026-12-18T17:36:56.453Z",
-      "_lastFetchOk": "2026-12-18T17:36:56.453Z"
+      "_lastChecked": "2026-12-18T18:36:52.769Z",
+      "_lastFetchOk": "2026-12-18T18:36:52.769Z"
     },
     {
       "name": "Le Club-École",
@@ -550,11 +550,11 @@
       "popularity": 17,
       "_status": "ok",
       "_failCount": 0,
-      "_lastChecked": "2026-12-18T17:36:57.230Z",
+      "_lastChecked": "2026-12-18T18:36:53.545Z",
       "site": "https://leclubecole.com/",
       "_note": "Journal étudiant sportif (coopérative, bac en journalisme UQAM) ; distinct de Montréal Campus. Légendes « Photo tirée de … » en paragraphe sous la figure.",
       "_lastItemDate": "2026-12-13T17:41:08.000Z",
-      "_lastFetchOk": "2026-12-18T17:36:57.230Z"
+      "_lastFetchOk": "2026-12-18T18:36:53.545Z"
     }
   ],
   "candidates": [
@@ -638,6 +638,6 @@
     }
   ],
   "_lastRun": "2026-12-15T03:07:46.625Z",
-  "_lastFetchRun": "2026-12-18T17:37:21.229Z",
+  "_lastFetchRun": "2026-12-18T18:37:15.665Z",
   "_lastScan": "2026-12-15T03:01:30.235Z"
 }
