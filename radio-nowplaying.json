@@ -1,80 +1,79 @@
 {
-  "updatedAt": "2026-12-19T16:01:12.730Z",
+  "updatedAt": "2026-12-19T19:44:16.569Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Le Ré-Show : Deuxième Service",
+        "title": "Radio Futura",
         "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
+        "start": "13:00",
+        "end": "16:00",
+        "url": "https://chyz.ca/emission/radio-futura/"
       },
       "next": {
-        "title": "Un Monde de Couleurs et de Son",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "12:30",
-        "url": "https://chyz.ca/emission/un-monde-de-couleurs-et-de-son/"
+        "title": "Le Monde d'Erik Arsenault - 10 ans",
+        "source": "schedule-live",
+        "start": "16:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
       },
       "track": "",
-      "showTitle": "Le Ré-Show : Deuxième Service",
+      "showTitle": "Radio Futura",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T16:00:43.896Z"
+      "checkedAt": "2026-12-19T19:43:50.079Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Elkin Polo El Show",
+        "title": "Basses fréquences",
         "source": "schedule",
-        "start": "08:00",
-        "end": "12:00",
-        "url": "https://cism893.ca/emissions/elkin-polo-el-show"
+        "start": "13:00",
+        "end": "15:00",
+        "url": "https://cism893.ca/emissions/basses-frequences"
       },
       "next": {
-        "title": "Change le beat",
+        "title": "Contenu explicite",
         "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/change-le-beat"
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/contenu-explicite"
       },
       "track": "",
-      "showTitle": "Elkin Polo El Show",
+      "showTitle": "Basses fréquences",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T16:00:57.036Z"
+      "checkedAt": "2026-12-19T19:44:03.442Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Samedi Midi",
-        "source": "api-live",
-        "start": "10:30",
-        "end": "14:00"
-      },
-      "next": {
         "title": "Funky Revolutions",
         "source": "api-live",
         "start": "14:00",
         "end": "16:00"
       },
-      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
-      "showTitle": "Samedi Midi",
+      "next": {
+        "title": "West Indian Rhythms",
+        "source": "api-live",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "track": "",
+      "showTitle": "Funky Revolutions",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,45 +81,45 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T16:00:59.668Z"
+      "checkedAt": "2026-12-19T19:44:09.974Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Gospel Unlimited",
+        "title": "Caribbean Callaloo",
         "source": "schedule-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/gospel-unlimited"
+        "start": "14:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/caribbean-callaloo"
       },
       "next": {
-        "title": "Anatomy of Caribbean Music",
+        "title": "Mi Dun Talk",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/mi-dun-talk"
       },
       "track": "",
-      "showTitle": "Gospel Unlimited",
+      "showTitle": "Caribbean Callaloo",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T16:01:02.412Z"
+      "checkedAt": "2026-12-19T19:44:12.432Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": null,
       "next": {
-        "title": "À nous le futur (En rediffusion)",
+        "title": "L'Aut'Rock (En rediffusion)",
         "source": "schedule",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
+        "start": "17:30",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/lautrock-en-rediffusion"
       },
       "track": "",
       "showTitle": "",
@@ -130,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T16:01:03.633Z"
+      "checkedAt": "2026-12-19T19:44:13.486Z"
     },
     "choq": {
       "id": "choq",
@@ -143,7 +142,7 @@
         "end": "16:00",
         "slug": "palmareschoq"
       },
-      "track": "FUUDGE - Le mentor",
+      "track": "Fuck Buttons - Olympians",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -154,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-19T16:01:12.379Z"
+      "checkedAt": "2026-12-19T19:44:16.218Z"
     }
   }
 }
