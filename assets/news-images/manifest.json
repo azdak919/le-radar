@@ -3074,15 +3074,6 @@
       "via": "disk",
       "nameKey": "img_0214.jpeg"
     },
-    "95d1c982cd32b09e": {
-      "local": "assets/news-images/95d1c982cd32b09e.webp",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990.png",
-      "host": "quartierlibre.ca",
-      "bytes": 198136,
-      "updatedAt": "2026-12-19T07:09:27.282Z",
-      "via": "disk",
-      "nameKey": "5infos_ql-e1769792962990.png"
-    },
     "b3d8217bf49ce950": {
       "local": "assets/news-images/b3d8217bf49ce950.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque.jpg",
@@ -3312,9 +3303,18 @@
       "updatedAt": "2026-12-19T21:09:47.833Z",
       "via": "resize-proxy",
       "nameKey": "bill-21.png"
+    },
+    "70d779abf4792bc3": {
+      "local": "assets/news-images/70d779abf4792bc3.png",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
+      "host": "quartierlibre.ca",
+      "bytes": 247221,
+      "updatedAt": "2026-12-19T21:39:11.324Z",
+      "via": "disk",
+      "nameKey": "5infos_ql-e1769792962990.png"
     }
   },
-  "updatedAt": "2026-12-19T21:09:47.839Z",
+  "updatedAt": "2026-12-19T21:39:11.378Z",
   "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
