@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-19T01:09:01.218Z",
+  "updated": "2026-12-19T01:28:17.568Z",
   "total": 1444,
-  "withImage": 1262,
-  "withCredit": 1262,
-  "cited": 884,
-  "pending": 245,
+  "withImage": 1274,
+  "withCredit": 1274,
+  "cited": 892,
+  "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 4,
+  "fallbackNew": 56,
+  "samples": [
+    {
+      "title": "Risquer sa candidature à cause des réseaux sociaux",
+      "source": "La Pige",
+      "credit": "Photo : Julianne Landry",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Quand surpartager sème des embuches",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Quelle est vraiment l’ampleur du mouvement étudiant québécois actuel ?",
+      "source": "La Pige",
+      "credit": "Photo : Juliette Pain",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Quel est l’état du système d’enseignement québécois ?",
+      "source": "La Pige",
+      "credit": "Photo : Marylène Nellya Bouanga",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
