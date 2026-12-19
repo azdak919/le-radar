@@ -1,78 +1,80 @@
 {
-  "updatedAt": "2026-12-18T21:17:14.281Z",
+  "updatedAt": "2026-12-19T00:48:51.073Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, j’arrive!",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+        "title": "Remparts de Québec",
+        "source": "api-live",
+        "start": "18:45",
+        "end": "21:30",
+        "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
       },
       "next": {
-        "title": "Les Arshitechs du Son",
+        "title": "Au delà du geste",
         "source": "schedule",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/au-dela-du-geste/"
       },
       "track": "",
-      "showTitle": "Chéri.e, j’arrive!",
+      "showTitle": "Remparts de Québec",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T21:17:02.209Z"
+      "checkedAt": "2026-12-19T00:48:34.290Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "OK Doomer",
+        "title": "Rave de nuit",
         "source": "schedule",
-        "start": "16:00",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/ok-doomer"
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://cism893.ca/emissions/rave-de-nuit"
       },
       "next": {
-        "title": "Mix électro",
+        "title": "Le 120e parallèle (reprise)",
         "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/mix-electro"
+        "start": "20:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
       },
       "track": "",
-      "showTitle": "OK Doomer",
+      "showTitle": "Rave de nuit",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T21:17:03.580Z"
+      "checkedAt": "2026-12-19T00:48:35.616Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "New Shit",
+        "title": "LLA/Macondo",
         "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
+        "start": "19:00",
+        "end": "22:00"
       },
       "next": {
-        "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
+        "title": "Weekend Groove",
         "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
+        "start": "22:00",
+        "end": "00:00"
       },
       "track": "",
-      "showTitle": "New Shit",
+      "showTitle": "LLA/Macondo",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,85 +82,86 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T21:17:06.695Z"
+      "checkedAt": "2026-12-19T00:48:39.095Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Tapeworms",
+        "title": "The Go-Go Radio Magic Show",
         "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/tapeworms"
+        "start": "18:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
       "next": {
-        "title": "The Groove Master's Hour",
+        "title": "El Encuentro Latino",
         "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/el-encuentro-latino"
       },
       "track": "",
-      "showTitle": "Tapeworms",
+      "showTitle": "The Go-Go Radio Magic Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T21:17:09.957Z"
+      "checkedAt": "2026-12-19T00:48:41.123Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
+      "current": {
+        "title": "Enfin vendredi",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:59",
+        "url": "https://www.cfak.ca/balados/enfin-vendredi"
+      },
       "next": {
-        "title": "Remix ta console",
-        "source": "schedule",
-        "start": "16:30",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/remix-ta-console"
+        "title": "Mangue, Goyave et Reggae",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Enfin vendredi",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-18T21:17:11.521Z"
+      "checkedAt": "2026-12-19T00:48:42.083Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Histoire de passer le temps",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:00",
-        "slug": "histoire-de-passer-le-temps"
-      },
+      "current": null,
       "next": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00",
-        "slug": "palmareschoq"
+        "title": "Podcast Nomade: L'art de se rencontrer",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Histoire - de-passer-le-temps-Jingle-44khz16",
-      "showTitle": "Histoire de passer le temps",
+      "track": "Wilting David - Pourtant",
+      "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-18T21:17:13.931Z"
+      "checkedAt": "2026-12-19T00:48:50.723Z"
     }
   }
 }
