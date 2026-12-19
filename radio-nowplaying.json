@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:55:32.971Z",
+  "updatedAt": "2026-12-19T11:28:44.860Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,113 +21,108 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T05:55:15.453Z"
+      "checkedAt": "2026-12-19T11:28:15.828Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rebelles soniques (reprise)",
+        "title": "Voix tropicale",
         "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/rebelles-soniques"
+        "start": "04:00",
+        "end": "08:00",
+        "url": "https://cism893.ca/emissions/voix-tropicale"
       },
       "next": {
-        "title": "Mix franco",
+        "title": "Elkin Polo El Show",
         "source": "schedule",
-        "start": "01:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/mix-franco"
+        "start": "08:00",
+        "end": "12:00",
+        "url": "https://cism893.ca/emissions/elkin-polo-el-show"
       },
       "track": "",
-      "showTitle": "Rebelles soniques (reprise)",
+      "showTitle": "Voix tropicale",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T05:55:16.810Z"
+      "checkedAt": "2026-12-19T11:28:29.026Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "WEFUNK",
+        "title": "Quebec Acadie",
         "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
+        "start": "06:00",
+        "end": "10:00"
       },
       "next": {
-        "title": "Soca Sessions",
+        "title": "Making Contact/Anything Goes",
         "source": "api-live",
-        "start": "02:00",
-        "end": "04:00"
+        "start": "10:00",
+        "end": "10:30"
       },
       "track": "",
-      "showTitle": "WEFUNK",
+      "showTitle": "Quebec Acadie",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T05:55:19.676Z"
+      "checkedAt": "2026-12-19T11:28:31.967Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Jazz Boulevard",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/jazz-boulevard"
-      },
-      "next": {
         "title": "World-Up'",
         "source": "schedule-live",
         "start": "06:00",
         "end": "09:00",
         "url": "http://www.cjlo.com/shows/world-up"
       },
+      "next": {
+        "title": "The Live Wire Show",
+        "source": "schedule-live",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "http://www.cjlo.com/shows/the-live-wire-show"
+      },
       "track": "",
-      "showTitle": "Jazz Boulevard",
+      "showTitle": "World-Up'",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T05:55:22.595Z"
+      "checkedAt": "2026-12-19T11:28:34.663Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T05:55:24.054Z"
+      "checkedAt": "2026-12-19T11:28:35.752Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +135,7 @@
         "end": "11:00",
         "slug": "podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Kaatayra - Remanso de Maria",
+      "track": "Olivier Madore-Millette - Pour Charlie",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-19T05:55:32.620Z"
+      "checkedAt": "2026-12-19T11:28:44.509Z"
     }
   }
 }
