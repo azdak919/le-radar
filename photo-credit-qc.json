@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19T20:50:40.250Z",
-  "total": 1446,
-  "withImage": 1275,
-  "withCredit": 1275,
-  "cited": 896,
+  "updated": "2026-12-19T21:11:21.129Z",
+  "total": 1447,
+  "withImage": 1276,
+  "withCredit": 1276,
+  "cited": 897,
   "pending": 248,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
+  "checked": 23,
   "updatedCount": 1,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "citedNew": 2,
+  "fallbackNew": 21,
   "samples": [
     {
-      "title": "Que faire à Montréal en décembre ?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
+      "title": "Supreme Court of Canada upholds Bill 21",
+      "source": "The Concordian",
+      "credit": "Illustration: Anna Huang",
+      "cited": true,
+      "method": "figcaption-illustration"
     }
   ]
 }
