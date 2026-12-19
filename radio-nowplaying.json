@@ -1,72 +1,80 @@
 {
-  "updatedAt": "2026-12-19T11:28:44.860Z",
+  "updatedAt": "2026-12-19T16:01:12.730Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "Le Ré-Show : Deuxième Service",
+        "source": "api-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
+      },
       "next": {
-        "title": "Au delà du geste",
+        "title": "Un Monde de Couleurs et de Son",
         "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/au-dela-du-geste/"
+        "start": "12:00",
+        "end": "12:30",
+        "url": "https://chyz.ca/emission/un-monde-de-couleurs-et-de-son/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le Ré-Show : Deuxième Service",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T11:28:15.828Z"
+      "checkedAt": "2026-12-19T16:00:43.896Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Voix tropicale",
-        "source": "schedule",
-        "start": "04:00",
-        "end": "08:00",
-        "url": "https://cism893.ca/emissions/voix-tropicale"
-      },
-      "next": {
         "title": "Elkin Polo El Show",
         "source": "schedule",
         "start": "08:00",
         "end": "12:00",
         "url": "https://cism893.ca/emissions/elkin-polo-el-show"
       },
+      "next": {
+        "title": "Change le beat",
+        "source": "schedule",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/change-le-beat"
+      },
       "track": "",
-      "showTitle": "Voix tropicale",
+      "showTitle": "Elkin Polo El Show",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T11:28:29.026Z"
+      "checkedAt": "2026-12-19T16:00:57.036Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Quebec Acadie",
+        "title": "Samedi Midi",
         "source": "api-live",
-        "start": "06:00",
-        "end": "10:00"
+        "start": "10:30",
+        "end": "14:00"
       },
       "next": {
-        "title": "Making Contact/Anything Goes",
+        "title": "Funky Revolutions",
         "source": "api-live",
-        "start": "10:00",
-        "end": "10:30"
+        "start": "14:00",
+        "end": "16:00"
       },
-      "track": "",
-      "showTitle": "Quebec Acadie",
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Samedi Midi",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +82,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T11:28:31.967Z"
+      "checkedAt": "2026-12-19T16:00:59.668Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "World-Up'",
+        "title": "Gospel Unlimited",
         "source": "schedule-live",
-        "start": "06:00",
-        "end": "09:00",
-        "url": "http://www.cjlo.com/shows/world-up"
+        "start": "10:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/gospel-unlimited"
       },
       "next": {
-        "title": "The Live Wire Show",
+        "title": "Anatomy of Caribbean Music",
         "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/the-live-wire-show"
+        "start": "12:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
       },
       "track": "",
-      "showTitle": "World-Up'",
+      "showTitle": "Gospel Unlimited",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T11:28:34.663Z"
+      "checkedAt": "2026-12-19T16:01:02.412Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,20 +130,20 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-19T11:28:35.752Z"
+      "checkedAt": "2026-12-19T16:01:03.633Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Podcast Nomade: L'art de se rencontrer",
+        "title": "Palmarès CHOQ.ca",
         "source": "api-live",
-        "start": "10:00",
-        "end": "11:00",
-        "slug": "podcast-nomade-lart-de-se-rencontrer"
+        "start": "15:00",
+        "end": "16:00",
+        "slug": "palmareschoq"
       },
-      "track": "Olivier Madore-Millette - Pour Charlie",
+      "track": "FUUDGE - Le mentor",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -146,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-19T11:28:44.509Z"
+      "checkedAt": "2026-12-19T16:01:12.379Z"
     }
   }
 }
