@@ -1,15 +1,79 @@
 {
-  "updated": "2026-12-19T04:09:00.970Z",
+  "updated": "2026-12-19T06:02:20.891Z",
   "total": 1444,
-  "withImage": 1250,
-  "withCredit": 1250,
-  "cited": 874,
-  "pending": 245,
+  "withImage": 1265,
+  "withCredit": 1265,
+  "cited": 886,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 9,
+  "citedNew": 8,
+  "fallbackNew": 52,
+  "samples": [
+    {
+      "title": "L’étau se resserre autour du don d’organes",
+      "source": "La Pige",
+      "credit": "Photo : Laury-Ann Savard",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Le consentement des familles au don d’organes recule dans la région",
+      "source": "La Pige",
+      "credit": "Photo : Laury-Ann Savard",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "After McGill Athletics cuts, teams navigate a new future under SSMU",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "McGill science students: You don’t need to know where you’re going yet",
+      "source": "The Tribune",
+      "credit": "Photo : Zoe Lee",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Cycling world championships return to Montreal after 50 years",
+      "source": "The Tribune",
+      "credit": "Photo : Eliot Loose",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Belonging is not something we have to earn",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "The Riffo Gómez brothers immerse audiences in a poignant exploration of belonging",
+      "source": "The Tribune",
+      "credit": "Photo : Julie Raout",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Documentary film ‘NAZA’ examines the banality of evil behind the horrific Gaza genocide",
+      "source": "The Link",
+      "credit": "Photo: Tolganay Medet",
+      "cited": true,
+      "method": "filename-byline"
+    }
+  ]
 }
