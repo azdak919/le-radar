@@ -1,15 +1,44 @@
 {
-  "updated": "2026-12-19T14:42:58.227Z",
-  "total": 1444,
-  "withImage": 1251,
-  "withCredit": 1251,
-  "cited": 878,
-  "pending": 242,
+  "updated": "2026-12-19T15:06:29.751Z",
+  "total": 1446,
+  "withImage": 1262,
+  "withCredit": 1262,
+  "cited": 884,
+  "pending": 247,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 4,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec",
+      "source": "La Pige",
+      "credit": "Photo : Courtoisie Alt-Énergie",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un essor solaire récent, encouragé mais à surveiller",
+      "source": "La Pige",
+      "credit": "Photo : Courtoisie Claude Gauthier / Solaire Boréal",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "La contrebande du homard met en péril toute la légalité du circuit",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Que faire à Montréal en décembre ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
