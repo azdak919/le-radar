@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:09:06.835Z",
+  "updated": "2026-12-19T00:53:58.107Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8140,10 +8140,10 @@
   "stats": {
     "total": 1420,
     "lastRun": {
-      "saved": 8,
+      "saved": 0,
       "skipped": 0,
-      "failed": 12,
-      "stoppedEarly": false
+      "failed": 3,
+      "stoppedEarly": true
     }
   },
   "sources": {
@@ -8201,8 +8201,7 @@
     "Exil": {
       "host": "exilecvm.wordpress.com",
       "pages": 1,
-      "checkedAt": "2026-12-11T11:08:28.800Z",
-      "stale": true
+      "checkedAt": "2026-12-19T00:53:08.596Z"
     },
     "The Campus": {
       "host": "thebucampus.ca",
