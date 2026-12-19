@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-18T02:10:25.095Z",
+  "checkedAt": "2026-12-19T02:01:02.771Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 5,
-    "drift": [],
+    "stable": 4,
+    "drift": [
+      "choq"
+    ],
     "overhaul": [
       "chyz"
     ],
@@ -15,7 +17,7 @@
     {
       "id": "chyz",
       "published": 47,
-      "fresh": 28,
+      "fresh": 29,
       "added": [
         "dim 09:30–10:30 Palmarès CHYZ",
         "dim 13:00–16:00 Radio Futura",
@@ -27,6 +29,7 @@
         "jeu 16:00–17:30 Chéri.e, l'année est finie!",
         "jeu 19:00–20:00 3600 secondes d'histoire",
         "ven 09:30–10:30 Palmarès CHYZ",
+        "ven 14:30–16:00 Conduite Antisportive",
         "sam 09:30–10:30 Palmarès CHYZ",
         "sam 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans"
       ],
@@ -63,8 +66,8 @@
         "sam 10:00–10:30 Palmarès CHYZ",
         "sam 12:00–12:30 Un Monde de Couleurs et de Son"
       ],
-      "changed": 43,
-      "ratio": 0.915,
+      "changed": 44,
+      "ratio": 0.936,
       "status": "overhaul"
     },
     {
@@ -111,11 +114,15 @@
       "id": "choq",
       "published": 27,
       "fresh": 27,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "added": [
+        "ven 11:30–12:45 Opération beurre de cinoche"
+      ],
+      "removed": [
+        "ven 11:30–12:30 Opération beurre de cinoche"
+      ],
+      "changed": 2,
+      "ratio": 0.074,
+      "status": "drift"
     }
   ]
 }
