@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T16:14:09.663Z",
-  "count": 22,
+  "updated": "2026-12-19T17:41:29.875Z",
+  "count": 25,
   "items": [
     {
       "name": "Quartier Libre",
@@ -19,7 +19,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/QuartierLibre.ca",
           "handle": "QuartierLibre.ca",
-          "stats": "Quartier Libre, Montreal. 6,548 followers. Magazine indépendant des étudiant(e)s de l'UdeM, émission tous les vendredis à 12 h sur CISM",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -48,7 +48,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/montrealcampus",
           "handle": "montrealcampus",
-          "stats": "Montréal Campus. 6,238 followers. Le journal indépendant des étudiantes et des étudiants de l'UQAM depuis 1980.",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -70,7 +70,7 @@
           "type": "facebook",
           "url": "https://facebook.com/ledelitfrancais",
           "handle": "ledelitfrancais",
-          "stats": "Le Délit. 4,677 followers. Le seul journal francophone de l'Université McGill. Chaque mardi sur le campus.",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         }
       ]
@@ -92,7 +92,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/themcgilldaily",
           "handle": "themcgilldaily",
-          "stats": "The McGill Daily. 7,206 followers. McGill's alternative journalism school since 1911",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         },
         {
@@ -375,6 +375,50 @@
       ]
     },
     {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "",
+          "label": "X"
+        }
+      ]
+    },
+    {
+      "name": "Impact Campus",
+      "institution": "Université Laval",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/impact_campus_ul/",
+          "handle": "@impact_campus_ul",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://facebook.com/impactcampus",
+          "handle": "impactcampus",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
       "name": "La Griffe",
       "institution": "Cégep de l'Outaouais",
       "type": "cegep",
@@ -393,6 +437,42 @@
           "handle": "journallagriffe",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Le Club-École",
+      "institution": "UQAM",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/leclubecole/",
+          "handle": "@leclubecole",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/leclubecole",
+          "handle": "leclubecole",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://x.com/LeClubEcole",
+          "handle": "@LeClubEcole",
+          "stats": "",
+          "label": "X"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UCThDl9bMNdsi0FkgRfAxU7g",
+          "handle": "@UCThDl9bMNdsi0FkgRfAxU7g",
+          "stats": "",
+          "label": "YouTube"
         }
       ]
     },
