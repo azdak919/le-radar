@@ -2752,24 +2752,6 @@
       "via": "disk",
       "nameKey": "20261112_150305292_ios.jpg"
     },
-    "c0ee06024daddf1f": {
-      "local": "assets/news-images/c0ee06024daddf1f.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/2N0A4390-3-scaled-e1795200982187.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 202602,
-      "updatedAt": "2026-12-17T15:22:14.861Z",
-      "via": "disk",
-      "nameKey": "2n0a4390-3-scaled-e1795200982187.jpg"
-    },
-    "6d2661cd6e5e6d95": {
-      "local": "assets/news-images/6d2661cd6e5e6d95.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/Creation-sans-titre-2.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 199866,
-      "updatedAt": "2026-12-17T15:22:14.862Z",
-      "via": "disk",
-      "nameKey": "creation-sans-titre-2.jpg"
-    },
     "8ad7ba119f25669a": {
       "local": "assets/news-images/8ad7ba119f25669a.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/Photo-Cours-Heelogy-Credit-photo-_-Zelia-Letullier-.jpeg",
@@ -3284,16 +3266,6 @@
       "via": "resize-proxy",
       "nameKey": "martel_nicolas-1.jpeg"
     },
-    "acb1153bd09ec623": {
-      "local": "assets/news-images/acb1153bd09ec623.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/1_Couverture-peur-724x1024.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 50943,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-19T16:11:02.980Z",
-      "via": "origin",
-      "nameKey": "1_couverture-peur.jpg"
-    },
     "c68d17a0dae32d79": {
       "local": "assets/news-images/c68d17a0dae32d79.jpg",
       "remote": "https://theconcordian.com/wp-content/uploads/2025/10/bill-21.png",
@@ -3312,10 +3284,20 @@
       "updatedAt": "2026-12-19T21:39:11.324Z",
       "via": "disk",
       "nameKey": "5infos_ql-e1769792962990.png"
+    },
+    "e701c0964bb22123": {
+      "local": "assets/news-images/e701c0964bb22123.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/IMG_0942-scaled.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 328117,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-19T23:09:12.039Z",
+      "via": "resize-proxy",
+      "nameKey": "img_0942.jpeg"
     }
   },
-  "updatedAt": "2026-12-19T21:39:11.378Z",
-  "count": 340,
+  "updatedAt": "2026-12-19T23:09:12.058Z",
+  "count": 338,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7069,6 +7051,18 @@
     "ddb53bf134cefce8": {
       "reason": "budget",
       "at": "2026-12-19T20:49:43.281Z"
+    },
+    "acb1153bd09ec623": {
+      "reason": "budget",
+      "at": "2026-12-19T23:09:12.048Z"
+    },
+    "6d2661cd6e5e6d95": {
+      "reason": "budget",
+      "at": "2026-12-19T23:09:12.055Z"
+    },
+    "c0ee06024daddf1f": {
+      "reason": "budget",
+      "at": "2026-12-19T23:09:12.057Z"
     }
   }
 }
