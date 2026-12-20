@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-05T15:56:57.991Z",
+  "updated": "2026-12-20T12:52:58.769Z",
   "sources": {
     "la-pige": {
       "strategy": "wordpress-rest",
@@ -52,10 +52,10 @@
     },
     "loisif": {
       "strategy": "unsupported",
-      "lastAttemptAt": "2026-11-19T16:03:36.015Z",
+      "lastAttemptAt": "2026-12-20T12:52:57.344Z",
       "error": "wordpress_http_401",
-      "retryAt": "2026-12-19T16:03:36.015Z",
-      "windowStart": "2023-11-19T22:03:35.920Z",
+      "retryAt": "2027-01-19T12:52:57.344Z",
+      "windowStart": "2023-12-20T18:52:57.259Z",
       "windowYears": 3
     },
     "la-gifle": {
