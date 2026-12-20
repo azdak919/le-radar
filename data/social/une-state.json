@@ -1,141 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-28:matin": {
-  "key": "2026-11-28:matin",
-  "at": "2026-11-28T12:39:42.240Z",
-  "ids": [
-   "a1966c73625169d9",
-   "ce4b767b6b066d4e",
-   "04771e6ff7bd52a7",
-   "3028204756f07a99"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n🏈 Paul Eddy Saint-Vilien nommé… — Anthony Maruca · The Concordian\n\nhttps://le-radar.ca/article/a1966c73625169d9/\n\n#MédiasÉtudiants",
-   "mastodon": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n1. 🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\nhttps://le-radar.ca/article/a1966c73625169d9/\n\n2. Trium Médias diversifie ses activités\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/ce4b767b6b066d4e/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Concordia #CégepDeJonquière #Québec",
-   "x": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n🏈 Paul Eddy Saint-Vilien nommé…\n✍️ Anthony Maruca · The Concordian\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#RSEQ",
-   "tumblr": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n1. 🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\nhttps://le-radar.ca/article/a1966c73625169d9/\n\n2. Trium Médias diversifie ses activités\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/ce4b767b6b066d4e/\n\n3. Les enfants manquent de leur éclat\n✍️ Katya Pacheco · The Link\nhttps://le-radar.ca/article/04771e6ff7bd52a7/\n\n4. Le Conseil législatif de l'AUS discute de la reconnaissance du Groupe pour l'indépendance du Québec\n✍️ Ingara Maidou · The McGill Daily\nhttps://le-radar.ca/article/3028204756f07a99/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Vert & Or (UdeS) 3-1 Martlets (McGill) · Final · ven. 27 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n1. 🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\nhttps://le-radar.ca/article/a1966c73625169d9/\n\n2. Trium Médias diversifie ses activités\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/ce4b767b6b066d4e/\n\n3. Les enfants manquent de leur éclat\n✍️ Katya Pacheco · The Link\nhttps://le-radar.ca/article/04771e6ff7bd52a7/\n\n4. Le Conseil législatif de l'AUS discute de la reconnaissance du Groupe pour l'indépendance du Québec\n✍️ Ingara Maidou · The McGill Daily\nhttps://le-radar.ca/article/3028204756f07a99/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Vert & Or (UdeS) 3-1 Martlets (McGill) · Final · ven. 27 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 76-74 Citadins (UQAM) · Final · jeu. 26 nov.\n🏐 Volleyball (H) · Vert & Or (UdeS) reçoit REDS (UNB) · sam. 28 nov. · 13 h\n🏀 Basketball (F) · Stingers (Concordia) reçoit Gaiters (Bishop’s) · sam. 28 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nGospel Unlimited · CJLO 1690AM · sam. 28 nov. · 10 h\nMaking Contact/Anything Goes · CKUT 90,3 FM · sam. 28 nov. · 10 h\nRadio Futura · CHYZ 94,3 FM · sam. 28 nov. · 13 h\nPalmarès CHOQ.ca · CHOQ.ca · sam. 28 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. 🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\nhttps://le-radar.ca/article/a1966c73625169d9/\n\n2. Trium Médias diversifie ses activités\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/ce4b767b6b066d4e/\n\n3. Les enfants manquent de leur éclat\n✍️ Katya Pacheco · The Link\nhttps://le-radar.ca/article/04771e6ff7bd52a7/\n\n4. Le Conseil législatif de l'AUS discute de la reconnaissance du Groupe pour l'indépendance du Québec\n✍️ Ingara Maidou · The McGill Daily\nhttps://le-radar.ca/article/3028204756f07a99/\n\n🏟️ Sport étudiant :\n🏐 Volleyball (F) · Vert & Or (UdeS) 3-1 Martlets (McGill) · Final · ven. 27 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏀 Basketball (H) · Gaiters (Bishop’s) 76-74 Citadins (UQAM) · Final · jeu. 26 nov.\n🏐 Volleyball (H) · Vert & Or (UdeS) reçoit REDS (UNB) · sam. 28 nov. · 13 h\n🏀 Basketball (F) · Stingers (Concordia) reçoit Gaiters (Bishop’s) · sam. 28 nov. · 14 h\n\n📻 À l’écoute (radio étudiante) :\nGospel Unlimited · CJLO 1690AM · sam. 28 nov. · 10 h\nMaking Contact/Anything Goes · CKUT 90,3 FM · sam. 28 nov. · 10 h\nRadio Futura · CHYZ 94,3 FM · sam. 28 nov. · 13 h\nPalmarès CHOQ.ca · CHOQ.ca · sam. 28 nov. · 15 h\nContenu explicite · CISM 89,3 FM · sam. 28 nov. · 15 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-28-matin/\n\n🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\n\nAussi à la une : Trium Médias diversifie ses activités · Les enfants manquent de leur éclat\n\nhttps://le-radar.ca/",
-   "instagram": "☀️ La une du matin du Radar · samedi 28 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. 🏈 Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers\n✍️ Anthony Maruca · The Concordian\n\n2. Trium Médias diversifie ses activités\n✍️ Maxence Gibault-Renault · La Pige\n\n3. Les enfants manquent de leur éclat\n✍️ Katya Pacheco · The Link\n\n4. Le Conseil législatif de l'AUS discute de la reconnaissance du Groupe pour l'indépendance du Québec\n✍️ Ingara Maidou · The McGill Daily\n\n🏟️ Sport étudiant :\n\n🏐 Volleyball (F) · Vert & Or (UdeS) 3-1 Martlets (McGill) · Final\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final\n🏀 Basketball (H) · Gaiters (Bishop’s) 76-74 Citadins (UQAM) · Final\n🏐 Volleyball (H) · Vert & Or (UdeS) reçoit REDS (UNB) · 13 h\n🏀 Basketball (F) · Stingers (Concordia) reçoit Gaiters (Bishop’s) · 14 h\n\n📻 À l’écoute (radio étudiante) :\n\nGospel Unlimited · CJLO 1690AM · 10 h\nMaking Contact/Anything Goes · CKUT 90,3 FM · 10 h\nRadio Futura · CHYZ 94,3 FM · 13 h\nPalmarès CHOQ.ca · CHOQ.ca · 15 h\nContenu explicite · CISM 89,3 FM · 15 h\n\nToute la une : le-radar.ca\n\n📸 The Concordian\n\n#MédiasÉtudiants #Concordia #CégepDeJonquière #McGill #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "the concordian",
-   "concordia",
-   "la pige",
-   "cégepdejonquière",
-   "the link"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, samedi 28 novembre. À la une : Paul Eddy Saint-Vilien nommé entraîneur-chef du football des Stingers, par Anthony Maruca, The Concordian. Aussi : Trium Médias diversifie ses activités (Maxence Gibault-Renault, La Pige) ; Les enfants manquent de leur éclat (Katya Pacheco, The Link) ; Le Conseil législatif de l'AUS discute de la reconnaissance du Groupe pour l'indépendance du Québec (Ingara Maidou, The McGill Daily). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/83e928916c4918352595c8f2f1d859606d33dc08/une/2026-11-28/matin-portrait.jpg",
-   "story": "https://raw.githubusercontent.com/azdak919/le-radar/83e928916c4918352595c8f2f1d859606d33dc08/une/2026-11-28/matin-story.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/83e928916c4918352595c8f2f1d859606d33dc08/une/2026-11-28/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-28T12:39:44.395Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3epwdqk562i",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3epwdqk562i"
-   },
-   "mastodon": {
-    "at": "2026-11-28T12:39:46.654Z",
-    "url": "https://piaille.fr/@leradar/117694109222426233",
-    "id": "117694109222426233"
-   },
-   "x": {
-    "at": "2026-11-28T12:39:49.436Z",
-    "id": "6b0acb93b793a21e71e282be",
-    "status": "sent"
-   },
-   "facebook": {
-    "at": "2026-11-28T12:39:49.892Z",
-    "id": "6b0acb95b8ec87c6cec50378",
-    "status": "scheduled",
-    "dueAt": "2026-11-28T14:00:00.000Z"
-   },
-   "threads": {
-    "at": "2026-11-28T12:39:50.273Z",
-    "id": "6b0acb968e7dd71de78b5576",
-    "status": "scheduled",
-    "dueAt": "2026-11-28T16:30:00.000Z"
-   },
-   "facebook-story": {
-    "at": "2026-11-28T12:40:06.370Z",
-    "id": "6b0acba0be536564e42c2d66",
-    "status": "sent"
-   },
-   "instagram-story": {
-    "at": "2026-11-28T12:40:14.521Z",
-    "id": "6b0acba6b8ec87c6cec50a91",
-    "status": "sent"
-   }
-  }
- },
- "2026-11-28:soir": {
-  "key": "2026-11-28:soir",
-  "at": "2026-11-29T00:37:57.291Z",
-  "ids": [],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\nhttps://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #Québec",
-   "x": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\nhttps://le-radar.ca/",
-   "tumblr": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏒 Hockey (F) · Stingers (Concordia) reçoit Carabins (UdeM) · dim. 29 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n⚽ Soccer intérieur (F) · Trad (Lanaudière à Joliette) reçoit Noir et Or (Valleyfield) · dim. 29 nov. · 10 h 10\n🏒 Hockey (F) · Carabins (UdeM) visite Stingers (Concordia) · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nMix Anglo · CISM 89,3 FM · sam. 28 nov. · 20 h 30\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏒 Hockey (F) · Stingers (Concordia) reçoit Carabins (UdeM) · dim. 29 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n⚽ Soccer intérieur (F) · Trad (Lanaudière à Joliette) reçoit Noir et Or (Valleyfield) · dim. 29 nov. · 10 h 10\n🏒 Hockey (F) · Carabins (UdeM) visite Stingers (Concordia) · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nMix Anglo · CISM 89,3 FM · sam. 28 nov. · 20 h 30\nHowls From Hell/Too Loud For The Crowd · CKUT 90,3 FM · sam. 28 nov. · 21 h\nThe Spacious Astrology Playlist · CJLO 1690AM · sam. 28 nov. · 21 h\nD'amour et de sexe · CHOQ.ca · sam. 28 nov. · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 29 nov. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · samedi 28 novembre\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏒 Hockey (F) · Stingers (Concordia) reçoit Carabins (UdeM) · dim. 29 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n⚽ Soccer intérieur (F) · Trad (Lanaudière à Joliette) reçoit Noir et Or (Valleyfield) · dim. 29 nov. · 10 h 10\n🏒 Hockey (F) · Carabins (UdeM) visite Stingers (Concordia) · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nMix Anglo · CISM 89,3 FM · sam. 28 nov. · 20 h 30\nHowls From Hell/Too Loud For The Crowd · CKUT 90,3 FM · sam. 28 nov. · 21 h\nThe Spacious Astrology Playlist · CJLO 1690AM · sam. 28 nov. · 21 h\nD'amour et de sexe · CHOQ.ca · sam. 28 nov. · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 29 nov. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n\nhttps://le-radar.ca/",
-   "instagram": "🌙 La une du soir du Radar · samedi 28 novembre\n\nLes résultats du sport étudiant\nPas de nouvel article depuis la dernière une : place au sport et à la radio étudiante.\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final\n🏒 Hockey (F) · Stingers (Concordia) reçoit Carabins (UdeM) · dim. 29 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n⚽ Soccer intérieur (F) · Trad (Lanaudière à Joliette) reçoit Noir et Or (Valleyfield) · dim. 29 nov. · 10 h 10\n🏒 Hockey (F) · Carabins (UdeM) visite Stingers (Concordia) · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\n\nMix Anglo · CISM 89,3 FM · 20 h 30\nHowls From Hell/Too Loud For The Crowd · CKUT 90,3 FM · 21 h\nThe Spacious Astrology Playlist · CJLO 1690AM · 21 h\nD'amour et de sexe · CHOQ.ca · 22 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 29 nov. · 10 h\n\nToute la une : lien en bio (le-radar.ca)\n\n#MédiasÉtudiants #Québec #VieÉtudiante"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, samedi 28 novembre. À la une : Les résultats du sport étudiant, par . Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b8fa396ff399a3ea0f37b2a3a55c1d5fdf08d74b/une/2026-11-28/soir-portrait.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b8fa396ff399a3ea0f37b2a3a55c1d5fdf08d74b/une/2026-11-28/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-29T00:37:59.612Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3fy2obwqk2v",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3fy2obwqk2v"
-   },
-   "mastodon": {
-    "at": "2026-11-29T00:38:01.753Z",
-    "url": "https://piaille.fr/@leradar/117696933502571423",
-    "id": "117696933502571423"
-   },
-   "x": {
-    "at": "2026-11-29T00:38:04.438Z",
-    "id": "6b0b73eac2c05b6cf4b4e0d2",
-    "status": "sent"
-   },
-   "threads": {
-    "at": "2026-11-29T00:38:14.955Z",
-    "id": "6b0b73ec1a50ad40507db9ec",
-    "status": "sending"
-   }
-  }
- },
  "2026-11-29:matin": {
   "key": "2026-11-29:matin",
   "at": "2026-11-29T12:39:55.423Z",
@@ -522,7 +386,11 @@
   "e6cae79322b6b57a",
   "a0d871f81025b154",
   "c231ac3c651397c7",
-  "9b578ef177b618ed"
+  "9b578ef177b618ed",
+  "8d0e0dd851a00a96",
+  "7d2876e6138b72f7",
+  "44947487262e2a04",
+  "7ec76cade0f8f532"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3442,6 +3310,81 @@
    "instagram-story": {
     "at": "2026-12-19T12:38:44.889Z",
     "id": "6b267acd87352906be2354cd",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-19:soir": {
+  "key": "2026-12-19:soir",
+  "at": "2026-12-20T01:07:35.345Z",
+  "ids": [
+   "8d0e0dd851a00a96",
+   "7d2876e6138b72f7",
+   "44947487262e2a04",
+   "7ec76cade0f8f532"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\n▪️ Le prix d’un permis peut-il encourager… — Rosalie Lepage · La Pige\n\nhttps://le-radar.ca/article/8d0e0dd851a00a96/\n\n#MédiasÉtudiants",
+   "mastodon": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\n1. Le prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\nhttps://le-radar.ca/article/8d0e0dd851a00a96/\n\n2. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2876e6138b72f7/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #CégepDeJonquière #UdeM #Québec",
+   "x": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\nLe prix d’un permis peut-il encourager les activi…\n✍️ Rosalie Lepage · La Pige\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#polqc",
+   "tumblr": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\n1. Le prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\nhttps://le-radar.ca/article/8d0e0dd851a00a96/\n\n2. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2876e6138b72f7/\n\n3. La Cour suprême du Canada confirme le projet de loi 21\n✍️ Zaineb Karkachi · The Concordian\nhttps://le-radar.ca/article/44947487262e2a04/\n\n4. Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/7ec76cade0f8f532/\n\n📻 À l’écoute (radio étudiante) :\nBrave New Jams · CJLO 1690AM · sam. 19 déc. · 22 h\nSKEwInGTheWaBeS$$ · CKUT 90,3 FM · sam. 19 déc. · 23 h\nPar mots et par vaux · CISM 89,3 FM · dim. 20 déc. · 7 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\n1. Le prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\nhttps://le-radar.ca/article/8d0e0dd851a00a96/\n\n2. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2876e6138b72f7/\n\n3. La Cour suprême du Canada confirme le projet de loi 21\n✍️ Zaineb Karkachi · The Concordian\nhttps://le-radar.ca/article/44947487262e2a04/\n\n4. Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/7ec76cade0f8f532/\n\n📻 À l’écoute (radio étudiante) :\nBrave New Jams · CJLO 1690AM · sam. 19 déc. · 22 h\nSKEwInGTheWaBeS$$ · CKUT 90,3 FM · sam. 19 déc. · 23 h\nPar mots et par vaux · CISM 89,3 FM · dim. 20 déc. · 7 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 20 déc. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Le prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\nhttps://le-radar.ca/article/8d0e0dd851a00a96/\n\n2. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2876e6138b72f7/\n\n3. La Cour suprême du Canada confirme le projet de loi 21\n✍️ Zaineb Karkachi · The Concordian\nhttps://le-radar.ca/article/44947487262e2a04/\n\n4. Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec\n✍️ Maxence Gibault-Renault · La Pige\nhttps://le-radar.ca/article/7ec76cade0f8f532/\n\n📻 À l’écoute (radio étudiante) :\nBrave New Jams · CJLO 1690AM · sam. 19 déc. · 22 h\nSKEwInGTheWaBeS$$ · CKUT 90,3 FM · sam. 19 déc. · 23 h\nPar mots et par vaux · CISM 89,3 FM · dim. 20 déc. · 7 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 20 déc. · 10 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-12-19-soir/\n\nLe prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\n\nAussi à la une : Cinq nouvelles de la semaine · La Cour suprême du Canada confirme le projet de loi 21 · Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · samedi 19 décembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Le prix d’un permis peut-il encourager les activités illégales ?\n✍️ Rosalie Lepage · La Pige\n\n2. Cinq nouvelles de la semaine\n✍️ Quartier Libre\n\n3. La Cour suprême du Canada confirme le projet de loi 21\n✍️ Zaineb Karkachi · The Concordian\n\n4. Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec\n✍️ Maxence Gibault-Renault · La Pige\n\n📻 À l’écoute (radio étudiante) :\n\nBrave New Jams · CJLO 1690AM · 22 h\nSKEwInGTheWaBeS$$ · CKUT 90,3 FM · 23 h\nPar mots et par vaux · CISM 89,3 FM · dim. 20 déc. · 7 h\nPalmarès CHYZ · CHYZ 94,3 FM · dim. 20 déc. · 10 h\n\nToute la une : le-radar.ca\n\n📸 La Pige\n\n#MédiasÉtudiants #CégepDeJonquière #UdeM #Concordia #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "la pige",
+   "cégepdejonquière",
+   "quartier libre",
+   "udem",
+   "the concordian"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, samedi 19 décembre. À la une : Le prix d’un permis peut-il encourager les activités illégales ?, par Rosalie Lepage, La Pige. Aussi : Cinq nouvelles de la semaine (Quartier Libre) ; La Cour suprême du Canada confirme le projet de loi 21 (Zaineb Karkachi, The Concordian) ; Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec (Maxence Gibault-Renault, La Pige). Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/315de71c05953e818403c36df17278442dd276bd/une/2026-12-19/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/315de71c05953e818403c36df17278442dd276bd/une/2026-12-19/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/315de71c05953e818403c36df17278442dd276bd/une/2026-12-19/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-20T01:07:38.108Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n52tizb5xq2m",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n52tizb5xq2m"
+   },
+   "mastodon": {
+    "at": "2026-12-20T01:07:40.438Z",
+    "url": "https://piaille.fr/@leradar/117815958589648877",
+    "id": "117815958589648877"
+   },
+   "x": {
+    "at": "2026-12-20T01:07:43.315Z",
+    "id": "6b272a5d425e7504c4707f9f",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-20T01:07:52.915Z",
+    "id": "6b272a5fcdca2b4c2a4e8415",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-20T01:08:08.468Z",
+    "id": "6b272a74cdca2b4c2a4e8732",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-20T01:08:15.974Z",
+    "id": "6b272a78ba690c34a10f8b8b",
     "status": "sent"
    }
   }
