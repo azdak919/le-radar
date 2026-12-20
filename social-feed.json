@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T18:12:35.916Z",
-  "count": 24,
+  "updated": "2026-12-20T19:31:28.027Z",
+  "count": 25,
   "items": [
     {
       "name": "Quartier Libre",
@@ -375,6 +375,28 @@
       ]
     },
     {
+      "name": "The Concordian",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/theconcordian",
+          "handle": "theconcordian",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/theconcordian",
+          "handle": "@theconcordian",
+          "stats": "",
+          "label": "X"
+        }
+      ]
+    },
+    {
       "name": "Impact Campus",
       "institution": "Université Laval",
       "type": "universite",
@@ -510,20 +532,6 @@
           "handle": "ckutradio",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
-        },
-        {
-          "type": "x",
-          "url": "https://twitter.com/ckut",
-          "handle": "@ckut",
-          "stats": "",
-          "label": "X"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/channel/UCK4IzNmyWdfSRwpHI490XAQ",
-          "handle": "@UCK4IzNmyWdfSRwpHI490XAQ",
-          "stats": "",
-          "label": "YouTube"
         }
       ]
     },
