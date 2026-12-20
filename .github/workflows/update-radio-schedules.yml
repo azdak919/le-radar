@@ -71,6 +71,9 @@ jobs:
         timeout-minutes: 8
         env:
           RADAR_GATE_SCOPE: radio
+          # Contrôle rouge : une issue « contrôle Update Radio Schedules »
+          # (un avis par panne). Sans jeton, l'incident n'était jamais ouvert.
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit and push updates
@@ -80,5 +83,11 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add radio-schedules.json radio-schedules.seed.json index.html sitemap.xml llms.txt
           for p in radios journaux etablissements medias horaires en; do if [ -e "$p" ]; then git add -A -- "$p"; fi; done
+          # Contrôle rouge : bot-prepush-check a remis l'arbre à HEAD et ouvert
+          # l'incident. Rien à publier, pas un run rouge (un courriel par cron).
+          if git diff --cached --quiet; then
+            echo "Rien à publier : contrôle pré-poussée rouge, dernières données conservées."
+            exit 0
+          fi
           git commit -m "bot: update radio schedules + sources (auto)"
           bash scripts/bot-push.sh --regen "node scripts/generate-seo.js --update"

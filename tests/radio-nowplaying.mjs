@@ -379,13 +379,25 @@ console.log('OK radio-nowplaying (next plus tôt multi-stations)');
   );
 
   // 3. Hors programmation : le bloc n'existe pas tel quel dans la grille publiée.
+  //    Grille figée : la grille colligée suit l'antenne réelle (horaire des
+  //    Fêtes, saison d'été) et ne doit pas faire tomber ce test.
+  const grilleChyz = {
+    stations: {
+      chyz: {
+        grid: [
+          { day: 5, start: '10:00', end: '10:30', title: 'Palmarès CHYZ' },
+          { day: 5, start: '18:50', end: '23:00', title: 'Capitales de Québec' },
+        ],
+      },
+    },
+  };
   assert.equal(
-    scheduleHasSlot(schedules, 'chyz', { day: 5, start: '16:50', title: 'Capitales de Québec' }),
+    scheduleHasSlot(grilleChyz, 'chyz', { day: 5, start: '16:50', title: 'Capitales de Québec' }),
     false,
     'le match de 16:50 est absent de la grille colligée → spécial',
   );
   assert.equal(
-    scheduleHasSlot(schedules, 'chyz', { day: 5, start: '10:00', title: 'Palmarès CHYZ' }),
+    scheduleHasSlot(grilleChyz, 'chyz', { day: 5, start: '10:00', title: 'Palmarès CHYZ' }),
     true,
     'un créneau régulier reste dans la grille colligée',
   );
