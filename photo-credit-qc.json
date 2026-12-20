@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-20T05:09:12.664Z",
+  "updated": "2026-12-20T05:21:21.206Z",
   "total": 1449,
-  "withImage": 1270,
-  "withCredit": 1270,
-  "cited": 891,
+  "withImage": 1271,
+  "withCredit": 1271,
+  "cited": 892,
   "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Remembering Oliver Jones",
+      "source": "The Tribune",
+      "credit": "Photo : Eliot Loose",
+      "cited": true,
+      "method": "figcaption-attribution"
+    }
+  ]
 }
