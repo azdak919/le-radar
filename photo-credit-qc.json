@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-20T02:09:44.780Z",
+  "updated": "2026-12-20T02:20:08.833Z",
   "total": 1449,
-  "withImage": 1275,
-  "withCredit": 1275,
-  "cited": 897,
-  "pending": 244,
+  "withImage": 1277,
+  "withCredit": 1277,
+  "cited": 898,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Risquer sa candidature à cause des réseaux sociaux",
+      "source": "La Pige",
+      "credit": "Photo : Julianne Landry",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Quand surpartager sème des embuches",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
