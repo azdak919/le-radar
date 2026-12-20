@@ -32,7 +32,9 @@ jobs:
       contents: read
       issues: write
     outputs:
-      changed: ${{ steps.check.outputs.changed }}
+      # Contrôle rouge : rien de commité, rien à publier (le job publish
+      # attendrait un bundle absent).
+      changed: ${{ steps.commit.outputs.committed }}
 
     steps:
       # Partir du main ACTUEL : en file data-writers, le sha de l'événement
@@ -129,9 +131,13 @@ jobs:
       - name: Pre-push integrity (bot gate)
         if: steps.check.outputs.changed == 'true'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit and push bot updates
+        id: commit
         if: steps.check.outputs.changed == 'true'
         run: |
           git config user.name "LE-RADAR Maintenance Bot"
@@ -146,12 +152,19 @@ jobs:
           for f in bot-status.json data/photo-bank.json data/quebec-backgrounds.json data/quebec-university-backgrounds.json data/quebec-pomo-backgrounds.json data/quebec-nations-backgrounds.json data/quebec-favorites-backgrounds.json photo-bank-data.js quebec-backgrounds-data.js quebec-university-backgrounds-data.js quebec-pomo-backgrounds-data.js quebec-nations-backgrounds-data.js quebec-favorites-backgrounds-data.js sw.js pomo/sw.js solitaire/sw.js sports/sw.js sw-shell-lock.json; do
             [ -e "$f" ] && git add -A "$f"
           done
+          # Contrôle rouge : bot-prepush-check a remis l'arbre à HEAD et ouvert
+          # l'incident. Rien à publier, pas un run rouge.
+          if git diff --cached --quiet; then
+            echo "Rien à publier : contrôle pré-poussée rouge, dernières données conservées."
+            exit 0
+          fi
           git commit -m "bot: weekly maintenance run (auto)"
           # Publication déléguée au job « publish » (seul à tenir data-writers).
           git bundle create maintain.bundle "HEAD^..HEAD"
+          echo "committed=true" >> "$GITHUB_OUTPUT"
 
       - name: Hand commit to publish job
-        if: steps.check.outputs.changed == 'true'
+        if: steps.commit.outputs.committed == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: maintain-commit

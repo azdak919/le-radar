@@ -37,6 +37,9 @@ jobs:
       - name: Pre-push integrity (bot gate)
         if: steps.links.outcome == 'success'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No diff — skip prepush."

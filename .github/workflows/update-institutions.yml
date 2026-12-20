@@ -60,6 +60,9 @@ jobs:
       - name: Pre-push integrity (bot gate)
         if: steps.check.outputs.changed == 'true'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit and push updates
@@ -69,6 +72,12 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add institutions.json index.html sitemap.xml llms.txt
           for p in radios journaux etablissements medias horaires en; do if [ -e "$p" ]; then git add -A -- "$p"; fi; done
+          # Contrôle rouge : bot-prepush-check a remis l'arbre à HEAD et ouvert
+          # l'incident. Rien à publier, pas un run rouge (un courriel par cron).
+          if git diff --cached --quiet; then
+            echo "Rien à publier : contrôle pré-poussée rouge, dernières données conservées."
+            exit 0
+          fi
           git commit -m "bot: refresh higher-ed institutions catalogue (auto)"
           bash scripts/bot-push.sh --regen "node scripts/generate-seo.js --update"
         env:

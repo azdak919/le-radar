@@ -80,6 +80,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
       - name: Validate generated HTML
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git add sports/index.html en/sports/index.html
           if ! git diff --staged --quiet -- '*.html'; then

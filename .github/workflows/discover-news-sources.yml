@@ -62,6 +62,9 @@ jobs:
       - name: Pre-push integrity (bot gate)
         if: steps.check.outputs.changed == 'true'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit and push updates
@@ -72,6 +75,12 @@ jobs:
           for f in news-sources.json historical-catalog.config.json brand-colors.json radios-candidates.json data/news-discovery.md; do
             [ -e "$f" ] && git add "$f"
           done
+          # Contrôle rouge : bot-prepush-check a remis l'arbre à HEAD et ouvert
+          # l'incident. Rien à publier, pas un run rouge (un courriel par cron).
+          if git diff --cached --quiet; then
+            echo "Rien à publier : contrôle pré-poussée rouge, dernières données conservées."
+            exit 0
+          fi
           git commit -m "bot: maintain news sources (auto) — ajouts : ${{ steps.discover.outputs.added || 0 }}"
           bash scripts/bot-push.sh
           # Seul Update Student News écrit news.json, l'archive, feed.xml et le
