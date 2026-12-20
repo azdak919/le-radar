@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:35:01.814Z",
+  "updatedAt": "2026-12-20T14:04:10.872Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,113 +21,109 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T07:34:42.950Z"
+      "checkedAt": "2026-12-20T14:03:29.650Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix franco",
+        "title": "Effets sonores",
         "source": "schedule",
-        "start": "01:00",
-        "end": "06:00",
-        "url": "https://cism893.ca/emissions/mix-franco"
+        "start": "09:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/effets-sonores"
       },
       "next": {
-        "title": "Genre de bleu",
+        "title": "Les sirènes",
         "source": "schedule",
-        "start": "06:00",
-        "end": "07:00",
-        "url": "https://cism893.ca/emissions/genre-de-bleu"
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/les-sirenes"
       },
       "track": "",
-      "showTitle": "Mix franco",
+      "showTitle": "Effets sonores",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T07:34:44.230Z"
+      "checkedAt": "2026-12-20T14:03:42.951Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Utopia's Paradise",
+        "title": "Latin Time",
         "source": "api-live",
-        "start": "02:00",
-        "end": "06:00"
+        "start": "09:00",
+        "end": "10:30"
       },
       "next": {
-        "title": "Mind, Soul, & Spirit",
+        "title": "International Radio Report",
         "source": "api-live",
-        "start": "06:00",
-        "end": "09:00"
+        "start": "10:30",
+        "end": "11:00"
       },
-      "track": "Utopia",
-      "showTitle": "Utopia's Paradise",
+      "track": "",
+      "showTitle": "Latin Time",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T07:34:47.334Z"
+      "checkedAt": "2026-12-20T14:03:46.634Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO Late Night",
-        "source": "schedule-live",
-        "start": "01:00",
-        "end": "06:00",
-        "url": "http://www.cjlo.com/shows/cjlo-late-night"
+        "title": "REVC",
+        "source": "schedule",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "http://www.cjlo.com/shows/revc"
       },
       "next": {
-        "title": "Sun Ra, Sun Rise",
+        "title": "Rigged Sessions",
         "source": "schedule-live",
-        "start": "06:00",
-        "end": "08:00",
-        "url": "http://www.cjlo.com/shows/sun-ra-sun-rise"
+        "start": "10:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/rigged-sessions"
       },
       "track": "",
-      "showTitle": "CJLO Late Night",
+      "showTitle": "REVC",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule-live",
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T07:34:50.569Z"
+      "checkedAt": "2026-12-20T14:04:00.574Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "Remix ta console (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "10:00",
         "end": "11:30",
         "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T07:34:51.609Z"
+      "checkedAt": "2026-12-20T14:04:01.954Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +136,7 @@
         "end": "13:00",
         "slug": "opus"
       },
-      "track": "Fires in the Distance - Once the Silence Takes Your Place",
+      "track": "Leonard Sumner - From the Ashes",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -151,7 +147,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-20T07:35:01.464Z"
+      "checkedAt": "2026-12-20T14:04:10.521Z"
     }
   }
 }
