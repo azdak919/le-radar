@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T15:26:01.942Z",
-  "count": 24,
+  "updated": "2026-12-20T16:42:58.011Z",
+  "count": 23,
   "items": [
     {
       "name": "Quartier Libre",
@@ -105,6 +105,42 @@
       ]
     },
     {
+      "name": "The Link",
+      "institution": "Concordia University",
+      "type": "universite",
+      "kind": "journal",
+      "networks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/linknewspaper/",
+          "handle": "@linknewspaper",
+          "stats": "",
+          "label": "Instagram"
+        },
+        {
+          "type": "facebook",
+          "url": "https://facebook.com/thelinknewspaper",
+          "handle": "thelinknewspaper",
+          "stats": "The Link. 4,741 followers. The Link is an independent, student-run publication located at H-645 in Concordia’s Hall building",
+          "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/linknewspaper",
+          "handle": "@linknewspaper",
+          "stats": "",
+          "label": "X"
+        },
+        {
+          "type": "tiktok",
+          "url": "https://www.tiktok.com/@thelinknewspaper",
+          "handle": "@thelinknewspaper",
+          "stats": "",
+          "label": "TikTok"
+        }
+      ]
+    },
+    {
       "name": "Zone Campus",
       "institution": "Université du Québec à Trois-Rivières",
       "type": "universite",
@@ -165,7 +201,7 @@
           "type": "facebook",
           "url": "https://www.facebook.com/journallecollectif",
           "handle": "journallecollectif",
-          "stats": "",
+          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
         }
       ]
@@ -361,50 +397,6 @@
       ]
     },
     {
-      "name": "Impact Campus",
-      "institution": "Université Laval",
-      "type": "universite",
-      "kind": "journal",
-      "networks": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/impact_campus_ul/",
-          "handle": "@impact_campus_ul",
-          "stats": "",
-          "label": "Instagram"
-        },
-        {
-          "type": "facebook",
-          "url": "https://facebook.com/impactcampus",
-          "handle": "impactcampus",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "name": "La Griffe",
-      "institution": "Cégep de l'Outaouais",
-      "type": "cegep",
-      "kind": "journal",
-      "networks": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/journallagriffe/",
-          "handle": "@journallagriffe",
-          "stats": "",
-          "label": "Instagram"
-        },
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/journallagriffe",
-          "handle": "journallagriffe",
-          "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
       "name": "Le Club-École",
       "institution": "UQAM",
       "type": "universite",
@@ -532,6 +524,20 @@
           "handle": "cjlo1690am",
           "stats": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
           "label": "Facebook"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/CJLO1690AM",
+          "handle": "@CJLO1690AM",
+          "stats": "",
+          "label": "X"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/CJLO1690",
+          "handle": "@CJLO1690",
+          "stats": "",
+          "label": "YouTube"
         }
       ]
     },

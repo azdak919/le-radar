@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-20T15:22:46.853Z",
+  "updated": "2026-12-20T16:39:58.344Z",
   "total": 1449,
-  "withPhoto": 1286,
+  "withPhoto": 1287,
   "withStock": 138,
   "withCampusBank": 119,
-  "fullyCovered": 1391,
-  "leadReadyPhotos": 1334,
-  "pageScraped": 17,
-  "photosRecovered": 17,
+  "fullyCovered": 1392,
+  "leadReadyPhotos": 1337,
+  "pageScraped": 14,
+  "photosRecovered": 14,
   "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 15,
-  "campusBankFound": 14,
+  "stockSearches": 7,
+  "stockFound": 18,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -25,6 +25,12 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
+      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
@@ -43,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 23 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/23/bulletins-la-pige-radio-23-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-23-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
