@@ -1,72 +1,80 @@
 {
-  "updatedAt": "2026-12-20T14:04:10.872Z",
+  "updatedAt": "2026-12-20T18:43:36.332Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "Radio Futura",
+        "source": "api-live",
+        "start": "13:00",
+        "end": "16:00",
+        "url": "https://chyz.ca/emission/radio-futura/"
+      },
       "next": {
-        "title": "Palmarès CHYZ",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "10:30",
-        "url": "https://chyz.ca/emission/palmares-chyz/"
+        "title": "Le Monde d'Erik Arsenault - 10 ans",
+        "source": "schedule-live",
+        "start": "16:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Radio Futura",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T14:03:29.650Z"
+      "checkedAt": "2026-12-20T18:42:57.586Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Effets sonores",
+        "title": "Le char de marge",
         "source": "schedule",
-        "start": "09:00",
-        "end": "11:00",
-        "url": "https://cism893.ca/emissions/effets-sonores"
+        "start": "13:00",
+        "end": "15:00",
+        "url": "https://cism893.ca/emissions/le-char-de-marge"
       },
       "next": {
-        "title": "Les sirènes",
+        "title": "La Grapevine",
         "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/les-sirenes"
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/la-grapevine"
       },
       "track": "",
-      "showTitle": "Effets sonores",
+      "showTitle": "Le char de marge",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T14:03:42.951Z"
+      "checkedAt": "2026-12-20T18:43:10.654Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Latin Time",
+        "title": "Modular Systems/Future Classics",
         "source": "api-live",
-        "start": "09:00",
-        "end": "10:30"
+        "start": "13:00",
+        "end": "14:00"
       },
       "next": {
-        "title": "International Radio Report",
+        "title": "The Magic Roundabout",
         "source": "api-live",
-        "start": "10:30",
-        "end": "11:00"
+        "start": "14:00",
+        "end": "16:00"
       },
-      "track": "",
-      "showTitle": "Latin Time",
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Modular Systems/Future Classics",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,46 +82,45 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T14:03:46.634Z"
+      "checkedAt": "2026-12-20T18:43:12.854Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "REVC",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/revc"
+        "title": "Northern Stagelights",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/northern-stagelights"
       },
       "next": {
-        "title": "Rigged Sessions",
+        "title": "Methods and Madness",
         "source": "schedule-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/rigged-sessions"
+        "start": "14:00",
+        "end": "15:00",
+        "url": "http://www.cjlo.com/shows/methods-and-madness"
       },
       "track": "",
-      "showTitle": "REVC",
+      "showTitle": "Northern Stagelights",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T14:04:00.574Z"
+      "checkedAt": "2026-12-20T18:43:26.647Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": null,
       "next": {
-        "title": "Remix ta console (En rediffusion)",
+        "title": "La Souterraine (En rediffusion)",
         "source": "schedule",
-        "start": "10:00",
-        "end": "11:30",
-        "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
+        "start": "14:00",
+        "end": "14:59",
+        "url": "https://www.cfak.ca/balados/souterraine-rediffusion"
       },
       "track": "",
       "showTitle": "",
@@ -123,20 +130,20 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-20T14:04:01.954Z"
+      "checkedAt": "2026-12-20T18:43:27.874Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "OPUS",
+        "title": "Mutations",
         "source": "api-live",
-        "start": "12:00",
-        "end": "13:00",
-        "slug": "opus"
+        "start": "17:00",
+        "end": "18:00",
+        "slug": "mutations"
       },
-      "track": "Leonard Sumner - From the Ashes",
+      "track": "Boards of Canada - The Word Becomes Flesh",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -147,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-20T14:04:10.521Z"
+      "checkedAt": "2026-12-20T18:43:35.981Z"
     }
   }
 }
