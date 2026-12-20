@@ -41,11 +41,14 @@ jobs:
         id: links
         run: node scripts/verify-historical-links.js --update --limit=12
       - name: Pre-push integrity (bot gate)
+        id: prepush
         if: steps.crawl.outcome == 'success'
         timeout-minutes: 8
         env:
           # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Fraîcheur d'abord : un test rouge ne retient pas les données (comme Update Student News).
+          PREPUSH_ON_FAIL: publish
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No diff — skip prepush."
@@ -71,3 +74,10 @@ jobs:
           bash scripts/bot-push.sh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Alarme du contrôle pré-poussée
+        # Un courriel à l'ouverture de l'incident, pas à chaque passe.
+        if: ${{ !cancelled() && steps.prepush.outputs.alert == 'true' }}
+        run: |
+          echo "::error::bot-prepush-check rouge : données publiées quand même. Incident « contrôle ${{ github.workflow }} » ouvert ; corriger le test fautif."
+          exit 1
