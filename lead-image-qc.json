@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-20T23:38:10.618Z",
+  "updated": "2026-12-20T23:50:32.693Z",
   "total": 1450,
-  "withPhoto": 1265,
-  "withStock": 142,
+  "withPhoto": 1256,
+  "withStock": 143,
   "withCampusBank": 119,
-  "fullyCovered": 1371,
-  "leadReadyPhotos": 1303,
-  "pageScraped": 14,
-  "photosRecovered": 14,
+  "fullyCovered": 1363,
+  "leadReadyPhotos": 1290,
+  "pageScraped": 2,
+  "photosRecovered": 2,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 19,
-  "campusBankFound": 18,
+  "stockSearches": 38,
+  "stockFound": 18,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Élections provinciales : La Pige sur le terrain au Saguenay—Lac-Saint-Jean",
+      "link": "https://lapige.atmjonquiere.com/2026/10/05/elections-provinciales-la-pige-sur-le-terrain-au-saguenay-lac-saint-jean",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,20 +33,14 @@
       "image": null
     },
     {
-      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
-      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
-      "reason": "no-stock-match",
-      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
-    },
-    {
-      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
       "title": "One more year in purple for Gabrielle Santerre",
       "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Éduquer les aînés pour mieux prévenir la fraude",
+      "link": "https://lapige.atmjonquiere.com/2026/10/02/eduquer-les-aines-pour-mieux-prevenir-la-fraude",
       "reason": "no-stock-match",
       "image": null
     },
@@ -51,10 +51,40 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Québec solidaire souhaite réduire de moitié les frais de scolarité pour les cégeps et les universités dans un premier mandat",
+      "link": "https://quartierlibre.ca/quebec-solidaire-frais-de-scolarite",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Discussion sur la liberté d’expression : comment parler de Trump ?",
+      "link": "https://lapige.atmjonquiere.com/2026/10/02/discussion-sur-la-liberte-dexpression-comment-parler-de-trump",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Une rencontre de la STS productive",
+      "link": "https://lapige.atmjonquiere.com/2026/10/02/une-rencontre-de-la-sts-productive",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "La musique d’ici bénéficie de la voix des jeunes",
+      "link": "https://lapige.atmjonquiere.com/2026/10/02/la-musique-dici-beneficie-de-la-voix-des-jeunes",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Autobus : le secteur en crise face aux prix du carburant",
+      "link": "https://lapige.atmjonquiere.com/2026/10/02/autobus-le-secteur-en-crise-face-aux-prix-du-carburant",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
