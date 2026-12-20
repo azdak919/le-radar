@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-20T20:39:44.999Z",
-  "total": 1449,
-  "withImage": 1251,
-  "withCredit": 1251,
-  "cited": 873,
-  "pending": 247,
+  "updated": "2026-12-20T21:11:41.070Z",
+  "total": 1450,
+  "withImage": 1254,
+  "withCredit": 1254,
+  "cited": 875,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Critique de Villeneuve : l’ascension d’une légende",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }

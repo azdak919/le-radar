@@ -3277,15 +3277,6 @@
       "via": "disk",
       "nameKey": "photo-1-768x1024-1.jpg"
     },
-    "87949e689661a9f5": {
-      "local": "assets/news-images/87949e689661a9f5.png",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/illustration_sst_sans_personne-scaled.png",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 68560,
-      "updatedAt": "2026-12-20T10:09:14.334Z",
-      "via": "disk",
-      "nameKey": "illustration_sst_sans_personne.png"
-    },
     "4fcbd247da8dd272": {
       "local": "assets/news-images/4fcbd247da8dd272.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/IMG_0214.jpeg",
@@ -3303,10 +3294,30 @@
       "updatedAt": "2026-12-20T11:39:40.065Z",
       "via": "disk",
       "nameKey": "22_propre-marque.jpg"
+    },
+    "112a33e25bf6af9d": {
+      "local": "assets/news-images/112a33e25bf6af9d.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/22_critique-cine.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 63936,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-20T21:10:04.828Z",
+      "via": "origin",
+      "nameKey": "22_critique-cine.jpg"
+    },
+    "7cf05a7d604767e7": {
+      "local": "assets/news-images/7cf05a7d604767e7.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A0915-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 89575,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-20T21:10:07.281Z",
+      "via": "resize-proxy",
+      "nameKey": "0e8a0915.jpg"
     }
   },
-  "updatedAt": "2026-12-20T20:39:10.257Z",
-  "count": 339,
+  "updatedAt": "2026-12-20T21:10:07.293Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6885,10 +6896,6 @@
       "reason": "budget",
       "at": "2026-12-19T20:49:43.273Z"
     },
-    "3c66bad9e3ec3bb3": {
-      "reason": "budget",
-      "at": "2026-12-19T20:49:43.276Z"
-    },
     "02bd1ee550146aa3": {
       "reason": "budget",
       "at": "2026-12-19T20:49:43.278Z"
@@ -6964,6 +6971,18 @@
     "04e763212c1bbe8f": {
       "reason": "budget",
       "at": "2026-12-20T15:23:23.436Z"
+    },
+    "f1b0d6918d908d88": {
+      "reason": "budget",
+      "at": "2026-12-20T21:10:07.286Z"
+    },
+    "c84d225eacf01e81": {
+      "reason": "budget",
+      "at": "2026-12-20T21:10:07.289Z"
+    },
+    "87949e689661a9f5": {
+      "reason": "budget",
+      "at": "2026-12-20T21:10:07.292Z"
     }
   }
 }

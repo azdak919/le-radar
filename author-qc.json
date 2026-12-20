@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-20T20:37:38.549Z",
-  "total": 1449,
-  "withAuthor": 1449,
-  "mismatches": 66,
+  "updated": "2026-12-20T21:08:17.947Z",
+  "total": 1450,
+  "withAuthor": 1450,
+  "mismatches": 67,
   "ok": true,
   "samples": [
+    {
+      "title": "Critique de Villeneuve : l’ascension d’une légende",
+      "link": "https://quartierlibre.ca/villeneuve-lascension-dune-legende-electrisant/",
+      "source": "Quartier Libre",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "Gérard Gagné",
+      "reason": "page-byline"
+    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-19/",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Retour sur le conseil municipal de Sherbrooke",
-      "link": "https://lecollectif.ca/edition-papier/retour-sur-le-conseil-municipal-de-sherbrooke/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 67
 }
