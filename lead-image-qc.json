@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-20T21:09:36.376Z",
+  "updated": "2026-12-20T22:06:27.442Z",
   "total": 1450,
   "withPhoto": 1266,
-  "withStock": 141,
+  "withStock": 142,
   "withCampusBank": 119,
   "fullyCovered": 1371,
-  "leadReadyPhotos": 1301,
-  "pageScraped": 16,
-  "photosRecovered": 16,
+  "leadReadyPhotos": 1304,
+  "pageScraped": 13,
+  "photosRecovered": 13,
   "imagesCleared": 0,
-  "stockSearches": 8,
-  "stockFound": 21,
-  "campusBankFound": 20,
+  "stockSearches": 7,
+  "stockFound": 16,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -23,12 +29,6 @@
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Stingers men’s soccer team earns first win of the season",
-      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,22 +45,10 @@
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 9 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/09/bulletins-la-pige-radio-9-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Reportages La Pige radio 2 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
