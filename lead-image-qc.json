@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-20T00:38:43.826Z",
+  "updated": "2026-12-20T00:48:32.358Z",
   "total": 1449,
-  "withPhoto": 1291,
+  "withPhoto": 1288,
   "withStock": 137,
   "withCampusBank": 119,
-  "fullyCovered": 1397,
-  "leadReadyPhotos": 1328,
-  "pageScraped": 17,
-  "photosRecovered": 17,
+  "fullyCovered": 1394,
+  "leadReadyPhotos": 1327,
+  "pageScraped": 13,
+  "photosRecovered": 13,
   "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 24,
-  "campusBankFound": 23,
+  "stockSearches": 6,
+  "stockFound": 15,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Bulletins La Pige radio 26 octobre",
-      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Huîtres, drogues et les tournants de la vie",
-      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -45,6 +33,12 @@
       "image": null
     },
     {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
@@ -55,18 +49,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
-      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
-      "reason": "no-stock-match",
-      "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif"
-    },
-    {
-      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
-      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
