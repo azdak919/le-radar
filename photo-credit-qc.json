@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-21T02:40:36.688Z",
+  "updated": "2026-12-21T04:09:49.582Z",
   "total": 1450,
-  "withImage": 1247,
-  "withCredit": 1247,
-  "cited": 869,
-  "pending": 248,
+  "withImage": 1255,
+  "withCredit": 1255,
+  "cited": 875,
+  "pending": 249,
   "missingHero": 0,
   "ok": false,
-  "checked": 10,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 10,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 5,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Cinq nouvelles de la semaine",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Mathilde Ségar",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "source": "The Tribune",
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "HIV care informed by social determinants of health",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "‘The Tribune’ Explains: How to vote in Quebec’s 2026 general election",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
