@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:07:22.600Z",
+  "updatedAt": "2026-12-21T17:07:58.706Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T16:06:44.405Z"
+      "checkedAt": "2026-12-21T17:07:16.874Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T16:06:45.771Z"
+      "checkedAt": "2026-12-21T17:07:18.166Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "All Things Campus",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "next": {
         "title": "World Skip The Beat",
         "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
+      "next": {
+        "title": "Radio Is Dead",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "15:00"
+      },
       "track": "",
-      "showTitle": "All Things Campus",
+      "showTitle": "World Skip The Beat",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,55 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T16:06:48.517Z"
+      "checkedAt": "2026-12-21T17:07:24.247Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "I Think You Might Like This",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/i-think-you-might-like-this"
-      },
-      "next": {
         "title": "Twang City",
         "source": "schedule",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/twang-city"
       },
+      "next": {
+        "title": "The Tommy John Show",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/the-tommy-john-show"
+      },
       "track": "",
-      "showTitle": "I Think You Might Like This",
+      "showTitle": "Twang City",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T16:07:12.351Z"
+      "checkedAt": "2026-12-21T17:07:48.467Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le Ré-show : Deuxième service (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
       },
+      "next": {
+        "title": "Solénoïde",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "13:59",
+        "url": "https://www.cfak.ca/balados/solenoide"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le Ré-show : Deuxième service (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T16:07:13.619Z"
+      "checkedAt": "2026-12-21T17:07:49.520Z"
     },
     "choq": {
       "id": "choq",
@@ -135,19 +141,18 @@
         "end": "13:45",
         "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Radiant Baby - Une image en couleurs",
+      "track": "Geneviève Legault - Tumulte et charivari",
       "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
-        "api-live",
         "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T16:07:22.250Z"
+      "checkedAt": "2026-12-21T17:07:58.355Z"
     }
   }
 }
