@@ -1,43 +1,19 @@
 {
-  "updated": "2026-12-21T14:09:34.412Z",
+  "updated": "2026-12-21T14:23:01.202Z",
   "total": 1450,
-  "withPhoto": 1250,
-  "withStock": 145,
+  "withPhoto": 1259,
+  "withStock": 143,
   "withCampusBank": 121,
-  "fullyCovered": 1362,
-  "leadReadyPhotos": 1299,
-  "pageScraped": 2,
-  "photosRecovered": 2,
-  "imagesCleared": 16,
-  "stockSearches": 34,
-  "stockFound": 23,
-  "campusBankFound": 18,
+  "fullyCovered": 1369,
+  "leadReadyPhotos": 1307,
+  "pageScraped": 12,
+  "photosRecovered": 12,
+  "imagesCleared": 0,
+  "stockSearches": 5,
+  "stockFound": 16,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Détournement cognitif médical en santé mentale envers les femmes : deux étudiantes témoignent de leur vécu",
-      "link": "https://quartierlibre.ca/detournement-cognitif-sante-mentale-femmes/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Le cimetière de mon enfance",
-      "link": "https://quartierlibre.ca/le-cimetiere-de-mon-enfance/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?",
-      "link": "https://quartierlibre.ca/medecins-perspectives-releve-post-legault/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Trium Médias diversifie ses activités",
-      "link": "https://lapige.atmjonquiere.com/2026/11/27/le-proprietaire-du-reveil-trium-medias-diversifie-ses-activites/?utm_source=rss&utm_medium=rss&utm_campaign=le-proprietaire-du-reveil-trium-medias-diversifie-ses-activites",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -51,40 +27,22 @@
       "image": null
     },
     {
-      "title": "Les femmes en sciences : où en est-on?",
-      "link": "https://lecollectif.ca/edition-papier/les-femmes-en-sciences-ou-en-est-on",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Cinq nouvelles de la semaine",
-      "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-16/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "L’ADISQ 2026 : les artistes d’ici à l’honneur",
-      "link": "https://lecollectif.ca/a-la-une/ladisq-2026-les-artistes-dici-a-lhonneur",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Battling Adversity",
+      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "L’UdeM a-t-elle ses fantômes ?",
-      "link": "https://quartierlibre.ca/udem-a-t-elle-ses-fantomes",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Une moustache pour parler de deux cancers masculins",
-      "link": "https://lapige.atmjonquiere.com/2026/11/06/une-moustache-pour-parler-de-deux-cancers-masculins",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité",
+      "link": "https://lapige.atmjonquiere.com/2026/11/27/la-fae-se-dit-decue-pour-les-femmes-touchees-par-la-loi-sur-la-laicite/?utm_source=rss&utm_medium=rss&utm_campaign=la-fae-se-dit-decue-pour-les-femmes-touchees-par-la-loi-sur-la-laicite",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/4305/35853274822_1acc476bc5_b.jpg"
     }
   ]
 }
