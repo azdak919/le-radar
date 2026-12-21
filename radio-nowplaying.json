@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:50:30.934Z",
+  "updatedAt": "2026-12-21T10:07:13.418Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T08:50:01.711Z"
+      "checkedAt": "2026-12-21T10:06:45.083Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le char de marge (reprise)",
-        "source": "schedule",
-        "start": "02:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/le-char-de-marge"
-      },
-      "next": {
         "title": "Le Séismix",
         "source": "schedule",
         "start": "04:00",
         "end": "05:30",
         "url": "https://cism893.ca/emissions/le-seismix"
       },
+      "next": {
+        "title": "Le terrain sportif",
+        "source": "schedule",
+        "start": "05:30",
+        "end": "07:00",
+        "url": "https://cism893.ca/emissions/le-terrain-sportif"
+      },
       "track": "",
-      "showTitle": "Le char de marge (reprise)",
+      "showTitle": "Le Séismix",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T08:50:03.184Z"
+      "checkedAt": "2026-12-21T10:06:46.228Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Roots, Rock, Reggae",
-        "source": "api-live",
-        "start": "01:00",
-        "end": "04:00"
-      },
-      "next": {
         "title": "Adventures In Music",
         "source": "api-live",
         "start": "04:00",
         "end": "07:00"
       },
+      "next": {
+        "title": "Unmuted",
+        "source": "api-live",
+        "start": "07:00",
+        "end": "08:00"
+      },
       "track": "",
-      "showTitle": "Roots, Rock, Reggae",
+      "showTitle": "Adventures In Music",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T08:50:05.941Z"
+      "checkedAt": "2026-12-21T10:06:49.026Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T08:50:20.737Z"
+      "checkedAt": "2026-12-21T10:07:02.950Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,31 +128,32 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T08:50:21.736Z"
+      "checkedAt": "2026-12-21T10:07:04.451Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Les rois de l'arène",
-        "source": "api-live",
-        "start": "05:00",
-        "end": "07:00",
-        "slug": "les-rois-de-larene"
+        "title": "Onde de CHOQ",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "13:45",
+        "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "MIRAR - Nar Solen Gar Ned",
+      "track": "Art d",
       "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T08:50:30.584Z"
+      "checkedAt": "2026-12-21T10:07:13.068Z"
     }
   }
 }
