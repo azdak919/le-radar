@@ -2,7 +2,7 @@
   "description": "Registre des formations sportives RSEQ (collégial + universitaire QC) pour LE-RADAR. shortName = libellé puce/tableau ; fullName = établissement ; nickname = surnom d'équipe si connu. aliases + rseqTeamIds servent à rattacher le flux S1.",
   "source": "Institutions and official RSEQ / CICSA sources; data/sports-identities.sources.json",
   "updated": "2026-12-10T07:06:37.602Z",
-  "teamCount": 93,
+  "teamCount": 94,
   "teams": [
     {
       "id": "ulaval",
@@ -5941,6 +5941,52 @@
         ],
         "institutionIds": [
           "cb477817-eef4-4fdf-83e0-d71316b5bf44"
+        ]
+      }
+    },
+    {
+      "id": "granby-2",
+      "code": "GBY2",
+      "sector": "collegial",
+      "shortName": "Cégep de Granby — équipe 2",
+      "fullName": "Cégep de Granby — équipe 2",
+      "nickname": "L'Indigo",
+      "aliases": [
+        "Granby 2",
+        "GBY2",
+        "Cégep de Granby",
+        "L'Indigo",
+        "Cégep de Granby 2"
+      ],
+      "priority": 80,
+      "sports": [
+        "soccer-interieur"
+      ],
+      "rseqTeamIds": [
+        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a"
+      ],
+      "institutionName": "Cégep de Granby",
+      "institutionId": "granby",
+      "nicknameBySex": {},
+      "squad": "Équipe 2",
+      "nicknameSexScope": {},
+      "sourceTeamVariants": {
+        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a": {
+          "sourceName": "Granby 2",
+          "sourceCode": "GBY2",
+          "qualifier": "équipe 2",
+          "source": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d",
+          "verifiedOn": "2026-12-21"
+        }
+      },
+      "identityVerification": {
+        "verifiedOn": "2026-12-21",
+        "status": "primary-source-identity-and-competition-name",
+        "sources": [
+          "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d"
+        ],
+        "institutionIds": [
+          "8d6e27cf-ede1-46e3-b094-16a3c179b44c"
         ]
       }
     }

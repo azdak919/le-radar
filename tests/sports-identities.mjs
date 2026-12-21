@@ -24,14 +24,18 @@ const refs = require('../data/sports-match-identities.json').matches;
 const raw = require('../sports.json');
 const board = readFileSync(new URL('../sports-board.js', import.meta.url), 'utf8');
 
-test('93 records have dated primary provenance; 853 observed formations, not 93 legal institutions', () => {
-  assert.equal(reg.teams.length, 93);
-  assert.equal(proof.records.length, 93);
-  assert.equal(new Set(proof.records.map(r => r.registryId)).size, 93);
-  assert.equal(proof.records.reduce((n, r) => n + r.rseqIdentityObservations.length, 0), 853);
+test('every registry record has dated primary provenance; formations observed, not legal institutions', () => {
+  // Pas de compte figé : une nouvelle formation (granby-2, 21 déc.) entre avec sa preuve datée.
+  assert.ok(reg.teams.length >= 94);
+  assert.equal(proof.records.length, reg.teams.length);
+  assert.equal(new Set(proof.records.map(r => r.registryId)).size, reg.teams.length);
+  assert.ok(proof.records.reduce((n, r) => n + r.rseqIdentityObservations.length, 0) >= 854);
   for (const t of reg.teams) {
     assert.ok(t.institutionName && t.institutionId);
-    assert.equal(t.identityVerification.verifiedOn, '2026-11-07');
+    const verifiedOn = t.identityVerification.verifiedOn;
+    assert.match(verifiedOn, /^\d{4}-\d{2}-\d{2}$/, t.id);
+    assert.ok(verifiedOn >= '2026-11-07', t.id);
+    assert.equal(proof.records.find(r => r.registryId === t.id)?.verifiedOn, verifiedOn, t.id);
     assert.ok(t.identityVerification.sources.length);
     for (const url of t.identityVerification.sources) assert.match(url, /^https:\/\//);
     const row = proof.records.find(r => r.registryId === t.id);
