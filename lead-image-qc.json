@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-21T14:23:01.202Z",
+  "updated": "2026-12-21T15:41:22.742Z",
   "total": 1450,
-  "withPhoto": 1259,
-  "withStock": 143,
-  "withCampusBank": 121,
-  "fullyCovered": 1369,
-  "leadReadyPhotos": 1307,
-  "pageScraped": 12,
-  "photosRecovered": 12,
-  "imagesCleared": 0,
+  "withPhoto": 1270,
+  "withStock": 141,
+  "withCampusBank": 120,
+  "fullyCovered": 1378,
+  "leadReadyPhotos": 1317,
+  "pageScraped": 20,
+  "photosRecovered": 20,
+  "imagesCleared": 2,
   "stockSearches": 5,
-  "stockFound": 16,
+  "stockFound": 15,
   "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -37,12 +43,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité",
-      "link": "https://lapige.atmjonquiere.com/2026/11/27/la-fae-se-dit-decue-pour-les-femmes-touchees-par-la-loi-sur-la-laicite/?utm_source=rss&utm_medium=rss&utm_campaign=la-fae-se-dit-decue-pour-les-femmes-touchees-par-la-loi-sur-la-laicite",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/4305/35853274822_1acc476bc5_b.jpg"
     }
   ]
 }
