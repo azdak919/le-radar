@@ -35,8 +35,14 @@ jobs:
         run: node scripts/verify-live-links.js --update
         # Une URL en panne devient un statut. Seul un crash du script échoue.
       - name: Pre-push integrity (bot gate)
+        id: prepush
         if: steps.links.outcome == 'success'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Fraîcheur d'abord : un test rouge ne retient pas les données (comme Update Student News).
+          PREPUSH_ON_FAIL: publish
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No diff — skip prepush."
@@ -61,3 +67,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+
+      - name: Alarme du contrôle pré-poussée
+        # Un courriel à l'ouverture de l'incident, pas à chaque passe.
+        if: ${{ !cancelled() && steps.prepush.outputs.alert == 'true' }}
+        run: |
+          echo "::error::bot-prepush-check rouge : données publiées quand même. Incident « contrôle ${{ github.workflow }} » ouvert ; corriger le test fautif."
+          exit 1

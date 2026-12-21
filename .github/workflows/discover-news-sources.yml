@@ -60,8 +60,14 @@ jobs:
           fi
 
       - name: Pre-push integrity (bot gate)
+        id: prepush
         if: steps.check.outputs.changed == 'true'
         timeout-minutes: 8
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Fraîcheur d'abord : un test rouge ne retient pas les données (comme Update Student News).
+          PREPUSH_ON_FAIL: publish
         run: bash scripts/bot-prepush-check.sh
 
       - name: Commit and push updates
@@ -72,6 +78,12 @@ jobs:
           for f in news-sources.json historical-catalog.config.json brand-colors.json radios-candidates.json data/news-discovery.md; do
             [ -e "$f" ] && git add "$f"
           done
+          # Rien de nouveau à publier après le contrôle pré-poussée.
+          # Sortie verte : pas de run rouge, donc pas de courriel à chaque cron.
+          if git diff --cached --quiet; then
+            echo "Rien à publier."
+            exit 0
+          fi
           git commit -m "bot: maintain news sources (auto) — ajouts : ${{ steps.discover.outputs.added || 0 }}"
           bash scripts/bot-push.sh
           # Seul Update Student News écrit news.json, l'archive, feed.xml et le
@@ -99,3 +111,10 @@ jobs:
           else
             gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body-file data/news-discovery.md
           fi
+
+      - name: Alarme du contrôle pré-poussée
+        # Un courriel à l'ouverture de l'incident, pas à chaque passe.
+        if: ${{ !cancelled() && steps.prepush.outputs.alert == 'true' }}
+        run: |
+          echo "::error::bot-prepush-check rouge : données publiées quand même. Incident « contrôle ${{ github.workflow }} » ouvert ; corriger le test fautif."
+          exit 1

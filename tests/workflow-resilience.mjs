@@ -97,4 +97,23 @@ assert.match(read('.github/workflows/revue.yml'), /group: data-writers-[a-z-]+\n
   assert.ok(publishBranch > 0 && publishBranch < gate.indexOf('git reset --hard HEAD'), 'publish sort avant le reset des fichiers générés');
 }
 
+// Fraîcheur d'abord pour tous les bots de données (20 déc. 2026 : horaires radio
+// figés 5 jours, un courriel par cron). La maintenance hebdo, elle, retient.
+{
+  const fraicheur = [
+    'update-radio-schedules', 'update-streams', 'update-institutions', 'update-sports',
+    'guard-harvest-freshness', 'discover-news-sources', 'verify-live-links',
+    'verify-historical-links', 'retro-crawl-historical',
+  ];
+  for (const name of fraicheur) {
+    const wf = read(`.github/workflows/${name}.yml`);
+    assert.match(wf, /id: prepush/, `${name} : le pas du contrôle porte id: prepush`);
+    assert.match(wf, /GH_TOKEN: \$\{\{ secrets\.GITHUB_TOKEN \}\}[\s\S]*?PREPUSH_ON_FAIL: publish/, `${name} : jeton + publication malgré un contrôle rouge`);
+    assert.match(wf, /steps\.prepush\.outputs\.alert == 'true'[\s\S]*?exit 1/, `${name} : run rouge à l’ouverture de l’incident seulement`);
+  }
+  const maintain = read('.github/workflows/maintain.yml');
+  assert.doesNotMatch(maintain, /PREPUSH_ON_FAIL/, 'maintain : un contrôle rouge retient les banques et le shell');
+  assert.match(maintain, /changed: \$\{\{ steps\.commit\.outputs\.committed \}\}/, 'maintain : publish seulement après un vrai commit');
+}
+
 console.log('workflow-resilience ok');

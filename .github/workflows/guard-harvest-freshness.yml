@@ -80,6 +80,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
       - name: Validate generated HTML
+        id: prepush
+        env:
+          # Contrôle rouge : ouvre l'incident « contrôle <workflow> » (un avis par panne).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Fraîcheur d'abord : un test rouge ne retient pas les données (comme Update Student News).
+          PREPUSH_ON_FAIL: publish
         run: |
           git add sports/index.html en/sports/index.html
           if ! git diff --staged --quiet -- '*.html'; then
@@ -109,4 +115,11 @@ jobs:
         if: steps.eval.outputs.stuck != ''
         run: |
           echo "::error::Récolte bloquée (${{ steps.eval.outputs.stuck }}) : aucune publication depuis plus de 4 h malgré les relances. Voir le journal d'Update Student News (bot-prepush-check)."
+          exit 1
+
+      - name: Alarme du contrôle pré-poussée
+        # Un courriel à l'ouverture de l'incident, pas à chaque passe.
+        if: ${{ !cancelled() && steps.prepush.outputs.alert == 'true' }}
+        run: |
+          echo "::error::bot-prepush-check rouge : données publiées quand même. Incident « contrôle ${{ github.workflow }} » ouvert ; corriger le test fautif."
           exit 1
