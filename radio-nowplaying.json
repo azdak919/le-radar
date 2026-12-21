@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:07:48.687Z",
+  "updatedAt": "2026-12-21T21:07:41.694Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T20:07:07.393Z"
+      "checkedAt": "2026-12-21T21:06:50.918Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Les garçons pleurent aussi",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
-      },
-      "next": {
         "title": "Les criquets crinqués",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/les-criquets-crinques"
       },
+      "next": {
+        "title": "Les vinyles versatiles",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/les-vinyles-versatiles"
+      },
       "track": "",
-      "showTitle": "Les garçons pleurent aussi",
+      "showTitle": "Les criquets crinqués",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T20:07:21.316Z"
+      "checkedAt": "2026-12-21T21:07:04.410Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T20:07:24.539Z"
+      "checkedAt": "2026-12-21T21:07:07.829Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Whip Appeal",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/whip-appeal"
-      },
-      "next": {
         "title": "Dreamscapes",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/dreamscapes"
       },
+      "next": {
+        "title": "The Pressure Drop",
+        "source": "schedule",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-pressure-drop"
+      },
       "track": "",
-      "showTitle": "Whip Appeal",
+      "showTitle": "Dreamscapes",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T20:07:38.558Z"
+      "checkedAt": "2026-12-21T21:07:31.652Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,18 +122,12 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T20:07:39.723Z"
+      "checkedAt": "2026-12-21T21:07:32.857Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://www.choq.ca/balados/palmareschoq"
-      },
+      "current": null,
       "next": {
         "title": "Faire avec",
         "source": "schedule",
@@ -141,8 +135,8 @@
         "end": "18:30",
         "url": "https://www.choq.ca/balados/faire-avec"
       },
-      "track": "Party Dozen - Toss My Coin",
-      "showTitle": "Palmarès CHOQ.ca",
+      "track": "B0YG1RL & NOVAGANG - B0YG1RL & NOVAGANG feat. KAY NIVE - RAGE & RAVE",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T20:07:48.336Z"
+      "checkedAt": "2026-12-21T21:07:41.343Z"
     }
   }
 }
