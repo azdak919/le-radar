@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-11-07",
-  "scope": "93 source records, 853 current RSEQ formations and 5 sailing clubs; not 93 legal institutions. Limits explicitly retained.",
+  "scope": "94 source records (93 verified 2026-11-07, granby-2 added 2026-12-21), 854 RSEQ formations and 5 sailing clubs; not 94 legal institutions. Limits explicitly retained.",
   "records": [
     {
       "registryId": "ulaval",
@@ -19616,6 +19616,40 @@
           "leagueName": "Volleyball C M D2 Nord-Est CQ (2026-2027)",
           "sourceUrl": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=fb11f53d-0bbe-4f21-9184-86ac2e449321",
           "checkedAt": "2026-11-07T20:12:44.274427+00:00"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "registryId": "granby-2",
+      "verifiedOn": "2026-12-21",
+      "institutionName": "Cégep de Granby",
+      "canonicalProgramName": "L'Indigo",
+      "nicknameBySex": {},
+      "campus": null,
+      "squad": "Équipe 2",
+      "verificationStatus": "primary-source-identity-and-competition-name",
+      "evidence": [
+        {
+          "url": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d",
+          "checkedAt": "2026-12-21T08:27:04-05:00",
+          "title": "Soccer intérieur C M D3 Nord-Est CQ (2026-2027)",
+          "sha256": "9a6b0a09ecf7597135f538a5a03376e5bfe4cefd983bb5a6fe9c7989bc34259d"
+        }
+      ],
+      "rseqIdentityObservations": [
+        {
+          "LeagueId": "ff7a7991-9a28-4f20-a677-140bbaed0f7d",
+          "TeamId": "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a",
+          "TeamName": "Granby 2",
+          "TeamCode": "GBY2",
+          "InstitutionId": "8d6e27cf-ede1-46e3-b094-16a3c179b44c",
+          "TeamPseudonym": "L'Indigo",
+          "sport": "Soccer intérieur",
+          "sex": "Masculin",
+          "leagueName": "Soccer intérieur C M D3 Nord-Est CQ (2026-2027)",
+          "sourceUrl": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d",
+          "checkedAt": "2026-12-21T08:27:04-05:00"
         }
       ],
       "limits": []
