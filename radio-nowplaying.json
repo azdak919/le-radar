@@ -1,78 +1,72 @@
 {
-  "updatedAt": "2026-12-21T01:28:16.866Z",
+  "updatedAt": "2026-12-21T03:07:22.627Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Le Monde d'Erik Arsenault - 10 ans",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
-      },
+      "current": null,
       "next": {
-        "title": "Kurdistan, Ici et là-bas",
+        "title": "Lundi Indie",
         "source": "schedule",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "https://chyz.ca/emission/kurdistan-ici-et-la-bas/"
+        "start": "08:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/lundie-indie-playlist-du-matin/"
       },
       "track": "",
-      "showTitle": "Le Monde d'Erik Arsenault - 10 ans",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T01:27:35.926Z"
+      "checkedAt": "2026-12-21T03:06:42.103Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "London café (reprise)",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "20:30",
-        "url": "https://cism893.ca/emissions/london-cafe"
-      },
-      "next": {
         "title": "Mix Anglo",
         "source": "schedule",
         "start": "20:30",
         "end": "23:00",
         "url": "https://cism893.ca/emissions/mix-anglo"
       },
+      "next": {
+        "title": "Basses fréquences (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/basses-frequences"
+      },
       "track": "",
-      "showTitle": "London café (reprise)",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T01:27:49.196Z"
+      "checkedAt": "2026-12-21T03:06:55.146Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Country Classics",
-        "source": "api-live",
-        "start": "20:00",
-        "end": "21:00"
-      },
-      "next": {
         "title": "Cha Cha In Blue",
         "source": "api-live",
         "start": "21:00",
         "end": "23:00"
       },
+      "next": {
+        "title": "Ill Groove Garden",
+        "source": "api-live",
+        "start": "23:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Country Classics",
+      "showTitle": "Cha Cha In Blue",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,61 +74,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T01:27:52.219Z"
+      "checkedAt": "2026-12-21T03:06:57.381Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Eastern Promises",
+        "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
-        "start": "20:00",
-        "end": "20:30",
-        "url": "http://www.cjlo.com/shows/eastern-promises"
+        "start": "22:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
-        "title": "Afro Archives",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/afro-archives"
+        "start": "00:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "track": "",
-      "showTitle": "Eastern Promises",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T01:28:06.647Z"
+      "checkedAt": "2026-12-21T03:07:11.326Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Dichotomie 88.3 (En rediffusion)",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "Les nuits CFAK",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "00:01",
         "end": "06:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
       "track": "",
-      "showTitle": "Dichotomie 88.3 (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T01:28:07.815Z"
+      "checkedAt": "2026-12-21T03:07:12.385Z"
     },
     "choq": {
       "id": "choq",
@@ -147,7 +135,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Raccoon - Fayolle",
+      "track": "Still Depths - AI Girls",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -158,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T01:28:16.517Z"
+      "checkedAt": "2026-12-21T03:07:22.277Z"
     }
   }
 }
