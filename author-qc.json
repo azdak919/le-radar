@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-21T22:08:34.639Z",
+  "updated": "2026-12-21T22:19:14.093Z",
   "total": 1452,
   "withAuthor": 1452,
-  "mismatches": 67,
+  "mismatches": 66,
   "ok": true,
   "samples": [
-    {
-      "title": "Vivre de sa passion : le bonheur à quel prix ?",
-      "link": "https://quartierlibre.ca/vivre-de-sa-passion-le-bonheur-a-quel-prix/",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Solène Gerber",
-      "reason": "page-byline"
-    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-19/",
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Retour sur le conseil municipal de Sherbrooke",
+      "link": "https://lecollectif.ca/edition-papier/retour-sur-le-conseil-municipal-de-sherbrooke/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 67
+  "fixed": 66
 }
