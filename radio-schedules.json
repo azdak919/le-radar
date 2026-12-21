@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:52:04.841Z",
+  "updatedAt": "2026-12-21T11:45:57.530Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -211,9 +211,9 @@
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-12-21T01:52:04.841Z",
-      "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "checkedAt": "2026-12-21T11:45:57.530Z",
+      "verifiedWeekOf": "2026-12-21",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
       "coveragePercent": 27
@@ -252,8 +252,8 @@
           "day": 0,
           "start": "09:00",
           "end": "11:00",
-          "title": "Ya Raï",
-          "url": "https://cism893.ca/emissions/ya-rai"
+          "title": "Effets sonores",
+          "url": "https://cism893.ca/emissions/effets-sonores"
         },
         {
           "day": 0,
@@ -987,9 +987,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-12-21T01:52:04.841Z",
-      "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "checkedAt": "2026-12-21T11:45:57.530Z",
+      "verifiedWeekOf": "2026-12-21",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1156,7 +1156,7 @@
           "day": 1,
           "start": "19:00",
           "end": "20:00",
-          "title": "Dykes on Mykes"
+          "title": "Lesbo-sons"
         },
         {
           "day": 1,
@@ -1252,7 +1252,7 @@
           "day": 2,
           "start": "18:00",
           "end": "19:00",
-          "title": "Prison Radio"
+          "title": "Rez Rock Radio"
         },
         {
           "day": 2,
@@ -1360,7 +1360,7 @@
           "day": 3,
           "start": "22:00",
           "end": "00:00",
-          "title": "Lo Signal - 3rd Wed Of The Week"
+          "title": "Meanwhile"
         },
         {
           "day": 4,
@@ -1426,7 +1426,7 @@
           "day": 4,
           "start": "17:00",
           "end": "18:00",
-          "title": "Off the Hour: Labour Radio"
+          "title": "The Barricade"
         },
         {
           "day": 4,
@@ -1456,7 +1456,7 @@
           "day": 4,
           "start": "23:00",
           "end": "01:00",
-          "title": "L'aire du Diable"
+          "title": "You Need A Heart To Live 2"
         },
         {
           "day": 5,
@@ -1521,8 +1521,14 @@
         {
           "day": 5,
           "start": "19:00",
+          "end": "20:00",
+          "title": "Listening to Latin America: Blanca-Victoria"
+        },
+        {
+          "day": 5,
+          "start": "20:00",
           "end": "22:00",
-          "title": "LLA/Macondo"
+          "title": "Macondo"
         },
         {
           "day": 5,
@@ -1600,9 +1606,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-12-21T01:52:04.841Z",
-      "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "checkedAt": "2026-12-21T11:45:57.530Z",
+      "verifiedWeekOf": "2026-12-21",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2462,10 +2468,12 @@
       ],
       "checkedAt": "2026-12-21T01:52:04.841Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
-      "coveragePercent": 100
+      "coveragePercent": 100,
+      "unverified": true,
+      "retainedReason": "source-unavailable"
     },
     "cfak": {
       "grid": [
@@ -2858,9 +2866,9 @@
         "cfak:https://www.cfak.ca/programmation/",
         "published-page-data:https://www.cfak.ca/_nuxt/static/1797717188/programmation/payload.js"
       ],
-      "checkedAt": "2026-12-21T01:52:04.841Z",
-      "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "checkedAt": "2026-12-21T11:45:57.530Z",
+      "verifiedWeekOf": "2026-12-21",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 58
@@ -3062,10 +3070,12 @@
       ],
       "checkedAt": "2026-12-21T01:52:04.841Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-21T01:52:04.841Z",
+      "attemptedAt": "2026-12-21T11:45:57.530Z",
       "id": "choq",
       "name": "CHOQ.ca",
-      "coveragePercent": 16
+      "coveragePercent": 16,
+      "unverified": true,
+      "retainedReason": "source-collapsed"
     }
   }
 }
