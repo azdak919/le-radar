@@ -1,157 +1,5 @@
 {
  "_doc": "État de « La une du matin » et « La une du soir » (écrit par scripts/social/une-run.mjs, commité par le workflow « Social — La une du matin et du soir »). Clé AAAA-MM-JJ:matin|soir (heure de Montréal) : articles retenus (anti-doublon durable : un article déjà paru à la une n'y revient plus), textes et images figés, puis réseau : { at, url|id } ou { failed, attempts, error }. Jamais plus d'une publication par réseau et par créneau. Les identifiants déjà parus sont conservés dans usedIds au-delà de la purge des créneaux (21 jours). Si plus aucun article n'est admissible, le créneau est sauté.",
- "2026-11-29:matin": {
-  "key": "2026-11-29:matin",
-  "at": "2026-11-29T12:39:55.423Z",
-  "ids": [
-   "a9034f040190db62",
-   "c8e743afc97da658",
-   "1f9c7ccdc9c091e7",
-   "fcf8756ff3d300ba"
-  ],
-  "texts": {
-   "bluesky": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\n▪️ La saison de tennis 2026 des… — Emerik Mathieu · Le Club-École\n\nhttps://le-radar.ca/article/a9034f040190db62/\n\n#MédiasÉtudiants",
-   "mastodon": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\n1. La saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/a9034f040190db62/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Québec",
-   "x": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\nLa saison de tennis 2026 des…\n✍️ Emerik Mathieu · Le Club-École\n\n+ 3 autres à la une\n\nhttps://le-radar.ca/\n\n#polqc",
-   "tumblr": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\n1. La saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/a9034f040190db62/\n\n2. Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/c8e743afc97da658/\n\n3. La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité\n✍️ Alex Loiselle · La Pige\nhttps://le-radar.ca/article/1f9c7ccdc9c091e7/\n\n4. Le SPVM arrête un troisième ancien policier\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/fcf8756ff3d300ba/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n\nToute la une : https://le-radar.ca/",
-   "facebook": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\n1. La saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/a9034f040190db62/\n\n2. Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/c8e743afc97da658/\n\n3. La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité\n✍️ Alex Loiselle · La Pige\nhttps://le-radar.ca/article/1f9c7ccdc9c091e7/\n\n4. Le SPVM arrête un troisième ancien policier\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/fcf8756ff3d300ba/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nLe 120e parallèle · CISM 89,3 FM · dim. 29 nov. · 8 h\nOPUS · CHOQ.ca · dim. 29 nov. · 12 h\nPsychs In The Sixty · CJLO 1690AM · dim. 29 nov. · 13 h\nRemparts de Québec · CHYZ 94,3 FM · dim. 29 nov. · 14 h 45\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. La saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\nhttps://le-radar.ca/article/a9034f040190db62/\n\n2. Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?\n✍️ Charles-David Desrochers · Quartier Libre\nhttps://le-radar.ca/article/c8e743afc97da658/\n\n3. La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité\n✍️ Alex Loiselle · La Pige\nhttps://le-radar.ca/article/1f9c7ccdc9c091e7/\n\n4. Le SPVM arrête un troisième ancien policier\n✍️ Nicolas Tremblay · The Link\nhttps://le-radar.ca/article/fcf8756ff3d300ba/\n\n🏟️ Sport étudiant :\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · dim. 29 nov. · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · dim. 29 nov. · 13 h\n\n📻 À l’écoute (radio étudiante) :\nLe 120e parallèle · CISM 89,3 FM · dim. 29 nov. · 8 h\nOPUS · CHOQ.ca · dim. 29 nov. · 12 h\nPsychs In The Sixty · CJLO 1690AM · dim. 29 nov. · 13 h\nRemparts de Québec · CHYZ 94,3 FM · dim. 29 nov. · 14 h 45\nBhum Bhum Time · CKUT 90,3 FM · dim. 29 nov. · 16 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-matin/\n\nLa saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\n\nAussi à la une : Médecins : quelles perspectives pour la relève dans l’ère post-Legault ? · La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité\n\nhttps://le-radar.ca/",
-   "instagram": "☀️ La une du matin du Radar · dimanche 29 novembre\nConsultez notre revue du matin, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. La saison de tennis 2026 des athlètes canadiennes et canadiens\n✍️ Emerik Mathieu · Le Club-École\n\n2. Médecins : quelles perspectives pour la relève dans l’ère post-Legault ?\n✍️ Charles-David Desrochers · Quartier Libre\n\n3. La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité\n✍️ Alex Loiselle · La Pige\n\n4. Le SPVM arrête un troisième ancien policier\n✍️ Nicolas Tremblay · The Link\n\n🏟️ Sport étudiant :\n\n🏀 Basketball (H) · Stingers (Concordia) 75-66 Gaiters (Bishop’s) · Final · sam. 28 nov.\n🏐 Volleyball (H) · REDS (UNB) 3-0 Vert & Or (UdeS) · Final · sam. 28 nov.\n🏒 Hockey (F) · Carabins (UdeM) 3-2 Stingers (Concordia) · Final · ven. 27 nov.\n🏀 Basketball (H) · Citadins (UQAM) reçoit Rouge et Or (ULaval) · 12 h\n🏐 Volleyball (F) · Martlets (McGill) reçoit Piranhas (ÉTS) · 13 h\n\n📻 À l’écoute (radio étudiante) :\n\nLe 120e parallèle · CISM 89,3 FM · 8 h\nOPUS · CHOQ.ca · 12 h\nPsychs In The Sixty · CJLO 1690AM · 13 h\nRemparts de Québec · CHYZ 94,3 FM · 14 h 45\nBhum Bhum Time · CKUT 90,3 FM · 16 h\n\nToute la une : le-radar.ca\n\n📸 Le Club-École\n\n#MédiasÉtudiants #UdeM #CégepDeJonquière #Concordia #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "le club-école",
-   "quartier libre",
-   "udem",
-   "la pige",
-   "cégepdejonquière"
-  ],
-  "alt": "Affiche « La une du matin » du Radar, dimanche 29 novembre. À la une : La saison de tennis 2026 des athlètes canadiennes et canadiens, par Emerik Mathieu, Le Club-École. Aussi : Médecins : quelles perspectives pour la relève dans l’ère post-Legault ? (Charles-David Desrochers, Quartier Libre) ; La FAE se dit déçue pour les femmes touchées par la loi sur la laïcité (Alex Loiselle, La Pige) ; Le SPVM arrête un troisième ancien policier (Nicolas Tremblay, The Link). Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/b4a3dd224db4b45544579df9612e00cbf732e14e/une/2026-11-29/matin-portrait.jpg",
-   "story": "https://raw.githubusercontent.com/azdak919/le-radar/b4a3dd224db4b45544579df9612e00cbf732e14e/une/2026-11-29/matin-story.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/b4a3dd224db4b45544579df9612e00cbf732e14e/une/2026-11-29/matin-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-29T12:39:57.532Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3hafnlka52e",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3hafnlka52e"
-   },
-   "mastodon": {
-    "at": "2026-11-29T12:39:59.951Z",
-    "url": "https://piaille.fr/@leradar/117699772400398482",
-    "id": "117699772400398482"
-   },
-   "x": {
-    "at": "2026-11-29T12:40:02.848Z",
-    "id": "6b0c1d20c0909a51061919dd",
-    "status": "sent"
-   },
-   "facebook": {
-    "at": "2026-11-29T12:40:03.595Z",
-    "id": "6b0c1d237efd61abd338765b",
-    "status": "scheduled",
-    "dueAt": "2026-11-29T14:00:00.000Z"
-   },
-   "threads": {
-    "at": "2026-11-29T12:40:04.272Z",
-    "id": "6b0c1d24c0909a5106191d5d",
-    "status": "scheduled",
-    "dueAt": "2026-11-29T16:30:00.000Z"
-   },
-   "facebook-story": {
-    "at": "2026-11-29T12:40:21.516Z",
-    "id": "6b0c1d30b0c89c1e602bbe9d",
-    "status": "sent"
-   },
-   "instagram-story": {
-    "at": "2026-11-29T12:40:30.081Z",
-    "id": "6b0c1d35c0909a5106192ddc",
-    "status": "sent"
-   }
-  }
- },
- "2026-11-29:soir": {
-  "key": "2026-11-29:soir",
-  "at": "2026-11-30T00:37:20.841Z",
-  "ids": [
-   "7d2875e6138b7144"
-  ],
-  "texts": {
-   "bluesky": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\n▪️ Cinq nouvelles de la semaine — Quartier Libre\n\nhttps://le-radar.ca/article/7d2875e6138b7144/\n\n#MédiasÉtudiants #Québec",
-   "mastodon": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2875e6138b7144/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
-   "x": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\nCinq nouvelles de la semaine\n✍️ Quartier Libre\n\nhttps://le-radar.ca/\n\n#UdeM #Politique",
-   "tumblr": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2875e6138b7144/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nNo Boundaries · CJLO 1690AM · dim. 29 nov. · 19 h\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 29 nov. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 29 nov. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 29 nov. · 20 h 30\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\n\nToute la une : https://le-radar.ca/",
-   "facebook": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\n1. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2875e6138b7144/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nNo Boundaries · CJLO 1690AM · dim. 29 nov. · 19 h\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 29 nov. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 29 nov. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 29 nov. · 20 h 30\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "linkedin": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Cinq nouvelles de la semaine\n✍️ Quartier Libre\nhttps://le-radar.ca/article/7d2875e6138b7144/\n\n🏟️ Sport étudiant :\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final · dim. 29 nov.\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final · dim. 29 nov.\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final · dim. 29 nov.\n\n📻 À l’écoute (radio étudiante) :\nNo Boundaries · CJLO 1690AM · dim. 29 nov. · 19 h\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · dim. 29 nov. · 19 h\nCountry Classics · CKUT 90,3 FM · dim. 29 nov. · 20 h\nMix Anglo · CISM 89,3 FM · dim. 29 nov. · 20 h 30\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
-   "threads": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : https://le-radar.ca/revues/2026-11-29-soir/\n\nCinq nouvelles de la semaine\n✍️ Quartier Libre\n\nhttps://le-radar.ca/",
-   "instagram": "🌙 La une du soir du Radar · dimanche 29 novembre\nConsultez notre revue du soir, à imprimer avec sudoku et mots cachés : lien en bio\n\n1. Cinq nouvelles de la semaine\n✍️ Quartier Libre\n\n🏟️ Sport étudiant :\n\n🏒 Hockey (F) · Carabins (UdeM) 2-1 Stingers (Concordia) · Final\n🏀 Basketball (F) · Rouge et Or (ULaval) 77-50 Citadins (UQAM) · Final\n🏐 Volleyball (F) · Carabins (UdeM) 3-1 Patriotes (UQTR) · Final\n\n📻 À l’écoute (radio étudiante) :\n\nNo Boundaries · CJLO 1690AM · 19 h\nLe Monde d'Erik Arsenault - 10 ans · CHYZ 94,3 FM · 19 h\nCountry Classics · CKUT 90,3 FM · 20 h\nMix Anglo · CISM 89,3 FM · 20 h 30\nFolkswagen · CFAK 88,3 FM · lun. 30 nov. · 7 h\n\nToute la une : le-radar.ca\n\n📸 Mathilde Ségar\n\n#MédiasÉtudiants #UdeM #Québec"
-  },
-  "tumblrTags": [
-   "le radar",
-   "la une",
-   "médias étudiants",
-   "presse étudiante",
-   "journalisme étudiant",
-   "québec",
-   "quebec",
-   "université",
-   "vie étudiante",
-   "actualités",
-   "quartier libre",
-   "udem"
-  ],
-  "alt": "Affiche « La une du soir » du Radar, dimanche 29 novembre. À la une : Cinq nouvelles de la semaine, par Quartier Libre. Lire sur le-radar.ca.",
-  "images": {
-   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/3ec086a09b54f8c1514d1194fb1599e137996508/une/2026-11-29/soir-portrait.jpg",
-   "story": "https://raw.githubusercontent.com/azdak919/le-radar/3ec086a09b54f8c1514d1194fb1599e137996508/une/2026-11-29/soir-story.jpg",
-   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/3ec086a09b54f8c1514d1194fb1599e137996508/une/2026-11-29/soir-grille.jpg"
-  },
-  "nets": {
-   "bluesky": {
-    "at": "2026-11-30T00:37:23.718Z",
-    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n3iiije4qf2d",
-    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3iiije4qf2d"
-   },
-   "mastodon": {
-    "at": "2026-11-30T00:37:26.070Z",
-    "url": "https://piaille.fr/@leradar/117702593473281553",
-    "id": "117702593473281553"
-   },
-   "x": {
-    "at": "2026-11-30T00:37:28.017Z",
-    "id": "6b0cc546ccd8867028451e31",
-    "status": "sent"
-   },
-   "threads": {
-    "at": "2026-11-30T00:37:39.317Z",
-    "id": "6b0cc5493e3c740122ff20d8",
-    "status": "sent"
-   },
-   "facebook-story": {
-    "at": "2026-11-30T00:37:55.068Z",
-    "id": "6b0cc55dccd8867028452418",
-    "status": "sent"
-   },
-   "instagram-story": {
-    "failed": true,
-    "attempts": 1,
-    "error": "Buffer createPost en erreur : An unknown error has occurred. Please retry the post again, and get in touch if this persists.",
-    "lastTry": "2026-11-30T00:37:59.706Z"
-   }
-  }
- },
  "usedIds": [
   "26fe570dbb517450",
   "46dc41b85e115cf0",
@@ -394,7 +242,8 @@
   "3eca40be86d38bc7",
   "f12f18433ceb70c2",
   "afad98373dfefc5c",
-  "c1dcd61d0f1cf590"
+  "c1dcd61d0f1cf590",
+  "95e857accd94729c"
  ],
  "2026-11-30:matin": {
   "key": "2026-11-30:matin",
@@ -3475,6 +3324,75 @@
    "instagram-story": {
     "at": "2026-12-20T12:54:12.190Z",
     "id": "6b27cfed544619e1600acef7",
+    "status": "sent"
+   }
+  }
+ },
+ "2026-12-20:soir": {
+  "key": "2026-12-20:soir",
+  "at": "2026-12-21T01:07:39.043Z",
+  "ids": [
+   "95e857accd94729c"
+  ],
+  "texts": {
+   "bluesky": "🌙 La une du soir du Radar · dimanche 20 décembre\n\n▪️ Critique de Villeneuve : l’ascension d’une légende — Gérard Gagné · Quartier Libre\n\nhttps://le-radar.ca/article/95e857accd94729c/\n\n#MédiasÉtudiants #Québec",
+   "mastodon": "🌙 La une du soir du Radar · dimanche 20 décembre\n\n1. Critique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\nhttps://le-radar.ca/article/95e857accd94729c/\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants #UdeM #Québec",
+   "x": "🌙 La une du soir du Radar · dimanche 20 décembre\n\nCritique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\n\nhttps://le-radar.ca/\n\n#UdeM #Montréal",
+   "tumblr": "🌙 La une du soir du Radar · dimanche 20 décembre\n\n1. Critique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\nhttps://le-radar.ca/article/95e857accd94729c/\n\n📻 À l’écoute (radio étudiante) :\nCJLO's Alternative Mega Mix · CJLO 1690AM · dim. 20 déc. · 22 h\nIll Groove Garden · CKUT 90,3 FM · dim. 20 déc. · 23 h\nYallah! Lâcher prise avec Rhabibiii · CISM 89,3 FM · lun. 21 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · lun. 21 déc. · 7 h\nLundi Indie · CHYZ 94,3 FM · lun. 21 déc. · 8 h\n\nToute la une : https://le-radar.ca/",
+   "facebook": "🌙 La une du soir du Radar · dimanche 20 décembre\n\n1. Critique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\nhttps://le-radar.ca/article/95e857accd94729c/\n\n📻 À l’écoute (radio étudiante) :\nCJLO's Alternative Mega Mix · CJLO 1690AM · dim. 20 déc. · 22 h\nIll Groove Garden · CKUT 90,3 FM · dim. 20 déc. · 23 h\nYallah! Lâcher prise avec Rhabibiii · CISM 89,3 FM · lun. 21 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · lun. 21 déc. · 7 h\nLundi Indie · CHYZ 94,3 FM · lun. 21 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "linkedin": "🌙 La une du soir du Radar · dimanche 20 décembre\nLes nouvelles des médias étudiants du Québec, réunies par le Radar.\n\n1. Critique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\nhttps://le-radar.ca/article/95e857accd94729c/\n\n📻 À l’écoute (radio étudiante) :\nCJLO's Alternative Mega Mix · CJLO 1690AM · dim. 20 déc. · 22 h\nIll Groove Garden · CKUT 90,3 FM · dim. 20 déc. · 23 h\nYallah! Lâcher prise avec Rhabibiii · CISM 89,3 FM · lun. 21 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · lun. 21 déc. · 7 h\nLundi Indie · CHYZ 94,3 FM · lun. 21 déc. · 8 h\n\nToute la une : https://le-radar.ca/\n\n#MédiasÉtudiants",
+   "threads": "🌙 La une du soir du Radar · dimanche 20 décembre\n\nCritique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\n\nhttps://le-radar.ca/",
+   "instagram": "🌙 La une du soir du Radar · dimanche 20 décembre\n\n1. Critique de Villeneuve : l’ascension d’une légende\n✍️ Gérard Gagné · Quartier Libre\n\n📻 À l’écoute (radio étudiante) :\n\nCJLO's Alternative Mega Mix · CJLO 1690AM · 22 h\nIll Groove Garden · CKUT 90,3 FM · 23 h\nYallah! Lâcher prise avec Rhabibiii · CISM 89,3 FM · lun. 21 déc. · 7 h\nFolkswagen · CFAK 88,3 FM · lun. 21 déc. · 7 h\nLundi Indie · CHYZ 94,3 FM · lun. 21 déc. · 8 h\n\nToute la une : lien en bio (le-radar.ca)\n\n📸 Quartier Libre\n\n#MédiasÉtudiants #UdeM #Québec"
+  },
+  "tumblrTags": [
+   "le radar",
+   "la une",
+   "médias étudiants",
+   "presse étudiante",
+   "journalisme étudiant",
+   "québec",
+   "quebec",
+   "université",
+   "vie étudiante",
+   "actualités",
+   "quartier libre",
+   "udem"
+  ],
+  "alt": "Affiche « La une du soir » du Radar, dimanche 20 décembre. À la une : Critique de Villeneuve : l’ascension d’une légende, par Gérard Gagné, Quartier Libre. Lire sur le-radar.ca.",
+  "images": {
+   "portrait": "https://raw.githubusercontent.com/azdak919/le-radar/a43a7ed5aa1aae53f08b620bc2b5a9cdd3fa7162/une/2026-12-20/soir-portrait.jpg",
+   "story": "https://raw.githubusercontent.com/azdak919/le-radar/a43a7ed5aa1aae53f08b620bc2b5a9cdd3fa7162/une/2026-12-20/soir-story.jpg",
+   "grille": "https://raw.githubusercontent.com/azdak919/le-radar/a43a7ed5aa1aae53f08b620bc2b5a9cdd3fa7162/une/2026-12-20/soir-grille.jpg"
+  },
+  "nets": {
+   "bluesky": {
+    "at": "2026-12-21T01:07:41.365Z",
+    "url": "https://bsky.app/profile/did:plc:uxuxieev7fbkiji3xyyhzgae/post/3n55dxzwzyi2s",
+    "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n55dxzwzyi2s"
+   },
+   "mastodon": {
+    "at": "2026-12-21T01:07:44.037Z",
+    "url": "https://piaille.fr/@leradar/117821621134283455",
+    "id": "117821621134283455"
+   },
+   "x": {
+    "at": "2026-12-21T01:07:47.097Z",
+    "id": "6b287be0f2c012c1b7940324",
+    "status": "sent"
+   },
+   "threads": {
+    "at": "2026-12-21T01:07:54.807Z",
+    "id": "6b287be30a2e7b2b42ad38c0",
+    "status": "sent"
+   },
+   "facebook-story": {
+    "at": "2026-12-21T01:08:09.458Z",
+    "id": "6b287bf3f2c012c1b7940724",
+    "status": "sent"
+   },
+   "instagram-story": {
+    "at": "2026-12-21T01:08:17.126Z",
+    "id": "6b287bf969ca630ae2634c92",
     "status": "sent"
    }
   }
