@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:56:13.192Z",
+  "updatedAt": "2026-12-21T20:07:48.687Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T18:55:29.009Z"
+      "checkedAt": "2026-12-21T20:07:07.393Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le palmarès",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
-      },
-      "next": {
         "title": "Les garçons pleurent aussi",
         "source": "schedule",
         "start": "14:00",
         "end": "16:00",
         "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
       },
+      "next": {
+        "title": "Les criquets crinqués",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/les-criquets-crinques"
+      },
       "track": "",
-      "showTitle": "Le palmarès",
+      "showTitle": "Les garçons pleurent aussi",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T18:55:46.407Z"
+      "checkedAt": "2026-12-21T20:07:21.316Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "World Skip The Beat",
+        "title": "Whose Vibe Is It Anyway",
         "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
+        "start": "15:00",
+        "end": "17:00"
       },
       "next": {
-        "title": "Radio Is Dead",
+        "title": "En Profondeur",
         "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
+        "start": "17:00",
+        "end": "18:00"
       },
       "track": "",
-      "showTitle": "World Skip The Beat",
+      "showTitle": "Whose Vibe Is It Anyway",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,81 +74,75 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T18:55:49.678Z"
+      "checkedAt": "2026-12-21T20:07:24.539Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Tommy John Show",
+        "title": "Whip Appeal",
         "source": "schedule-live",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/the-tommy-john-show"
+        "start": "15:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/whip-appeal"
       },
       "next": {
-        "title": "L'Organe à la radio",
+        "title": "Dreamscapes",
         "source": "schedule-live",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/lorgane-a-la-radio"
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/dreamscapes"
       },
       "track": "",
-      "showTitle": "The Tommy John Show",
+      "showTitle": "Whip Appeal",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T18:56:03.768Z"
+      "checkedAt": "2026-12-21T20:07:38.558Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Solénoïde",
-        "source": "schedule-live",
-        "start": "13:00",
-        "end": "13:59",
-        "url": "https://www.cfak.ca/balados/solenoide"
-      },
+      "current": null,
       "next": {
         "title": "Ma radio Académia",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "18:00",
         "end": "18:59",
         "url": "https://www.cfak.ca/balados/ma-radio-academia"
       },
       "track": "",
-      "showTitle": "Solénoïde",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T18:56:04.733Z"
+      "checkedAt": "2026-12-21T20:07:39.723Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Opération beurre de cinoche",
-        "source": "schedule",
-        "start": "13:30",
-        "end": "14:30",
-        "url": "https://www.choq.ca/balados/box-sophisme"
-      },
-      "next": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "Fine - Run",
-      "showTitle": "Opération beurre de cinoche",
+      "next": {
+        "title": "Faire avec",
+        "source": "schedule",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://www.choq.ca/balados/faire-avec"
+      },
+      "track": "Party Dozen - Toss My Coin",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -158,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T18:56:12.841Z"
+      "checkedAt": "2026-12-21T20:07:48.336Z"
     }
   }
 }
