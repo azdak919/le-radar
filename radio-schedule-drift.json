@@ -1,76 +1,24 @@
 {
-  "checkedAt": "2026-12-20T01:51:57.920Z",
+  "checkedAt": "2026-12-21T01:59:37.223Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 3,
-    "drift": [
-      "choq"
-    ],
-    "overhaul": [
-      "chyz"
-    ],
-    "unreachable": [
-      "cjlo"
-    ]
+    "stable": 6,
+    "drift": [],
+    "overhaul": [],
+    "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
-      "published": 47,
+      "published": 29,
       "fresh": 29,
-      "added": [
-        "dim 09:30–10:30 Palmarès CHYZ",
-        "dim 13:00–16:00 Radio Futura",
-        "dim 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans",
-        "mar 16:00–17:30 Chéri.e, j'arrive!",
-        "mer 16:00–17:30 Chéri.e, j'arrive!",
-        "mer 18:45–21:30 Remparts de Québec",
-        "jeu 12:00–13:00 Les Affamé-es",
-        "jeu 16:00–17:30 Chéri.e, l'année est finie!",
-        "jeu 19:00–20:00 3600 secondes d'histoire",
-        "ven 09:30–10:30 Palmarès CHYZ",
-        "ven 14:30–16:00 Conduite Antisportive",
-        "sam 09:30–10:30 Palmarès CHYZ",
-        "sam 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans"
-      ],
-      "removed": [
-        "dim 10:00–10:30 Palmarès CHYZ",
-        "dim 13:00–14:30 Radio Futura",
-        "dim 14:45–17:30 Remparts de Québec",
-        "dim 19:00–21:00 Le Monde d'Erik Arsenault - 10 ans",
-        "dim 21:00–22:00 Kurdistan, Ici et là-bas",
-        "lun 10:00–11:00 K-C'EST ÇA ?",
-        "lun 11:00–12:00 APRIORI",
-        "lun 14:00–15:00 Little Songs On The Prairie",
-        "lun 16:00–17:00 Chéri.e, Jme Mobilise!",
-        "lun 18:30–19:30 Femmes de l'ombre",
-        "mar 10:00–11:30 L'art des Histoires",
-        "mar 16:00–17:30 Chéri.e, j’arrive!",
-        "mar 19:00–20:00 CATHJO FAIT DE LA RADIO",
-        "mer 10:00–11:00 Conduite Antisportive",
-        "mer 11:00–11:30 Question de savoir",
-        "mer 14:00–14:30 Radio-Ciné",
-        "mer 16:00–17:30 Chéri.e, j’arrive!",
-        "mer 18:30–19:30 3600 secondes d'histoire",
-        "mer 19:30–21:30 Funk Connection",
-        "mer 21:30–22:30 Blasphème",
-        "jeu 10:00–12:00 Sons de Cloches",
-        "jeu 11:30–12:30 Conduite Antisportive",
-        "jeu 18:45–21:30 Remparts de Québec",
-        "ven 08:00–10:00 Vendredi Nostalgie",
-        "ven 10:00–10:30 Palmarès CHYZ",
-        "ven 11:00–12:00 Punk-o-rama",
-        "ven 13:30–15:00 Conduite Antisportive",
-        "ven 16:00–17:30 Chéri.e, j’arrive!",
-        "sam 09:00–10:00 Au delà du geste",
-        "sam 10:00–10:30 Palmarès CHYZ",
-        "sam 12:00–12:30 Un Monde de Couleurs et de Son"
-      ],
-      "changed": 44,
-      "ratio": 0.936,
-      "status": "overhaul"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cism",
@@ -95,12 +43,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 0,
+      "fresh": 121,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "unreachable"
+      "status": "stable"
     },
     {
       "id": "cfak",
@@ -116,15 +64,11 @@
       "id": "choq",
       "published": 27,
       "fresh": 27,
-      "added": [
-        "ven 11:30–12:45 Opération beurre de cinoche"
-      ],
-      "removed": [
-        "ven 11:30–12:30 Opération beurre de cinoche"
-      ],
-      "changed": 2,
-      "ratio": 0.074,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     }
   ]
 }
