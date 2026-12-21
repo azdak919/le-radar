@@ -76,10 +76,13 @@ test('gender and sport names use evidence, not arbitrary feminine transformation
   assert.equal(Registry.nicknameForEntry(reg.byId.get('ulaval'), 'F', 'sailing'), null);
 });
 
-test('identity migration is idempotent, preserving every score/schedule/GameId/URL and all 867 formation keys', () => {
+test('identity migration is idempotent, preserving every score/schedule/GameId/URL and every formation key', () => {
   const before = unpackSportsPayload(structuredClone(raw));
   const after = migrateIdentities(raw, reg);
-  assert.equal(Object.keys(after.teams).length, 867);
+  // Le nombre de formations suit la saison (867 le 7 nov., 884 le 21 déc.) : on
+  // vérifie qu'aucune ne se perd ni ne s'invente, pas un compte figé.
+  assert.ok(Object.keys(before.teams).length > 800, 'sports.json porte bien la saison');
+  assert.deepEqual(Object.keys(after.teams).sort(), Object.keys(before.teams).sort());
   assert.deepEqual(invariantProjection(after), invariantProjection(before));
   assert.deepEqual(migrateIdentities(after, reg), after);
   assert.equal(refs.length, 60);
@@ -101,8 +104,18 @@ test('discovery does not remint verified source variants or reattach the SG Team
     writeFileSync(registryPath, JSON.stringify({ teams: reg.teams }));
     writeFileSync(sportsPath, JSON.stringify(migrateIdentities(raw, reg)));
     const out = syncSportsTeamsRegistry({ schools: [], watchlist: [], cicsa: { clubs: [] } }, { registryPath, sportsPath });
-    assert.equal(out.payload.teams.length, 93);
-    assert.equal(out.teamsAdded, 0);
+    // Une formation vraiment nouvelle (ex. « Granby 2 », GBY2, 21 déc.) reçoit sa fiche,
+    // comme jonquiere-2 ou alma-2. Ce qui est interdit : refaire une fiche connue.
+    const known = new Map(reg.teams.map(t => [t.id, t]));
+    for (const t of reg.teams) assert.ok(out.payload.teams.some(o => o.id === t.id), `fiche ${t.id} conservée`);
+    const added = out.payload.teams.filter(t => !known.has(t.id));
+    assert.equal(out.teamsAdded, added.length);
+    const knownCodes = new Set(reg.teams.map(t => `${t.sector}:${String(t.code || '').toUpperCase()}`));
+    const knownRseq = new Set(reg.teams.flatMap(t => (t.rseqTeamIds || []).map(String)));
+    for (const t of added) {
+      assert.ok(!knownCodes.has(`${t.sector}:${String(t.code || '').toUpperCase()}`), `${t.id} refait un code déjà vérifié`);
+      for (const id of t.rseqTeamIds || []) assert.ok(!knownRseq.has(String(id)), `${t.id} reprend le TeamId ${id} d'une fiche vérifiée`);
+    }
     assert.ok(!out.payload.teams.find(t => t.id === 'beauce-appalaches-sm').rseqTeamIds.includes('1c5b3580-ffcf-48e5-8e22-813514e767ea'));
     assert.equal(out.payload.teams.find(t => t.id === 'mcgill').nickname, null);
   } finally { rmSync(dir, { recursive: true, force: true }); }
