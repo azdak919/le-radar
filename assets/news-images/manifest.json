@@ -3194,16 +3194,6 @@
       "via": "origin",
       "nameKey": "22_critique-cine.jpg"
     },
-    "7cf05a7d604767e7": {
-      "local": "assets/news-images/7cf05a7d604767e7.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A0915-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 89575,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-20T21:10:07.281Z",
-      "via": "resize-proxy",
-      "nameKey": "0e8a0915.jpg"
-    },
     "c716eba577dbe4a3": {
       "local": "assets/news-images/c716eba577dbe4a3.jpg",
       "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/A3EB525C-3798-4A6F-AAA4-0F841EED29BF.jpeg",
@@ -3270,15 +3260,6 @@
       "via": "disk",
       "nameKey": "img_0214.jpeg"
     },
-    "f1dbdfb3c35e77a3": {
-      "local": "assets/news-images/f1dbdfb3c35e77a3.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque-1024x1024.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 170142,
-      "updatedAt": "2026-12-21T15:42:02.057Z",
-      "via": "disk",
-      "nameKey": "22_propre-marque.jpg"
-    },
     "0a5b3a7556fcc541": {
       "local": "assets/news-images/0a5b3a7556fcc541.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_4293-scaled.jpg",
@@ -3326,10 +3307,19 @@
       "updatedAt": "2026-12-21T15:42:13.582Z",
       "via": "resize-proxy",
       "nameKey": "cour-supreme-du-canada.jpg"
+    },
+    "b3d8217bf49ce950": {
+      "local": "assets/news-images/b3d8217bf49ce950.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/22_Propre-marque.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 253293,
+      "updatedAt": "2026-12-21T16:39:39.935Z",
+      "via": "disk",
+      "nameKey": "22_propre-marque.jpg"
     }
   },
-  "updatedAt": "2026-12-21T15:42:15.087Z",
-  "count": 341,
+  "updatedAt": "2026-12-21T16:39:50.487Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7023,6 +7013,18 @@
     "59c339c3de7bc16f": {
       "reason": "budget",
       "at": "2026-12-21T15:42:15.085Z"
+    },
+    "27e9d51a4b666e1a": {
+      "reason": "failed",
+      "at": "2026-12-21T16:39:50.470Z"
+    },
+    "87949e689661a9f5": {
+      "reason": "budget",
+      "at": "2026-12-21T16:39:50.479Z"
+    },
+    "7cf05a7d604767e7": {
+      "reason": "budget",
+      "at": "2026-12-21T16:39:50.484Z"
     }
   }
 }
