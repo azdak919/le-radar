@@ -56,6 +56,9 @@ jobs:
       contents: write   # fichiers de la Release mirror-images seulement ; le push reste au job publish
       issues: write
 
+    env:
+      # Les récoltes ouvrent ou ferment leur incident de source (scripts/source-incident.js).
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       # Partir du main ACTUEL : en file data-writers, le sha de l'événement
       # peut dater de plusieurs passes (rebase de données impossible ensuite).

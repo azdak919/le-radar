@@ -116,4 +116,28 @@ assert.match(read('.github/workflows/revue.yml'), /group: data-writers-[a-z-]+\n
   assert.match(maintain, /changed: \$\{\{ steps\.commit\.outputs\.committed \}\}/, 'maintain : publish seulement après un vrai commit');
 }
 
+// Une récolte (cliHarvest / runHarvest) ouvre son incident de source : sans jeton,
+// source-incident.js ne fait que journaliser « sans jeton » (20 déc. 2026).
+{
+  const harvesters = readdirSync(new URL('scripts/', root))
+    .filter((f) => f.endsWith('.js') && /\b(cliHarvest|runHarvest)\(/.test(read(`scripts/${f}`)))
+    .filter((f) => f !== 'external-source-lib.js');
+  const dir = new URL('.github/workflows/', root);
+  for (const wf of readdirSync(dir).filter((f) => f.endsWith('.yml'))) {
+    const src = read(`.github/workflows/${wf}`);
+    // Découpe par job (indentation 2) puis par pas (indentation 6).
+    const jobs = src.split(/\n(?=  [A-Za-z0-9_-]+:\s*\n)/);
+    for (const job of jobs) {
+      const jobToken = /\n    env:\n(?:      .*\n)*?      (GH_TOKEN|GITHUB_TOKEN):/.test(job);
+      const topToken = /^env:\n(?:  .*\n)*?  (GH_TOKEN|GITHUB_TOKEN):/m.test(src);
+      for (const step of job.split(/\n(?=      - )/)) {
+        const hit = harvesters.find((h) => new RegExp(`node\\s+scripts/${h.replace('.', '\\.')}\\b`).test(step));
+        if (!hit) continue;
+        const stepToken = /\n        env:\n(?:          .*\n)*?          (GH_TOKEN|GITHUB_TOKEN):/.test(`${step}\n`);
+        assert.ok(jobToken || topToken || stepToken, `${wf} : ${hit} tourne sans GH_TOKEN, l’incident de source ne s’ouvrirait pas`);
+      }
+    }
+  }
+}
+
 console.log('workflow-resilience ok');
