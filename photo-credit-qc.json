@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-21T20:40:59.278Z",
-  "total": 1451,
-  "withImage": 1235,
-  "withCredit": 1235,
-  "cited": 858,
-  "pending": 246,
+  "updated": "2026-12-21T22:11:27.445Z",
+  "total": 1452,
+  "withImage": 1259,
+  "withCredit": 1259,
+  "cited": 880,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 2,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Chronique : Plus d’hommes bi à l’écran svp!",
-      "source": "Montréal Campus",
-      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "title": "Vivre de sa passion : le bonheur à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Emily Gan",
       "cited": true,
-      "method": "figcaption-mention"
+      "method": "wp-media-iptc"
+    },
+    {
+      "title": "La Victoire de Montréal surprise à Boston",
+      "source": "Le Collectif",
+      "credit": "Photo : LPHF",
+      "cited": true,
+      "method": "body-tail"
     }
   ]
 }
