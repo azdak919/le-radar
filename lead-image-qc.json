@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-21T22:20:16.428Z",
+  "updated": "2026-12-21T23:36:44.957Z",
   "total": 1452,
-  "withPhoto": 1272,
+  "withPhoto": 1270,
   "withStock": 137,
   "withCampusBank": 120,
-  "fullyCovered": 1379,
+  "fullyCovered": 1377,
   "leadReadyPhotos": 1317,
-  "pageScraped": 13,
-  "photosRecovered": 13,
+  "pageScraped": 11,
+  "photosRecovered": 11,
   "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 19,
-  "campusBankFound": 18,
+  "stockSearches": 6,
+  "stockFound": 14,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "La femme parfaite est un objet",
+      "link": "https://www.delitfrancais.com/2026/10/07/la-femme-parfaite-est-un-objet",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -23,12 +29,6 @@
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Stingers men’s soccer team earns first win of the season",
-      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,28 +45,10 @@
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 9 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/09/bulletins-la-pige-radio-9-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
-      "title": "Reportages La Pige radio 2 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Three arrested at anti-austerity student protest",
-      "link": "https://theconcordian.com/2026/11/3-arrests-at-anti-austerity-protest/",
-      "reason": "no-stock-match",
-      "image": "https://theconcordian.com/wp-content/uploads/2026/11/MSP26-1113-laCRUESprotest-2479.jpg"
     }
   ]
 }
