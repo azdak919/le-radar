@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-22T21:11:15.895Z",
+  "updated": "2026-12-22T21:37:42.364Z",
   "total": 1474,
   "withAuthor": 1474,
-  "mismatches": 69,
+  "mismatches": 67,
   "ok": true,
   "samples": [
-    {
-      "title": "Militantisme domestique",
-      "link": "https://quartierlibre.ca/militantisme-domestique/",
-      "source": "Quartier Libre",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "Mathilde Jobin",
-      "reason": "page-byline"
-    },
     {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-19/",
@@ -102,19 +94,19 @@
       "reason": "no-author-source"
     },
     {
-      "title": "Student Journalists Call the CBC to Connect the Dots in Climate Reporting",
-      "link": "https://www.mcgilldaily.com/2026/11/student-journalists-call-the-cbc-to-connect-the-dots-in-climate-reporting/",
-      "source": "The McGill Daily",
-      "fieldAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy et Shivantika Shegar",
-      "canonicalAuthor": "Amy Yang, Yaocheng Xia, Julia McCarthy and Shivantika Shegar",
-      "reason": "page-byline-overrides-rss"
-    },
-    {
       "title": "Cinq nouvelles de la semaine",
       "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-18/",
       "source": "Quartier Libre",
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
+    },
+    {
+      "title": "Embracing Uncertainty",
+      "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "The editorial team",
+      "canonicalAuthor": "The editorial team",
       "reason": "no-author-source"
     },
     {
@@ -164,7 +156,15 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Retour sur le conseil municipal de Sherbrooke",
+      "link": "https://lecollectif.ca/edition-papier/retour-sur-le-conseil-municipal-de-sherbrooke/",
+      "source": "Le Collectif",
+      "fieldAuthor": "La rédaction",
+      "canonicalAuthor": "La rédaction",
+      "reason": "no-author-source"
     }
   ],
-  "fixed": 69
+  "fixed": 67
 }
