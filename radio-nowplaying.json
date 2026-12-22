@@ -1,79 +1,72 @@
 {
-  "updatedAt": "2026-12-21T23:07:31.215Z",
+  "updatedAt": "2026-12-22T00:02:06.799Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
-      },
+      "current": null,
       "next": {
         "title": "Mardi Groovy",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/mardi-champ-gauche-playlist-du-matin/"
       },
       "track": "",
-      "showTitle": "Les Arshitechs du Son",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-21T23:06:49.457Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Les vinyles versatiles",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/les-vinyles-versatiles"
-      },
-      "next": {
-        "title": "Mono Fred (en stéréo)",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/mono-fred-en-stereo"
-      },
-      "track": "",
-      "showTitle": "Les vinyles versatiles",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T23:07:02.684Z"
+      "checkedAt": "2026-12-22T00:01:19.446Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Mono Fred (en stéréo)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/mono-fred-en-stereo"
+      },
+      "next": {
+        "title": "Mix Anglo",
+        "source": "schedule",
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
+      },
+      "track": "",
+      "showTitle": "Mono Fred (en stéréo)",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-22T00:01:32.928Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Queercorps",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "Lesbo-sons",
         "source": "api-live",
         "start": "19:00",
         "end": "20:00"
       },
+      "next": {
+        "title": "Underground Sounds",
+        "source": "api-live",
+        "start": "20:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Queercorps",
+      "showTitle": "Lesbo-sons",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,81 +74,75 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T23:07:05.284Z"
+      "checkedAt": "2026-12-22T00:01:36.105Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Voice of the Voiceless",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/voice-of-the-voiceless"
-      },
-      "next": {
         "title": "Monday Mass with Father Kate",
         "source": "schedule-live",
         "start": "19:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/monday-mass-with-father-kate"
       },
+      "next": {
+        "title": "In The Garage",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/in-the-garage"
+      },
       "track": "",
-      "showTitle": "Voice of the Voiceless",
+      "showTitle": "Monday Mass with Father Kate",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T23:07:19.151Z"
+      "checkedAt": "2026-12-22T00:01:50.777Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Ma radio Académia",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/ma-radio-academia"
-      },
+      "current": null,
       "next": {
         "title": "Le terrain sportif",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "20:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/soccersports"
       },
       "track": "",
-      "showTitle": "Ma radio Académia",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-21T23:07:20.367Z"
+      "checkedAt": "2026-12-22T00:01:52.372Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Faire avec",
-        "source": "schedule",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://www.choq.ca/balados/faire-avec"
-      },
-      "next": {
         "title": "Bitume",
         "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "https://www.choq.ca/balados/bitume"
       },
-      "track": "Helena Deland - Tip of My Tongue",
-      "showTitle": "Faire avec",
+      "next": {
+        "title": "Les rois de l'arène",
+        "source": "schedule",
+        "start": "05:00",
+        "end": "07:00",
+        "url": "https://www.choq.ca/balados/les-rois-de-larene"
+      },
+      "track": "Fine - If you wanna come down",
+      "showTitle": "Bitume",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -165,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-21T23:07:30.865Z"
+      "checkedAt": "2026-12-22T00:02:06.449Z"
     }
   }
 }
