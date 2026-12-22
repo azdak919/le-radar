@@ -1,54 +1,62 @@
 {
-  "updatedAt": "2026-12-22T20:41:33.892Z",
+  "updatedAt": "2026-12-22T21:57:12.985Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
-        "title": "Chéri.e, j'arrive!",
-        "source": "schedule",
+      "current": {
+        "title": "Chéri.e, l'année est finie!",
+        "source": "api-live",
         "start": "16:00",
         "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/",
+        "special": true
+      },
+      "next": {
+        "title": "Les Arshitechs du Son",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Chéri.e, l'année est finie!",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:41:04.153Z"
+      "checkedAt": "2026-12-22T21:56:34.307Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "London café",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:30",
-        "url": "https://cism893.ca/emissions/london-cafe"
-      },
-      "next": {
         "title": "les pénibles",
         "source": "schedule",
         "start": "16:30",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/les-penibles"
       },
+      "next": {
+        "title": "Catharmix",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/catharmix"
+      },
       "track": "",
-      "showTitle": "London café",
+      "showTitle": "les pénibles",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:41:06.523Z"
+      "checkedAt": "2026-12-22T21:56:35.585Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +82,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:41:09.027Z"
+      "checkedAt": "2026-12-22T21:56:38.158Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Sonic Lit: A SpokenWeb Radio Show",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/sonic-lit-a-spokenweb-radio-show"
-      },
-      "next": {
         "title": "Bikini Brrroadcast",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
       },
+      "next": {
+        "title": "The Alley",
+        "source": "schedule",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-alley"
+      },
       "track": "",
-      "showTitle": "Sonic Lit: A SpokenWeb Radio Show",
+      "showTitle": "Bikini Brrroadcast",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:41:23.485Z"
+      "checkedAt": "2026-12-22T21:57:02.427Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,29 +130,29 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:41:24.790Z"
+      "checkedAt": "2026-12-22T21:57:03.485Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "16:00",
-        "slug": "palmareschoq"
-      },
-      "next": {
         "title": "Passion Psy",
         "source": "schedule",
         "start": "16:00",
         "end": "17:30",
         "url": "https://www.choq.ca/balados/passion-psy"
       },
-      "track": "Mara Tremblay - Sauvage et libre",
-      "showTitle": "Palmarès CHOQ.ca",
+      "next": {
+        "title": "Le Studio",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://www.choq.ca/balados/live"
+      },
+      "track": "Moindre Mal - Tour d",
+      "showTitle": "Passion Psy",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
         "api-live",
         "schedule"
@@ -153,7 +161,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-22T20:41:33.542Z"
+      "checkedAt": "2026-12-22T21:57:12.635Z"
     }
   }
 }
