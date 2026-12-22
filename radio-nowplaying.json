@@ -1,27 +1,26 @@
 {
-  "updatedAt": "2026-12-22T21:57:12.985Z",
+  "updatedAt": "2026-12-22T23:07:47.302Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, l'année est finie!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/",
-        "special": true
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Nocturne",
+        "source": "schedule-live",
+        "start": "22:30",
+        "end": "00:00",
+        "url": "https://chyz.ca/emission/nocturne/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, l'année est finie!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -29,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T21:56:34.307Z"
+      "checkedAt": "2026-12-22T23:07:19.108Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "les pénibles",
-        "source": "schedule",
-        "start": "16:30",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/les-penibles"
-      },
-      "next": {
         "title": "Catharmix",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/catharmix"
       },
+      "next": {
+        "title": "Les garçons pleurent aussi (reprise)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
+      },
       "track": "",
-      "showTitle": "les pénibles",
+      "showTitle": "Catharmix",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T21:56:35.585Z"
+      "checkedAt": "2026-12-22T23:07:20.524Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Montreal Sessions",
+        "title": "Rez Rock Radio",
         "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
+        "start": "18:00",
+        "end": "19:00"
       },
       "next": {
-        "title": "Off The Hour: Local Journalism Stories",
+        "title": "Soul Perspectives",
         "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
+        "start": "19:00",
+        "end": "20:30"
       },
       "track": "",
-      "showTitle": "Montreal Sessions",
+      "showTitle": "Rez Rock Radio",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -82,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T21:56:38.158Z"
+      "checkedAt": "2026-12-22T23:07:23.950Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Bikini Brrroadcast",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
+        "title": "feminemix",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/feminemix"
       },
       "next": {
-        "title": "The Alley",
-        "source": "schedule",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/the-alley"
+        "title": "Ashes to Ashes",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/ashes-to-ashes"
       },
       "track": "",
-      "showTitle": "Bikini Brrroadcast",
+      "showTitle": "feminemix",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T21:57:02.427Z"
+      "checkedAt": "2026-12-22T23:07:37.756Z"
     },
     "cfak": {
       "id": "cfak",
@@ -130,27 +129,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T21:57:03.485Z"
+      "checkedAt": "2026-12-22T23:07:38.714Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Passion Psy",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://www.choq.ca/balados/passion-psy"
-      },
-      "next": {
         "title": "Le Studio",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://www.choq.ca/balados/live"
       },
-      "track": "Moindre Mal - Tour d",
-      "showTitle": "Passion Psy",
+      "next": {
+        "title": "Le grand maître des jeux",
+        "source": "api-live",
+        "start": "21:00",
+        "end": "22:30",
+        "slug": "le-maitre-des-jeux"
+      },
+      "track": "Chaude Chaleur - They/Them Summer (Version longue)",
+      "showTitle": "Le Studio",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -161,7 +160,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-22T21:57:12.635Z"
+      "checkedAt": "2026-12-22T23:07:46.951Z"
     }
   }
 }
