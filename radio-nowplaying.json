@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:07:21.068Z",
+  "updatedAt": "2026-12-22T14:48:18.829Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -29,7 +29,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T14:06:50.824Z"
+      "checkedAt": "2026-12-22T14:47:40.959Z"
     },
     "cism": {
       "id": "cism",
@@ -56,7 +56,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T14:06:52.094Z"
+      "checkedAt": "2026-12-22T14:47:42.236Z"
     },
     "ckut": {
       "id": "ckut",
@@ -82,21 +82,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T14:06:54.889Z"
+      "checkedAt": "2026-12-22T14:47:44.787Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "At The Movies",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "09:00",
         "end": "10:00",
         "url": "http://www.cjlo.com/shows/at-the-movies"
       },
       "next": {
         "title": "Democracy Now",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
@@ -104,12 +104,12 @@
       "track": "",
       "showTitle": "At The Movies",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T14:07:09.044Z"
+      "checkedAt": "2026-12-22T14:48:08.749Z"
     },
     "cfak": {
       "id": "cfak",
@@ -130,7 +130,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T14:07:10.194Z"
+      "checkedAt": "2026-12-22T14:48:09.884Z"
     },
     "choq": {
       "id": "choq",
@@ -143,7 +143,7 @@
         "end": "13:30",
         "url": "https://www.choq.ca/balados/uqam-en-info"
       },
-      "track": "Musique Nomade - Emcee Sioui - Manifest Matters",
+      "track": "Leanne Betasamosake Simpson - Pyrrhic Victories",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -155,7 +155,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-22T14:07:20.717Z"
+      "checkedAt": "2026-12-22T14:48:18.478Z"
     }
   }
 }
