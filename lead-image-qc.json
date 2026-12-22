@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-22T02:15:03.589Z",
+  "updated": "2026-12-22T03:41:34.486Z",
   "total": 1452,
-  "withPhoto": 1282,
-  "withStock": 137,
+  "withPhoto": 1294,
+  "withStock": 135,
   "withCampusBank": 120,
-  "fullyCovered": 1389,
-  "leadReadyPhotos": 1343,
-  "pageScraped": 11,
-  "photosRecovered": 11,
-  "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 14,
-  "campusBankFound": 13,
+  "fullyCovered": 1400,
+  "leadReadyPhotos": 1355,
+  "pageScraped": 26,
+  "photosRecovered": 26,
+  "imagesCleared": 1,
+  "stockSearches": 8,
+  "stockFound": 16,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Remettre un classique au goût du jour",
+      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -43,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Stingers football fall in RSEQ playoffs semifinal for a seventh consecutive season",
+      "link": "https://theconcordian.com/2026/11/stingers-football-fall-in-rseq-playoffs-semifinal-for-a-seventh-consecutive-season/",
+      "reason": "no-stock-match",
+      "image": "https://theconcordian.com/wp-content/uploads/2026/11/Copy-of-HannahNobile_311026_PaulEddySaint-Vilien_Vol44.jpg"
     }
   ]
 }
