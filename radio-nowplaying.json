@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:07:38.838Z",
+  "updatedAt": "2026-12-22T06:07:34.393Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T05:06:57.815Z"
+      "checkedAt": "2026-12-22T06:06:53.624Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "L'alter ego (reprise)",
-        "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/lalter-ego"
-      },
-      "next": {
         "title": "Mix franco",
         "source": "schedule",
         "start": "01:00",
         "end": "02:00",
         "url": "https://cism893.ca/emissions/mix-franco"
       },
+      "next": {
+        "title": "À l'horizon",
+        "source": "schedule",
+        "start": "02:00",
+        "end": "04:00",
+        "url": "https://cism893.ca/emissions/a-lhorizon"
+      },
       "track": "",
-      "showTitle": "L'alter ego (reprise)",
+      "showTitle": "Mix franco",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T05:07:11.130Z"
+      "checkedAt": "2026-12-22T06:07:07.085Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T05:07:14.712Z"
+      "checkedAt": "2026-12-22T06:07:10.282Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T05:07:29.181Z"
+      "checkedAt": "2026-12-22T06:07:24.847Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T05:07:30.175Z"
+      "checkedAt": "2026-12-22T06:07:25.764Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "FJORT - messer",
+      "track": "Together to the Stars - Mourner",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-22T05:07:38.487Z"
+      "checkedAt": "2026-12-22T06:07:34.044Z"
     }
   }
 }
