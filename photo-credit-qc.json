@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-22T11:34:04.843Z",
+  "updated": "2026-12-22T12:40:40.924Z",
   "total": 1452,
-  "withImage": 1240,
-  "withCredit": 1240,
-  "cited": 863,
-  "pending": 246,
+  "withImage": 1255,
+  "withCredit": 1255,
+  "cited": 873,
+  "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "After McGill Athletics cuts, teams navigate a new future under SSMU",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "McGill science students: You don’t need to know where you’re going yet",
+      "source": "The Tribune",
+      "credit": "Photo : Zoe Lee",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Cycling world championships return to Montreal after 50 years",
+      "source": "The Tribune",
+      "credit": "Photo : Eliot Loose",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Belonging is not something we have to earn",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "The Riffo Gómez brothers immerse audiences in a poignant exploration of belonging",
+      "source": "The Tribune",
+      "credit": "Photo : Julie Raout",
+      "cited": true,
+      "method": "figcaption-attribution"
+    }
+  ]
 }
