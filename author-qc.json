@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T23:36:10.332Z",
+  "updated": "2026-12-22T01:07:30.461Z",
   "total": 1452,
   "withAuthor": 1452,
-  "mismatches": 66,
+  "mismatches": 67,
   "ok": true,
   "samples": [
     {
@@ -36,6 +36,14 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
+    },
+    {
+      "title": "Bishop’s University music students take the stage for an evening of jazz and pop",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-university-music-students-take-the-stage-for-an-evening-of-jazz-and-pop/",
+      "source": "The Campus",
+      "fieldAuthor": "Olivia Norby",
+      "canonicalAuthor": "Olivia Norby – Editor-in-Chief",
+      "reason": "page-byline-overrides-rss"
     },
     {
       "title": "Creative Writing December 2026",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Retour sur le conseil municipal de Sherbrooke",
-      "link": "https://lecollectif.ca/edition-papier/retour-sur-le-conseil-municipal-de-sherbrooke/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 66
+  "fixed": 67
 }
