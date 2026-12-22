@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-22T15:42:05.456Z",
-  "total": 1469,
-  "withImage": 1280,
-  "withCredit": 1280,
-  "cited": 883,
+  "updated": "2026-12-22T17:04:57.520Z",
+  "total": 1471,
+  "withImage": 1282,
+  "withCredit": 1282,
+  "cited": 885,
   "pending": 265,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 2,
-  "fallbackNew": 58,
+  "updatedCount": 2,
+  "citedNew": 3,
+  "fallbackNew": 57,
   "samples": [
     {
-      "title": "Le country québécois : un genre qui ne peut plus être ignoré",
+      "title": "La santé mentale des policiers sous pression au Québec",
       "source": "La Pige",
-      "credit": "Photo : courtoisie",
+      "credit": "Photo : Vittoria Caputo",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Demander de l’aide : un défi qui persiste chez les intervenants d’urgence",
+      "source": "La Pige",
+      "credit": "Photo : Vittoria Caputo",
       "cited": true,
       "method": "body-line"
     }

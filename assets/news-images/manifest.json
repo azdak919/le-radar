@@ -2866,15 +2866,6 @@
       "via": "resize-proxy",
       "nameKey": "bill-21.png"
     },
-    "70d779abf4792bc3": {
-      "local": "assets/news-images/70d779abf4792bc3.png",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990-1024x703.png",
-      "host": "quartierlibre.ca",
-      "bytes": 247221,
-      "updatedAt": "2026-12-19T21:39:11.324Z",
-      "via": "disk",
-      "nameKey": "5infos_ql-e1769792962990.png"
-    },
     "e701c0964bb22123": {
       "local": "assets/news-images/e701c0964bb22123.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/IMG_0942-scaled.jpeg",
@@ -2922,15 +2913,6 @@
       "updatedAt": "2026-12-21T14:23:34.545Z",
       "via": "origin",
       "nameKey": "a3eb525c-3798-4a6f-aaa4-0f841eed29bf.jpeg"
-    },
-    "ef9d41281ebe1801": {
-      "local": "assets/news-images/ef9d41281ebe1801.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/Photo-1-768x1024-1.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 157482,
-      "updatedAt": "2026-12-21T14:23:34.549Z",
-      "via": "disk",
-      "nameKey": "photo-1-768x1024-1.jpg"
     },
     "fee7daa6aa35b457": {
       "local": "assets/news-images/fee7daa6aa35b457.jpg",
@@ -3071,15 +3053,6 @@
       "updatedAt": "2026-12-21T18:21:16.249Z",
       "via": "disk",
       "nameKey": "dsc0108.jpg"
-    },
-    "f81009ea6370b87a": {
-      "local": "assets/news-images/f81009ea6370b87a.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E9A5660-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 139424,
-      "updatedAt": "2026-12-21T18:21:16.250Z",
-      "via": "disk",
-      "nameKey": "0e9a5660.jpg"
     },
     "23b2a5ac60ee0541": {
       "local": "assets/news-images/23b2a5ac60ee0541.jpg",
@@ -3305,9 +3278,39 @@
       "updatedAt": "2026-12-22T15:41:13.335Z",
       "via": "origin",
       "nameKey": "20261213_133938047_ios-e1797214536472.jpg"
+    },
+    "3fecf242c821316e": {
+      "local": "assets/news-images/3fecf242c821316e.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/Image4-1.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 171892,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-22T17:03:17.639Z",
+      "via": "origin",
+      "nameKey": "image4-1.jpg"
+    },
+    "43cf65eefc3c5ac7": {
+      "local": "assets/news-images/43cf65eefc3c5ac7.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/Image1-2.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 169690,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-22T17:03:17.651Z",
+      "via": "origin",
+      "nameKey": "image1-2.jpg"
+    },
+    "95d1c982cd32b09e": {
+      "local": "assets/news-images/95d1c982cd32b09e.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/01/5Infos_QL-e1769792962990.png",
+      "host": "quartierlibre.ca",
+      "bytes": 196828,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-22T17:03:26.650Z",
+      "via": "photon-resize",
+      "nameKey": "5infos_ql-e1769792962990.png"
     }
   },
-  "updatedAt": "2026-12-22T15:41:13.353Z",
+  "updatedAt": "2026-12-22T17:03:26.663Z",
   "count": 339,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -6735,10 +6738,6 @@
       "reason": "budget",
       "at": "2026-12-21T15:42:15.085Z"
     },
-    "27e9d51a4b666e1a": {
-      "reason": "failed",
-      "at": "2026-12-21T16:39:50.470Z"
-    },
     "7cf05a7d604767e7": {
       "reason": "budget",
       "at": "2026-12-21T16:39:50.484Z"
@@ -7082,6 +7081,18 @@
     "52f649e3ed90603e": {
       "reason": "budget",
       "at": "2026-12-22T15:41:13.349Z"
+    },
+    "27e9d51a4b666e1a": {
+      "reason": "budget",
+      "at": "2026-12-22T17:03:26.656Z"
+    },
+    "f81009ea6370b87a": {
+      "reason": "budget",
+      "at": "2026-12-22T17:03:26.659Z"
+    },
+    "ef9d41281ebe1801": {
+      "reason": "budget",
+      "at": "2026-12-22T17:03:26.661Z"
     }
   }
 }
