@@ -1,12 +1,35 @@
 {
-  "at": "2026-12-22T23:09:46.395Z",
+  "at": "2026-12-22T23:27:38.248Z",
   "cards": 1474,
-  "probedCards": 150,
-  "queueDeferred": 5,
-  "urls": 144,
-  "broken": 2,
-  "repaired": 2,
+  "probedCards": 11,
+  "queueDeferred": 0,
+  "urls": 11,
+  "broken": 6,
+  "repaired": 3,
   "items": [
+    {
+      "source": "La Pige",
+      "title": "Saguenay vers des infrastructures durables",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
+      "field": "image",
+      "variant": "",
+      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/0E8A0915-scaled.jpg",
+      "status": 0,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "La Pige",
+      "title": "Saguenay vers des infrastructures durables",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
+      "field": "stockImage",
+      "variant": "",
+      "url": "https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "La Pige",
       "title": "Le Cégep de Jonquière au cœur de la COP31",
@@ -18,6 +41,28 @@
       "type": "text/html",
       "transient": false,
       "repaired": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Déjà une pagaille entre Bruno Marchand et le Parti conservateur",
+      "link": "https://lecollectif.ca/a-la-une/deja-une-pagaille-entre-bruno-marchand-et-le-parti-conservateur",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/SOCIETE_Deja-une-pagaille-entre-Bruno-Marchand-et-le-Parti-conservateur_CDPQ-Infra.png",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Une semaine pour sensibiliser aux violences sexuelles à l’UdeS",
+      "link": "https://lecollectif.ca/a-la-une/une-semaine-pour-sensibiliser-aux-violences-sexuelles-a-ludes",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/CAMPUS_SemaineDeSensibilisationEtPreventionDesViolencesSexuelles_CreditFEUS-819x1024.jpg",
+      "status": 415,
+      "type": "",
+      "transient": true
     },
     {
       "source": "The Campus",
