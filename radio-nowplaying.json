@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:07:57.244Z",
+  "updatedAt": "2026-12-22T20:41:33.892Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:07:16.115Z"
+      "checkedAt": "2026-12-22T20:41:04.153Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:07:17.401Z"
+      "checkedAt": "2026-12-22T20:41:06.523Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,21 +74,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:07:21.133Z"
+      "checkedAt": "2026-12-22T20:41:09.027Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Sonic Lit: A SpokenWeb Radio Show",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/sonic-lit-a-spokenweb-radio-show"
       },
       "next": {
         "title": "Bikini Brrroadcast",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
@@ -96,12 +96,12 @@
       "track": "",
       "showTitle": "Sonic Lit: A SpokenWeb Radio Show",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:07:45.643Z"
+      "checkedAt": "2026-12-22T20:41:23.485Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-22T20:07:46.768Z"
+      "checkedAt": "2026-12-22T20:41:24.790Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "17:30",
         "url": "https://www.choq.ca/balados/passion-psy"
       },
-      "track": "Waahli - Louveti",
+      "track": "Mara Tremblay - Sauvage et libre",
       "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "api-live",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-22T20:07:56.893Z"
+      "checkedAt": "2026-12-22T20:41:33.542Z"
     }
   }
 }
