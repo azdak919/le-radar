@@ -1,23 +1,14 @@
 {
-  "updated": "2026-12-22T18:13:43.611Z",
+  "updated": "2026-12-22T19:39:37.522Z",
   "total": 1472,
   "pool": 67,
-  "incomplete": 23,
+  "incomplete": 22,
   "withLeadExcerpt": 556,
-  "candidates": 23,
-  "enriched": 1,
-  "failed": 8,
+  "candidates": 22,
+  "enriched": 8,
+  "failed": 0,
   "ok": true,
   "samples": [
-    {
-      "title": "« Ceci n’est pas un jeu »",
-      "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
-      "ok": true,
-      "score": 100,
-      "chars": 424,
-      "sample": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années o",
-      "changed": false
-    },
     {
       "title": "Les professeurs en grève",
       "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
@@ -43,6 +34,15 @@
       "score": 100,
       "chars": 324,
       "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
+      "changed": false
+    },
+    {
+      "title": "« Ceci n’est pas un jeu »",
+      "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
+      "ok": true,
+      "score": 100,
+      "chars": 424,
+      "sample": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années o",
       "changed": false
     },
     {
