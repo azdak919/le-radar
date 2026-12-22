@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-22T14:10:48.243Z",
-  "total": 1452,
-  "withImage": 1246,
-  "withCredit": 1246,
-  "cited": 868,
-  "pending": 242,
+  "updated": "2026-12-22T14:21:01.949Z",
+  "total": 1454,
+  "withImage": 1263,
+  "withCredit": 1263,
+  "cited": 880,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 1,
-  "citedNew": 5,
-  "fallbackNew": 55,
+  "updatedCount": 2,
+  "citedNew": 7,
+  "fallbackNew": 53,
   "samples": [
     {
-      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
-      "source": "The Plant",
-      "credit": "Image via Pinterest",
+      "title": "Des outils efficaces dans un système défaillant",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
       "cited": true,
-      "method": "via-attribution"
+      "method": "body-line"
+    },
+    {
+      "title": "Mieux comprendre pour un meilleur soutien : Les troubles d’apprentissage",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-line"
     }
   ]
 }
