@@ -1,24 +1,43 @@
 {
-  "checkedAt": "2026-12-21T01:59:37.223Z",
+  "checkedAt": "2026-12-22T03:52:37.170Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 6,
+    "stable": 4,
     "drift": [],
-    "overhaul": [],
+    "overhaul": [
+      "chyz",
+      "choq"
+    ],
     "unreachable": []
   },
   "stations": [
     {
       "id": "chyz",
       "published": 29,
-      "fresh": 29,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 21,
+      "added": [
+        "mar 16:00–17:30 Chéri.e, l'année est finie!",
+        "mar 22:30–00:00 Nocturne",
+        "mer 16:00–17:30 Chéri.e, l'année est finie!"
+      ],
+      "removed": [
+        "dim 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans",
+        "mar 14:00–15:00 Émission (presque) sérieuse",
+        "mar 16:00–17:30 Chéri.e, j'arrive!",
+        "mer 16:00–17:30 Chéri.e, j'arrive!",
+        "mer 18:45–21:30 Remparts de Québec",
+        "mer 22:30–00:00 Nocturne",
+        "jeu 12:00–13:00 Les Affamé-es",
+        "jeu 19:00–20:00 3600 secondes d'histoire",
+        "ven 14:30–16:00 Conduite Antisportive",
+        "ven 18:45–21:30 Remparts de Québec",
+        "sam 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans"
+      ],
+      "changed": 14,
+      "ratio": 0.483,
+      "status": "overhaul"
     },
     {
       "id": "cism",
@@ -32,8 +51,8 @@
     },
     {
       "id": "ckut",
-      "published": 100,
-      "fresh": 100,
+      "published": 101,
+      "fresh": 101,
       "added": [],
       "removed": [],
       "changed": 0,
@@ -63,12 +82,39 @@
     {
       "id": "choq",
       "published": 27,
-      "fresh": 27,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 6,
+      "added": [
+        "ven 11:30–12:30 Opération beurre de cinoche",
+        "ven 12:36–13:36 (Re)Chercher"
+      ],
+      "removed": [
+        "dim 12:00–13:00 OPUS",
+        "dim 17:00–18:00 Mutations",
+        "dim 18:00–19:00 CUCH CAST",
+        "lun 13:00–13:45 Onde de CHOQ",
+        "lun 13:30–14:30 Opération beurre de cinoche",
+        "lun 15:00–16:00 Palmarès CHOQ.ca",
+        "lun 17:30–18:30 Faire avec",
+        "lun 19:00–20:00 Bitume",
+        "mar 12:45–13:30 L'UQAM en info",
+        "mar 16:00–17:30 Passion Psy",
+        "mar 18:00–19:00 Le Studio",
+        "mer 11:00–12:00 Miroirs d’Orient",
+        "mer 17:00–18:00 Effet Philo",
+        "mer 19:00–20:00 Les Amazones",
+        "jeu 13:00–13:45 Onde de CHOQ",
+        "jeu 15:30–16:30 Palmarès CHOQ.ca",
+        "ven 11:30–12:45 Opération beurre de cinoche",
+        "ven 12:45–12:55 Montréal au courant",
+        "ven 13:00–13:45 Onde de CHOQ",
+        "ven 16:00–17:00 Histoire de passer le temps",
+        "ven 18:00–19:00 Palmarès CHOQ.ca",
+        "sam 10:00–11:00 Podcast Nomade: L'art de se rencontrer",
+        "sam 15:00–16:00 Palmarès CHOQ.ca"
+      ],
+      "changed": 25,
+      "ratio": 0.926,
+      "status": "overhaul"
     }
   ]
 }
