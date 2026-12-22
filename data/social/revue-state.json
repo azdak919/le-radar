@@ -1004,11 +1004,29 @@
  "2026-12-21-soir": {
   "at": "2026-12-22T00:09:38.600Z",
   "nets": {
-   "facebook": {},
-   "tiktok": {},
+   "facebook": {
+    "at": "2026-12-22T01:06:45.324Z",
+    "id": "6b29cd1c8ce2727aa10db37a",
+    "failed": false
+   },
+   "tiktok": {
+    "at": "2026-12-22T01:06:46.165Z",
+    "id": "6b29cd26b3fbd43a63a20a6a",
+    "failed": false,
+    "dueAt": "2026-12-22T01:30:00.000Z"
+   },
    "bluesky": {},
-   "instagram": {},
-   "threads": {}
+   "instagram": {
+    "attempts": 3,
+    "failed": true,
+    "error": "Instagram : lundi : la revue Instagram de 21 h 15 est sautée, la 3e publication du jour est réservée aux résultats de la semaine (12 h–16 h)"
+   },
+   "threads": {
+    "at": "2026-12-22T01:06:46.812Z",
+    "id": "6b29cd2657f52dcb11eabec9",
+    "failed": false,
+    "dueAt": "2026-12-22T02:30:00.000Z"
+   }
   }
  }
 }
