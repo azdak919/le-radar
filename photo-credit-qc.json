@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-22T06:47:56.946Z",
+  "updated": "2026-12-22T07:09:46.048Z",
   "total": 1452,
-  "withImage": 1244,
-  "withCredit": 1244,
-  "cited": 866,
-  "pending": 248,
+  "withImage": 1256,
+  "withCredit": 1256,
+  "cited": 875,
+  "pending": 250,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 4,
+  "fallbackNew": 56,
+  "samples": [
+    {
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Cross-country : des athlètes qui courent après la reconnaissance",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un Noël sans débat politique, ça existe ?",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Frédéric Deligne",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
