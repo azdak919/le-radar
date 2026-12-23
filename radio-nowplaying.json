@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:37:46.428Z",
+  "updatedAt": "2026-12-23T20:37:10.748Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T19:37:09.476Z"
+      "checkedAt": "2026-12-23T20:36:43.403Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Vibrance: voyage dance vers Montréal et ailleurs",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/vibrance"
-      },
-      "next": {
         "title": "Le cours de math",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "https://cism893.ca/emissions/le-cours-de-math"
       },
+      "next": {
+        "title": "Feu | Metal | Chaos",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/feu-metal-chaos"
+      },
       "track": "",
-      "showTitle": "Vibrance: voyage dance vers Montréal et ailleurs",
+      "showTitle": "Le cours de math",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T19:37:10.738Z"
+      "checkedAt": "2026-12-23T20:36:44.618Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Radyo Kapwa",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
-      },
-      "next": {
         "title": "All Da Way Live",
         "source": "api-live",
         "start": "15:00",
         "end": "17:00"
       },
+      "next": {
+        "title": "Off the Hour/Sounds of Resistance",
+        "source": "api-live",
+        "start": "17:00",
+        "end": "18:00"
+      },
       "track": "",
-      "showTitle": "Radyo Kapwa",
+      "showTitle": "All Da Way Live",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,61 +74,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T19:37:13.007Z"
+      "checkedAt": "2026-12-23T20:36:47.133Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Cherry Vamp and the Sonic Coffin",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/cherry-vamp-and-the-sonic-coffin"
-      },
-      "next": {
         "title": "Patch Notes",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/patch-notes"
       },
-      "track": "",
-      "showTitle": "Cherry Vamp and the Sonic Coffin",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-23T19:37:36.929Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Ma radio Académia (En rediffusion)",
-        "source": "schedule-live",
-        "start": "14:00",
-        "end": "14:59",
-        "url": "https://www.cfak.ca/balados/ma-radio-academia-rediffusion"
-      },
       "next": {
-        "title": "Le SEIZE",
+        "title": "Borderline",
         "source": "schedule-live",
         "start": "16:00",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/le-seize"
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/borderline"
       },
       "track": "",
-      "showTitle": "Ma radio Académia (En rediffusion)",
+      "showTitle": "Patch Notes",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T19:37:38.389Z"
+      "checkedAt": "2026-12-23T20:37:01.516Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": null,
+      "next": {
+        "title": "Le SEIZE",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "17:59",
+        "url": "https://www.cfak.ca/balados/le-seize"
+      },
+      "track": "",
+      "showTitle": "",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-23T20:37:02.649Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "18:00",
         "url": "https://www.choq.ca/balados/effet-philo"
       },
-      "track": "Sleater-Kinney - Get Up",
+      "track": "Banlieue Rouge - Sous un ciel ecarlate",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +147,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T19:37:46.078Z"
+      "checkedAt": "2026-12-23T20:37:10.397Z"
     }
   }
 }
