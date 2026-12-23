@@ -1,8 +1,8 @@
 /* LE RADAR — miroir local des photos de repli Wikimedia (généré).
  * Régénéré par : node scripts/mirror-stock-images.js --update
  * Clé : URL de l'original Commons (sans requête) → vignette 500 px servie par le site. */
-var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/8/80/Pavillon_Judith-Jasmin_UQAM_24.JPG":"assets/stock-images/c9b42ca827fb1363.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/c/cf/Pavillon_Judith-Jasmin_UQAM_23.JPG":"assets/stock-images/3bcfa58f917dfa7d.jpg",
+var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/d/d2/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Montr%C3%A9al_%28UQAM%29_-_Montreal%2C_Canada_-_DSC08309.jpg":"assets/stock-images/782107a7f0ebf607.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/8/82/Pavillon_Judith-Jasmin_UQAM_08.JPG":"assets/stock-images/017b41d9ba0da66d.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/df/Pavillon_Jean-Charles-Bonenfant_02.jpg":"assets/stock-images/aa5df3626551c002.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_F%C3%A9lix-Antoine-Savard_02.jpg":"assets/stock-images/b967cbb339969cfd.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/94/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%281%29.jpg":"assets/stock-images/e02c43fbba64df8b.jpg",
@@ -14,7 +14,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/8/80/Pa
 "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pavillon_Adrien-Pouliot_02.jpg":"assets/stock-images/b5d04c7f47bceb5c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dawson_College_6.jpg":"assets/stock-images/78f3bcaf5b02baf0.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Roddick_Gates_closed%2C_McGill_University%2C_July_17%2C_2024.jpg":"assets/stock-images/3b4417fae26393d1.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a8/McGill_University_downtown_campus_13.JPG":"assets/stock-images/bdfe9b689240959e.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/5/54/McGill_University_downtown_campus_37.JPG":"assets/stock-images/4cea2e251d8ecdca.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/1d/4_McGill_University%2C_Montreal%2CQuebec_2009.jpg":"assets/stock-images/aefcb1ff0c0aec6b.jpg",
@@ -131,6 +131,8 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/8/80/Pa
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg":"assets/stock-images/364c184501fed794.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG":"assets/stock-images/d40f9225945dbe10.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/2/24/Pavillon_Judith-Jasmin_UQAM_2.jpg":"assets/stock-images/4829bcbe90c60248.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/c/cf/Pavillon_Judith-Jasmin_UQAM_23.JPG":"assets/stock-images/3bcfa58f917dfa7d.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/8/80/Pavillon_Judith-Jasmin_UQAM_24.JPG":"assets/stock-images/c9b42ca827fb1363.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/ee/UQAM_Pavillon_des_Sciences_de_la_gestion_07.jpg":"assets/stock-images/bd2facabe00455d0.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/ea/Pavillons_principal_et_des_humanit%C3%A9s_de_l%27UQAC.JPG":"assets/stock-images/792cafdb106bf9fe.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/12/Pavillon_du_CURAL_sur_le_campus_de_l%27UQAC.JPG":"assets/stock-images/9ef6ccf2517243af.jpg",
@@ -169,12 +171,10 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/8/80/Pa
 "https://upload.wikimedia.org/wikipedia/commons/6/6c/%C3%89cole_polytechnique_de_Montr%C3%A9al.JPG":"assets/stock-images/7ae2afa721d982b7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/f/fd/Varennes_%28Qu%C3%A9bec%29-Campus_de_l%27INRS-2023-09-23.jpg":"assets/stock-images/09fce167914e5c8b.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pavillon_Louis-Jacques-Casault_-_Universit%C3%A9_-Laval_-_Quebec_City_-_October_2007.jpg":"assets/stock-images/723254b9789ea506.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/8/82/Pavillon_Judith-Jasmin_UQAM_08.JPG":"assets/stock-images/017b41d9ba0da66d.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/d4/190927-003-UQAT.jpg":"assets/stock-images/a2d0fe6972357682.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/14/%C3%89cole_Polytechnique_de_Montr%C3%A9al.jpg":"assets/stock-images/304086aaf953c24a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/c/cb/UQTR_-_Pavillon_Ringuet.JPG":"assets/stock-images/d68ab398358cb544.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/d/d2/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Montr%C3%A9al_%28UQAM%29_-_Montreal%2C_Canada_-_DSC08309.jpg":"assets/stock-images/782107a7f0ebf607.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/e8/Castor_in_Universit%C3%A9_Laval.jpg":"assets/stock-images/0d92e366e1dfaf83.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tree_in_a_meadow_at_Universite_Laval.jpg":"assets/stock-images/12e8dcf14099d480.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg":"assets/stock-images/092de80c27d19529.jpg"};

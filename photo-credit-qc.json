@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-23T21:09:21.701Z",
-  "total": 1460,
-  "withImage": 1281,
-  "withCredit": 1281,
-  "cited": 900,
-  "pending": 250,
+  "updated": "2026-12-23T22:41:55.978Z",
+  "total": 1461,
+  "withImage": 1290,
+  "withCredit": 1290,
+  "cited": 905,
+  "pending": 254,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Critique d’ALTER*EG*O : «Aimer quelqu’un, c’est apprendre à le laisser partir»",
+      "source": "Montréal Campus",
+      "credit": "Photo : Tam Photography",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Reading the static and exploring long COVID’s impact on the brain’s electrical rhythm",
+      "source": "The Tribune",
+      "credit": "Photo : Lilly Guilbeault",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Tricky transitions: How Mc Gillians are adjusting to a new semester",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "AMNAS challenges McGill at the Tribunal administratif du travail",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "McGill security required to wear recognizable badges per new policy",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
