@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-23T14:23:55.209Z",
-  "total": 1474,
-  "withImage": 1280,
-  "withCredit": 1280,
-  "cited": 883,
-  "pending": 263,
+  "updated": "2026-12-23T14:33:59.267Z",
+  "total": 1460,
+  "withImage": 1268,
+  "withCredit": 1268,
+  "cited": 885,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 6,
-  "fallbackNew": 54,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Des outils efficaces dans un système défaillant",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Mieux comprendre pour un meilleur soutien : Les troubles d’apprentissage",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
