@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:03:01.735Z",
+  "updatedAt": "2026-12-23T08:07:30.580Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T07:02:21.242Z"
+      "checkedAt": "2026-12-23T08:06:51.512Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Fréquence 440",
-        "source": "schedule",
-        "start": "02:00",
-        "end": "03:00",
-        "url": "https://cism893.ca/emissions/frequence-440"
-      },
-      "next": {
         "title": "Ailleurs: escales en musique",
         "source": "schedule",
         "start": "03:00",
         "end": "04:00",
         "url": "https://cism893.ca/emissions/ailleurs-en-musique"
       },
+      "next": {
+        "title": "Le Séismix",
+        "source": "schedule",
+        "start": "04:00",
+        "end": "06:00",
+        "url": "https://cism893.ca/emissions/le-seismix"
+      },
       "track": "",
-      "showTitle": "Fréquence 440",
+      "showTitle": "Ailleurs: escales en musique",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T07:02:34.382Z"
+      "checkedAt": "2026-12-23T08:07:04.643Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T07:02:36.886Z"
+      "checkedAt": "2026-12-23T08:07:07.282Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T07:02:51.200Z"
+      "checkedAt": "2026-12-23T08:07:21.103Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T07:02:52.202Z"
+      "checkedAt": "2026-12-23T08:07:22.146Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "12:00",
         "url": "https://www.choq.ca/balados/miroirs-dorient"
       },
-      "track": "Show Me The Body - Dance In The USA",
+      "track": "Volubilis - Le Flamboiement Stellaire",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T07:03:01.384Z"
+      "checkedAt": "2026-12-23T08:07:30.229Z"
     }
   }
 }
