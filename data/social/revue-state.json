@@ -976,11 +976,31 @@
  "2026-12-22-soir": {
   "at": "2026-12-23T00:41:17.449Z",
   "nets": {
-   "facebook": {},
-   "tiktok": {},
+   "facebook": {
+    "at": "2026-12-23T00:51:20.485Z",
+    "id": "6b2b1b08c966e5f43cf6a0b8",
+    "failed": false,
+    "dueAt": "2026-12-23T01:00:00.000Z"
+   },
+   "tiktok": {
+    "at": "2026-12-23T00:51:21.955Z",
+    "id": "6b2b1b09a7f3c17585a6da7a",
+    "failed": false,
+    "dueAt": "2026-12-23T01:30:00.000Z"
+   },
    "bluesky": {},
-   "instagram": {},
-   "threads": {}
+   "instagram": {
+    "at": "2026-12-23T00:51:22.958Z",
+    "id": "6b2b1b0a26d3a0dbe552b65c",
+    "failed": false,
+    "dueAt": "2026-12-23T02:15:00.000Z"
+   },
+   "threads": {
+    "at": "2026-12-23T00:51:23.898Z",
+    "id": "6b2b1b0b26d3a0dbe552b65f",
+    "failed": false,
+    "dueAt": "2026-12-23T02:30:00.000Z"
+   }
   }
  }
 }
