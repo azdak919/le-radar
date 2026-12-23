@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:07:42.221Z",
+  "updatedAt": "2026-12-23T17:07:41.714Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T16:07:03.043Z"
+      "checkedAt": "2026-12-23T17:07:11.689Z"
     },
     "cism": {
       "id": "cism",
@@ -48,93 +48,92 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T16:07:04.429Z"
+      "checkedAt": "2026-12-23T17:07:12.899Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Free City Radio",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "11:30"
-      },
-      "next": {
         "title": "If You Got Ears",
-        "source": "schedule",
+        "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
+      "next": {
+        "title": "Radyo Kapwa",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "15:00"
+      },
       "track": "",
-      "showTitle": "Free City Radio",
+      "showTitle": "If You Got Ears",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "stream",
-        "schedule"
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T16:07:07.594Z"
+      "checkedAt": "2026-12-23T17:07:15.259Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Code Switch",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/code-switch"
-      },
-      "next": {
         "title": "North-South Hockey",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/north-south-hockey"
       },
+      "next": {
+        "title": "The Fluid Mosaic",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/the-fluid-mosaic"
+      },
       "track": "",
-      "showTitle": "Code Switch",
+      "showTitle": "North-South Hockey",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T16:07:32.040Z"
+      "checkedAt": "2026-12-23T17:07:29.214Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le DOUZE",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/le-douze"
       },
+      "next": {
+        "title": "Ma radio Académia (En rediffusion)",
+        "source": "schedule-live",
+        "start": "14:00",
+        "end": "14:59",
+        "url": "https://www.cfak.ca/balados/ma-radio-academia-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le DOUZE",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T16:07:33.071Z"
+      "checkedAt": "2026-12-23T17:07:32.200Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Miroirs d’Orient",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "https://www.choq.ca/balados/miroirs-dorient"
-      },
+      "current": null,
       "next": {
         "title": "Effet Philo",
         "source": "schedule",
@@ -142,8 +141,8 @@
         "end": "18:00",
         "url": "https://www.choq.ca/balados/effet-philo"
       },
-      "track": "Laura Niquay - Nitawacim (Mon neveu)",
-      "showTitle": "Miroirs d’Orient",
+      "track": "Eartheater - Malka Moma",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -154,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T16:07:41.870Z"
+      "checkedAt": "2026-12-23T17:07:41.363Z"
     }
   }
 }
