@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T10:08:48.940Z",
+  "updated": "2026-12-23T11:34:25.567Z",
   "total": 1474,
   "withAuthor": 1474,
-  "mismatches": 67,
+  "mismatches": 68,
   "ok": true,
   "samples": [
     {
@@ -102,6 +102,14 @@
       "reason": "no-author-source"
     },
     {
+      "title": "The Association of McGill Professors of the Faculty of Arts (AMPFA) Confirms a Strike",
+      "link": "https://www.mcgilldaily.com/2026/11/the-association-of-mcgill-professors-of-the-faculty-of-arts-ampfa-confirms-a-strike/",
+      "source": "The McGill Daily",
+      "fieldAuthor": "Sonia Berman et Justin Friedberg",
+      "canonicalAuthor": "Sonia Berman and Justin Friedberg",
+      "reason": "page-byline-overrides-rss"
+    },
+    {
       "title": "Embracing Uncertainty",
       "link": "https://www.mcgilldaily.com/2026/11/embracing-uncertainty/",
       "source": "The McGill Daily",
@@ -156,15 +164,7 @@
       "fieldAuthor": "La rédaction",
       "canonicalAuthor": "La rédaction",
       "reason": "no-author-source"
-    },
-    {
-      "title": "Retour sur le conseil municipal de Sherbrooke",
-      "link": "https://lecollectif.ca/edition-papier/retour-sur-le-conseil-municipal-de-sherbrooke/",
-      "source": "Le Collectif",
-      "fieldAuthor": "La rédaction",
-      "canonicalAuthor": "La rédaction",
-      "reason": "no-author-source"
     }
   ],
-  "fixed": 67
+  "fixed": 68
 }
