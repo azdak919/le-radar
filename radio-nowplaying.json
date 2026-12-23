@@ -1,72 +1,80 @@
 {
-  "updatedAt": "2026-12-23T20:51:16.382Z",
+  "updatedAt": "2026-12-23T22:37:32.946Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
+      "current": {
+        "title": "Les Arshitechs du Son",
+        "source": "api-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+      },
       "next": {
-        "title": "Chéri.e, j'arrive!",
+        "title": "Remparts de Québec",
         "source": "schedule",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+        "start": "18:45",
+        "end": "21:30",
+        "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T20:50:51.141Z"
+      "checkedAt": "2026-12-23T22:36:54.751Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le cours de math",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/le-cours-de-math"
-      },
-      "next": {
         "title": "Feu | Metal | Chaos",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/feu-metal-chaos"
       },
+      "next": {
+        "title": "Effets sonores (reprise)",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/effets-sonores"
+      },
       "track": "",
-      "showTitle": "Le cours de math",
+      "showTitle": "Feu | Metal | Chaos",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T20:50:52.340Z"
+      "checkedAt": "2026-12-23T22:36:55.820Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "All Da Way Live",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
-      },
-      "next": {
         "title": "Off the Hour/Sounds of Resistance",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00"
       },
+      "next": {
+        "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
+        "source": "api-live",
+        "start": "18:00",
+        "end": "19:00"
+      },
       "track": "",
-      "showTitle": "All Da Way Live",
+      "showTitle": "Off the Hour/Sounds of Resistance",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,69 +82,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T20:50:54.832Z"
+      "checkedAt": "2026-12-23T22:36:58.856Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Patch Notes",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/patch-notes"
-      },
-      "next": {
-        "title": "Borderline",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/borderline"
-      },
-      "track": "",
-      "showTitle": "Patch Notes",
-      "host": "",
-      "source": "schedule-live",
-      "sources": [
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-23T20:51:08.583Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": null,
-      "next": {
-        "title": "Le SEIZE",
+        "title": "Advice By The Fireplace",
         "source": "schedule",
-        "start": "16:00",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/le-seize"
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/advice-by-the-fireplace"
+      },
+      "next": {
+        "title": "The New Consonance",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-new-consonance"
       },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Advice By The Fireplace",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T20:51:09.877Z"
+      "checkedAt": "2026-12-23T22:37:22.770Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Le SEIZE",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:59",
+        "url": "https://www.cfak.ca/balados/le-seize"
+      },
+      "next": {
+        "title": "Mangue, Goyave et Reggae (En rediffusion)",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
+      },
+      "track": "",
+      "showTitle": "Le SEIZE",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-23T22:37:23.797Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Effet Philo",
         "source": "schedule",
         "start": "17:00",
         "end": "18:00",
         "url": "https://www.choq.ca/balados/effet-philo"
       },
-      "track": "The Flaming Lips - Race for the Prize",
-      "showTitle": "",
+      "next": {
+        "title": "Les Amazones",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://www.choq.ca/balados/les-amazones"
+      },
+      "track": "Cherry Lena - FACILE",
+      "showTitle": "Effet Philo",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -147,7 +167,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T20:51:16.032Z"
+      "checkedAt": "2026-12-23T22:37:32.595Z"
     }
   }
 }
