@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:07:43.619Z",
+  "updatedAt": "2026-12-23T01:01:14.535Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T00:07:09.372Z"
+      "checkedAt": "2026-12-23T01:00:33.554Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T00:07:10.796Z"
+      "checkedAt": "2026-12-23T01:00:46.833Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,61 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T00:07:18.284Z"
+      "checkedAt": "2026-12-23T01:00:49.968Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Ashes to Ashes",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/ashes-to-ashes"
-      },
-      "next": {
         "title": "Hittin' All The Bases",
         "source": "schedule-live",
         "start": "20:00",
         "end": "21:00",
         "url": "http://www.cjlo.com/shows/hittin-all-the-bases"
       },
+      "next": {
+        "title": "NSIDE!",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/nside"
+      },
       "track": "",
-      "showTitle": "Ashes to Ashes",
+      "showTitle": "Hittin' All The Bases",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T00:07:32.391Z"
+      "checkedAt": "2026-12-23T01:01:04.148Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "L'Aut'Rock",
-        "source": "schedule-live",
-        "start": "18:30",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/lautrock"
-      },
-      "next": {
         "title": "Dichotomie 88.3",
         "source": "schedule-live",
         "start": "20:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/dichotomie-883"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "L'Aut'Rock",
+      "showTitle": "Dichotomie 88.3",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T00:07:33.386Z"
+      "checkedAt": "2026-12-23T01:01:05.150Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "22:30",
         "slug": "le-maitre-des-jeux"
       },
-      "track": "Ezra Collective - Birdie Sings",
+      "track": "Victoria Monét - I Want You",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T00:07:43.269Z"
+      "checkedAt": "2026-12-23T01:01:14.184Z"
     }
   }
 }
