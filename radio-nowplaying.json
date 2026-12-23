@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:07:36.450Z",
+  "updatedAt": "2026-12-23T12:07:27.195Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T11:06:57.269Z"
+      "checkedAt": "2026-12-23T12:06:47.912Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T11:07:10.520Z"
+      "checkedAt": "2026-12-23T12:07:00.990Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Full Circle",
-        "source": "api-live",
-        "start": "04:00",
-        "end": "07:00"
-      },
-      "next": {
         "title": "The Wednesday Morning After",
         "source": "api-live",
         "start": "07:00",
         "end": "09:00"
       },
+      "next": {
+        "title": "The Sleepy King/Terminal 5",
+        "source": "api-live",
+        "start": "09:00",
+        "end": "11:00"
+      },
       "track": "",
-      "showTitle": "Full Circle",
+      "showTitle": "The Wednesday Morning After",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T11:07:12.874Z"
+      "checkedAt": "2026-12-23T12:07:03.301Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -102,34 +102,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T11:07:26.685Z"
+      "checkedAt": "2026-12-23T12:07:17.319Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "06:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
-      "next": {
         "title": "Folkswagen",
         "source": "schedule-live",
         "start": "07:00",
         "end": "07:59",
         "url": "https://www.cfak.ca/balados/Folkswagen"
       },
+      "next": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "Folkswagen",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-23T11:07:27.737Z"
+      "checkedAt": "2026-12-23T12:07:18.707Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "12:00",
         "url": "https://www.choq.ca/balados/miroirs-dorient"
       },
-      "track": "VioleTT Pi - Egregore reptilien",
+      "track": "Wizaard - Alfa Romeo",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -154,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-23T11:07:36.099Z"
+      "checkedAt": "2026-12-23T12:07:26.845Z"
     }
   }
 }
