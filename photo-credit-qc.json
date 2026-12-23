@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-23T08:09:43.027Z",
+  "updated": "2026-12-23T10:11:22.638Z",
   "total": 1474,
-  "withImage": 1280,
-  "withCredit": 1280,
-  "cited": 885,
+  "withImage": 1286,
+  "withCredit": 1286,
+  "cited": 889,
   "pending": 264,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "source": "The Tribune",
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "HIV care informed by social determinants of health",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "‘The Tribune’ Explains: How to vote in Quebec’s 2026 general election",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
