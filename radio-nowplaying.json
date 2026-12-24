@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:09:26.819Z",
+  "updatedAt": "2026-12-24T02:07:22.651Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,34 +27,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T01:08:59.680Z"
+      "checkedAt": "2026-12-24T02:06:55.190Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Jeunesse cosmique",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
-      },
-      "next": {
         "title": "Mix Anglo",
         "source": "schedule",
         "start": "21:00",
         "end": "23:00",
         "url": "https://cism893.ca/emissions/mix-anglo"
       },
+      "next": {
+        "title": "La carte cadeau (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/la-carte-cadeau"
+      },
       "track": "",
-      "showTitle": "Jeunesse cosmique",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T01:09:00.948Z"
+      "checkedAt": "2026-12-24T02:06:56.357Z"
     },
     "ckut": {
       "id": "ckut",
@@ -80,56 +80,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T01:09:03.340Z"
+      "checkedAt": "2026-12-24T02:06:58.664Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "BVST",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/bvst"
-      },
-      "next": {
         "title": "There's a Synth in the House",
         "source": "schedule-live",
         "start": "21:00",
         "end": "22:00",
         "url": "http://www.cjlo.com/shows/theres-a-synth-in-the-house"
       },
+      "next": {
+        "title": "Sippin' On Sound",
+        "source": "schedule-live",
+        "start": "22:00",
+        "end": "23:00",
+        "url": "http://www.cjlo.com/shows/sippin-on-sound"
+      },
       "track": "",
-      "showTitle": "BVST",
+      "showTitle": "There's a Synth in the House",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule-live",
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T01:09:17.325Z"
+      "checkedAt": "2026-12-24T02:07:12.529Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "La Récréation (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "21:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/recreation-rediffusion"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "La Récréation (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T01:09:18.742Z"
+      "checkedAt": "2026-12-24T02:07:13.614Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +147,7 @@
         "end": "12:30",
         "slug": "box-sophisme"
       },
-      "track": "Shreez - B.N.",
+      "track": "Anaïs Constantin - Entre chien et loup",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T01:09:26.468Z"
+      "checkedAt": "2026-12-24T02:07:22.301Z"
     }
   }
 }
