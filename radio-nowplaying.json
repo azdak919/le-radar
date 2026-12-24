@@ -1,114 +1,114 @@
 {
-  "updatedAt": "2026-12-24T22:07:08.342Z",
+  "updatedAt": "2026-12-24T23:09:06.975Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, l'année est finie!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "19:00",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "3600 secondes d'histoire",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://chyz.ca/emission/3600-secondes-dhistoire/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, l'année est finie!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
         "api-live",
-        "schedule-live"
+        "schedule-live",
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T22:06:42.781Z"
+      "checkedAt": "2026-12-24T23:08:51.066Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Entropie",
-        "source": "schedule",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/entropie"
-      },
-      "next": {
         "title": "La rumba latina",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/la-rumba"
       },
+      "next": {
+        "title": "La courbe 2.0",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/la-courbe-2-0"
+      },
       "track": "",
-      "showTitle": "Entropie",
+      "showTitle": "La rumba latina",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T22:06:43.828Z"
+      "checkedAt": "2026-12-24T23:08:52.213Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "The Barricade",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
-      },
-      "next": {
         "title": "Upstage",
         "source": "api-live",
         "start": "18:00",
         "end": "19:00"
       },
+      "next": {
+        "title": "Grey Matters",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:00"
+      },
       "track": "",
-      "showTitle": "The Barricade",
+      "showTitle": "Upstage",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T22:06:46.555Z"
+      "checkedAt": "2026-12-24T23:08:54.747Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Hooked On Sonics",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/hooked-on-sonics"
-      },
-      "next": {
         "title": "Unheard Of",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/unheard-of"
       },
+      "next": {
+        "title": "Electric Messiah",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/electric-messiah"
+      },
       "track": "",
-      "showTitle": "Hooked On Sonics",
+      "showTitle": "Unheard Of",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T22:06:58.449Z"
+      "checkedAt": "2026-12-24T23:08:56.661Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T22:06:59.418Z"
+      "checkedAt": "2026-12-24T23:08:58.122Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "22:30",
         "slug": "le-maitre-des-jeux"
       },
-      "track": "The Slits - Instant Hit",
+      "track": "ebb - Fleurs de rupture",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T22:07:07.991Z"
+      "checkedAt": "2026-12-24T23:09:06.625Z"
     }
   }
 }
