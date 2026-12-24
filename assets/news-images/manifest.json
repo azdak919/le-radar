@@ -3232,15 +3232,6 @@
       "via": "disk",
       "nameKey": "osheaga-backstage.jpg"
     },
-    "0b881bae2ec8915b": {
-      "local": "assets/news-images/0b881bae2ec8915b.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6-1280x962.jpg",
-      "host": "montrealcampus.ca",
-      "bytes": 127178,
-      "updatedAt": "2026-12-24T11:31:23.908Z",
-      "via": "disk",
-      "nameKey": "cineia6.jpg"
-    },
     "f151650a5b017283": {
       "local": "assets/news-images/f151650a5b017283.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/PhiLANTROPIE-MaudAmoretti.jpg",
@@ -3298,9 +3289,18 @@
       "updatedAt": "2026-12-24T11:31:26.877Z",
       "via": "resize-proxy",
       "nameKey": "ae4-sophie-schuyler.jpg"
+    },
+    "7995c68b81a4bfd1": {
+      "local": "assets/news-images/7995c68b81a4bfd1.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 278176,
+      "updatedAt": "2026-12-24T12:39:52.283Z",
+      "via": "disk",
+      "nameKey": "cineia6.jpg"
     }
   },
-  "updatedAt": "2026-12-24T11:31:27.267Z",
+  "updatedAt": "2026-12-24T12:39:52.319Z",
   "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
