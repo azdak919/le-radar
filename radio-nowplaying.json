@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:07:31.800Z",
+  "updatedAt": "2026-12-24T01:07:24.972Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,7 +27,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T00:07:03.893Z"
+      "checkedAt": "2026-12-24T01:06:55.576Z"
     },
     "cism": {
       "id": "cism",
@@ -54,25 +54,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T00:07:05.217Z"
+      "checkedAt": "2026-12-24T01:06:56.823Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Harbinger Showcase",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
-      },
-      "next": {
         "title": "Jazz Euphorium",
         "source": "api-live",
         "start": "20:00",
         "end": "22:00"
       },
+      "next": {
+        "title": "Meanwhile",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Harbinger Showcase",
+      "showTitle": "Jazz Euphorium",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,7 +80,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T00:07:08.663Z"
+      "checkedAt": "2026-12-24T01:06:59.235Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -108,45 +108,33 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T00:07:22.641Z"
+      "checkedAt": "2026-12-24T01:07:13.572Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Mangue, Goyave et Reggae (En rediffusion)",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "La Récréation (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "21:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/recreation-rediffusion"
       },
       "track": "",
-      "showTitle": "Mangue, Goyave et Reggae (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T00:07:23.619Z"
+      "checkedAt": "2026-12-24T01:07:14.890Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Les Amazones",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "https://www.choq.ca/balados/les-amazones"
-      },
+      "current": null,
       "next": {
         "title": "Opération beurre de cinoche",
         "source": "api-live",
@@ -154,19 +142,18 @@
         "end": "12:30",
         "slug": "box-sophisme"
       },
-      "track": "Flavie Léger-Roy - L",
-      "showTitle": "Les Amazones",
+      "track": "Eaubad - REGARDE LENTEMENT",
+      "showTitle": "",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "api-live",
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T00:07:31.450Z"
+      "checkedAt": "2026-12-24T01:07:24.621Z"
     }
   }
 }
