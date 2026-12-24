@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:57:45.152Z",
+  "updated": "2026-12-24T20:51:54.764Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8184,7 +8184,7 @@
     "lastRun": {
       "saved": 0,
       "skipped": 0,
-      "failed": 12,
+      "failed": 6,
       "stoppedEarly": true
     }
   },
@@ -8192,12 +8192,14 @@
     "Le Collectif": {
       "host": "lecollectif.ca",
       "pages": 27,
-      "checkedAt": "2026-12-17T19:57:40.164Z"
+      "checkedAt": "2026-12-17T19:57:40.164Z",
+      "stale": true
     },
     "The Tribune": {
       "host": "thetribune.ca",
       "pages": 37,
-      "checkedAt": "2026-12-17T19:57:27.938Z"
+      "checkedAt": "2026-12-17T19:57:27.938Z",
+      "stale": true
     },
     "The Link": {
       "host": "thelinknewspaper.ca",
@@ -8217,7 +8219,8 @@
     "L'Exemplaire": {
       "host": "www.exemplaire.com.ulaval.ca",
       "pages": 9,
-      "checkedAt": "2026-12-17T19:57:34.289Z"
+      "checkedAt": "2026-12-17T19:57:34.289Z",
+      "stale": true
     },
     "Quartier Libre": {
       "host": "quartierlibre.ca",
