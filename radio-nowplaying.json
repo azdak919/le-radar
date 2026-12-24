@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-24T14:37:37.178Z",
+  "updatedAt": "2026-12-24T15:24:45.536Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Jeudi Révolte",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/jeudi-revolte/"
-      },
+      "current": null,
       "next": {
         "title": "Les Affamé-es",
         "source": "schedule",
@@ -20,43 +14,41 @@
         "url": "https://chyz.ca/emission/les-affame-es/"
       },
       "track": "",
-      "showTitle": "Jeudi Révolte",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-24T14:36:56.730Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Une fenêtre sur le monde",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/une-fenetre-sur-le-monde"
-      },
-      "next": {
-        "title": "Présentement à l'écoute",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://cism893.ca/emissions/presentement-a-lecoute-2"
-      },
-      "track": "",
-      "showTitle": "Une fenêtre sur le monde",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T14:37:10.114Z"
+      "checkedAt": "2026-12-24T15:24:06.189Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Présentement à l'écoute",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/presentement-a-lecoute-2"
+      },
+      "next": {
+        "title": "La grande ludothèque",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
+      },
+      "track": "",
+      "showTitle": "Présentement à l'écoute",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-24T15:24:19.251Z"
     },
     "ckut": {
       "id": "ckut",
@@ -82,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T14:37:13.012Z"
+      "checkedAt": "2026-12-24T15:24:21.522Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Everything Everywhere",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/everything-everywhere"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Chi and Ri",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/chi-and-ri"
+      },
       "track": "",
-      "showTitle": "Everything Everywhere",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T14:37:27.608Z"
+      "checkedAt": "2026-12-24T15:24:35.669Z"
     },
     "cfak": {
       "id": "cfak",
@@ -136,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T14:37:28.638Z"
+      "checkedAt": "2026-12-24T15:24:37.114Z"
     },
     "choq": {
       "id": "choq",
@@ -149,7 +141,7 @@
         "end": "13:45",
         "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Ari Lennox - Twin Flame",
+      "track": "Christian Sean - Saint Loreto",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -161,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T14:37:36.827Z"
+      "checkedAt": "2026-12-24T15:24:45.185Z"
     }
   }
 }
