@@ -1,65 +1,4 @@
 {
- "2026-12-02-matin": {
-  "at": "2026-12-02T12:37:17.505Z",
-  "nets": {
-   "facebook": {
-    "at": "2026-12-02T12:37:19.655Z",
-    "id": "6b1010ffac2425ed9940d8a9",
-    "failed": false,
-    "dueAt": "2026-12-02T17:00:00.000Z"
-   },
-   "x": {
-    "at": "2026-12-02T12:37:21.484Z",
-    "id": "6b10110160f4a9e9a548fa56",
-    "failed": false,
-    "dueAt": "2026-12-02T17:00:00.000Z"
-   },
-   "mastodon": {
-    "at": "2026-12-02T17:36:58.777Z",
-    "id": "117717927108294544",
-    "failed": false
-   },
-   "linkedin": {
-    "at": "2026-12-02T12:37:22.043Z",
-    "id": "6b101101ac2425ed9940da34",
-    "failed": false,
-    "dueAt": "2026-12-02T17:30:00.000Z"
-   }
-  }
- },
- "2026-12-02-soir": {
-  "at": "2026-12-03T00:18:24.178Z",
-  "nets": {
-   "facebook": {
-    "at": "2026-12-03T00:43:20.222Z",
-    "id": "6b10bb28612a287985b01f11",
-    "failed": false,
-    "dueAt": "2026-12-03T01:00:00.000Z"
-   },
-   "tiktok": {
-    "at": "2026-12-03T00:43:21.784Z",
-    "id": "6b10bb2903a0b41ee9c665f6",
-    "failed": false,
-    "dueAt": "2026-12-03T01:30:00.000Z"
-   },
-   "bluesky": {
-    "at": "2026-12-03T02:13:13.364Z",
-    "id": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n3q7amybmo2p",
-    "failed": false
-   },
-   "instagram": {
-    "attempts": 3,
-    "failed": true,
-    "error": "Instagram : format revue hors de cette phase"
-   },
-   "threads": {
-    "at": "2026-12-03T00:43:22.842Z",
-    "id": "6b10bb2af45a8107a9709098",
-    "failed": false,
-    "dueAt": "2026-12-03T02:30:00.000Z"
-   }
-  }
- },
  "2026-12-04-soir": {
   "at": "2026-12-05T00:39:21.632Z",
   "nets": {
@@ -1005,6 +944,16 @@
     "failed": false,
     "dueAt": "2026-12-23T02:30:00.000Z"
    }
+  }
+ },
+ "2026-12-23-soir": {
+  "at": "2026-12-24T00:41:16.311Z",
+  "nets": {
+   "facebook": {},
+   "tiktok": {},
+   "bluesky": {},
+   "instagram": {},
+   "threads": {}
   }
  }
 }
