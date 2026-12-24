@@ -1,15 +1,37 @@
 {
-  "updated": "2026-12-24T18:20:09.154Z",
+  "updated": "2026-12-24T18:39:25.376Z",
   "total": 1461,
-  "withImage": 1264,
-  "withCredit": 1264,
-  "cited": 885,
-  "pending": 252,
+  "withImage": 1268,
+  "withCredit": 1268,
+  "cited": 889,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
-  "checked": 12,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 11,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 3,
+  "citedNew": 4,
+  "fallbackNew": 56,
+  "samples": [
+    {
+      "title": "Le country québécois : un genre qui ne peut plus être ignoré",
+      "source": "La Pige",
+      "credit": "Photo : courtoisie",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Des outils efficaces dans un système défaillant",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Mieux comprendre pour un meilleur soutien : Les troubles d’apprentissage",
+      "source": "La Pige",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
