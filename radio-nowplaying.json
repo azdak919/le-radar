@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:07:51.666Z",
+  "updatedAt": "2026-12-24T20:47:27.471Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T20:07:21.766Z"
+      "checkedAt": "2026-12-24T20:46:59.263Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T20:07:35.160Z"
+      "checkedAt": "2026-12-24T20:47:12.290Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T20:07:38.355Z"
+      "checkedAt": "2026-12-24T20:47:16.189Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T20:07:41.231Z"
+      "checkedAt": "2026-12-24T20:47:17.669Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,21 +122,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T20:07:42.312Z"
+      "checkedAt": "2026-12-24T20:47:18.577Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
         "start": "15:30",
         "end": "16:30",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "Zed Yun Pavarotti - Sorry",
-      "showTitle": "",
+      "next": {
+        "title": "Le grand maître des jeux",
+        "source": "api-live",
+        "start": "21:00",
+        "end": "22:30",
+        "slug": "le-maitre-des-jeux"
+      },
+      "track": "The Linda Lindas - Everybody Told Me",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -147,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T20:07:51.315Z"
+      "checkedAt": "2026-12-24T20:47:27.121Z"
     }
   }
 }
