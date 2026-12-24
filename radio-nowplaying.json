@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:07:35.537Z",
+  "updatedAt": "2026-12-24T06:07:27.712Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T05:07:06.046Z"
+      "checkedAt": "2026-12-24T06:06:57.447Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La carte cadeau (reprise)",
-        "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/la-carte-cadeau"
-      },
-      "next": {
         "title": "Mix franco",
         "source": "schedule",
         "start": "01:00",
         "end": "02:00",
         "url": "https://cism893.ca/emissions/mix-franco"
       },
+      "next": {
+        "title": "Les Charlottes",
+        "source": "schedule",
+        "start": "02:00",
+        "end": "04:00",
+        "url": "https://cism893.ca/emissions/les-charlottes"
+      },
       "track": "",
-      "showTitle": "La carte cadeau (reprise)",
+      "showTitle": "Mix franco",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T05:07:07.477Z"
+      "checkedAt": "2026-12-24T06:06:58.702Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T05:07:10.847Z"
+      "checkedAt": "2026-12-24T06:07:01.547Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T05:07:24.949Z"
+      "checkedAt": "2026-12-24T06:07:15.881Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T05:07:26.364Z"
+      "checkedAt": "2026-12-24T06:07:16.887Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "13:45",
         "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Oktoplut - Ocean 4-5",
+      "track": "coffret de bijoux - comme des grafignes",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T05:07:35.186Z"
+      "checkedAt": "2026-12-24T06:07:27.361Z"
     }
   }
 }
