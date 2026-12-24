@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-24T16:41:39.292Z",
+  "updated": "2026-12-24T16:52:57.364Z",
   "total": 1461,
-  "withPhoto": 1267,
-  "withStock": 143,
+  "withPhoto": 1263,
+  "withStock": 145,
   "withCampusBank": 125,
-  "fullyCovered": 1380,
-  "leadReadyPhotos": 1339,
+  "fullyCovered": 1378,
+  "leadReadyPhotos": 1337,
   "pageScraped": 1,
   "photosRecovered": 1,
-  "imagesCleared": 0,
-  "stockSearches": 4,
-  "stockFound": 14,
+  "imagesCleared": 4,
+  "stockSearches": 9,
+  "stockFound": 16,
   "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Le country québécois : un genre qui ne peut plus être ignoré",
+      "link": "https://lapige.atmjonquiere.com/2026/12/22/le-country-quebecois-un-genre-qui-ne-peut-plus-etre-ignore/?utm_source=rss&utm_medium=rss&utm_campaign=le-country-quebecois-un-genre-qui-ne-peut-plus-etre-ignore",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Vendredi fou ou achat local : où va l’argent des consommateurs ?",
+      "link": "https://lapige.atmjonquiere.com/2026/11/06/vendredi-fou-ou-achat-local-ou-va-largent-des-consommateurs",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
@@ -37,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Après le sport, apprendre à se redéfinir",
+      "link": "https://quartierlibre.ca/apres-le-sport-apprendre-a-se-redefinir/",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
