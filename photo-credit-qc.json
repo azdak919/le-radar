@@ -1,15 +1,44 @@
 {
-  "updated": "2026-12-24T06:26:40.893Z",
-  "total": 1475,
-  "withImage": 1267,
-  "withCredit": 1267,
-  "cited": 877,
-  "pending": 258,
+  "updated": "2026-12-24T06:56:40.676Z",
+  "total": 1461,
+  "withImage": 1268,
+  "withCredit": 1268,
+  "cited": 889,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "checked": 50,
+  "updatedCount": 4,
+  "citedNew": 3,
+  "fallbackNew": 47,
+  "samples": [
+    {
+      "title": "Émotions politiques : une militante inuk se raconte",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Cinéma Le pari coûteux de réaliser avec l’IA",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Gracieuseté de Gabriel Briens",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "The five stages of back-to-school grief: How to be cheap while you grieve",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
