@@ -1,54 +1,62 @@
 {
-  "updatedAt": "2026-12-24T12:37:38.967Z",
+  "updatedAt": "2026-12-24T13:37:33.253Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Jeudi Révolte",
-        "source": "schedule",
+        "source": "api-live",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/jeudi-revolte/"
       },
+      "next": {
+        "title": "Les Affamé-es",
+        "source": "schedule",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "https://chyz.ca/emission/les-affame-es/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Jeudi Révolte",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
+        "api-live",
+        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T12:37:01.453Z"
+      "checkedAt": "2026-12-24T13:36:55.099Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Jimmy et Neutron",
-        "source": "schedule",
-        "start": "07:00",
-        "end": "08:00",
-        "url": "https://cism893.ca/emissions/jimmy-et-neutron"
-      },
-      "next": {
         "title": "La collation",
         "source": "schedule",
         "start": "08:00",
         "end": "09:00",
         "url": "https://cism893.ca/emissions/mix-collation"
       },
+      "next": {
+        "title": "Une fenêtre sur le monde",
+        "source": "schedule",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://cism893.ca/emissions/une-fenetre-sur-le-monde"
+      },
       "track": "",
-      "showTitle": "Jimmy et Neutron",
+      "showTitle": "La collation",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T12:37:14.518Z"
+      "checkedAt": "2026-12-24T13:37:08.086Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,17 +82,17 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T12:37:17.256Z"
+      "checkedAt": "2026-12-24T13:37:10.413Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Daydream Nation",
+        "title": "Free City Radio",
         "source": "schedule-live",
-        "start": "06:00",
+        "start": "08:00",
         "end": "09:00",
-        "url": "http://www.cjlo.com/shows/daydream-nation"
+        "url": "http://www.cjlo.com/shows/free-city-radio"
       },
       "next": {
         "title": "Everything Everywhere",
@@ -94,42 +102,41 @@
         "url": "http://www.cjlo.com/shows/everything-everywhere"
       },
       "track": "",
-      "showTitle": "Daydream Nation",
-      "host": "",
-      "source": "schedule-live",
-      "sources": [
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-24T12:37:30.652Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Folkswagen",
-        "source": "schedule-live",
-        "start": "07:00",
-        "end": "07:59",
-        "url": "https://www.cfak.ca/balados/Folkswagen"
-      },
-      "next": {
-        "title": "Palmarès CFAK",
-        "source": "schedule-live",
-        "start": "08:00",
-        "end": "08:59",
-        "url": "https://www.cfak.ca/balados/palmares-cfak"
-      },
-      "track": "",
-      "showTitle": "Folkswagen",
+      "showTitle": "Free City Radio",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-24T12:37:31.684Z"
+      "checkedAt": "2026-12-24T13:37:24.021Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Palmarès CFAK",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "08:59",
+        "url": "https://www.cfak.ca/balados/palmares-cfak"
+      },
+      "next": {
+        "title": "Le NEUF",
+        "source": "schedule-live",
+        "start": "09:00",
+        "end": "10:59",
+        "url": "https://www.cfak.ca/balados/le-neuf"
+      },
+      "track": "",
+      "showTitle": "Palmarès CFAK",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-24T13:37:24.926Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +149,7 @@
         "end": "13:45",
         "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Hauterive - Mes joues",
+      "track": "Nana Quinn - Oiseau migrateur",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -154,7 +161,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-24T12:37:38.616Z"
+      "checkedAt": "2026-12-24T13:37:32.902Z"
     }
   }
 }
