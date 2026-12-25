@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { frenchRange, weekendWindow, collectGames, selectResults, weekendModel, publishedModel, buildResultsText, resultsTags, resultsTumblrTags, gameLine, listenModel, buildListenText, listenTags, checkText, NET_SPEC, frenchTime } from '../scripts/social/formats.mjs';
-import { buildAll, inWindow, previewMarkdown } from '../scripts/social/formats-run.mjs';
+import { buildAll, inWindow, inCatchUp, resultsMode, netAction, decide, previewMarkdown } from '../scripts/social/formats-run.mjs';
 import { POLICY } from '../scripts/social/policy.mjs';
 const T = iso => Date.parse(iso);
 const teamAcc = JSON.parse(fs.readFileSync('data/social/team-accounts.json', 'utf8'));
@@ -129,10 +129,12 @@ assert.ok(mastodonApproved.includes('Tous les résultats : https://le-radar.ca/s
 // ── buildAll + garde de publication
 const built = buildAll('weekend_results', { sports, radio: {}, teamAcc, now });
 assert.equal(built.hardDoubt.length, 0); assert.ok(Object.values(built.networks).every(v => v.text && v.problems.length === 0));
-assert.ok(built.model.previewOnly.length === 1 && /RSEQ collégial/.test(built.previewColl), 'collégial : aperçu seulement');
-assert.ok(previewMarkdown(built, { dry: true, willPublish: false, reason: 'essai' }).includes('Aperçu RSEQ collégial'));
+assert.equal(built.model.coll.length, 1, 'collégial publié avec l’universitaire (25 déc. 2026)');
+assert.equal(built.model.previewOnly.length, 0, 'plus d’aperçu collégial seulement');
+assert.ok(/RSEQ collégial/.test(built.networks.mastodon.text) && /Vanier/.test(built.networks.mastodon.text), built.networks.mastodon.text);
+for (const [n, v] of Object.entries(built.networks)) assert.doesNotMatch(v.text, /\((F|H|M)\)|\bFinal\b|\bscore\b|week-end/i, `${n} : libellés conformes aux règles du Radar`);
 const W = POLICY.formats.weekend_results;
-assert.equal(W.publish, true); assert.equal(W.maxPerWeekendPerNetwork, 1); assert.deepEqual(W.sections, ['uni']);
+assert.equal(W.publish, true); assert.equal(W.maxPerWeekendPerNetwork, 1); assert.deepEqual(W.sections, ['uni', 'coll'], 'collégial inclus depuis le 25 déc. 2026');
 assert.equal(W.maxMentionsX, 0); assert.equal(W.hashtags.x, 8); assert.equal(W.hashtags.mastodon, 8);
 assert.equal(POLICY.formats.listen_tonight.publish, false, 'À écouter ce soir : jamais publié');
 assert.ok(!W.networks.includes('tumblr'), 'pas de Tumblr');
@@ -142,6 +144,31 @@ assert.equal(inWindow(W, T('2026-11-10T14:00:00Z')), true, 'mardi 9 h');
 assert.equal(inWindow(W, T('2026-11-10T11:00:00Z')), false, 'mardi 6 h : trop tôt');
 assert.equal(inWindow(W, T('2026-11-10T02:30:00Z')), false, 'lundi 21 h 30');
 assert.equal(inWindow(W, T('2026-11-11T14:00:00Z')), false, 'mercredi : hors fenêtre');
+
+// ── Filet (25 déc. 2026) : passage tardif après la fenêtre, jamais deux fois la même semaine
+assert.equal(resultsMode(W, T('2026-12-01T03:52:00Z')).mode, 'catchup', 'lundi 30 nov. 22 h 52 : filet');
+assert.equal(resultsMode(W, T('2026-11-10T03:30:00Z')).mode, 'catchup', 'lundi 22 h 30');
+assert.equal(resultsMode(W, T('2026-11-11T03:30:00Z')).mode, 'catchup', 'mardi 22 h 30');
+assert.equal(resultsMode(W, T('2026-11-11T20:27:00Z')).mode, 'catchup', 'mercredi 15 h 27 : filet');
+assert.equal(resultsMode(W, T('2026-11-12T03:00:00Z')).mode, '', 'mercredi 22 h : filet terminé');
+assert.equal(resultsMode(W, T('2026-11-12T20:27:00Z')).mode, '', 'jeudi : hors filet');
+assert.equal(resultsMode(W, T('2026-11-10T11:00:00Z')).mode, '', 'mardi 6 h : trop tôt, pas un filet');
+assert.equal(resultsMode(W, T('2026-11-09T14:00:00Z')).mode, 'now', 'lundi 9 h : fenêtre normale');
+assert.equal(inCatchUp({ ...W, catchUp: { enabled: false } }, T('2026-12-01T03:52:00Z')), false, 'filet désactivable');
+assert.equal(weekendWindow(T('2026-11-11T20:27:00Z')).key, '2026-11-08', 'mercredi : toujours la semaine du dimanche précédent');
+{
+  const nets = ['bluesky', 'mastodon', 'x', 'facebook', 'linkedin'];
+  const rm = resultsMode(W, T('2026-12-01T03:52:00Z'));
+  const base = { format: 'weekend_results', cfg: W, nets, now: T('2026-12-01T03:52:00Z'), dry: false, built: { hardDoubt: [] }, key: '2026-11-29', rm };
+  assert.equal(decide(base), 'publication réelle autorisée.', 'filet : rien de publié cette semaine');
+  const done = Object.fromEntries(nets.map(n => [n, { at: '2026-11-30T14:00:00Z', id: 'x' }]));
+  assert.match(decide({ ...base, done }), /déjà publié ou programmé/, 'filet : semaine déjà publiée, rien à faire');
+  const partial = { bluesky: { at: '2026-11-30T14:00:00Z', id: 'x' } };
+  assert.equal(decide({ ...base, done: partial }), 'publication réelle autorisée.', 'filet : réseau manquant seulement');
+  assert.equal(netAction('bluesky', { done: partial, rm }), 'skip-done');
+  assert.equal(netAction('mastodon', { done: partial, rm }), 'now', 'filet : publication immédiate, pas de programmation');
+  assert.match(decide({ ...base, built: { hardDoubt: ['moins de deux résultats vérifiés'] } }), /DOUTE/, 'filet : les doutes bloquent toujours');
+}
 
 // ── À écouter ce soir
 const radio = { stations: {

@@ -90,7 +90,8 @@ fs.rmSync(root, { recursive: true, force: true });
   assert.deepEqual(resultsMode(cfg, T('2026-11-30T13:17:00Z')), { mode: 'now' }, 'lundi 8 h 17 : publication immédiate (filet)');
   assert.deepEqual(resultsMode(cfg, T('2026-11-29T23:00:00Z')), { mode: '' }, 'dimanche 18 h : trop tôt');
   assert.deepEqual(resultsMode(cfg, T('2026-12-01T15:00:00Z')), { mode: 'now' }, 'mardi 10 h : filet');
-  assert.deepEqual(resultsMode(cfg, T('2026-12-02T15:00:00Z')), { mode: '' }, 'mercredi : hors fenêtre');
+  assert.deepEqual(resultsMode(cfg, T('2026-12-02T15:00:00Z')), { mode: 'catchup' }, 'mercredi 10 h : filet après la fenêtre (25 déc. 2026)');
+  assert.deepEqual(resultsMode(cfg, T('2026-12-03T15:00:00Z')), { mode: '' }, 'jeudi : hors fenêtre et hors filet');
   assert.equal(resultsMode(cfg, T('2026-06-01T00:30:00Z')).dueAt, '2026-06-01T12:00:00.000Z', 'heure avancée : lundi 8 h = 12 h UTC');
   // Réseaux : dimanche soir, Buffer programmé ; Bluesky et Mastodon attendent le lundi. Pas de Tumblr.
   const prep = { mode: 'prepare', dueAt: '2026-11-30T13:00:00.000Z' };

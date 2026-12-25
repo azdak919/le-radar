@@ -137,7 +137,19 @@ export function resultsMode(cfg, now) {
     const dueAt = new Date(montrealInstant(monday, at)).toISOString();
     if ((dow === 0 && h >= (p.fromHour ?? 20)) || (dow === 1 && h * 60 + new Date(now).getUTCMinutes() < ah * 60 + (am || 0) - 2)) return { mode: 'prepare', dueAt };
   }
-  return inWindow(cfg, now) ? { mode: 'now' } : { mode: '' };
+  if (inWindow(cfg, now)) return { mode: 'now' };
+  // Filet (25 déc. 2026, Charles) : si aucun passage n'est tombé dans la fenêtre (ex. lundi 30 nov. 22 h 52),
+  // un passage tardif publie tout de suite, du lundi `hourTo` au mercredi `catchUp.untilHour` (heure de Montréal).
+  // La garde « déjà publié ou programmé » empêche tout doublon pour la même semaine.
+  return inCatchUp(cfg, now) ? { mode: 'catchup' } : { mode: '' };
+}
+/** Filet après la fenêtre : lundi dès `hourTo`, mardi dès `hourTo`, mercredi avant `catchUp.untilHour` (défaut 21 h). */
+export function inCatchUp(cfg, now) {
+  const c = cfg.catchUp || {}; if (c.enabled === false) return false;
+  const dow = torontoWeekday(now), h = torontoHour(now), to = cfg.hourTo ?? 21;
+  if (dow === 1 || dow === 2) return h >= to;
+  if (dow === 3) return h < (c.untilHour ?? 21);
+  return false;
 }
 
 /** Décision d'envoi (pure) : « publication réelle autorisée. » ou la raison de ne rien envoyer. */
@@ -183,7 +195,7 @@ async function main() {
     summary.push(previewMarkdown(built, { dry, willPublish: will, reason }));
     fs.writeFileSync(path.join(out, `${format}.json`), JSON.stringify({ at: new Date(now).toISOString(), reason, ...built }, null, 1));
     console.log(`\n=== ${format} : ${reason}`);
-    if (format === 'weekend_results') console.log(`Mode : ${rm.mode === 'prepare' ? `préparation, Buffer (X, Facebook, LinkedIn) programmé pour ${tz(Date.parse(rm.dueAt))}` : rm.mode === 'now' ? 'publication immédiate (fenêtre lundi-mardi)' : 'hors fenêtre'}${waiting.length ? ` · en attente : ${waiting.map(w => `${w.team} ${w.time}`).join(', ')}` : ''}`);
+    if (format === 'weekend_results') console.log(`Mode : ${rm.mode === 'catchup' ? 'filet : passage tardif après la fenêtre, publication immédiate si la semaine n’est pas déjà publiée' : rm.mode === 'prepare' ? `préparation, Buffer (X, Facebook, LinkedIn) programmé pour ${tz(Date.parse(rm.dueAt))}` : rm.mode === 'now' ? 'publication immédiate (fenêtre lundi-mardi)' : 'hors fenêtre'}${waiting.length ? ` · en attente : ${waiting.map(w => `${w.team} ${w.time}`).join(', ')}` : ''}`);
     for (const [n, v] of Object.entries(built.networks)) console.log(`\n[${n}] ${v.len}/${v.limit}${v.problems.length ? ' PROBLÈMES : ' + v.problems.join(', ') : ''}\n${v.text || '(aucun texte)'}`);
     let hosted = null;
     if (format === 'listen_tonight' && built.model?.shows?.length) {
