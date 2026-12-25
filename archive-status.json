@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:46:40.646Z",
+  "updated": "2026-12-25T11:07:54.528Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8177,14 +8177,24 @@
       "via": "save-page-now",
       "source": "La Pige",
       "snapshot": "https://web.archive.org/web/20261224015154/https://lapige.atmjonquiere.com/2026/12/22/demander-de-laide-un-defi-qui-persiste-chez-les-intervenants-durgence/"
+    },
+    "https://www.exemplaire.com.ulaval.ca/a-la-une/les-treize-dans-lescoulisses-de-coco/": {
+      "at": "2026-12-25T01:46:55.000Z",
+      "via": "existant",
+      "source": "L'Exemplaire"
+    },
+    "https://www.exemplaire.com.ulaval.ca/a-la-une/les-articles-de-seconde-main-surconsommation-ou-nouvelle-tendance/": {
+      "at": "2026-12-25T01:46:28.000Z",
+      "via": "existant",
+      "source": "L'Exemplaire"
     }
   },
   "stats": {
-    "total": 1427,
+    "total": 1429,
     "lastRun": {
       "saved": 0,
-      "skipped": 0,
-      "failed": 3,
+      "skipped": 2,
+      "failed": 13,
       "stoppedEarly": true
     }
   },
@@ -8192,8 +8202,7 @@
     "Le Collectif": {
       "host": "lecollectif.ca",
       "pages": 27,
-      "checkedAt": "2026-12-17T19:57:40.164Z",
-      "stale": true
+      "checkedAt": "2026-12-25T11:03:16.481Z"
     },
     "The Tribune": {
       "host": "thetribune.ca",
