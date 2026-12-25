@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:37:12.866Z",
+  "updatedAt": "2026-12-25T17:37:49.400Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T16:36:45.113Z"
+      "checkedAt": "2026-12-25T17:37:14.608Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T16:36:58.216Z"
+      "checkedAt": "2026-12-25T17:37:27.736Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "electronic intifada/Jewish Heretics/Radio AlHara/Alright, Now What?",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00"
-      },
-      "next": {
         "title": "Butcher T's Noontime Cuts",
         "source": "api-live",
         "start": "12:00",
         "end": "14:00"
       },
-      "track": "",
-      "showTitle": "electronic intifada/Jewish Heretics/Radio AlHara/Alright, Now What?",
+      "next": {
+        "title": "NNB/SQUAT FM/QPIRG/knots",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "15:00"
+      },
+      "track": "Butcher T",
+      "showTitle": "Butcher T's Noontime Cuts",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,92 +74,86 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T16:37:00.717Z"
+      "checkedAt": "2026-12-25T17:37:37.853Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Booked",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/booked"
-      },
-      "next": {
         "title": "Charts & Crafts",
         "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/charts-and-crafts"
       },
-      "track": "",
-      "showTitle": "Booked",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule-live",
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-25T16:37:02.996Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Le Ré-Show : Deuxième service",
-        "source": "schedule-live",
-        "start": "11:00",
-        "end": "11:59",
-        "url": "https://www.cfak.ca/balados/le-re-show-deuxieme-service"
-      },
       "next": {
-        "title": "Ciné-Histoire",
+        "title": "the castle",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:59",
-        "url": "https://www.cfak.ca/balados/cine-histoire"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/the-castle"
       },
       "track": "",
-      "showTitle": "Le Ré-Show : Deuxième service",
+      "showTitle": "Charts & Crafts",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T16:37:03.984Z"
+      "checkedAt": "2026-12-25T17:37:39.711Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Ciné-Histoire",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:59",
+        "url": "https://www.cfak.ca/balados/cine-histoire"
+      },
+      "next": {
+        "title": "Remix ta console",
+        "source": "schedule-live",
+        "start": "16:30",
+        "end": "17:59",
+        "url": "https://www.cfak.ca/balados/remix-ta-console"
+      },
+      "track": "",
+      "showTitle": "Ciné-Histoire",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-25T17:37:41.067Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Opération beurre de cinoche",
-        "source": "api-live",
-        "start": "11:30",
-        "end": "12:30",
-        "slug": "box-sophisme"
-      },
-      "next": {
         "title": "(Re)Chercher",
         "source": "api-live",
         "start": "12:36",
         "end": "13:36",
         "slug": "rechercher"
       },
-      "track": "Operation - Beurre-de-Cinoche-live-au-Mini-Fest-1",
-      "showTitle": "Opération beurre de cinoche",
+      "next": null,
+      "track": "Boards of Canada - Prophecy At 1420 MHz",
+      "showTitle": "(Re)Chercher",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T16:37:12.516Z"
+      "checkedAt": "2026-12-25T17:37:49.049Z"
     }
   }
 }
