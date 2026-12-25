@@ -1,72 +1,79 @@
 {
-  "updatedAt": "2026-12-25T01:04:04.060Z",
+  "updatedAt": "2026-12-25T02:37:41.212Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Crooch Control",
-        "source": "schedule",
+        "source": "api-live",
         "start": "21:00",
         "end": "22:00",
         "url": "https://chyz.ca/emission/crooch-control/"
       },
+      "next": {
+        "title": "Palmarès CHYZ",
+        "source": "schedule-live",
+        "start": "09:30",
+        "end": "10:30",
+        "url": "https://chyz.ca/emission/palmares-chyz/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Crooch Control",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T01:03:48.029Z"
+      "checkedAt": "2026-12-25T02:37:25.150Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "La courbe 2.0",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/la-courbe-2-0"
-      },
-      "next": {
         "title": "Mix Anglo",
         "source": "schedule",
         "start": "21:00",
         "end": "23:00",
         "url": "https://cism893.ca/emissions/mix-anglo"
       },
+      "next": {
+        "title": "La grande ludothèque (reprise)",
+        "source": "schedule",
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
+      },
       "track": "",
-      "showTitle": "La courbe 2.0",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T01:03:49.362Z"
+      "checkedAt": "2026-12-25T02:37:26.459Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Other Worlds on Earth/Dromostexte",
-        "source": "api-live",
-        "start": "20:00",
-        "end": "21:00"
-      },
-      "next": {
         "title": "Chaud Pour/Francis",
         "source": "api-live",
         "start": "21:00",
         "end": "23:00"
       },
+      "next": {
+        "title": "You Need A Heart To Live 2",
+        "source": "api-live",
+        "start": "23:00",
+        "end": "01:00"
+      },
       "track": "",
-      "showTitle": "Other Worlds on Earth/Dromostexte",
+      "showTitle": "Chaud Pour/Francis",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,79 +81,92 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T01:03:52.700Z"
+      "checkedAt": "2026-12-25T02:37:29.659Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Maiden Voyage",
-        "source": "schedule-live",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/maiden-voyage"
-      },
-      "next": {
         "title": "The 514",
         "source": "schedule-live",
         "start": "21:00",
         "end": "22:00",
         "url": "http://www.cjlo.com/shows/the-514"
       },
+      "next": {
+        "title": "How Did We Get Here?",
+        "source": "schedule-live",
+        "start": "22:00",
+        "end": "23:00",
+        "url": "http://www.cjlo.com/shows/how-did-we-get-here"
+      },
       "track": "",
-      "showTitle": "Maiden Voyage",
+      "showTitle": "The 514",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T01:03:54.466Z"
+      "checkedAt": "2026-12-25T02:37:31.661Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le terrain sportif (En rediffusion)",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "21:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/soccersports-en-rediffusion"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "06:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le terrain sportif (En rediffusion)",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T01:03:55.316Z"
+      "checkedAt": "2026-12-25T02:37:32.597Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le grand maître des jeux",
         "source": "api-live",
         "start": "21:00",
         "end": "22:30",
         "slug": "le-maitre-des-jeux"
       },
-      "track": "Alewya - Night Drive (feat. Dagmawit Ameha)",
-      "showTitle": "",
+      "next": {
+        "title": "Opération beurre de cinoche",
+        "source": "schedule",
+        "start": "11:30",
+        "end": "12:45",
+        "url": "https://www.choq.ca/balados/box-sophisme"
+      },
+      "track": "Jess Williamson - The Gem and Mineral Show",
+      "showTitle": "Le grand maître des jeux",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T01:04:03.710Z"
+      "checkedAt": "2026-12-25T02:37:40.861Z"
     }
   }
 }
