@@ -2345,6 +2345,15 @@
       _failedIds.add(id);
     }
     const pool = items || _mastheadPool();
+    // Réseau coupé ou hôte bloqué (ex. runner CI) : inutile d'enchaîner les 300 photos en rafale.
+    if (verdict && verdict.reason === "load_error" && _failedIds.size >= 12) {
+      if (typeof console !== "undefined" && console.warn) {
+        console.warn("[bg] arrêt des reprises après 12 échecs de chargement réseau");
+      }
+      const layer = document.getElementById("bg-photo-layer");
+      if (layer) layer.classList.add("loaded");
+      return;
+    }
     // Différer le retry : enchaîner 10× Image() synchrone fige le main thread mobile.
     const attempt = () => {
       const next =
