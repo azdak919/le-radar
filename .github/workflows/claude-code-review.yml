@@ -12,6 +12,8 @@ on:
 
 jobs:
   claude-review:
+    # Les PR Dependabot/bots n'ont pas CLAUDE_CODE_OAUTH_TOKEN et sont rejetées par l'action (acteur non humain).
+    if: github.event.pull_request.user.type != 'Bot' && github.actor != 'dependabot[bot]'
     # Optional: Filter by PR author
     # if: |
     #   github.event.pull_request.user.login == 'external-contributor' ||

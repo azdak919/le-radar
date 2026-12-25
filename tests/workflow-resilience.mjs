@@ -81,7 +81,7 @@ for (const file of readdirSync(dir)) {
 assert.equal(usesResilience('fetch-sports.js'), true);
 assert.equal(usesResilience('mirror-release.js'), true);
 assert.match(read('scripts/bot-prepush-check.sh'), /source-incident\.js/);
-assert.match(read('.github/workflows/pages-deploy.yml'), /cancel-in-progress:\s*true/);
+assert.match(read('.github/workflows/pages-deploy.yml'), /cancel-in-progress:\s*false/);
 assert.match(read('.github/workflows/revue.yml'), /cancel-in-progress:\s*true/);
 assert.match(read('.github/workflows/revue.yml'), /group: data-writers-[a-z-]+\n\s*cancel-in-progress: false/);
 
