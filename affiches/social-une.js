@@ -129,7 +129,7 @@
     box.ready = (it.images && it.images.length ? loadFirst(img, it.images) : Promise.resolve(false)).then((ok) => { if (!ok) { img.remove(); box.classList.add('empty'); } return ok ? img.currentSrc || img.src : ''; });
     return box;
   }
-  // Une rencontre = deux lignes : « 🏀 Basketball (H) · Final · jeu. 12 nov. » puis les équipes (gagnant d'abord, en gras ; « visite » / « reçoit » pâles).
+  // Une rencontre = deux lignes : « 🏀 Basketball masculin · jeu. 12 nov. » puis les équipes (gagnant d'abord, en gras ; « visite » / « reçoit » pâles).
   // Régate : « Concordia · Championnat canadien de course en flotte », sans verbe « visite ».
   function teamNode(t, cls) {
     const n = el('span', 'tn' + (cls ? ' ' + cls : '')); n.append(el('b', '', t.name));
@@ -355,11 +355,11 @@
     // Une sans article : sous la photo, le contenu réel du créneau (matchs, sinon émissions de radio), 4 lignes au plus.
     if (lead.quiet) {
       const S = model.sports || {}; const sp = [...(S.results || []), ...(S.next || [])];
-      // L'heure en grand à gauche (« 18 h »), comme sur les affiches « Game Day » ; « Final » pour un résultat.
+      // L'heure en grand à gauche (« 18 h »), comme sur les affiches « Game Day » ; l'émoji du sport pour un résultat (ni « Final » ni « Terminé »).
       const hourOf = (t) => { const m = String(t || '').match(/^(\d{1,2}):(\d{2})/); return m ? `${Number(m[1])}${NB}h${m[2] !== '00' ? NB + m[2] : ''}` : ''; };
       const tn = (t) => t ? t.name + (t.inst ? NB + '(' + t.inst + ')' : '') : '';
       const rows = sp.length
-        ? sp.slice(0, UNE_B_QUIET[format] || 4).map((r) => ({ emo: r.kind === 'resultat' ? 'Final' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${r.kind === 'resultat' && r.date && r.date !== model.slot.day ? String(r.when || '') : String(r.when || '').split(' · ')[0].replace(/^Final · /, '')}` }))
+        ? sp.slice(0, UNE_B_QUIET[format] || 4).map((r) => ({ emo: r.kind === 'resultat' ? r.emoji || '🏅' : hourOf(r.time) || r.emoji, h: r.kind === 'resultat' ? `${tn(r.teams[0])} ${r.teams[0].score}–${r.teams[1].score} ${tn(r.teams[1])}` : r.event ? `${tn(r.teams[0])} · ${r.event}` : `${tn(r.teams[0])} ${r.verb || 'contre'} ${tn(r.teams[1])}`, sub: `${r.emoji ? r.emoji + ' ' : ''}${r.sport} · ${r.kind === 'resultat' && r.date && r.date !== model.slot.day ? String(r.when || '') : String(r.when || '').split(' · ')[0]}` }))
         : (model.radio || []).slice(0, UNE_B_QUIET[format] || 4).map((x) => ({ emo: (String(x.when || '').split(' · ').pop()) || '📻', h: x.title, sub: x.station }));
       if (rows.length) {
         const also = el('div', 'ig-also quiet');
