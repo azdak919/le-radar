@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:37:16.676Z",
+  "updatedAt": "2026-12-25T15:28:22.083Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -29,34 +29,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T14:36:48.916Z"
+      "checkedAt": "2026-12-25T15:27:52.858Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "En-quêtes artistiques",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/en-quetes-artistiques"
-      },
-      "next": {
         "title": "Accents ouverts",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "https://cism893.ca/emissions/accents-ouverts"
       },
+      "next": {
+        "title": "Rebelles soniques",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/rebelles-soniques"
+      },
       "track": "",
-      "showTitle": "En-quêtes artistiques",
+      "showTitle": "Accents ouverts",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T14:37:01.982Z"
+      "checkedAt": "2026-12-25T15:28:05.973Z"
     },
     "ckut": {
       "id": "ckut",
@@ -82,34 +82,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T14:37:04.850Z"
+      "checkedAt": "2026-12-25T15:28:09.985Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO News Hour",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/cjlo-news-hour"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Booked",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/booked"
+      },
       "track": "",
-      "showTitle": "CJLO News Hour",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T14:37:07.218Z"
+      "checkedAt": "2026-12-25T15:28:13.524Z"
     },
     "cfak": {
       "id": "cfak",
@@ -130,7 +130,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T14:37:08.432Z"
+      "checkedAt": "2026-12-25T15:28:14.729Z"
     },
     "choq": {
       "id": "choq",
@@ -143,7 +143,7 @@
         "end": "12:30",
         "slug": "box-sophisme"
       },
-      "track": "Keith Kouna - Pas de panique",
+      "track": "Elisapie - Qaisimalaurittuq (Wish You Were Here) feat. The Westerlies",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -154,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T14:37:16.326Z"
+      "checkedAt": "2026-12-25T15:28:21.732Z"
     }
   }
 }
