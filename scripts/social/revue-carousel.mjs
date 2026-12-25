@@ -10,7 +10,7 @@ export async function linkedinCarousel(slotKey, { fetchImpl = fetch } = {}) {
   const id = String(slotKey || '').replace(':', '-');
   if (!/^\d{4}-\d{2}-\d{2}-(matin|soir)$/.test(id)) return null;
   const base = `https://le-radar.ca/revues/${id}/`;
-  const url = `${base}le-radar-revue-${id}-linkedin.pdf`, thumbnailUrl = `${base}linkedin-cover.jpg`;
+  const url = `${base}linkedin.pdf`, thumbnailUrl = `${base}linkedin-cover.jpg`;
   try {
     const [a, b] = await Promise.all([url, thumbnailUrl].map((u) => fetchImpl(u, { method: 'HEAD', signal: AbortSignal.timeout(15000) })));
     if (!a.ok || !b.ok) return null;

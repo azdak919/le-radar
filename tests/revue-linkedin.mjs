@@ -68,7 +68,7 @@ assert.match(noimg, /li-article--noimg/);
   const { linkedinCarousel } = await import('../scripts/social/revue-carousel.mjs');
   const ok = async () => ({ ok: true }), ko = async () => ({ ok: false });
   const d = await linkedinCarousel('2026-11-25:soir', { fetchImpl: ok });
-  assert.equal(d.url, 'https://le-radar.ca/revues/2026-11-25-soir/le-radar-revue-2026-11-25-soir-linkedin.pdf');
+  assert.equal(d.url, 'https://le-radar.ca/revues/2026-11-25-soir/linkedin.pdf');
   assert.equal(d.thumbnailUrl, 'https://le-radar.ca/revues/2026-11-25-soir/linkedin-cover.jpg');
   assert.match(d.title, /La revue du soir du Radar · mercredi 25 novembre/);
   assert.equal(await linkedinCarousel('2026-11-25:soir', { fetchImpl: ko }), null, 'PDF pas encore en ligne');
