@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:37:49.400Z",
+  "updatedAt": "2026-12-25T18:37:16.187Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T17:37:14.608Z"
+      "checkedAt": "2026-12-25T18:36:49.497Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rebelles soniques",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/rebelles-soniques"
-      },
-      "next": {
         "title": "Le palmarès",
         "source": "schedule",
         "start": "13:00",
         "end": "14:00",
         "url": "https://cism893.ca/emissions/palmares-de-cism"
       },
+      "next": {
+        "title": "Salsa et Bembê",
+        "source": "schedule",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "https://cism893.ca/emissions/salsa-et-bembe"
+      },
       "track": "",
-      "showTitle": "Rebelles soniques",
+      "showTitle": "Le palmarès",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T17:37:27.736Z"
+      "checkedAt": "2026-12-25T18:37:02.632Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T17:37:37.853Z"
+      "checkedAt": "2026-12-25T18:37:05.347Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Charts & Crafts",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/charts-and-crafts"
-      },
-      "next": {
         "title": "the castle",
         "source": "schedule-live",
         "start": "13:00",
         "end": "14:00",
         "url": "http://www.cjlo.com/shows/the-castle"
       },
+      "next": {
+        "title": "Spiral Bound",
+        "source": "schedule-live",
+        "start": "14:00",
+        "end": "15:00",
+        "url": "http://www.cjlo.com/shows/spiral-bound"
+      },
       "track": "",
-      "showTitle": "Charts & Crafts",
+      "showTitle": "the castle",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T17:37:39.711Z"
+      "checkedAt": "2026-12-25T18:37:07.535Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,32 +128,37 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T17:37:41.067Z"
+      "checkedAt": "2026-12-25T18:37:08.805Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "(Re)Chercher",
-        "source": "api-live",
-        "start": "12:36",
-        "end": "13:36",
-        "slug": "rechercher"
+        "title": "Onde de CHOQ",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "13:45",
+        "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "next": null,
-      "track": "Boards of Canada - Prophecy At 1420 MHz",
-      "showTitle": "(Re)Chercher",
+      "next": {
+        "title": "Histoire de passer le temps",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
+      },
+      "track": "Kuru - Glass (feat. Xaviersobased) (Clean)",
+      "showTitle": "Onde de CHOQ",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live",
         "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T17:37:49.049Z"
+      "checkedAt": "2026-12-25T18:37:15.836Z"
     }
   }
 }
