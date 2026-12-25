@@ -1,15 +1,65 @@
 {
-  "updated": "2026-12-25T21:11:13.278Z",
+  "updated": "2026-12-25T22:40:50.403Z",
   "total": 1462,
-  "withImage": 1255,
-  "withCredit": 1255,
-  "cited": 877,
-  "pending": 246,
+  "withImage": 1273,
+  "withCredit": 1273,
+  "cited": 890,
+  "pending": 252,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 0,
-  "fallbackNew": 60,
-  "samples": []
+  "updatedCount": 7,
+  "citedNew": 6,
+  "fallbackNew": 54,
+  "samples": [
+    {
+      "title": "Opinion : La démocratie brûle comme les poubelles",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fiora Garenzi",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "La santé mentale des policiers sous pression au Québec",
+      "source": "La Pige",
+      "credit": "Photo : Vittoria Caputo",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Demander de l’aide : un défi qui persiste chez les intervenants d’urgence",
+      "source": "La Pige",
+      "credit": "Photo : Vittoria Caputo",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Énergie solaire : ils se sont équipés grâce à un coup de pouce financier d’Hydro-Québec",
+      "source": "La Pige",
+      "credit": "Photo : Courtoisie Alt-Énergie",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un essor solaire récent, encouragé mais à surveiller",
+      "source": "La Pige",
+      "credit": "Photo : Courtoisie Claude Gauthier / Solaire Boréal",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "ÉCJ jouera sans feuille d’érable",
+      "source": "Le Collectif",
+      "credit": "Photo : @canadasportsempire (Instagram",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "La contrebande du homard met en péril toute la légalité du circuit",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
