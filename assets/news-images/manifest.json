@@ -3249,15 +3249,6 @@
       "via": "disk",
       "nameKey": "geralt-brain-7486700_1920.jpg"
     },
-    "d62e6e687179b0e5": {
-      "local": "assets/news-images/d62e6e687179b0e5.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/IMG_3930.jpeg",
-      "host": "quartierlibre.ca",
-      "bytes": 131903,
-      "updatedAt": "2026-12-24T18:38:33.944Z",
-      "via": "disk",
-      "nameKey": "img_3930.jpeg"
-    },
     "2be32b1257607d07": {
       "local": "assets/news-images/2be32b1257607d07.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/AlterEgo-Laveille-TamPhotography-8907-e1798058481159.jpg",
@@ -3293,9 +3284,19 @@
       "updatedAt": "2026-12-25T05:08:57.744Z",
       "via": "disk",
       "nameKey": "societe-boisson-energisante-sourcepixabay.jpg"
+    },
+    "d1d6a0b8d1790a36": {
+      "local": "assets/news-images/d1d6a0b8d1790a36.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/image-2c9e79c1-e1798214894802.jpeg",
+      "host": "montrealcampus.ca",
+      "bytes": 102045,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-25T16:38:50.154Z",
+      "via": "origin",
+      "nameKey": "image-2c9e79c1-e1798214894802.jpeg"
     }
   },
-  "updatedAt": "2026-12-25T16:10:18.737Z",
+  "updatedAt": "2026-12-25T16:38:50.167Z",
   "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -7070,6 +7071,10 @@
     "ceffda555dece407": {
       "reason": "budget",
       "at": "2026-12-25T16:10:18.735Z"
+    },
+    "d62e6e687179b0e5": {
+      "reason": "budget",
+      "at": "2026-12-25T16:38:50.163Z"
     }
   }
 }

@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-25T16:11:59.972Z",
-  "total": 1461,
-  "withImage": 1281,
-  "withCredit": 1281,
-  "cited": 899,
+  "updated": "2026-12-25T16:40:03.186Z",
+  "total": 1462,
+  "withImage": 1282,
+  "withCredit": 1282,
+  "cited": 900,
   "pending": 250,
   "missingHero": 0,
   "ok": false,
-  "checked": 33,
-  "updatedCount": 0,
-  "citedNew": 4,
-  "fallbackNew": 29,
-  "samples": []
+  "checked": 60,
+  "updatedCount": 1,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Photoreportage : Temps des Fêtes: comment les étudiant(e)s offrent sans se ruiner",
+      "source": "Montréal Campus",
+      "credit": "Photo : Nihad Ferdaous Khetir",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
