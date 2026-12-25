@@ -19,7 +19,7 @@ un **syntoniseur radio** en tête, un **bandeau de scores**, et le **fil des act
 étudiantes** en dessous. Ce n'est pas une rédaction — agrégateur, vitrine du template,
 accompagnement bénévole.
 
-Version courante du dépôt : **1.0.0** — voir le [journal des modifications](CHANGELOG.md).
+Version courante du dépôt : **1.2.7** — voir le [journal des modifications](CHANGELOG.md).
 
 **Agents IA :** lire d’abord [`AGENTS.md`](AGENTS.md) (règles dures) puis [`docs/agent-playbook.md`](docs/agent-playbook.md).
 
@@ -64,7 +64,7 @@ En bref — **pourpre `#6C2163`** = marque, **rouge `#C8102E`** = en direct, **b
 git clone https://github.com/azdak919/le-radar.git
 cd le-radar
 
-python -m http.server 8080
+python3 -m http.server 8080
 # ou
 npx serve .
 ```
