@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:37:41.087Z",
+  "updatedAt": "2026-12-25T20:46:53.407Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,52 +27,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T19:37:12.554Z"
+      "checkedAt": "2026-12-25T20:46:25.384Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Salsa et Bembê",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/salsa-et-bembe"
-      },
-      "next": {
         "title": "Turbo Tannant",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "https://cism893.ca/emissions/turbo-tannant"
       },
+      "next": {
+        "title": "OK Doomer",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/ok-doomer"
+      },
       "track": "",
-      "showTitle": "Salsa et Bembê",
+      "showTitle": "Turbo Tannant",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T19:37:25.894Z"
+      "checkedAt": "2026-12-25T20:46:38.359Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "NNB/SQUAT FM/QPIRG/knots",
-        "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
-      },
-      "next": {
         "title": "New Shit",
         "source": "api-live",
         "start": "15:00",
         "end": "17:00"
       },
+      "next": {
+        "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
+        "source": "api-live",
+        "start": "17:00",
+        "end": "18:00"
+      },
       "track": "",
-      "showTitle": "NNB/SQUAT FM/QPIRG/knots",
+      "showTitle": "New Shit",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -80,34 +80,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T19:37:28.941Z"
+      "checkedAt": "2026-12-25T20:46:41.234Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Spiral Bound",
-        "source": "schedule-live",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/spiral-bound"
-      },
-      "next": {
         "title": "Dead Beats",
         "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/dead-beats"
       },
+      "next": {
+        "title": "Tapeworms",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/tapeworms"
+      },
       "track": "",
-      "showTitle": "Spiral Bound",
+      "showTitle": "Dead Beats",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T19:37:31.516Z"
+      "checkedAt": "2026-12-25T20:46:42.709Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T19:37:32.999Z"
+      "checkedAt": "2026-12-25T20:46:43.717Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "17:00",
         "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
       },
-      "track": "PRINCESSES - Chewbacca",
+      "track": "Fyore - QUI CA?",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T19:37:40.737Z"
+      "checkedAt": "2026-12-25T20:46:53.057Z"
     }
   }
 }
