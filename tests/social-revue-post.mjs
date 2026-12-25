@@ -57,7 +57,7 @@ assert.equal(R.instagramRevueAllowed({ slot: soir('2026-12-07'), igState: sent('
   const sl = (id, day) => ({ id, day, key: `${day}:${id}` });
   assert.deepEqual(U.uneNets(sl('matin', '2026-11-30'), base, UCFG), base, 'lundi matin : tous');
   assert.deepEqual(U.uneNets(sl('matin', '2026-11-29'), base, UCFG), base.filter((n) => n !== 'linkedin'), 'dimanche : pas de LinkedIn');
-  assert.deepEqual(U.uneNets(sl('soir', '2026-11-30'), base, UCFG), ['bluesky', 'mastodon', 'x', 'threads'], 'soir : ni Facebook (la revue) ni LinkedIn');
+  assert.deepEqual(U.uneNets(sl('soir', '2026-11-30'), base, UCFG), ['mastodon', 'x'], 'soir : ni Facebook, ni Bluesky, ni Threads (la revue du soir) ni LinkedIn');
   assert.deepEqual(U.uneNets({ id: 'matin', day: '2026-11-29', key: '2026-11-29:jourdematch' }, base, UCFG), base, 'Jour de match : tous');
   assert.equal(U.uneNetTime(sl('matin', '2026-11-30'), 'linkedin', UCFG), '08:30');
   assert.equal(U.uneNetTime(sl('matin', '2026-11-30'), 'facebook', UCFG), '09:00');

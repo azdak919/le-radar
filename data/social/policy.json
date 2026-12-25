@@ -158,9 +158,9 @@
     }
    },
    "netTimes": {
-    "_doc": "Heure de Montréal PROPRE à chaque réseau Buffer (programmée dans Buffer, à l'heure malgré les retards de GitHub) ; null = pas de une ce créneau sur ce réseau ; absent = à l'heure du créneau (Bluesky, Mastodon, Tumblr, X, Instagram). Plan du 26 nov. 2026 (Charles : « ok go ») : LinkedIn 8 h 30 (pic 8-10 h ; soirée et fin de semaine sans portée), Facebook 9 h (pic 9-13 h ; le soir, la revue de 20 h remplace la une dans le fil, la story reste), Threads 11 h 30 (pic 11-14 h ; rien avant 8 h).",
+    "_doc": "Heure de Montréal PROPRE à chaque réseau Buffer (programmée dans Buffer, à l'heure malgré les retards de GitHub) ; null = pas de une ce créneau sur ce réseau ; absent = à l'heure du créneau (Bluesky, Mastodon, Tumblr, X, Instagram). Plan du 26 nov. 2026 (Charles : « ok go ») : LinkedIn 8 h 30 (pic 8-10 h ; soirée et fin de semaine sans portée), Facebook 9 h (pic 9-13 h ; le soir, la revue de 20 h remplace la une dans le fil, la story reste ; depuis le 25 déc. 2026, la revue du soir remplace aussi La une du soir sur Bluesky et Threads ; La une du soir reste sur X et Mastodon), Threads 11 h 30 (pic 11-14 h ; rien avant 8 h).",
     "matin": { "linkedin": "08:30", "facebook": "09:00", "threads": "11:30" },
-    "soir": { "linkedin": null, "facebook": null }
+    "soir": { "linkedin": null, "facebook": null, "bluesky": null, "threads": null }
    },
    "weekdaysOnly": ["linkedin"],
    "maxItems": 4,

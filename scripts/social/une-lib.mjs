@@ -230,7 +230,8 @@ const D3 = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'], M3 = ['janv
 export function frShort(ymd) { const [y, m, d] = ymd.split('-').map(Number); return `${D3[new Date(Date.UTC(y, m - 1, d, 12)).getUTCDay()]} ${d === 1 ? '1er' : d} ${M3[m - 1]}`; }
 /** « 19 h », « 19 h 30 ». */
 export const frHour = t => { const m = String(t || '').trim().match(/^(\d{1,2})(?::(\d{2}))?$/); if (!m) return ''; const min = Number(m[2] || 0); return `${Number(m[1])} h${min ? ' ' + String(min).padStart(2, '0') : ''}`; };
-const SEX = { M: 'H', F: 'F', X: 'mixte' };
+// Genre en toutes lettres (règle du Radar) : « Basketball féminin », « Volleyball masculin », jamais « (F) », « (H) » ni « (M) ».
+const SEX = { M: 'masculin', H: 'masculin', F: 'féminin', X: 'mixte' };
 const CODE_EMOJI = { football: '🏈', 'flag-football': '🏈', hockey: '🏒', basketball: '🏀', volleyball: '🏐', 'volleyball-plage': '🏐', soccer: '⚽', 'soccer-interieur': '⚽', futsal: '⚽', rugby: '🏉', natation: '🏊', athletisme: '🏃', 'cross-country': '🏃', badminton: '🏸', voile: '⛵', sailing: '⛵', golf: '⛳', tennis: '🎾', ultimate: '🥏', curling: '🥌', ski: '⛷️', baseball: '⚾', cheerleading: '📣' };
 export const sportCodeEmoji = code => CODE_EMOJI[String(code || '').toLowerCase()] || '🏅';
 const foldInst = (s) => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/['’]/g, "'").replace(/\s+/g, ' ').trim();
@@ -304,7 +305,7 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
   for (const t of teams) {
     if (!t || !t.sport) continue;
     const me = teamLabel(t.nickname, t.institutionLabel || t.fullName || t.name);
-    const label = `${t.sportLabel || t.sport}${SEX[t.sex] ? ` (${SEX[t.sex]})` : ''}`;
+    const label = `${t.sportLabel || t.sport}${SEX[t.sex] ? ` ${SEX[t.sex]}` : ''}`;
     const base = { emoji: sportCodeEmoji(t.sport), sport: label, sportKey: sportKeyOf(t), league: t.leagueLabel || '', division: t.division || '', uni: t.sector === 'universitaire' };
     for (const g of t.results || []) {
       const id = g.gameId || `${t.id}:${g.date}`;
@@ -322,7 +323,7 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
       const op = teamLabel(g.opponentNickname, g.opponentFullName || g.opponent);
       if (!me.name || !op.name) continue;
       const a = { ...me, score: Number(g.scoreFor) }, b = { ...op, score: Number(g.scoreAgainst) };
-      res.push({ ...base, kind: 'resultat', gameId: g.gameId || '', date: g.date, when: `Final · ${frShort(g.date)}`, teams: a.score >= b.score ? [a, b] : [b, a], tie: a.score === b.score });
+      res.push({ ...base, kind: 'resultat', gameId: g.gameId || '', date: g.date, when: frShort(g.date), teams: a.score >= b.score ? [a, b] : [b, a], tie: a.score === b.score });
     }
     for (const g of t.nextGames || []) {
       const id = g.gameId || `${t.id}:${g.date}:${g.time}`;
@@ -367,24 +368,24 @@ export function pickSports(masthead, day, { max = 6, days = 2, nextDays = 3, aft
   return { results, next: upcoming };
 }
 const team = t => `${t.name}${t.inst ? ` (${t.inst})` : ''}`;
-/** Sur Instagram : « Final » sans la date ; pour un match à venir, on garde l’heure et on n’écrit la date que si elle diffère du jour de la une. */
+/** Sur Instagram : un résultat garde toujours sa date, sans « Final » ni « Terminé » ; pour un match à venir, on garde l’heure et on n’écrit la date que si elle diffère du jour de la une. */
 function compactSportsWhen(r, day) {
-  // Résultat d'un autre jour que la une (ex. vendredi dans la une du samedi soir) : la date reste, sinon il passe pour celui du jour.
-  if (r.kind === 'resultat') return r.date && day && r.date !== day ? r.when : 'Final';
+  if (r.kind === 'resultat') return r.when || (r.date ? frShort(r.date) : '');
   const time = r.time ? frHour(r.time) : '';
   if (r.date && day && r.date === day) return time || frShort(r.date);
   return [r.date ? frShort(r.date) : '', time].filter(Boolean).join(' · ') || r.when;
 }
-/** Ligne texte : « 🏀 Basketball (F) · Stingers (Concordia) 55-54 Martlets (McGill) · Final · jeu. 12 nov. ». */
+/** Ligne texte : « 🏀 Basketball féminin · Stingers (Concordia) 55-54 Martlets (McGill) · mer. 11 nov. ». */
 export const sportsLine = (r, opts = {}) => {
   const when = opts.compact ? compactSportsWhen(r, opts.day) : r.when;
+  const tail = when ? ` · ${when}` : '';
   return r.kind === 'resultat'
-    ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} ${r.teams[0].score}-${r.teams[1].score} ${team(r.teams[1])} · ${when}`
+    ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} ${r.teams[0].score}-${r.teams[1].score} ${team(r.teams[1])}${tail}`
     : r.place
-      ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} · ${r.event} · ${r.place} · ${when}`
+      ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} · ${r.event} · ${r.place}${tail}`
       : r.event || !r.verb
-        ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} · ${r.event || team(r.teams[1] || {})} · ${when}`
-        : `${r.emoji} ${r.sport} · ${team(r.teams[0])} ${r.verb} ${team(r.teams[1])} · ${when}`;
+        ? `${r.emoji} ${r.sport} · ${team(r.teams[0])} · ${r.event || team(r.teams[1] || {})}${tail}`
+        : `${r.emoji} ${r.sport} · ${team(r.teams[0])} ${r.verb} ${team(r.teams[1])}${tail}`;
 };
 /** Légende Instagram : une ligne par émission, date seulement si ce n’est pas le jour de la une. */
 function igRadioLine(x, day) {
@@ -778,7 +779,7 @@ export function quietArt(slot, { sports = {}, radio = [], prefer = '' } = {}) {
     const t = x => ({ name: x.name, inst: x.inst || '', color: x.color || '' });
     const res = r.kind === 'resultat';
     return { kind: 'match', emoji: r.emoji || '', sport: r.sport, label: res ? 'Résultat' : (r.date === slot.day ? 'Jour de match' : 'Prochain match'),
-      when: res ? `Final · ${frShort(r.date)}` : [frShort(r.date), frHour(r.time)].filter(Boolean).join(' · '),
+      when: res ? frShort(r.date) : [frShort(r.date), frHour(r.time)].filter(Boolean).join(' · '),
       a: t(r.teams[0]), b: t(r.teams[1]), score: res ? [r.teams[0].score, r.teams[1].score] : null, verb: res ? '' : (r.verb || 'contre') };
   }
   const all = stationLogos();

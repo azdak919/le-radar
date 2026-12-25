@@ -194,7 +194,20 @@ async function posterAlt(model, images) {
   return r.alt || fallback;
 }
 
+function mondayRevueSkipped(slot) {
+  const cfg = CFG.prepared?.instagram || {};
+  const phases = cfg.ramp?.phases || [];
+  const start = cfg.ramp?.start;
+  if (!start || !slot.day) return false;
+  const day = Math.round((Date.parse(slot.day + 'T12:00:00Z') - Date.parse(start + 'T12:00:00Z')) / 86400000) + 1;
+  const phase = phases.find(p => day >= p.fromDay && (p.toDay == null || day <= p.toDay));
+  const wd = new Date(slot.day + 'T12:00:00Z').getUTCDay();
+  return wd === 1 && (phase?.formats || []).includes('weekend_results');
+}
 async function instagramPass({ now, slot, text, problems = [], images, dry, alt = '' }) {
+  // 25 déc. 2026 (Charles) : le soir, la revue remplace La une dans le fil Instagram. Les stories de La une ne changent pas.
+  // Le lundi, la revue Instagram du soir est sautée (place réservée aux résultats de la semaine) : La une du soir reste alors dans le fil.
+  if (slot.id === 'soir' && !mondayRevueSkipped(slot)) { const msg = 'Instagram : La une du soir est remplacée par la revue du soir dans le fil.'; console.log(msg); return ''; }
   const cfg = CFG.prepared?.instagram || {};
   const state0 = readIgState();
   const d = decideInstagram({ now, slotId: slot.id, format: 'une', cfg, state: state0, dry, env: process.env, text, problems, images: images || {}, dedupKey: `une:${slot.key}` });
