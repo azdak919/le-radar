@@ -47,7 +47,7 @@ permissions:
 
 concurrency:
   group: pages-deploy
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   FORBIDDEN_NAMES: ${{ secrets.FORBIDDEN_NAMES }}
@@ -124,7 +124,7 @@ jobs:
       # délai (10 min) alors qu'un déploiement normal prend 1 à 2 min.
       # L'API ne voit aussi parfois pas encore l'artefact (« Found 0 artifact(s) »)
       # juste après l'envoi. Jusqu'à deux nouveaux essais, avec une pause.
-      # Chaque run publie son propre SHA ; la concurrence annule un run plus ancien.
+      # Chaque run publie le dernier main ; cancel-in-progress: false évite les annulations en série (au plus une exécution en attente).
       - id: d
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         continue-on-error: true
