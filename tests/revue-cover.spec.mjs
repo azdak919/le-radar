@@ -8,7 +8,8 @@ import { createRequire } from 'node:module';
 const L = createRequire(import.meta.url)('../scripts/revue/revue-linkedin.js');
 const raw = JSON.parse(fs.readFileSync(new URL('../data/revue/reviews/2026-11-30-soir.json', import.meta.url), 'utf8'));
 const { socialModel } = await import('../scripts/revue/revue-social-pick.mjs');
-const soir = socialModel(raw, { root: new URL('..', import.meta.url).pathname });
+const { frontRanks } = await import('../scripts/social/selection.mjs');
+const soir = socialModel(raw, { root: new URL('..', import.meta.url).pathname, ranks: frontRanks(raw.items.filter((it) => it.source === 'The McGill Daily'), Date.parse(raw.datePublished)) });
 
 const long = 'Titre volontairement très long pour vérifier que le sommaire coupe à deux lignes sans déborder sur le média voisin ni sur la ligne suivante. ';
 function synth(n, { dup = false, stock = false, logo = false } = {}) {

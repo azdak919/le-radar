@@ -72,10 +72,12 @@ export function upcomingOnly(model, at) {
  * 9 les 3 et 4 déc.). `at` (minute de Montréal, PR #599) : publication réelle ; aucune émission ni aucun match du jour qui
  * commence moins d'une heure après. Par défaut, la première publication prévue de l'édition (firstPostMinute).
  */
-export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, notBefore = '', extra = null, at } = {}) {
+export function socialModel(model, { root = process.cwd(), max = SOCIAL_MAX, notBefore = '', extra = null, at, ranks: givenRanks = null } = {}) {
   const now = Date.parse(model.datePublished || '') || Date.now();
-  let ranks = new Map();
-  try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
+  let ranks = givenRanks instanceof Map ? givenRanks : new Map();
+  if (!(givenRanks instanceof Map)) {
+    try { ranks = frontRanks(JSON.parse(fs.readFileSync(path.join(root, 'news.json'), 'utf8')), now); } catch { /* sans rangs : photo, extrait, fraîcheur */ }
+  }
   // La une de la revue (model.items[0], règle de pickUne) ouvre le carrousel : même une que la page, les PDF et la vidéo
   // (revue du soir du 14 déc. 2026 : « Cadeaux de Noël » à la une du PDF, le canicross en couverture LinkedIn). Les autres
   // places vont aux meilleurs selon la note sociale.
