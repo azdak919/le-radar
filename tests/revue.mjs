@@ -219,7 +219,7 @@ assert.ok(L.shortExcerpt('a '.repeat(300), 200).length <= 201);
 const sp = L.periodSports(masthead, ed, { cfg: on });
 assert.equal(sp.results.length, 1, 'une rencontre vue par les deux équipes n’apparaît qu’une fois');
 assert.equal(sp.results[0].text, 'Stingers (Concordia) 55-54 Martlets (McGill)');
-assert.equal(sp.results[0].sport, 'Basketball (F)');
+assert.equal(sp.results[0].sport, 'Basketball féminin');
 assert.equal(sp.next.length, 1); assert.match(sp.next[0].text, /Stingers \(Concordia\) reçoit Carabins \(UdeM\)/);
 assert.equal(L.periodSports(masthead, ed, { cfg: on, coveredKeys: new Set([sp.results[0].key]) }).results.length, 0, 'résultat déjà publié : pas repris');
 assert.equal(L.periodSports(masthead, L.editionFor('soir', Date.parse('2026-11-17T23:59:00Z'), on), { cfg: on }).results.length, 0, 'soir : résultats du jour même seulement');
