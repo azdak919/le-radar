@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:07:54.528Z",
+  "updated": "2026-12-25T20:51:44.713Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8187,14 +8187,20 @@
       "at": "2026-12-25T01:46:28.000Z",
       "via": "existant",
       "source": "L'Exemplaire"
+    },
+    "https://lapige.atmjonquiere.com/2026/12/22/la-sante-mentale-des-policiers-sous-pression-au-quebec/": {
+      "at": "2026-12-25T20:51:01.510Z",
+      "via": "save-page-now",
+      "source": "La Pige",
+      "snapshot": "https://web.archive.org/web/20261225205046/https://lapige.atmjonquiere.com/2026/12/22/la-sante-mentale-des-policiers-sous-pression-au-quebec/"
     }
   },
   "stats": {
-    "total": 1429,
+    "total": 1430,
     "lastRun": {
-      "saved": 0,
-      "skipped": 2,
-      "failed": 13,
+      "saved": 1,
+      "skipped": 0,
+      "failed": 3,
       "stoppedEarly": true
     }
   },
@@ -8217,7 +8223,8 @@
     "The McGill Daily": {
       "host": "www.mcgilldaily.com",
       "pages": 235,
-      "checkedAt": "2026-12-18T20:01:10.046Z"
+      "checkedAt": "2026-12-18T20:01:10.046Z",
+      "stale": true
     },
     "La Pige": {
       "host": "lapige.atmjonquiere.com",
