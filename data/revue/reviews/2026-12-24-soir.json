@@ -1,0 +1,697 @@
+{
+ "version": 1,
+ "id": "2026-12-24-soir",
+ "edition": {
+  "id": "soir",
+  "label": "La revue du soir",
+  "emoji": "🌙",
+  "day": "2026-12-24",
+  "sportsDays": 1
+ },
+ "path": "revues/2026-12-24-soir/",
+ "url": "https://le-radar.ca/revues/2026-12-24-soir/",
+ "period": {
+  "start": 1798072721183,
+  "end": 1798157264525
+ },
+ "datePublished": "2026-12-25T00:07:44.525Z",
+ "dateModified": "2026-12-25T00:07:44.525Z",
+ "items": [],
+ "sports": {
+  "results": [],
+  "next": []
+ },
+ "radio": [
+  {
+   "id": "cjlo",
+   "station": "CJLO 1690AM",
+   "page": "https://le-radar.ca/radios/cjlo/",
+   "shows": [
+    {
+     "title": "Maiden Voyage",
+     "start": "20:00",
+     "end": "21:00",
+     "when": "20 h à 21 h",
+     "url": ""
+    },
+    {
+     "title": "Beatnik Boy: Mixtape",
+     "start": "20:00",
+     "end": "21:00",
+     "when": "20 h à 21 h",
+     "url": ""
+    },
+    {
+     "title": "The 514",
+     "start": "21:00",
+     "end": "22:00",
+     "when": "21 h à 22 h",
+     "url": ""
+    },
+    {
+     "title": "How Did We Get Here?",
+     "start": "22:00",
+     "end": "23:00",
+     "when": "22 h à 23 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "ckut",
+   "station": "CKUT 90,3",
+   "page": "https://le-radar.ca/radios/ckut/",
+   "shows": [
+    {
+     "title": "Other Worlds on Earth/Dromostexte",
+     "start": "20:00",
+     "end": "21:00",
+     "when": "20 h à 21 h",
+     "url": ""
+    },
+    {
+     "title": "Chaud Pour/Francis",
+     "start": "21:00",
+     "end": "23:00",
+     "when": "21 h à 23 h",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "choq",
+   "station": "CHOQ.ca",
+   "page": "https://le-radar.ca/radios/choq/",
+   "shows": [
+    {
+     "title": "Le grand maître des jeux",
+     "start": "21:00",
+     "end": "22:30",
+     "when": "21 h à 22 h 30",
+     "url": "https://www.choq.ca/balados/le-maitre-des-jeux"
+    }
+   ]
+  },
+  {
+   "id": "chyz",
+   "station": "CHYZ 94,3",
+   "page": "https://le-radar.ca/radios/chyz/",
+   "shows": [
+    {
+     "title": "Crooch Control",
+     "start": "21:00",
+     "end": "22:00",
+     "when": "21 h à 22 h",
+     "url": "https://chyz.ca/emission/crooch-control/"
+    }
+   ]
+  }
+ ],
+ "image": {
+  "url": "https://le-radar.ca/assets/stock-images/d40f9225945dbe10.jpg",
+  "commons": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG/1280px-Pavillon_Judith-Jasmin_UQAM_17.JPG",
+  "credit": "Photo : Jean Gagnon / CC BY-SA 4.0 · Wikimedia Commons",
+  "source": "",
+  "title": "Pavillon Judith-Jasmin UQAM 17",
+  "link": "https://commons.wikimedia.org/wiki/File:Pavillon%20Judith-Jasmin%20UQAM%2017.JPG",
+  "stock": false,
+  "campus": true,
+  "length": 49223
+ },
+ "chapeau": "",
+ "generator": "gabarit",
+ "previous": {
+  "id": "2026-12-23-soir",
+  "path": "revues/2026-12-23-soir/",
+  "headline": "La revue du soir du mercredi 23 décembre 2026"
+ },
+ "headline": "La revue du soir du jeudi 24 décembre 2026",
+ "description": "La revue du soir du jeudi 24 décembre 2026. Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant la radio étudiante.",
+ "intro": "Aucun nouvel article des médias étudiants depuis la dernière revue : cette édition met de l’avant la radio étudiante. À l’antenne, CJLO 1690AM propose « Maiden Voyage », de 20 h à 21 h.",
+ "articleIds": [],
+ "sportKeys": [],
+ "categories": [
+  "Revue de presse",
+  "Médias étudiants",
+  "Québec",
+  "Radio étudiante"
+ ],
+ "weather": {
+  "source": "Environnement et Changement climatique Canada",
+  "fetchedAt": "2026-12-25T00:07:44.577Z",
+  "cities": [
+   {
+    "code": "s0000620",
+    "name": "Québec",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie parfois forte",
+      "kind": "low",
+      "temp": -1,
+      "icon": 13,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -2,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000635",
+    "name": "Montréal",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie ou neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -2,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000681",
+    "name": "Sherbrooke",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie ou neige",
+      "kind": "low",
+      "temp": -1,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000346",
+    "name": "Trois-Rivières",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie parfois forte ou neige",
+      "kind": "low",
+      "temp": 0,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -1,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000393",
+    "name": "Rimouski",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": 10,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Pluie ou neige",
+      "kind": "high",
+      "temp": 5,
+      "icon": 15,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000211",
+    "name": "Saguenay",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": 5,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Averses de neige ou de pluie",
+      "kind": "high",
+      "temp": 1,
+      "icon": 7,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000611",
+    "name": "Gatineau",
+    "group": "campus",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige intermittente ou pluie",
+      "kind": "low",
+      "temp": -2,
+      "icon": 15,
+      "pop": 60
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -1,
+      "icon": 8,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000353",
+    "name": "Rouyn-Noranda",
+    "group": "campus",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Possibilité d’averses de neige ou de pluie",
+      "kind": "low",
+      "temp": -6,
+      "icon": 37,
+      "pop": 60
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -5,
+      "icon": 16,
+      "pop": 60
+     }
+    ]
+   },
+   {
+    "code": "s0000591",
+    "name": "Kangiqsualujjuaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -3,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000719",
+    "name": "Kuujjuaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige mêlée de grésil",
+      "kind": "low",
+      "temp": -4,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Pluie ou neige",
+      "kind": "high",
+      "temp": 5,
+      "icon": 15,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000699",
+    "name": "Tasiujaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige",
+      "kind": "low",
+      "temp": -8,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 2,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000586",
+    "name": "Aupaluk",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Neige et poudrerie",
+      "kind": "low",
+      "temp": -9,
+      "icon": 17,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige",
+      "kind": "high",
+      "temp": 0,
+      "icon": 17,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000480",
+    "name": "Kangirsuk",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -10,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -3,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000544",
+    "name": "Quaqtaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -9,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -4,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000574",
+    "name": "Kangiqsujuaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -11,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -7,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000793",
+    "name": "Salluit",
+    "group": "nunavik",
+    "issued": "20261224230700",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -11,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -9,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000563",
+    "name": "Ivujivik",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -8,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -6,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000578",
+    "name": "Akulivik",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -8,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -6,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000711",
+    "name": "Puvirnituq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Blizzard",
+      "kind": "low",
+      "temp": -10,
+      "icon": 40,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Blizzard",
+      "kind": "high",
+      "temp": -4,
+      "icon": 40,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000627",
+    "name": "Inukjuak",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie verglaçante ou pluie",
+      "kind": "low",
+      "temp": -2,
+      "icon": 14,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Neige intermittente",
+      "kind": "high",
+      "temp": -3,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000599",
+    "name": "Umiujaq",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie ou neige",
+      "kind": "low",
+      "temp": -4,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Possibilité d’averses de neige",
+      "kind": "high",
+      "temp": -4,
+      "icon": 8,
+      "pop": 40
+     }
+    ]
+   },
+   {
+    "code": "s0000542",
+    "name": "Kuujjuarapik",
+    "group": "nunavik",
+    "issued": "20261224203000",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie ou neige",
+      "kind": "low",
+      "temp": -4,
+      "icon": 15,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Averses de neige parfois fortes",
+      "kind": "high",
+      "temp": -2,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   },
+   {
+    "code": "s0000579",
+    "name": "Waskaganish",
+    "group": "eeyou",
+    "issued": "20261224204500",
+    "periods": [
+     {
+      "name": "Ce soir et cette nuit",
+      "sky": "Pluie",
+      "kind": "low",
+      "temp": -5,
+      "icon": 12,
+      "pop": null
+     },
+     {
+      "name": "Vendredi",
+      "sky": "Quelques averses de neige",
+      "kind": "high",
+      "temp": -6,
+      "icon": 16,
+      "pop": null
+     }
+    ]
+   }
+  ]
+ }
+}
