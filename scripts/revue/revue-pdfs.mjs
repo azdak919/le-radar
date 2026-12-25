@@ -14,7 +14,7 @@
  * fait échouer la publication du 18 nov. 2026 avant le commit.
  */
 import { spawn, execFileSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
@@ -178,9 +178,7 @@ export async function printEdition(browser, id) {
     if (crossed.length) console.log(`::warning::${id} ${fmt.file} : ${crossed.length} mot(s) imprimé(s) sur d'autres, p. ${[...new Set(crossed.map((x) => x.page))].join(', ')} (ex. « ${crossed[0].a} » / « ${crossed[0].b} »)`);
     writeFileSync(dest, best);
     if (fit) console.log(`   ${fmt.file} : calibrage ${fit} (${pagesOf(best)} p.)`);
-    const longName = `le-radar-revue-${id}-${fmt.file}`;
-    copyFileSync(dest, join(outDir, longName));
-    console.log('  ', fmt.file, longName);
+    console.log('  ', fmt.file);
   }
   // Livret de la revue de la semaine (revue-livret.mjs) : toute l'édition, météo et radio comprises, en pages Lettre
   // imposées deux par deux sur 11 × 17 dans l'ordre d'un cahier plié ; on l'imprime recto verso et on le plie, sans
@@ -189,7 +187,7 @@ export async function printEdition(browser, id) {
   // des articles) vers la plus serrée, et on garde la première qui tombe juste, pages pleines et sans mots superposés ;
   // sinon la plus courte, complétée de pages blanches à la fin. Facultatif : un échec n'empêche rien d'autre.
   if (/-semaine$/.test(id)) {
-    const files = [join(outDir, 'livret.pdf'), join(outDir, `le-radar-revue-${id}-livret.pdf`)];
+    const livretFile = join(outDir, 'livret.pdf');
     try {
       const opts = { format: 'Letter', printBackground: false, preferCSSPageSize: true };
       const suites = (on) => page.evaluate((v) => document.querySelectorAll('.revue-cols .revue-item:has(> .revue-item__suite)').forEach((el) => el.classList.toggle('suite-on', v)), on);
@@ -208,13 +206,12 @@ export async function printEdition(browser, id) {
       await suites(false);
       await setFit(0);
       if (!chosen) throw new Error('aucune version sans mots superposés');
-      writeFileSync(files[0], imposeBooklet(chosen.buf));
-      copyFileSync(files[0], files[1]);
+      writeFileSync(livretFile, imposeBooklet(chosen.buf));
       const sheets = Math.ceil(chosen.n / 4), blank = sheets * 4 - chosen.n;
       const how = [chosen.f ? `calibrage ${chosen.f}` : '', chosen.withSuites ? 'suites des articles' : '', blank ? `${blank} page(s) blanche(s) à la fin` : ''].filter(Boolean);
       console.log(`   livret.pdf : ${chosen.n} p. Lettre sur ${sheets} feuille(s) 11 × 17${how.length ? ` (${how.join(', ')})` : ''}`);
     } catch (e) {
-      for (const f of files) rmSync(f, { force: true });
+      rmSync(livretFile, { force: true });
       console.log(`::warning::${id} livret.pdf non produit (${String(e?.message || e).slice(0, 160)}) ; les autres PDF restent.`);
     }
   }
@@ -265,8 +262,7 @@ async function printLinkedIn(browser, id) {
   await page.screenshot({ path: join(outDir, 'linkedin-cover.jpg'), type: 'jpeg', quality: 82, clip: { x: 0, y: 0, width: LI_W, height: LI_H } });
   const dest = join(outDir, 'linkedin.pdf');
   await page.pdf({ path: dest, width: `${LI_W}px`, height: `${LI_H}px`, printBackground: true, preferCSSPageSize: true });
-  copyFileSync(dest, join(outDir, `le-radar-revue-${id}-linkedin.pdf`));
-  console.log('   linkedin.pdf', `le-radar-revue-${id}-linkedin.pdf`, 'linkedin-cover.jpg');
+  console.log('   linkedin.pdf', 'linkedin-cover.jpg');
   // Mêmes pages en images 4:5 (Facebook et les autres réseaux, qui n'acceptent pas de PDF) + carrousel.json
   // (fichiers et textes alternatifs), lu par scripts/social/une-run.mjs → revueCarousel.
   for (const f of readdirSync(outDir)) if (/^carrousel-\d+\.jpg$/.test(f)) rmSync(join(outDir, f));
