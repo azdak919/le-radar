@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:07:08.257Z",
+  "updatedAt": "2026-12-26T10:07:16.851Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T09:06:39.850Z"
+      "checkedAt": "2026-12-26T10:06:39.162Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T09:06:41.313Z"
+      "checkedAt": "2026-12-26T10:06:40.281Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T09:06:45.321Z"
+      "checkedAt": "2026-12-26T10:06:42.946Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,34 +101,28 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T09:06:57.672Z"
+      "checkedAt": "2026-12-26T10:07:07.032Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T09:06:58.676Z"
+      "checkedAt": "2026-12-26T10:07:07.986Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Jamaz - LARA CROFT",
+      "track": "Les Shirley - Fortune Teller",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-26T09:07:07.907Z"
+      "checkedAt": "2026-12-26T10:07:16.500Z"
     }
   }
 }
