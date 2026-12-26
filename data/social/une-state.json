@@ -3729,9 +3729,9 @@
    },
    "facebook": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
-    "lastTry": "2026-12-26T13:38:45.386Z"
+    "lastTry": "2026-12-26T14:37:03.897Z"
    },
    "threads": {
     "at": "2026-12-26T12:38:28.169Z",
@@ -3741,9 +3741,9 @@
    },
    "facebook-story": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
-    "lastTry": "2026-12-26T13:38:45.628Z"
+    "lastTry": "2026-12-26T14:37:04.318Z"
    }
   }
  }
