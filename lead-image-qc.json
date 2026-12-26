@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-26T10:02:06.353Z",
+  "updated": "2026-12-26T11:08:14.268Z",
   "total": 1462,
-  "withPhoto": 1266,
-  "withStock": 148,
+  "withPhoto": 1276,
+  "withStock": 149,
   "withCampusBank": 126,
-  "fullyCovered": 1380,
-  "leadReadyPhotos": 1314,
-  "pageScraped": 13,
-  "photosRecovered": 13,
+  "fullyCovered": 1390,
+  "leadReadyPhotos": 1325,
+  "pageScraped": 25,
+  "photosRecovered": 25,
   "imagesCleared": 0,
-  "stockSearches": 8,
+  "stockSearches": 10,
   "stockFound": 15,
-  "campusBankFound": 14,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Remettre un classique au goût du jour",
-      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "CSU votes to conduct formal review of enuf Canada contract",
-      "link": "https://thelinknewspaper.ca/article/16391",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -37,6 +25,12 @@
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     },
     {
       "title": "One more year in purple for Gabrielle Santerre",
@@ -51,16 +45,28 @@
       "image": null
     },
     {
+      "title": "Il faut le voir pour le croire",
+      "link": "https://www.delitfrancais.com/2026/09/16/il-faut-le-voir-pour-le-croire",
+      "reason": "no-stock-match",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/09/BanalisationViolence2-scaled.jpg"
+    },
+    {
+      "title": "Bulletin La Pige radio 14h30 et 15h30",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-la-pige-radio-14h30",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Bulletin 21 septembre 11h30",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
+      "title": "Bishop’s Pre-Law Society looks ahead to an exciting year of opportunities",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-pre-law-society-looks-ahead-to-an-exciting-year-of-opportunities/",
       "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+      "image": null
     }
   ]
 }
