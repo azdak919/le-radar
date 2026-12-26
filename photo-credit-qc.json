@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-26T11:09:30.461Z",
+  "updated": "2026-12-26T12:40:55.115Z",
   "total": 1462,
-  "withImage": 1261,
-  "withCredit": 1261,
-  "cited": 877,
+  "withImage": 1273,
+  "withCredit": 1273,
+  "cited": 888,
   "pending": 253,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Une première saison de chasse avec l’application Nord Quest",
+      "source": "La Pige",
+      "credit": "Photo : Arthur Bakhache",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "25 ans après le 11 septembre, les souvenirs restent au Saguenay",
+      "source": "La Pige",
+      "credit": "Photo : National Park Service",
+      "cited": true,
+      "method": "body-line"
+    }
+  ]
 }
