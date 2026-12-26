@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-26T15:07:15.358Z",
+  "updatedAt": "2026-12-26T16:07:13.649Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Palmarès CHYZ",
-        "source": "api-live",
-        "start": "09:30",
-        "end": "11:00",
-        "url": "https://chyz.ca/emission/palmares-chyz/"
-      },
-      "next": {
         "title": "Le Ré-Show : Deuxième Service",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "11:00",
         "end": "12:00",
         "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
       },
+      "next": {
+        "title": "Un Samedi d'Ici",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "13:00",
+        "url": "https://chyz.ca/emission/un-samedi-dici/"
+      },
       "track": "",
-      "showTitle": "Palmarès CHYZ",
+      "showTitle": "Le Ré-Show : Deuxième Service",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T15:06:46.480Z"
+      "checkedAt": "2026-12-26T16:06:45.759Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T15:06:47.856Z"
+      "checkedAt": "2026-12-26T16:06:46.942Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Making Contact/Anything Goes",
-        "source": "api-live",
-        "start": "10:00",
-        "end": "10:30"
-      },
-      "next": {
         "title": "Samedi Midi",
         "source": "api-live",
         "start": "10:30",
         "end": "14:00"
       },
-      "track": "",
-      "showTitle": "Making Contact/Anything Goes",
+      "next": {
+        "title": "Funky Revolutions",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "16:00"
+      },
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Samedi Midi",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,7 +81,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T15:06:51.116Z"
+      "checkedAt": "2026-12-26T16:06:49.657Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -108,7 +108,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T15:07:05.592Z"
+      "checkedAt": "2026-12-26T16:07:03.238Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,18 +129,12 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T15:07:06.467Z"
+      "checkedAt": "2026-12-26T16:07:04.347Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Podcast Nomade: L'art de se rencontrer",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
-      },
+      "current": null,
       "next": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
@@ -148,8 +142,8 @@
         "end": "16:00",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "Marci - 99 Dimensional",
-      "showTitle": "Podcast Nomade: L'art de se rencontrer",
+      "track": "Cécile - Devant moi",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -159,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-26T15:07:15.007Z"
+      "checkedAt": "2026-12-26T16:07:13.298Z"
     }
   }
 }
