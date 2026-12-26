@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-26T14:27:45.105Z",
+  "updated": "2026-12-26T14:40:06.057Z",
   "total": 1462,
-  "withImage": 1232,
-  "withCredit": 1232,
-  "cited": 856,
-  "pending": 246,
+  "withImage": 1261,
+  "withCredit": 1261,
+  "cited": 879,
+  "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Cinéma Le pari coûteux de réaliser avec l’IA",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Gracieuseté de Gabriel Briens",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "HIV care informed by social determinants of health",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "What we liked this summer break",
+      "source": "The Tribune",
+      "credit": "Photo : Sophie Schuyler",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Remembering Oliver Jones",
+      "source": "The Tribune",
+      "credit": "Photo : Eliot Loose",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "‘The Tribune’ Explains: How to vote in Quebec’s 2026 general election",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
