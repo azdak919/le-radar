@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:53:38.950Z",
+  "updatedAt": "2026-12-26T02:07:14.736Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,114 +27,113 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T00:53:01.794Z"
+      "checkedAt": "2026-12-26T02:06:45.186Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rave de nuit",
+        "title": "Mix Anglo",
         "source": "schedule",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "https://cism893.ca/emissions/rave-de-nuit"
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
       },
       "next": {
-        "title": "Le 120e parallèle (reprise)",
+        "title": "Rebelles soniques (reprise)",
         "source": "schedule",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/le-120e-parallele"
+        "start": "23:00",
+        "end": "01:00",
+        "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
       "track": "",
-      "showTitle": "Rave de nuit",
+      "showTitle": "Mix Anglo",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T00:53:14.938Z"
+      "checkedAt": "2026-12-26T02:06:58.463Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Listening to Latin America: Blanca-Victoria",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:00"
-      },
-      "next": {
         "title": "Macondo",
         "source": "api-live",
         "start": "20:00",
         "end": "22:00"
       },
+      "next": {
+        "title": "Weekend Groove",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Listening to Latin America: Blanca-Victoria",
+      "showTitle": "Macondo",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T00:53:17.237Z"
+      "checkedAt": "2026-12-26T02:07:01.044Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Go-Go Radio Magic Show",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
-      },
-      "next": {
-        "title": "El Encuentro Latino",
-        "source": "schedule",
-        "start": "20:00",
-        "end": "21:00",
-        "url": "http://www.cjlo.com/shows/el-encuentro-latino"
-      },
-      "track": "",
-      "showTitle": "The Go-Go Radio Magic Show",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-26T00:53:29.091Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Enfin vendredi",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:59",
-        "url": "https://www.cfak.ca/balados/enfin-vendredi"
-      },
-      "next": {
-        "title": "Mangue, Goyave et Reggae",
+        "title": "The Come Up",
         "source": "schedule-live",
         "start": "21:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/the-come-up"
+      },
+      "next": {
+        "title": "CJLO's Alternative Mega Mix",
+        "source": "schedule-live",
+        "start": "22:00",
+        "end": "00:00",
+        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "track": "",
-      "showTitle": "Enfin vendredi",
+      "showTitle": "The Come Up",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T00:53:30.172Z"
+      "checkedAt": "2026-12-26T02:07:03.515Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Mangue, Goyave et Reggae",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+      },
+      "next": {
+        "title": "Entre ciel et terre",
+        "source": "schedule-live",
+        "start": "22:00",
+        "end": "23:59",
+        "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
+      },
+      "track": "",
+      "showTitle": "Mangue, Goyave et Reggae",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-26T02:07:04.613Z"
     },
     "choq": {
       "id": "choq",
@@ -147,7 +146,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Glade Leclerc - Tour",
+      "track": "Lights058 - Brocoli",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -158,7 +157,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-26T00:53:38.599Z"
+      "checkedAt": "2026-12-26T02:07:14.385Z"
     }
   }
 }
