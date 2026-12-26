@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-26T06:14:44.732Z",
+  "updated": "2026-12-26T06:58:00.131Z",
   "total": 1462,
-  "withPhoto": 1256,
-  "withStock": 146,
-  "withCampusBank": 126,
-  "fullyCovered": 1369,
-  "leadReadyPhotos": 1318,
-  "pageScraped": 17,
-  "photosRecovered": 17,
-  "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 18,
+  "withPhoto": 1245,
+  "withStock": 152,
+  "withCampusBank": 129,
+  "fullyCovered": 1363,
+  "leadReadyPhotos": 1300,
+  "pageScraped": 1,
+  "photosRecovered": 1,
+  "imagesCleared": 1,
+  "stockSearches": 30,
+  "stockFound": 20,
   "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Health First!",
-      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "title": "Bulletins La Pige radio 26 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Cinq nouvelles de la semaine",
+      "link": "https://quartierlibre.ca/cinq-nouvelles-de-la-semaine-10",
       "reason": "no-stock-match",
       "image": null
     },
@@ -39,34 +39,52 @@
       "image": null
     },
     {
+      "title": "Ça change quoi?",
+      "link": "https://quartierlibre.ca/ca-change-quoi/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Élections provinciales et équité intergénérationnelle",
+      "link": "https://quartierlibre.ca/elections-et-equite-intergenerationnelle",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "De plus en plus de psychologues migrent vers le privé",
+      "link": "https://lapige.atmjonquiere.com/2026/09/30/de-plus-en-plus-de-psychologues-migrent-vers-le-prive",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Searching For a Third Space",
-      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
+      "title": "Les stages non rémunérés: vers un projet de grève à l’UQTR ?",
+      "link": "https://zonecampus.ca/les-stages-non-remuneres-vers-un-projet-de-greve-a-luqtr/",
+      "reason": "no-stock-match",
+      "image": "https://zonecampus.ca/wp-content/uploads/2026/12/Manifestion-2012-fiche-36-redim.jpg"
+    },
+    {
+      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
+      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 23 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/23/bulletins-la-pige-radio-23-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-23-novembre",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
-      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "title": "Huîtres, drogues et les tournants de la vie",
+      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Charles Brunet fait salle comble à l’UdeS",
+      "link": "https://lecollectif.ca/a-la-une/charles-brunet-fait-salle-comble-a-ludes/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/12/CULTURE_charles-brunet_Source-Site-Web-Charles-Brunet.png"
     }
   ]
 }
