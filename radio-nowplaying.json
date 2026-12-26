@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:07:18.062Z",
+  "updatedAt": "2026-12-26T12:07:18.433Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T11:06:48.823Z"
+      "checkedAt": "2026-12-26T12:06:41.209Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T11:06:50.193Z"
+      "checkedAt": "2026-12-26T12:06:42.323Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,21 +74,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T11:06:53.104Z"
+      "checkedAt": "2026-12-26T12:06:44.661Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "World-Up'",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "06:00",
         "end": "09:00",
         "url": "http://www.cjlo.com/shows/world-up"
       },
       "next": {
         "title": "The Live Wire Show",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "09:00",
         "end": "10:00",
         "url": "http://www.cjlo.com/shows/the-live-wire-show"
@@ -96,12 +96,12 @@
       "track": "",
       "showTitle": "World-Up'",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T11:07:07.717Z"
+      "checkedAt": "2026-12-26T12:07:08.565Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-26T11:07:08.589Z"
+      "checkedAt": "2026-12-26T12:07:09.594Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Olivier Madore-Millette - Shaky Charlotte",
+      "track": "Julien Baker - Hound",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-26T11:07:17.711Z"
+      "checkedAt": "2026-12-26T12:07:18.082Z"
     }
   }
 }
