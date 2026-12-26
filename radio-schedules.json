@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:22:27.115Z",
+  "updatedAt": "2026-12-26T15:27:48.154Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -7,7 +7,7 @@
         {
           "day": 0,
           "start": "09:30",
-          "end": "10:30",
+          "end": "11:00",
           "title": "Palmarès CHYZ",
           "url": "https://chyz.ca/emission/palmares-chyz/"
         },
@@ -24,13 +24,6 @@
           "end": "16:00",
           "title": "Radio Futura",
           "url": "https://chyz.ca/emission/radio-futura/"
-        },
-        {
-          "day": 0,
-          "start": "16:30",
-          "end": "18:30",
-          "title": "Le Monde d'Erik Arsenault - 10 ans",
-          "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
         },
         {
           "day": 1,
@@ -55,17 +48,10 @@
         },
         {
           "day": 2,
-          "start": "14:00",
-          "end": "15:00",
-          "title": "Émission (presque) sérieuse",
-          "url": "https://chyz.ca/emission/emission-presque-serieuse/"
-        },
-        {
-          "day": 2,
           "start": "16:00",
           "end": "17:30",
-          "title": "Chéri.e, j'arrive!",
-          "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+          "title": "Chéri.e, l'année est finie!",
+          "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
         },
         {
           "day": 2,
@@ -73,6 +59,13 @@
           "end": "18:30",
           "title": "Les Arshitechs du Son",
           "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+        },
+        {
+          "day": 2,
+          "start": "22:30",
+          "end": "00:00",
+          "title": "Nocturne",
+          "url": "https://chyz.ca/emission/nocturne/"
         },
         {
           "day": 3,
@@ -85,8 +78,8 @@
           "day": 3,
           "start": "16:00",
           "end": "17:30",
-          "title": "Chéri.e, j'arrive!",
-          "url": "https://chyz.ca/emission/cheri-e-jarrive/"
+          "title": "Chéri.e, l'année est finie!",
+          "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
         },
         {
           "day": 3,
@@ -96,32 +89,11 @@
           "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
         },
         {
-          "day": 3,
-          "start": "18:45",
-          "end": "21:30",
-          "title": "Remparts de Québec",
-          "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
-        },
-        {
-          "day": 3,
-          "start": "22:30",
-          "end": "00:00",
-          "title": "Nocturne",
-          "url": "https://chyz.ca/emission/nocturne/"
-        },
-        {
           "day": 4,
           "start": "08:00",
           "end": "10:00",
           "title": "Jeudi Révolte",
           "url": "https://chyz.ca/emission/jeudi-revolte/"
-        },
-        {
-          "day": 4,
-          "start": "12:00",
-          "end": "13:00",
-          "title": "Les Affamé-es",
-          "url": "https://chyz.ca/emission/les-affame-es/"
         },
         {
           "day": 4,
@@ -139,13 +111,6 @@
         },
         {
           "day": 4,
-          "start": "19:00",
-          "end": "20:00",
-          "title": "3600 secondes d'histoire",
-          "url": "https://chyz.ca/emission/3600-secondes-dhistoire/"
-        },
-        {
-          "day": 4,
           "start": "21:00",
           "end": "22:00",
           "title": "Crooch Control",
@@ -154,16 +119,9 @@
         {
           "day": 5,
           "start": "09:30",
-          "end": "10:30",
+          "end": "11:00",
           "title": "Palmarès CHYZ",
           "url": "https://chyz.ca/emission/palmares-chyz/"
-        },
-        {
-          "day": 5,
-          "start": "14:30",
-          "end": "16:00",
-          "title": "Conduite Antisportive",
-          "url": "https://chyz.ca/emission/conduite-antisportive/"
         },
         {
           "day": 5,
@@ -173,16 +131,9 @@
           "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
         },
         {
-          "day": 5,
-          "start": "18:45",
-          "end": "21:30",
-          "title": "Remparts de Québec",
-          "url": "https://chyz.ca/emission/hockey-des-remparts-de-quebec/"
-        },
-        {
           "day": 6,
           "start": "09:30",
-          "end": "10:30",
+          "end": "11:00",
           "title": "Palmarès CHYZ",
           "url": "https://chyz.ca/emission/palmares-chyz/"
         },
@@ -195,30 +146,28 @@
         },
         {
           "day": 6,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Un Samedi d'Ici",
+          "url": "https://chyz.ca/emission/un-samedi-dici/"
+        },
+        {
+          "day": 6,
           "start": "13:00",
           "end": "16:00",
           "title": "Radio Futura",
           "url": "https://chyz.ca/emission/radio-futura/"
-        },
-        {
-          "day": 6,
-          "start": "16:30",
-          "end": "18:30",
-          "title": "Le Monde d'Erik Arsenault - 10 ans",
-          "url": "https://chyz.ca/emission/le-monde-derik-arsenault-10-ans/"
         }
       ],
       "sources": [
         "chyz:https://chyz.ca/horaire/"
       ],
-      "checkedAt": "2026-12-21T12:47:06.489Z",
+      "checkedAt": "2026-12-26T15:27:48.154Z",
       "verifiedWeekOf": "2026-12-21",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "coveragePercent": 27,
-      "unverified": true,
-      "retainedReason": "source-collapsed"
+      "coveragePercent": 20
     },
     "cism": {
       "grid": [
@@ -989,9 +938,9 @@
       "sources": [
         "cism:https://cism893.ca/grille-horaire/"
       ],
-      "checkedAt": "2026-12-25T22:22:27.115Z",
+      "checkedAt": "2026-12-26T15:27:48.154Z",
       "verifiedWeekOf": "2026-12-21",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "cism",
       "name": "CISM 89,3",
       "coveragePercent": 100
@@ -1608,9 +1557,9 @@
       "sources": [
         "airtime:https://ckut.airtime.pro"
       ],
-      "checkedAt": "2026-12-25T22:22:27.115Z",
+      "checkedAt": "2026-12-26T15:27:48.154Z",
       "verifiedWeekOf": "2026-12-21",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "ckut",
       "name": "CKUT 90,3",
       "coveragePercent": 100
@@ -2468,9 +2417,9 @@
       "sources": [
         "cjlo:https://www.cjlo.com/schedule/"
       ],
-      "checkedAt": "2026-12-25T22:22:27.115Z",
+      "checkedAt": "2026-12-26T15:27:48.154Z",
       "verifiedWeekOf": "2026-12-21",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "coveragePercent": 100
@@ -2866,9 +2815,9 @@
         "cfak:https://www.cfak.ca/programmation/",
         "published-page-data:https://www.cfak.ca/_nuxt/static/1797717188/programmation/payload.js"
       ],
-      "checkedAt": "2026-12-25T22:22:27.115Z",
+      "checkedAt": "2026-12-26T15:27:48.154Z",
       "verifiedWeekOf": "2026-12-21",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "cfak",
       "name": "CFAK 88,3",
       "coveragePercent": 58
@@ -3070,7 +3019,7 @@
       ],
       "checkedAt": "2026-12-21T01:52:04.841Z",
       "verifiedWeekOf": "2026-12-14",
-      "attemptedAt": "2026-12-25T22:22:27.115Z",
+      "attemptedAt": "2026-12-26T15:27:48.154Z",
       "id": "choq",
       "name": "CHOQ.ca",
       "coveragePercent": 16,
