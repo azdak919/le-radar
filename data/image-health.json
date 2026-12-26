@@ -1,12 +1,24 @@
 {
-  "at": "2026-12-26T12:39:59.554Z",
+  "at": "2026-12-26T14:27:02.031Z",
   "cards": 1462,
-  "probedCards": 150,
-  "queueDeferred": 10,
-  "urls": 139,
-  "broken": 1,
-  "repaired": 1,
+  "probedCards": 19,
+  "queueDeferred": 0,
+  "urls": 12,
+  "broken": 7,
+  "repaired": 2,
   "items": [
+    {
+      "source": "La Pige",
+      "title": "Live Nation, le géant américain qui s’impose au Québec",
+      "link": "https://lapige.atmjonquiere.com/2026/12/15/live-nation-le-geant-americain-qui-simpose-au-quebec/?utm_source=rss&utm_medium=rss&utm_campaign=live-nation-le-geant-americain-qui-simpose-au-quebec",
+      "field": "stockImage",
+      "variant": "",
+      "url": "https://live.staticflickr.com/5181/5637742306_9a17ca67f5_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
+    },
     {
       "source": "The Campus",
       "title": "Battling Adversity",
@@ -18,6 +30,61 @@
       "type": "text/html",
       "transient": false,
       "repaired": true
+    },
+    {
+      "source": "La Pige",
+      "title": "Le golf a la cote chez les jeunes du Saguenay-Lac-Saint-Jean",
+      "link": "https://lapige.atmjonquiere.com/2026/09/08/le-golf-a-la-cote-chez-les-jeunes-du-saguenay-lac-saint-jean",
+      "field": "image",
+      "variant": "",
+      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/golf1.jpg",
+      "status": 415,
+      "type": "text/html",
+      "transient": true
+    },
+    {
+      "source": "La Pige",
+      "title": "Pression des pairs : l’élément déclencheur du vandalisme chez les jeunes",
+      "link": "https://lapige.atmjonquiere.com/2026/09/08/pression-des-pairs-lelement-declencheur-du-vandalisme-chez-les-jeunes",
+      "field": "image",
+      "variant": "",
+      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/09/Image-2.jpg",
+      "status": 415,
+      "type": "text/html",
+      "transient": true
+    },
+    {
+      "source": "The Tribune",
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "link": "https://thetribune.ca/opinion/commentary/clear-bags-a-simple-remedy-for-montreals-lacklustre-composting-habits-08092026/",
+      "field": "image",
+      "variant": "",
+      "url": "https://thetribune.ca/wp-content/uploads/2026/09/OP-2-Holden-Callif-scaled.jpg",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "The Tribune",
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "link": "https://thetribune.ca/opinion/metas-18-billion-usd-settlement-is-just-loose-change08092026/",
+      "field": "image",
+      "variant": "",
+      "url": "https://thetribune.ca/wp-content/uploads/2026/09/OP-1-Gwen-Heffernan-e1788833430898.png",
+      "status": 415,
+      "type": "",
+      "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "Les conditions en psychiatrie",
+      "link": "https://lecollectif.ca/societe/les-conditions-en-psychiatrie",
+      "field": "image",
+      "variant": "",
+      "url": "https://lecollectif.ca/wp-content/uploads/2026/08/SOCIETE_Psychiatrie_SourceIStockPhoto.png",
+      "status": 415,
+      "type": "",
+      "transient": true
     }
   ]
 }
