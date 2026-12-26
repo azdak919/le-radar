@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:58:12.077Z",
+  "updatedAt": "2026-12-26T00:53:38.950Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,73 +27,74 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T23:57:45.774Z"
+      "checkedAt": "2026-12-26T00:53:01.794Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix électro",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/mix-electro"
-      },
-      "next": {
         "title": "Rave de nuit",
         "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "https://cism893.ca/emissions/rave-de-nuit"
       },
+      "next": {
+        "title": "Le 120e parallèle (reprise)",
+        "source": "schedule",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
+      },
       "track": "",
-      "showTitle": "Mix électro",
+      "showTitle": "Rave de nuit",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T23:57:58.863Z"
+      "checkedAt": "2026-12-26T00:53:14.938Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Café",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "Listening to Latin America: Blanca-Victoria",
         "source": "api-live",
         "start": "19:00",
         "end": "20:00"
       },
+      "next": {
+        "title": "Macondo",
+        "source": "api-live",
+        "start": "20:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Café",
+      "showTitle": "Listening to Latin America: Blanca-Victoria",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T23:58:00.961Z"
+      "checkedAt": "2026-12-26T00:53:17.237Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "The Go-Go Radio Magic Show",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "18:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
       "next": {
         "title": "El Encuentro Latino",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "20:00",
         "end": "21:00",
         "url": "http://www.cjlo.com/shows/el-encuentro-latino"
@@ -101,50 +102,44 @@
       "track": "",
       "showTitle": "The Go-Go Radio Magic Show",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T23:58:02.658Z"
+      "checkedAt": "2026-12-26T00:53:29.091Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "La Récréation",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/la-recreation"
-      },
-      "next": {
         "title": "Enfin vendredi",
         "source": "schedule-live",
         "start": "19:00",
         "end": "20:59",
         "url": "https://www.cfak.ca/balados/enfin-vendredi"
       },
+      "next": {
+        "title": "Mangue, Goyave et Reggae",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+      },
       "track": "",
-      "showTitle": "La Récréation",
+      "showTitle": "Enfin vendredi",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-25T23:58:03.969Z"
+      "checkedAt": "2026-12-26T00:53:30.172Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://www.choq.ca/balados/palmareschoq"
-      },
+      "current": null,
       "next": {
         "title": "Podcast Nomade: L'art de se rencontrer",
         "source": "schedule",
@@ -152,8 +147,8 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Starcleaner Reunion - Weather Instrument",
-      "showTitle": "Palmarès CHOQ.ca",
+      "track": "Glade Leclerc - Tour",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -163,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-25T23:58:11.726Z"
+      "checkedAt": "2026-12-26T00:53:38.599Z"
     }
   }
 }
