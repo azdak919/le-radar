@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-26T02:09:07.147Z",
+  "at": "2026-12-26T02:19:03.846Z",
   "cards": 1462,
-  "probedCards": 97,
+  "probedCards": 70,
   "queueDeferred": 0,
-  "urls": 88,
-  "broken": 76,
-  "repaired": 2,
+  "urls": 69,
+  "broken": 63,
+  "repaired": 3,
   "items": [
     {
       "source": "Quartier Libre",
@@ -21,14 +21,15 @@
     },
     {
       "source": "La Pige",
-      "title": "Mal à l’épaule, mal au dos : et si c’était votre travail ?",
-      "link": "https://lapige.atmjonquiere.com/2026/11/13/mal-a-lepaule-mal-au-dos-et-si-cetait-votre-travail",
-      "field": "image",
+      "title": "Saguenay vers des infrastructures durables",
+      "link": "https://lapige.atmjonquiere.com/2026/11/13/saguenay-vers-des-infrastructures-durables/?utm_source=rss&utm_medium=rss&utm_campaign=saguenay-vers-des-infrastructures-durables",
+      "field": "stockImage",
       "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/illustration_sst_sans_personne-scaled.png",
-      "status": 415,
+      "url": "https://live.staticflickr.com/472/19873557183_dabab21fd3_b.jpg",
+      "status": 403,
       "type": "text/html",
-      "transient": true
+      "transient": false,
+      "repaired": true
     },
     {
       "source": "Montréal Campus",
@@ -493,127 +494,6 @@
       "transient": true
     },
     {
-      "source": "Quartier Libre",
-      "title": "Faire campagne entre deux cours",
-      "link": "https://quartierlibre.ca/faire-campagne-entre-deux-cours",
-      "field": "image",
-      "variant": "",
-      "url": "https://quartierlibre.ca/wp-content/uploads/2026/10/IMG_1198-3.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "Le Collectif",
-      "title": "Expo World Press Photo : le monde vu par les photojournalistes",
-      "link": "https://lecollectif.ca/a-la-une/expo-world-press-photo-le-monde-vu-par-les-photojournalistes",
-      "field": "image",
-      "variant": "",
-      "url": "https://lecollectif.ca/wp-content/uploads/2026/10/IMG_8146.jpeg",
-      "status": 415,
-      "type": "",
-      "transient": true
-    },
-    {
-      "source": "Quartier Libre",
-      "title": "Que pensent les jeunes souverainistes du positionnement politique du Parti québécois ?",
-      "link": "https://quartierlibre.ca/les-jeunes-souverainistes-et-le-pq",
-      "field": "image",
-      "variant": "",
-      "url": "https://quartierlibre.ca/wp-content/uploads/2026/10/073_Grand_Debat_des_Chefs_Noovo_2026.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "De la rue aux égouts : le parcours de l’eau",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/de-la-rue-aux-egouts-le-parcours-de-leau",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Image-1-scaled.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "Beauté sur mesure, à quel prix?",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/beaute-sur-mesure-a-quel-prix",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/photo-seringue-cabinet-ethethique.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "La Ligue Frontière à Saguenay: un dossier fermé",
-      "link": "https://lapige.atmjonquiere.com/2026/10/08/la-ligue-frontiere-a-saguenay-un-dossier-ferme",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/shared-image.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "Gardes du corps des politiciens : les « gardiens de la démocratie »",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/gardes-du-corps-des-politiciens-les-gardiens-de-la-democratie",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_0339-scaled.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "On a fait du pouce entre Jonquière et Chicoutimi",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/on-a-fait-du-pouce-entre-jonquiere-et-chicoutimi",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/good-scaled.jpeg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "Le bijou, accessoire de mode pour hommes",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/le-bijou-accessoire-de-mode-pour-hommes",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Image.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "Spectacles de drones: raconter l’histoire dans le ciel",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/des-histoires-aeriennes",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/IMG_20261002_143205262_HDR-scaled.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Pige",
-      "title": "Quand les sociétés définissent l’âge adulte",
-      "link": "https://lapige.atmjonquiere.com/2026/10/07/quand-les-societes-definissent-lage-adulte",
-      "field": "image",
-      "variant": "",
-      "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/DSC03225.jpg",
-      "status": 415,
-      "type": "text/html",
-      "transient": true
-    },
-    {
       "source": "La Pige",
       "title": "De l’aide 100% pour les hommes au Lac-Saint-Jean",
       "link": "https://lapige.atmjonquiere.com/2026/10/07/de-laide-100-pour-les-hommes-au-lac-saint-jean",
@@ -814,33 +694,11 @@
     },
     {
       "source": "The Tribune",
-      "title": "Tricky transitions: How Mc Gillians are adjusting to a new semester",
-      "link": "https://thetribune.ca/student-life/tricky-transitions-how-mcgillians-are-adjusting-to-a-new-semester-08092026/",
-      "field": "image",
-      "variant": "",
-      "url": "https://thetribune.ca/wp-content/uploads/2026/09/SL2-EMIKO-KAMIYA-scaled.jpg",
-      "status": 415,
-      "type": "",
-      "transient": true
-    },
-    {
-      "source": "The Tribune",
       "title": "AMNAS challenges McGill at the Tribunal administratif du travail",
       "link": "https://thetribune.ca/news/amnas-challenges-mcgill-at-the-tribunal-administratif-du-travail-08092026/",
       "field": "image",
       "variant": "",
       "url": "https://thetribune.ca/wp-content/uploads/2026/09/News-2-Claire-McCallum-scaled.jpg",
-      "status": 415,
-      "type": "",
-      "transient": true
-    },
-    {
-      "source": "The Tribune",
-      "title": "McGill security required to wear recognizable badges per new policy",
-      "link": "https://thetribune.ca/news/mcgill-security-required-to-wear-identifiable-recognizable-badges-per-new-policy-08092026/",
-      "field": "image",
-      "variant": "",
-      "url": "https://thetribune.ca/wp-content/uploads/2026/09/Zoe-Lee-news-1-1000x600.png",
       "status": 415,
       "type": "",
       "transient": true
