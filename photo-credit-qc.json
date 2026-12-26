@@ -1,15 +1,93 @@
 {
-  "updated": "2026-12-26T02:19:42.814Z",
+  "updated": "2026-12-26T03:46:54.409Z",
   "total": 1462,
-  "withImage": 1207,
-  "withCredit": 1207,
-  "cited": 842,
-  "pending": 234,
+  "withImage": 1222,
+  "withCredit": 1222,
+  "cited": 850,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
-  "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "checked": 20,
+  "updatedCount": 11,
+  "citedNew": 8,
+  "fallbackNew": 12,
+  "samples": [
+    {
+      "title": "Critique d’ALTER*EG*O : «Aimer quelqu’un, c’est apprendre à le laisser partir»",
+      "source": "Montréal Campus",
+      "credit": "Photo : Tam Photography",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Vivre de sa passion : le bonheur à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Emily Gan",
+      "cited": true,
+      "method": "wp-media-iptc"
+    },
+    {
+      "title": "Chronique : Plus d’hommes bi à l’écran svp!",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "Critique de Villeneuve : l’ascension d’une légende",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "L’évaluation de l’enseignement reste-t-elle lettre morte?",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fanny Lécaudé",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "La Victoire de Montréal surprise à Boston",
+      "source": "Le Collectif",
+      "credit": "Photo : LPHF",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Danse heels Prendre sa place depuis ses talons hauts",
+      "source": "Montréal Campus",
+      "credit": "Photo : Zélia Letullier",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Reading the static and exploring long COVID’s impact on the brain’s electrical rhythm",
+      "source": "The Tribune",
+      "credit": "Photo : Lilly Guilbeault",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Tricky transitions: How Mc Gillians are adjusting to a new semester",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "McGill security required to wear recognizable badges per new policy",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
