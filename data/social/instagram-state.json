@@ -5,7 +5,7 @@
   "manual": true,
   "republish": false
  },
- "halted": false,
+ "halted": true,
  "retry": false,
  "sent": {
   "une:2026-11-22:soir": {
@@ -540,5 +540,11 @@
    "format": "une",
    "id": "6b2e67452b0a871074cfc598"
   }
+ },
+ "halt": {
+  "at": "2026-12-26T00:48:39.578Z",
+  "reason": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
+  "slotId": "soir",
+  "format": "revue"
  }
 }
