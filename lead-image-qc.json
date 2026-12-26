@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-26T15:48:35.366Z",
+  "updated": "2026-12-26T17:09:18.069Z",
   "total": 1462,
-  "withPhoto": 1277,
-  "withStock": 150,
+  "withPhoto": 1279,
+  "withStock": 149,
   "withCampusBank": 127,
-  "fullyCovered": 1392,
+  "fullyCovered": 1393,
   "leadReadyPhotos": 1310,
-  "pageScraped": 17,
-  "photosRecovered": 17,
+  "pageScraped": 12,
+  "photosRecovered": 12,
   "imagesCleared": 0,
   "stockSearches": 6,
-  "stockFound": 17,
-  "campusBankFound": 15,
+  "stockFound": 18,
+  "campusBankFound": 17,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -23,18 +29,6 @@
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Belonging is not something we have to earn",
-      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
-    },
-    {
-      "title": "One more year in purple for Gabrielle Santerre",
-      "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -49,6 +43,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "One more year in purple for Gabrielle Santerre",
+      "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
