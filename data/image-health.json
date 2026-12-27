@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-26T23:51:04.100Z",
+  "at": "2026-12-27T01:09:42.633Z",
   "cards": 1476,
-  "probedCards": 27,
-  "queueDeferred": 0,
-  "urls": 28,
-  "broken": 26,
-  "repaired": 1,
+  "probedCards": 150,
+  "queueDeferred": 147,
+  "urls": 140,
+  "broken": 24,
+  "repaired": 2,
   "items": [
     {
       "source": "Montréal Campus",
@@ -39,6 +39,18 @@
       "status": 415,
       "type": "",
       "transient": true
+    },
+    {
+      "source": "Le Collectif",
+      "title": "De l’UdeS à la Cour suprême, le parcours d’Anne-Frédérique Girard",
+      "link": "https://lecollectif.ca/campus/de-ludes-a-la-cour-supreme-le-parcours-danne-frederique-girard/",
+      "field": "stockImage",
+      "variant": "",
+      "url": "https://live.staticflickr.com/4305/35853274822_1acc476bc5_b.jpg",
+      "status": 403,
+      "type": "text/html",
+      "transient": false,
+      "repaired": true
     },
     {
       "source": "Le Collectif",
@@ -82,17 +94,6 @@
       "url": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_1672-scaled.jpg",
       "status": 415,
       "type": "text/html",
-      "transient": true
-    },
-    {
-      "source": "La Griffe",
-      "title": "Nouveau Hunger Games : une préquelle à la hauteur ?",
-      "link": "https://journallagriffe.ca/2026/12/nouveau-hunger-games-une-prequelle-a-la-hauteur/",
-      "field": "image",
-      "variant": "",
-      "url": "https://journallagriffe.ca/wp-content/uploads/2026/12/3e8d0495-33c2-47b2-bb48-90499bd431b5.jpg",
-      "status": 0,
-      "type": "",
       "transient": true
     },
     {
@@ -257,28 +258,6 @@
       "variant": "",
       "url": "https://montrealcampus.ca/wp-content/uploads/2026/10/ContratAmazon_Fanny.png",
       "status": 415,
-      "type": "",
-      "transient": true
-    },
-    {
-      "source": "La Griffe",
-      "title": "Un changement d’aile qui pourrait faire s’envoler les Griffons du Cégep de l’Outaouais",
-      "link": "https://journallagriffe.ca/2026/10/un-changement-daile-qui-pourrait-faire-senvoler-les-griffons-du-cegep-de-loutaouais/",
-      "field": "image",
-      "variant": "",
-      "url": "https://journallagriffe.ca/wp-content/uploads/2026/10/Image1-1.png",
-      "status": 0,
-      "type": "",
-      "transient": true
-    },
-    {
-      "source": "La Griffe",
-      "title": "Grabuge au Minotaure avec Have No Heroes et Fair Do’S",
-      "link": "https://journallagriffe.ca/2026/10/grabuge-au-minotaure-avec-have-no-heroes-et-fair-dos/",
-      "field": "image",
-      "variant": "",
-      "url": "https://journallagriffe.ca/wp-content/uploads/2026/10/Thomas1.jpg",
-      "status": 0,
       "type": "",
       "transient": true
     },

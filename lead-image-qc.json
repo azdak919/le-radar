@@ -1,22 +1,28 @@
 {
-  "updated": "2026-12-26T23:50:38.950Z",
+  "updated": "2026-12-27T01:09:05.814Z",
   "total": 1476,
   "withPhoto": 1230,
   "withStock": 157,
   "withCampusBank": 129,
   "fullyCovered": 1351,
-  "leadReadyPhotos": 1262,
+  "leadReadyPhotos": 1260,
   "pageScraped": 1,
   "photosRecovered": 1,
   "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 15,
-  "campusBankFound": 14,
+  "stockSearches": 14,
+  "stockFound": 16,
+  "campusBankFound": 15,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "La série de victoires des Sags s’arrête à trois",
-      "link": "https://lapige.atmjonquiere.com/2026/11/09/la-serie-de-victoires-des-sags-sarrete-a-trois",
+      "title": "Le recours à l’aide alimentaire atteint un niveau record au Québec",
+      "link": "https://lapige.atmjonquiere.com/2026/11/01/le-recours-a-laide-alimentaire-atteint-un-niveau-record-au-quebec",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Étudier en histoire, mais travailler dans un autre domaine ?",
+      "link": "https://quartierlibre.ca/etudier-en-histoire-travailler-ailleurs",
       "reason": "no-stock-match",
       "image": null
     },
@@ -33,22 +39,52 @@
       "image": null
     },
     {
+      "title": "Concordia University could be complicit in human rights violations if its research is used to “crack down on human rights,” Human Rights Watch Asia director says",
+      "link": "https://theconcordian.com/2026/11/concordia-complicit-in-human-rights-violations-watchdog-says/",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Henry_F._Hall_Building_10.jpg"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
+      "title": "Quand la neurodiversité s’épanouit au travail",
+      "link": "https://montrealcampus.ca/2026/10/30/quand-la-neurodiversite-sepanouit-au-travail/",
+      "reason": "no-stock-match",
+      "image": "https://montrealcampus.ca/wp-content/uploads/2026/10/neurodiversite-au-travail-Maud-Amoretti.jpg"
+    },
+    {
+      "title": "Guillaume Lavoie : un geste de cœur pour sa région",
+      "link": "https://lapige.atmjonquiere.com/2026/10/29/guillaume-lavoie-un-geste-de-coeur-pour-sa-region",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/Photo-Guillaume-Lavoie.png"
+    },
+    {
+      "title": "Intelligence artificielle et sport, pas toujours un mariage parfait",
+      "link": "https://lecollectif.ca/sports-et-bien-etre/intelligence-artificielle-et-sport-pas-toujours-un-mariage-parfait/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SPORT-Intelligence_artificielle_et_sport_pas_toujours_un_mariage_parfait-Credit-James-Fearn-–-Getty-Images.jpg"
+    },
+    {
+      "title": "« En direct de l’univers » : les billets gratuits offerts le 30 octobre",
+      "link": "https://lapige.atmjonquiere.com/2026/10/28/en-direct-de-lunivers-les-billets-gratuits-offerts-le-30-octobre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/en-direct-de-lunivers.avif"
+    },
+    {
+      "title": "La « vie de rêve » de directeur artistique de l’Opéra de Montréal",
+      "link": "https://montrealcampus.ca/2026/10/27/la-vie-de-reve-de-directeur-artistique-de-lopera-de-montreal",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/UQAM-Judith-Jasmin.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletins La Pige radio 9 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/09/bulletins-la-pige-radio-9-novembre",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }
