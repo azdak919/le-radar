@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:56:15.058Z",
+  "checkedAt": "2026-12-27T02:30:04.372Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
@@ -7,37 +7,22 @@
     "stable": 4,
     "drift": [],
     "overhaul": [
-      "chyz",
       "choq"
     ],
-    "unreachable": []
+    "unreachable": [
+      "cjlo"
+    ]
   },
   "stations": [
     {
       "id": "chyz",
-      "published": 29,
-      "fresh": 21,
-      "added": [
-        "mar 16:00–17:30 Chéri.e, l'année est finie!",
-        "mar 22:30–00:00 Nocturne",
-        "mer 16:00–17:30 Chéri.e, l'année est finie!"
-      ],
-      "removed": [
-        "dim 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans",
-        "mar 14:00–15:00 Émission (presque) sérieuse",
-        "mar 16:00–17:30 Chéri.e, j'arrive!",
-        "mer 16:00–17:30 Chéri.e, j'arrive!",
-        "mer 18:45–21:30 Remparts de Québec",
-        "mer 22:30–00:00 Nocturne",
-        "jeu 12:00–13:00 Les Affamé-es",
-        "jeu 19:00–20:00 3600 secondes d'histoire",
-        "ven 14:30–16:00 Conduite Antisportive",
-        "ven 18:45–21:30 Remparts de Québec",
-        "sam 16:30–18:30 Le Monde d'Erik Arsenault - 10 ans"
-      ],
-      "changed": 14,
-      "ratio": 0.483,
-      "status": "overhaul"
+      "published": 22,
+      "fresh": 22,
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "cism",
@@ -62,12 +47,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 121,
+      "fresh": 0,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "stable"
+      "status": "unreachable"
     },
     {
       "id": "cfak",
