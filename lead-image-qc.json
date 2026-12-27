@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-27T20:11:40.581Z",
+  "updated": "2026-12-27T20:23:08.260Z",
   "total": 1463,
-  "withPhoto": 1211,
-  "withStock": 146,
-  "withCampusBank": 128,
-  "fullyCovered": 1327,
-  "leadReadyPhotos": 1265,
-  "pageScraped": 38,
-  "photosRecovered": 38,
+  "withPhoto": 1223,
+  "withStock": 144,
+  "withCampusBank": 127,
+  "fullyCovered": 1337,
+  "leadReadyPhotos": 1275,
+  "pageScraped": 17,
+  "photosRecovered": 17,
   "imagesCleared": 0,
-  "stockSearches": 9,
-  "stockFound": 19,
-  "campusBankFound": 17,
+  "stockSearches": 5,
+  "stockFound": 15,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
-    {
-      "title": "Editorial: The Link wants you to go vote!",
-      "link": "https://thelinknewspaper.ca/article/16412",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Editorial: Welcome to Concordia University",
-      "link": "https://thelinknewspaper.ca/article/16365",
-      "reason": "no-stock-match",
-      "image": null
-    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -55,18 +43,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "What we liked this summer break",
-      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
-    },
-    {
-      "title": "Belonging is not something we have to earn",
-      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
-      "reason": "no-stock-match",
-      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
     }
   ]
 }
