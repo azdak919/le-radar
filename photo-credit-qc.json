@@ -1,15 +1,79 @@
 {
-  "updated": "2026-12-27T04:08:43.214Z",
+  "updated": "2026-12-27T06:04:00.814Z",
   "total": 1476,
-  "withImage": 1277,
-  "withCredit": 1277,
-  "cited": 888,
-  "pending": 257,
+  "withImage": 1293,
+  "withCredit": 1293,
+  "cited": 897,
+  "pending": 263,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 9,
+  "citedNew": 6,
+  "fallbackNew": 54,
+  "samples": [
+    {
+      "title": "Critique d’ALTER*EG*O : «Aimer quelqu’un, c’est apprendre à le laisser partir»",
+      "source": "Montréal Campus",
+      "credit": "Photo : Tam Photography",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Vivre de sa passion : le bonheur à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Emily Gan",
+      "cited": true,
+      "method": "wp-media-iptc"
+    },
+    {
+      "title": "Chronique : Plus d’hommes bi à l’écran svp!",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "Critique de Villeneuve : l’ascension d’une légende",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "La Victoire de Montréal surprise à Boston",
+      "source": "Le Collectif",
+      "credit": "Photo : LPHF",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Reading the static and exploring long COVID’s impact on the brain’s electrical rhythm",
+      "source": "The Tribune",
+      "credit": "Photo : Lilly Guilbeault",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Tricky transitions: How Mc Gillians are adjusting to a new semester",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "McGill security required to wear recognizable badges per new policy",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
