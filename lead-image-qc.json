@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-27T02:39:10.895Z",
+  "updated": "2026-12-27T02:48:37.537Z",
   "total": 1476,
-  "withPhoto": 1288,
-  "withStock": 148,
+  "withPhoto": 1305,
+  "withStock": 146,
   "withCampusBank": 127,
-  "fullyCovered": 1403,
-  "leadReadyPhotos": 1331,
-  "pageScraped": 39,
-  "photosRecovered": 39,
+  "fullyCovered": 1420,
+  "leadReadyPhotos": 1353,
+  "pageScraped": 26,
+  "photosRecovered": 26,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 16,
-  "campusBankFound": 15,
+  "stockSearches": 8,
+  "stockFound": 23,
+  "campusBankFound": 21,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -23,6 +23,12 @@
     {
       "title": "Are university athletes students first, or employees?",
       "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Stingers men’s soccer team earns first win of the season",
+      "link": "https://theconcordian.com/2026/10/stingers-mens-soccer-first-win",
       "reason": "no-stock-match",
       "image": null
     },
@@ -39,20 +45,14 @@
       "image": null
     },
     {
-      "title": "Reportages radio du 19 octobre 2026",
-      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
-    },
-    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Bulletins de nouvelles La Pige Radio",
-      "link": "https://lapige.atmjonquiere.com/2026/10/19/bulletins-de-nouvelles-la-pige-radio",
+      "title": "Reportages La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
       "reason": "no-stock-match",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
