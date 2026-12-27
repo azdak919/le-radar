@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-27T16:29:04.213Z",
+  "updatedAt": "2026-12-27T18:07:23.621Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Le Ré-Show : Deuxième Service",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "12:00",
-        "url": "https://chyz.ca/emission/le-re-show-deuxieme-service/"
-      },
-      "next": {
         "title": "Radio Futura",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "13:00",
         "end": "16:00",
         "url": "https://chyz.ca/emission/radio-futura/"
       },
+      "next": {
+        "title": "Lundi Indie",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/lundie-indie-playlist-du-matin/"
+      },
       "track": "",
-      "showTitle": "Le Ré-Show : Deuxième Service",
+      "showTitle": "Radio Futura",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:28:40.355Z"
+      "checkedAt": "2026-12-27T18:06:54.400Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Les sirènes",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/les-sirenes"
-      },
-      "next": {
         "title": "Le char de marge",
         "source": "schedule",
         "start": "13:00",
         "end": "15:00",
         "url": "https://cism893.ca/emissions/le-char-de-marge"
       },
+      "next": {
+        "title": "La Grapevine",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/la-grapevine"
+      },
       "track": "",
-      "showTitle": "Les sirènes",
+      "showTitle": "Le char de marge",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:28:41.853Z"
+      "checkedAt": "2026-12-27T18:06:56.000Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Free Kick",
-        "source": "api-live",
-        "start": "11:00",
-        "end": "13:00"
-      },
-      "next": {
         "title": "Modular Systems/Future Classics",
         "source": "api-live",
         "start": "13:00",
         "end": "14:00"
       },
+      "next": {
+        "title": "The Magic Roundabout",
+        "source": "api-live",
+        "start": "14:00",
+        "end": "16:00"
+      },
       "track": "",
-      "showTitle": "Free Kick",
+      "showTitle": "Modular Systems/Future Classics",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,85 +81,80 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:28:45.131Z"
+      "checkedAt": "2026-12-27T18:06:59.026Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Rigged Sessions",
+        "title": "Northern Stagelights",
         "source": "schedule-live",
-        "start": "10:00",
-        "end": "12:00",
-        "url": "http://www.cjlo.com/shows/rigged-sessions"
+        "start": "13:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/northern-stagelights"
       },
       "next": {
-        "title": "Brave Little Emo Girl",
+        "title": "Methods and Madness",
         "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/brave-little-emo-girl"
+        "start": "14:00",
+        "end": "15:00",
+        "url": "http://www.cjlo.com/shows/methods-and-madness"
       },
       "track": "",
-      "showTitle": "Rigged Sessions",
+      "showTitle": "Northern Stagelights",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:28:59.748Z"
+      "checkedAt": "2026-12-27T18:07:13.295Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Remix ta console (En rediffusion)",
-        "source": "schedule-live",
-        "start": "10:00",
-        "end": "11:30",
-        "url": "https://www.cfak.ca/balados/remix-ta-console-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "La Souterraine (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "14:00",
         "end": "14:59",
         "url": "https://www.cfak.ca/balados/souterraine-rediffusion"
       },
       "track": "",
-      "showTitle": "Remix ta console (En rediffusion)",
-      "host": "",
-      "source": "schedule-live",
-      "sources": [
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-27T16:29:01.129Z"
-    },
-    "choq": {
-      "id": "choq",
-      "name": "CHOQ.ca",
-      "current": null,
-      "next": {
-        "title": "OPUS",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "https://www.choq.ca/balados/opus"
-      },
-      "track": "DOMi & JD BECK - PUZZLE PiECES",
       "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-27T18:07:14.653Z"
+    },
+    "choq": {
+      "id": "choq",
+      "name": "CHOQ.ca",
+      "current": null,
+      "next": {
+        "title": "Mutations",
+        "source": "schedule",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "https://www.choq.ca/balados/mutations"
+      },
+      "track": "Satya - Fruits Of My Labor",
+      "showTitle": "",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "api-live",
+        "schedule"
+      ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T16:29:03.863Z"
+      "checkedAt": "2026-12-27T18:07:23.270Z"
     }
   }
 }
