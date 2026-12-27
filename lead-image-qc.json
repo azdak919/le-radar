@@ -1,22 +1,58 @@
 {
-  "updated": "2026-12-27T15:38:39.498Z",
+  "updated": "2026-12-27T16:24:01.263Z",
   "total": 1462,
-  "withPhoto": 1236,
-  "withStock": 144,
-  "withCampusBank": 126,
-  "fullyCovered": 1349,
-  "leadReadyPhotos": 1303,
-  "pageScraped": 23,
-  "photosRecovered": 23,
-  "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 15,
-  "campusBankFound": 13,
+  "withPhoto": 1188,
+  "withStock": 156,
+  "withCampusBank": 134,
+  "fullyCovered": 1314,
+  "leadReadyPhotos": 1259,
+  "pageScraped": 0,
+  "photosRecovered": 0,
+  "imagesCleared": 36,
+  "stockSearches": 51,
+  "stockFound": 25,
+  "campusBankFound": 20,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
-      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
+      "title": "Risquer sa candidature à cause des réseaux sociaux",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/risquer-sa-candidature-a-cause-des-reseaux-sociaux/?utm_source=rss&utm_medium=rss&utm_campaign=risquer-sa-candidature-a-cause-des-reseaux-sociaux",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Quand surpartager sème des embuches",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/quand-surpartager-seme-des-embuches/?utm_source=rss&utm_medium=rss&utm_campaign=quand-surpartager-seme-des-embuches",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Transplant Québec donne une voix aux proches des donneurs",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/transplant-quebec-donne-une-voix-aux-proches-des-donneurs/?utm_source=rss&utm_medium=rss&utm_campaign=transplant-quebec-donne-une-voix-aux-proches-des-donneurs",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Les illustrateurs en danger en raison de l’IA",
+      "link": "https://lapige.atmjonquiere.com/2026/12/15/les-illustrateurs-en-danger-en-raison-de-lia/?utm_source=rss&utm_medium=rss&utm_campaign=les-illustrateurs-en-danger-en-raison-de-lia",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Un futur dans la photographie avec l’IA",
+      "link": "https://lapige.atmjonquiere.com/2026/12/15/un-futur-dans-la-photographie-avec-lia/?utm_source=rss&utm_medium=rss&utm_campaign=un-futur-dans-la-photographie-avec-lia",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Art de la drag La royauté pour tous et toutes!",
+      "link": "https://montrealcampus.ca/2026/12/08/la-royaute-pour-toutes/",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Are university athletes students first, or employees?",
+      "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -27,22 +63,28 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bishop’s at the John Molson Sports Marketing Conference",
-      "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
+      "title": "La « vanlife » disponible au Saguenay",
+      "link": "https://lapige.atmjonquiere.com/2026/12/04/la-vanlife-disponible-au-saguenay/?utm_source=rss&utm_medium=rss&utm_campaign=la-vanlife-disponible-au-saguenay",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Are university athletes students first, or employees?",
-      "link": "https://thebucampus.ca/2026/12/07/are-university-athletes-students-first-or-employees/",
+      "title": "Détournement cognitif médical en santé mentale envers les femmes : l’avis de spécialistes dans le domaine",
+      "link": "https://quartierlibre.ca/detournement-cognitif-sante-mentale-femmes-specialistes-gaslighting/",
       "reason": "no-stock-match",
       "image": null
+    },
+    {
+      "title": "Cinéma Le pari coûteux de réaliser avec l’IA",
+      "link": "https://montrealcampus.ca/2026/12/15/le-pari-couteux-de-realiser-avec-lia/",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG"
+    },
+    {
+      "title": "Les vagues de Montréal font des adeptes",
+      "link": "https://montrealcampus.ca/2026/12/09/les-vagues-de-montreal-font-des-adeptes/",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pavillon_Judith-Jasmin_UQAM_08.JPG"
     }
   ]
 }
