@@ -963,7 +963,7 @@
   "at": "2026-12-27T00:16:07.560Z",
   "nets": {
    "facebook": {
-    "attempts": 2,
+    "attempts": 3,
     "failed": true,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
    },
@@ -973,14 +973,18 @@
     "failed": false,
     "dueAt": "2026-12-27T01:30:00.000Z"
    },
-   "bluesky": {},
+   "bluesky": {
+    "at": "2026-12-27T02:06:55.377Z",
+    "id": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n5mk3hzzs623",
+    "failed": false
+   },
    "instagram": {
     "attempts": 3,
     "failed": true,
     "error": "Instagram arrêté après un avertissement ou une erreur Buffer. Aucun réessai."
    },
    "threads": {
-    "attempts": 2,
+    "attempts": 3,
     "failed": true,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
    }
