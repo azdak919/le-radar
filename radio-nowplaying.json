@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:07:28.597Z",
+  "updatedAt": "2026-12-27T20:57:59.484Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T20:06:51.374Z"
+      "checkedAt": "2026-12-27T20:57:30.734Z"
     },
     "cism": {
       "id": "cism",
@@ -55,7 +55,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T20:06:52.671Z"
+      "checkedAt": "2026-12-27T20:57:32.318Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T20:06:55.040Z"
+      "checkedAt": "2026-12-27T20:57:35.071Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Fukubukuro",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/fukubukuro"
       },
       "next": {
         "title": "Grade A Explosives",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/grade-a-explosives"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Fukubukuro",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T20:07:18.863Z"
+      "checkedAt": "2026-12-27T20:57:49.529Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T20:07:19.953Z"
+      "checkedAt": "2026-12-27T20:57:50.713Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "18:00",
         "url": "https://www.choq.ca/balados/mutations"
       },
-      "track": "Navet Confit - encore",
+      "track": "Mac DeMarco - Salad Days",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -154,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T20:07:28.247Z"
+      "checkedAt": "2026-12-27T20:57:59.134Z"
     }
   }
 }
