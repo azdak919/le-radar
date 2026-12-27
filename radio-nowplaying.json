@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:07:19.616Z",
+  "updatedAt": "2026-12-27T12:07:39.798Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T11:06:49.598Z"
+      "checkedAt": "2026-12-27T12:06:58.669Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Genre de bleu",
-        "source": "schedule",
-        "start": "06:00",
-        "end": "07:00",
-        "url": "https://cism893.ca/emissions/genre-de-bleu"
-      },
-      "next": {
         "title": "Par mots et par vaux",
         "source": "schedule",
         "start": "07:00",
         "end": "08:00",
         "url": "https://cism893.ca/emissions/par-mots-et-par-vaux"
       },
+      "next": {
+        "title": "Le 120e parallèle",
+        "source": "schedule",
+        "start": "08:00",
+        "end": "09:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
+      },
       "track": "",
-      "showTitle": "Genre de bleu",
+      "showTitle": "Par mots et par vaux",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T11:06:51.100Z"
+      "checkedAt": "2026-12-27T12:07:00.121Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T11:06:54.543Z"
+      "checkedAt": "2026-12-27T12:07:16.038Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T11:07:08.736Z"
+      "checkedAt": "2026-12-27T12:07:30.170Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +122,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T11:07:09.588Z"
+      "checkedAt": "2026-12-27T12:07:31.061Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +135,7 @@
         "end": "13:00",
         "url": "https://www.choq.ca/balados/opus"
       },
-      "track": "Lex Walton - For Thee I Sing",
+      "track": "The War On Drugs - Who",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -146,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T11:07:19.265Z"
+      "checkedAt": "2026-12-27T12:07:39.447Z"
     }
   }
 }
