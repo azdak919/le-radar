@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:07:31.412Z",
+  "updatedAt": "2026-12-27T07:07:30.843Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T06:06:46.178Z"
+      "checkedAt": "2026-12-27T07:06:49.506Z"
     },
     "cism": {
       "id": "cism",
@@ -48,33 +48,32 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T06:06:59.624Z"
+      "checkedAt": "2026-12-27T07:07:02.627Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "stereOphobic",
-        "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
-      },
-      "next": {
         "title": "Utopia's Paradise",
         "source": "api-live",
         "start": "02:00",
         "end": "06:00"
       },
-      "track": "",
-      "showTitle": "stereOphobic",
+      "next": {
+        "title": "Mind, Soul, & Spirit",
+        "source": "api-live",
+        "start": "06:00",
+        "end": "09:00"
+      },
+      "track": "Utopia",
+      "showTitle": "Utopia's Paradise",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T06:07:02.627Z"
+      "checkedAt": "2026-12-27T07:07:05.049Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +100,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T06:07:17.685Z"
+      "checkedAt": "2026-12-27T07:07:18.639Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +127,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T06:07:19.260Z"
+      "checkedAt": "2026-12-27T07:07:19.505Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +140,7 @@
         "end": "13:00",
         "url": "https://www.choq.ca/balados/opus"
       },
-      "track": "Guhn Twei - Code blanc",
+      "track": "Kaatayra - Caminhos de Agua",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T06:07:31.062Z"
+      "checkedAt": "2026-12-27T07:07:30.493Z"
     }
   }
 }
