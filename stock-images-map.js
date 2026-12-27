@@ -1,10 +1,8 @@
 /* LE RADAR — miroir local des photos de repli Wikimedia (généré).
  * Régénéré par : node scripts/mirror-stock-images.js --update
  * Clé : URL de l'original Commons (sans requête) → vignette 500 px servie par le site. */
-var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/2/20/01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg":"assets/stock-images/57e462cbe5308286.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/f/f4/Pavillon_principal_du_C%C3%A9gep_de_Jonqui%C3%A8re.jpg":"assets/stock-images/5e9a01faf0a39a60.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/9/90/Pavillon_Judith-Jasmin_UQAM_1.jpg":"assets/stock-images/1ba2b6f9d06aca4d.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG":"assets/stock-images/d40f9225945dbe10.jpg",
+var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/9/90/Pavillon_Judith-Jasmin_UQAM_1.jpg":"assets/stock-images/1ba2b6f9d06aca4d.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/2/24/Pavillon_Judith-Jasmin_UQAM_2.jpg":"assets/stock-images/4829bcbe90c60248.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_Alphonse-Marie-Parent_05.jpg":"assets/stock-images/0cd4a52262537f4a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/2/2c/Pavillon_Envirotron_UL_01.jpg":"assets/stock-images/801a58f945524a6f.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/94/UNIVERSIT%C3%89_DE_SHERBROOKE%2C_CAMPUS_LONGUEUIL%2C_QC_-_panoramio_%281%29.jpg":"assets/stock-images/e02c43fbba64df8b.jpg",
@@ -17,7 +15,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/2/20/01
 "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pavillon_Adrien-Pouliot_02.jpg":"assets/stock-images/b5d04c7f47bceb5c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dawson_College_6.jpg":"assets/stock-images/78f3bcaf5b02baf0.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Roddick_Gates_closed%2C_McGill_University%2C_July_17%2C_2024.jpg":"assets/stock-images/3b4417fae26393d1.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a8/McGill_University_downtown_campus_13.JPG":"assets/stock-images/bdfe9b689240959e.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/5/54/McGill_University_downtown_campus_37.JPG":"assets/stock-images/4cea2e251d8ecdca.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/1d/4_McGill_University%2C_Montreal%2CQuebec_2009.jpg":"assets/stock-images/aefcb1ff0c0aec6b.jpg",
@@ -29,6 +27,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/2/20/01
 "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tree_in_a_meadow_at_Universite_Laval.jpg":"assets/stock-images/12e8dcf14099d480.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/9/91/Pav_DesjardinsUL.JPG":"assets/stock-images/a1e23eb180b09002.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/83/Henry_F._Hall_Building_10.jpg":"assets/stock-images/4242d9aea59f4d8b.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/f/f4/Pavillon_principal_du_C%C3%A9gep_de_Jonqui%C3%A8re.jpg":"assets/stock-images/5e9a01faf0a39a60.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a2/Arts_Building%2C_McGill_University.jpg":"assets/stock-images/b1c40d3d6e5097d9.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bishop%27s_University_campus_2011_03.jpg":"assets/stock-images/63fe9495a34b6ccf.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/65/Bishop%27s_University%2C_McGreer_Hall%2C_2600%2C_rue_Coll%C3%A8ge%2C_Sherbrooke_une_partie_des_b%C3%A2timents_avec_le_chevet_de_la_chapelle_11-d.na.civile-78-3500.jpg":"assets/stock-images/5086e7f419a3f54f.jpg",
@@ -136,7 +135,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/2/20/01
 "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pavillon_DKN%2C_Universit%C3%A9_Laval_03.jpg":"assets/stock-images/573487065f7368a2.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pavillon_DKN%2C_Universit%C3%A9_Laval_05.jpg":"assets/stock-images/b5ddec82ff714881.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Pavillon_DKN%2C_Universit%C3%A9_Laval_11.jpg":"assets/stock-images/364c184501fed794.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/2/24/Pavillon_Judith-Jasmin_UQAM_2.jpg":"assets/stock-images/4829bcbe90c60248.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/0/05/Pavillon_Judith-Jasmin_UQAM_17.JPG":"assets/stock-images/d40f9225945dbe10.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/4/46/Pavillon_H.-Biermans-L.-Moraud_01.jpg":"assets/stock-images/edb0c03bd4709c8a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/ea/Pavillons_principal_et_des_humanit%C3%A9s_de_l%27UQAC.JPG":"assets/stock-images/792cafdb106bf9fe.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/12/Pavillon_du_CURAL_sur_le_campus_de_l%27UQAC.JPG":"assets/stock-images/9ef6ccf2517243af.jpg",
@@ -180,5 +179,5 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/2/20/01
 "https://upload.wikimedia.org/wikipedia/commons/c/cb/UQTR_-_Pavillon_Ringuet.JPG":"assets/stock-images/d68ab398358cb544.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/16/Telus_Stadium%2C_Laval_University.jpg":"assets/stock-images/d370becfa12a7952.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/e/e8/Castor_in_Universit%C3%A9_Laval.jpg":"assets/stock-images/0d92e366e1dfaf83.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pavillon_Palasis-Prince%2C_Universit%C3%A9_Laval.jpg":"assets/stock-images/092de80c27d19529.jpg"};
