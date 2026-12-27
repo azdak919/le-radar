@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:07:28.788Z",
+  "updatedAt": "2026-12-27T16:29:04.213Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:06:50.354Z"
+      "checkedAt": "2026-12-27T16:28:40.355Z"
     },
     "cism": {
       "id": "cism",
@@ -55,7 +55,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:06:51.979Z"
+      "checkedAt": "2026-12-27T16:28:41.853Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:06:54.971Z"
+      "checkedAt": "2026-12-27T16:28:45.131Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Rigged Sessions",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "10:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/rigged-sessions"
       },
       "next": {
         "title": "Brave Little Emo Girl",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "12:00",
         "end": "13:00",
         "url": "http://www.cjlo.com/shows/brave-little-emo-girl"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Rigged Sessions",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:07:19.277Z"
+      "checkedAt": "2026-12-27T16:28:59.748Z"
     },
     "cfak": {
       "id": "cfak",
@@ -135,7 +135,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T16:07:20.326Z"
+      "checkedAt": "2026-12-27T16:29:01.129Z"
     },
     "choq": {
       "id": "choq",
@@ -148,7 +148,7 @@
         "end": "13:00",
         "url": "https://www.choq.ca/balados/opus"
       },
-      "track": "Camille Yembe - Rien a feter",
+      "track": "DOMi & JD BECK - PUZZLE PiECES",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -159,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T16:07:28.437Z"
+      "checkedAt": "2026-12-27T16:29:03.863Z"
     }
   }
 }
