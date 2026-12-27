@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:07:38.576Z",
+  "updatedAt": "2026-12-27T20:07:28.597Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,34 +28,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T19:06:59.918Z"
+      "checkedAt": "2026-12-27T20:06:51.374Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le char de marge",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/le-char-de-marge"
-      },
-      "next": {
         "title": "La Grapevine",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "https://cism893.ca/emissions/la-grapevine"
       },
+      "next": {
+        "title": "Le grand repos",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "https://cism893.ca/emissions/le-grand-repos"
+      },
       "track": "",
-      "showTitle": "Le char de marge",
+      "showTitle": "La Grapevine",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T19:07:01.333Z"
+      "checkedAt": "2026-12-27T20:06:52.671Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,61 +81,55 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T19:07:04.009Z"
+      "checkedAt": "2026-12-27T20:06:55.040Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Methods and Madness",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/methods-and-madness"
-      },
-      "next": {
         "title": "Fukubukuro",
         "source": "schedule",
         "start": "15:00",
         "end": "16:00",
         "url": "http://www.cjlo.com/shows/fukubukuro"
       },
+      "next": {
+        "title": "Grade A Explosives",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/grade-a-explosives"
+      },
       "track": "",
-      "showTitle": "Methods and Madness",
+      "showTitle": "Fukubukuro",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T19:07:28.146Z"
+      "checkedAt": "2026-12-27T20:07:18.863Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "La Souterraine (En rediffusion)",
-        "source": "schedule-live",
-        "start": "14:00",
-        "end": "14:59",
-        "url": "https://www.cfak.ca/balados/souterraine-rediffusion"
-      },
+      "current": null,
       "next": {
         "title": "Dichotomie 88.3 (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "20:00",
         "end": "21:59",
         "url": "https://www.cfak.ca/balados/dichotomie-883-rediffusion"
       },
       "track": "",
-      "showTitle": "La Souterraine (En rediffusion)",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-27T19:07:29.096Z"
+      "checkedAt": "2026-12-27T20:07:19.953Z"
     },
     "choq": {
       "id": "choq",
@@ -148,7 +142,7 @@
         "end": "18:00",
         "url": "https://www.choq.ca/balados/mutations"
       },
-      "track": "blesse - (Tragedie)",
+      "track": "Navet Confit - encore",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -160,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-27T19:07:38.226Z"
+      "checkedAt": "2026-12-27T20:07:28.247Z"
     }
   }
 }
