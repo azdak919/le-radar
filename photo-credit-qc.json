@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-27T14:12:46.930Z",
+  "updated": "2026-12-27T14:23:34.810Z",
   "total": 1462,
-  "withImage": 1192,
-  "withCredit": 1192,
-  "cited": 820,
-  "pending": 240,
+  "withImage": 1213,
+  "withCredit": 1213,
+  "cited": 838,
+  "pending": 244,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 5,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un Noël sans débat politique, ça existe ?",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Frédéric Deligne",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "source": "The Tribune",
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "The five stages of back-to-school grief: How to be cheap while you grieve",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
