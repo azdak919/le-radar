@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T17:37:51.357Z",
-  "total": 1463,
+  "updated": "2026-12-28T18:09:50.320Z",
+  "total": 1464,
   "withImage": 1300,
   "withCredit": 1300,
   "cited": 913,
@@ -8,23 +8,16 @@
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 2,
-  "citedNew": 1,
-  "fallbackNew": 59,
+  "updatedCount": 1,
+  "citedNew": 2,
+  "fallbackNew": 58,
   "samples": [
     {
-      "title": "Le Marathon Beneva 2026 porté par la foule montréalaise",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
-    },
-    {
-      "title": "IA : que fait réellement l’institut Mila ?",
-      "source": "Quartier Libre",
-      "credit": "Photo : Quartier Libre",
-      "cited": false,
-      "method": null
+      "title": "Chronique : La barre est haute",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
     }
   ]
 }
