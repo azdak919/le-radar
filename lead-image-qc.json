@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-28T17:10:01.749Z",
+  "updated": "2026-12-28T17:36:16.587Z",
   "total": 1463,
-  "withPhoto": 1305,
+  "withPhoto": 1315,
   "withStock": 141,
   "withCampusBank": 126,
-  "fullyCovered": 1416,
-  "leadReadyPhotos": 1375,
-  "pageScraped": 17,
-  "photosRecovered": 17,
-  "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 14,
-  "campusBankFound": 13,
+  "fullyCovered": 1427,
+  "leadReadyPhotos": 1389,
+  "pageScraped": 23,
+  "photosRecovered": 23,
+  "imagesCleared": 1,
+  "stockSearches": 9,
+  "stockFound": 23,
+  "campusBankFound": 18,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -33,16 +33,40 @@
       "image": null
     },
     {
+      "title": "Queer Language is Queer Resistance",
+      "link": "https://www.mcgilldaily.com/2026/10/queer-language-is-queer-resistance",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Roddick_Gates_%28McGill_University%29_2005-09-02.jpg"
+    },
+    {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Newspaper_Stack_%288582618448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
+      "title": "Plus de 130 jours de manifestation en Albanie",
+      "link": "https://www.delitfrancais.com/2026/10/28/plus-de-130-jours-de-manifestation-en-albanie",
+      "reason": "no-stock-match",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Arts_Building%2C_McGill_University%2C_Aug_31_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
+      "reason": "stock-too-small",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
