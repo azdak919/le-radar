@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-15T02:36:48.925Z",
+  "updated": "2026-12-28T17:13:56.563Z",
   "healthy": true,
   "needsHuman": false,
   "pipeline": [
     {
       "step": "Quebec masthead landscape bank",
       "ok": true,
-      "ms": 269709
+      "ms": 123739
     },
     {
       "step": "Quebec masthead university bank",
       "ok": true,
-      "ms": 43483
+      "ms": 38208
     },
     {
       "step": "Quebec pomo landscape bank",
       "ok": true,
-      "ms": 101422
+      "ms": 107998
     },
     {
       "step": "Quebec nations/Inuit bank (shared)",
       "ok": true,
-      "ms": 92651
+      "ms": 78608
     }
   ],
   "summary": {
@@ -29,46 +29,46 @@
     "news": {
       "active": 21,
       "dead": 0,
-      "stale": 3,
+      "stale": 11,
       "candidates": 5,
-      "articles": 1405,
-      "withAuthor": 1405,
-      "withExcerpt": 1396,
+      "articles": 1463,
+      "withAuthor": 1463,
+      "withExcerpt": 1454,
       "authorQc": {
         "ok": true,
-        "mismatches": 65
+        "mismatches": 66
       },
       "leadImageQc": {
-        "fullyCovered": 1357,
-        "withPhoto": 1253,
-        "withStock": 136,
-        "leadReadyPhotos": 1311,
-        "pageScraped": 15,
+        "fullyCovered": 1407,
+        "withPhoto": 1288,
+        "withStock": 149,
+        "leadReadyPhotos": 1366,
+        "pageScraped": 1,
         "mainPageLeadReady": true
       },
       "photoCreditQc": {
         "ok": false,
-        "withCredit": 1243,
-        "cited": 867,
-        "pending": 249,
+        "withCredit": 1287,
+        "cited": 904,
+        "pending": 252,
         "missingHero": 0
       }
     },
     "backgrounds": {
       "masthead": {
-        "count": 125,
+        "count": 126,
         "maxBank": 200,
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
       },
       "universities": {
-        "count": 137,
+        "count": 140,
         "maxBank": 200,
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
       },
       "pomo": {
-        "count": 84,
+        "count": 85,
         "maxBank": 200,
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
@@ -79,7 +79,7 @@
         "lastSessionCleanup": "2026-09-01",
         "lastSessionId": "automne"
       },
-      "count": 125,
+      "count": 126,
       "maxBank": 200,
       "lastSessionCleanup": "2026-09-01",
       "lastSessionId": "automne"
@@ -114,6 +114,36 @@
     {
       "level": "info",
       "code": "stale_news_feed",
+      "message": "Flux inactif : Quartier Libre — dernier article 2026-12-22"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : Montréal Campus — dernier article 2026-12-27"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : Zone Campus — dernier article 2026-12-18"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : Le Collectif — dernier article 2026-12-18"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : La Pige — dernier article 2026-12-22"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : The Tribune — dernier article 2026-11-07"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
       "message": "Flux inactif : L'Oisif — dernier article 2019-08-23"
     },
     {
@@ -128,23 +158,73 @@
     },
     {
       "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : Impact Campus — dernier article 2026-12-13"
+    },
+    {
+      "level": "info",
+      "code": "stale_news_feed",
+      "message": "Flux inactif : La Griffe — dernier article 2026-12-15"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : Quartier Libre — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : Montréal Campus — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : Zone Campus — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : Le Collectif — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : La Pige — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : The Tribune — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : Impact Campus — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "warn",
+      "code": "stale_news_cache",
+      "message": "Cache conservé : La Griffe — flux indisponible, articles frais du run précédent"
+    },
+    {
+      "level": "info",
       "code": "news_coverage_gap",
       "message": "9 universités sans journal étudiant répertorié"
     },
     {
       "level": "info",
       "code": "lead_stock_gap",
-      "message": "8+ articles sans photo vedette (banques libres consultées)"
+      "message": "10+ articles sans photo vedette (banques libres consultées)"
     },
     {
       "level": "info",
       "code": "schedule_drift",
-      "message": "Hors programmation : cism (+1 −3), ckut (+8 −9)"
+      "message": "Hors programmation : cism (+2 −1)"
     },
     {
       "level": "warn",
       "code": "schedule_overhaul",
-      "message": "Grille refaite : choq (+13 −18) — relancer fetch-radio-schedules.js --update"
+      "message": "Grille refaite : choq (+2 −23) — relancer fetch-radio-schedules.js --update"
     }
   ]
 }

@@ -1676,5 +1676,17 @@ const QUEBEC_BACKGROUNDS = [
     place: "Montréal",
     season: "hiver",
     tags: ["mat"],
+  },
+  {
+    url: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ice-Free_Crater_Lakes_on_Ungava_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    credit: "Jeff Schmaltz, LANCE MODIS Rapid Response Team at NASA GSFC",
+    link: "https://commons.wikimedia.org/wiki/File:Ice-Free%20Crater%20Lakes%20on%20Ungava%20Peninsula.jpg",
+    license: "Public domain",
+    title: "Ice-Free Crater Lakes on Ungava Peninsula",
+    width: 2600,
+    height: 2000,
+    place: "Nunavik",
+    season: "hiver",
+    tags: ["mat"],
   }
 ];

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "pomo",
-  "lastFaceDetect": "2026-12-15T02:44:44.861Z",
+  "lastFaceDetect": "2026-12-28T17:24:15.794Z",
   "maxBank": 200,
   "seasonInventory": {
     "floors": {
@@ -13,7 +13,7 @@
     "counts": {
       "printemps": 8,
       "ete": 36,
-      "automne": 27,
+      "automne": 28,
       "hiver": 13,
       "untagged": 0
     },
@@ -21,11 +21,11 @@
       "printemps",
       "hiver"
     ],
-    "updated": "2026-12-15T02:35:16.216Z"
+    "updated": "2026-12-28T17:12:37.879Z"
   },
   "lastSessionCleanup": "2026-09-01",
   "lastSessionId": "automne",
-  "updated": "2026-12-15T02:51:16.670Z",
+  "updated": "2026-12-28T17:33:21.924Z",
   "photos": [
     {
       "id": "1eb2382981cc",
@@ -3231,6 +3231,27 @@
       "faceDetectedAt": "2026-08-06T20:47:26.788Z",
       "tags": [
         "mat",
+        "pomo"
+      ]
+    },
+    {
+      "id": "e24125ef2d0f",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jeune_%C3%A9rable_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "link": "https://commons.wikimedia.org/wiki/File:Jeune%20%C3%A9rable%20-%20panoramio.jpg",
+      "title": "Jeune érable - panoramio",
+      "credit": "Mario Hains",
+      "license": "CC BY-SA 3.0",
+      "description": "Jeune érable",
+      "categories": "Brompton, Quebec|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Canada photographs taken on 2012-05-11|Acer (seedlings)|May 2012 in Quebec|Nature of Sherbrooke|Photos from Panoramio ID 1320307",
+      "width": 3408,
+      "height": 1992,
+      "aspect": 1.711,
+      "mime": "image/jpeg",
+      "addedAt": "2026-12-28T17:10:50.011Z",
+      "sessionId": "automne",
+      "bank": "pomo",
+      "season": "automne",
+      "tags": [
         "pomo"
       ]
     }

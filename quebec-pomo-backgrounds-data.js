@@ -1198,5 +1198,16 @@ const QUEBEC_POMO_BACKGROUNDS = [
     season: "automne",
     surfaces: ["masthead"],
     tags: ["mat", "pomo"],
+  },
+  {
+    url: "https://upload.wikimedia.org/wikipedia/commons/d/de/Jeune_%C3%A9rable_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    credit: "Mario Hains",
+    link: "https://commons.wikimedia.org/wiki/File:Jeune%20%C3%A9rable%20-%20panoramio.jpg",
+    license: "CC BY-SA 3.0",
+    title: "Jeune érable - panoramio",
+    width: 3408,
+    height: 1992,
+    season: "automne",
+    tags: ["pomo"],
   }
 ];
