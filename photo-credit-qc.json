@@ -1,15 +1,58 @@
 {
-  "updated": "2026-12-28T15:38:51.764Z",
+  "updated": "2026-12-28T17:12:00.681Z",
   "total": 1463,
-  "withImage": 1287,
-  "withCredit": 1287,
-  "cited": 904,
-  "pending": 252,
+  "withImage": 1293,
+  "withCredit": 1293,
+  "cited": 909,
+  "pending": 251,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 6,
+  "citedNew": 8,
+  "fallbackNew": 52,
+  "samples": [
+    {
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un Noël sans débat politique, ça existe ?",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Frédéric Deligne",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Clear bags: A simple remedy for Montreal’s lacklustre composting habits?",
+      "source": "The Tribune",
+      "credit": "Photo : Holden Callif",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "Meta’s $18 billion USD settlement is just loose change",
+      "source": "The Tribune",
+      "credit": "Photo : Gwen Heffernan",
+      "cited": true,
+      "method": "figcaption-attribution"
+    },
+    {
+      "title": "The five stages of back-to-school grief: How to be cheap while you grieve",
+      "source": "The Tribune",
+      "credit": "Photo: The Tribune",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
+    }
+  ]
 }
