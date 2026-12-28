@@ -3,19 +3,24 @@
 Ce fichier suit l'état des trois canaux de diffusion du Radar. À mettre à jour à chaque
 déploiement notable, changement de cache du service worker ou étiquette Android.
 
-_Dernière mise à jour : 14 décembre 2026._
+_Dernière mise à jour : 28 décembre 2026._
 
 ## 1. Web (GitHub Pages, le-radar.ca)
 
 | Élément | Valeur |
 |---|---|
-| Dernier commit `main` déployé | `a11e18f39` — mise à jour des flux découverts (auto), 14 déc. 2026, 9 h 01 (HNE) |
-| Dernier changement de code déployé | `032463bec` — même photo en deux tailles WordPress n'est plus prise pour une bannière de rubrique, #633, 9 déc. 2026, 20 h 39 (HNE) |
-| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `a11e18f39`) |
-| Date du déploiement | 14 décembre 2026, 9 h 05 (HNE) |
-| le-radar.ca | ✅ HTTP 200 (vérifié le 14 déc. 2026, 9 h 33 HNE) |
+| Dernier commit `main` déployé | `7136ccd3c` — régénération des exemples de une (kit média), 28 déc. 2026, 9 h 19 (HNE) |
+| Dernier changement de code déployé | `771621c86` — reprises des photos de fond bornées après 12 échecs réseau, 25 déc. 2026, 15 h 55 (HNE) |
+| Déploiement GitHub Pages | ✅ réussi (`pages-deploy.yml`, déploiement par artefact, sur `7136ccd3c`) |
+| Date du déploiement | 28 décembre 2026, 9 h 25 (HNE) |
+| le-radar.ca | ✅ HTTP 200 (vérifié le 28 déc. 2026, 9 h 36 HNE) |
 
-Un déploiement a échoué le 13 déc. 2026 à 14 h 20 (HNE), à l'étape `deploy-pages`
+Au moment de la vérification, `main` avait deux commits automatiques plus récents
+(`cf3b7e018`, puis `b0f0f4fa6`) dont le déploiement Pages n'avait pas encore commencé.
+
+Un déploiement a échoué le 15 déc. 2026 à 10 h 09 (HNE), à l'étape `Images miroir (Release)`
+(exécution sur `3ec5f5a9a`) ; le suivant a réussi à 10 h 21 (HNE), sur `cd5a3e21a`.
+Un déploiement avait aussi échoué le 13 déc. 2026 à 14 h 20 (HNE), à l'étape `deploy-pages`
 (exécution sur `ec639ce1d`) ; le suivant a réussi à 14 h 46 (HNE), sur `760186236`.
 
 Le site se déploie automatiquement à chaque poussée sur `main`, par artefact depuis le 26 oct.
@@ -26,7 +31,7 @@ Le site se déploie automatiquement à chaque poussée sur `main`, par artefact 
 
 | Service worker | Cache actuel en ligne |
 |---|---|
-| `sw.js` (site) | `radar-shell-v1094` (+ `radar-offline-v23`) — introduit par `4512f3128` (30 nov., 21 h 45 HNE) |
+| `sw.js` (site) | `radar-shell-v1095` (+ `radar-offline-v23`) — introduit par `771621c86` (25 déc., 15 h 55 HNE) |
 | `sports/sw.js` (Sports) | `sports-shell-v465` — introduit par `4512f3128` |
 
 Le `sw.js` et le `sports/sw.js` servis en ligne correspondent à ceux de `main` (pas de version périmée).
@@ -34,6 +39,7 @@ Le cache hors ligne `radar-offline-v23` a été introduit par `330568e9e` (21 no
 
 ### Historique récent des correctifs PWA
 
+- 2026-12-25 — `771621c86` : les reprises des photos de fond s'arrêtent après 12 échecs de chargement réseau (v1095).
 - 2026-11-30 — `4512f3128` : l'ancre MTL/QC garde son max/min au téléphone (#612) (v1094 / v465).
 - 2026-11-26 — `4877364ad` : TikTok dans le mât et le pied, réseaux réordonnés, icônes
   qui remplissent la rangée, son au choix (notification) (v1088 / v460).
@@ -127,7 +133,7 @@ Le cache hors ligne `radar-offline-v23` a été introduit par `330568e9e` (21 no
 | `android-v1.2.6` | 2026-11-22 (14 h 27 HNE, `d57831334`) | ✅ publiée (recette `99fc6322` du 2026-11-23, 4 h 08 HNE, MR fdroiddata 58786 ; licence ajustée `c478f391` le 2026-11-23, 5 h 22 HNE ; APK sur f-droid.org le 2026-11-25) |
 | `android-v1.2.7` | 2026-12-02 (0 h 41 HNE, `71ec72fa9`) | ✅ publiée (recette `0f31ea34` du 2026-12-03, 4 h 00 HNE ; ajoutée sur f-droid.org le 2026-12-07) |
 
-Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-12-14) :
+Version publiée par F-Droid (API `packages/ca.leradar.app`, vérifiée le 2026-12-28) :
 **1.2.7 (versionCode 12)** (suggérée ; 1.2.6 / 11 et 1.2.5 / 10 encore listées). Recette fdroiddata : CurrentVersion **1.2.7 (12)**. `main` est à **1.2.7 (versionCode 12)**.
 
 F-Droid construit par lots ; compter quelques jours à une semaine après l'étiquette.
@@ -140,6 +146,7 @@ Aucun changement dans `android/` ni dans `mobile/` depuis l'étiquette.
 
 Côté site :
 
+- `771621c86` — les reprises des photos de fond s'arrêtent après 12 échecs de chargement réseau (`quebec-backgrounds.js`, embarqué dans l'APK) ; cache PWA `radar-shell-v1095`.
 - `032463bec` — même photo en deux tailles WordPress n'est plus prise pour une bannière de rubrique (#633) ; le détecteur sert à la collecte des images, pas au code embarqué.
 - `ccf05a973` — retrait des .md et de la documentation interne du site (#623).
 - `7e868c83a` — un test rouge ne retient plus jamais les articles à la collecte (#627).
