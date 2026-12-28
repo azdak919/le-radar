@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-28T23:11:08.747Z",
+  "updated": "2026-12-28T23:20:59.551Z",
   "total": 1464,
-  "withPhoto": 1317,
+  "withPhoto": 1316,
   "withStock": 141,
   "withCampusBank": 126,
   "fullyCovered": 1429,
-  "leadReadyPhotos": 1401,
-  "pageScraped": 14,
-  "photosRecovered": 14,
+  "leadReadyPhotos": 1404,
+  "pageScraped": 13,
+  "photosRecovered": 13,
   "imagesCleared": 0,
-  "stockSearches": 8,
-  "stockFound": 17,
-  "campusBankFound": 15,
+  "stockSearches": 5,
+  "stockFound": 14,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -33,18 +33,6 @@
       "image": null
     },
     {
-      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
-      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
-    },
-    {
-      "title": "Laisser couler l’eau",
-      "link": "https://www.delitfrancais.com/2026/11/04/laisser-couler-leau/",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/McGill_University_downtown_campus_31.JPG"
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
@@ -55,12 +43,6 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bulletins La Pige radio 2 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
-      "reason": "stock-too-small",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
