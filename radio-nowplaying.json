@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:07:20.013Z",
+  "updatedAt": "2026-12-28T10:07:20.797Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T09:06:39.489Z"
+      "checkedAt": "2026-12-28T10:06:39.938Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T09:06:52.647Z"
+      "checkedAt": "2026-12-28T10:06:53.313Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T09:06:55.267Z"
+      "checkedAt": "2026-12-28T10:06:56.413Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T09:07:09.679Z"
+      "checkedAt": "2026-12-28T10:07:11.165Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,31 +128,32 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T09:07:10.840Z"
+      "checkedAt": "2026-12-28T10:07:12.156Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": null,
       "next": {
-        "title": "Les rois de l'arène",
-        "source": "api-live",
-        "start": "05:00",
-        "end": "07:00",
-        "slug": "les-rois-de-larene"
+        "title": "Onde de CHOQ",
+        "source": "schedule",
+        "start": "13:00",
+        "end": "13:45",
+        "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Zed Yun Pavarotti - Sous ma veste",
+      "track": "Ibeyi - Hurry Hurry",
       "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-28T09:07:19.662Z"
+      "checkedAt": "2026-12-28T10:07:20.446Z"
     }
   }
 }
