@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:07:55.359Z",
+  "updatedAt": "2026-12-28T18:07:14.501Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T17:07:15.048Z"
+      "checkedAt": "2026-12-28T18:06:45.337Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "L'alter ego",
-        "source": "schedule",
-        "start": "11:00",
-        "end": "13:00",
-        "url": "https://cism893.ca/emissions/lalter-ego"
-      },
-      "next": {
         "title": "Le palmarès",
         "source": "schedule",
         "start": "13:00",
         "end": "14:00",
         "url": "https://cism893.ca/emissions/palmares-de-cism"
       },
+      "next": {
+        "title": "Les garçons pleurent aussi",
+        "source": "schedule",
+        "start": "14:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
+      },
       "track": "",
-      "showTitle": "L'alter ego",
+      "showTitle": "Le palmarès",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T17:07:16.522Z"
+      "checkedAt": "2026-12-28T18:06:46.670Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,75 +74,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T17:07:19.519Z"
+      "checkedAt": "2026-12-28T18:06:49.596Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Twang City",
-        "source": "schedule",
-        "start": "12:00",
-        "end": "13:00",
-        "url": "http://www.cjlo.com/shows/twang-city"
-      },
-      "next": {
         "title": "The Tommy John Show",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "13:00",
         "end": "14:00",
         "url": "http://www.cjlo.com/shows/the-tommy-john-show"
       },
-      "track": "",
-      "showTitle": "Twang City",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-28T17:07:43.873Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Le Ré-show : Deuxième service (En rediffusion)",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "12:59",
-        "url": "https://www.cfak.ca/balados/le-reshow-en-rediffusion"
-      },
       "next": {
-        "title": "Solénoïde",
+        "title": "L'Organe à la radio",
         "source": "schedule-live",
-        "start": "13:00",
-        "end": "13:59",
-        "url": "https://www.cfak.ca/balados/solenoide"
+        "start": "14:00",
+        "end": "15:00",
+        "url": "http://www.cjlo.com/shows/lorgane-a-la-radio"
       },
       "track": "",
-      "showTitle": "Le Ré-show : Deuxième service (En rediffusion)",
+      "showTitle": "The Tommy John Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T17:07:45.258Z"
+      "checkedAt": "2026-12-28T18:07:03.746Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Solénoïde",
+        "source": "schedule-live",
+        "start": "13:00",
+        "end": "13:59",
+        "url": "https://www.cfak.ca/balados/solenoide"
+      },
+      "next": {
+        "title": "Ma radio Académia",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/ma-radio-academia"
+      },
+      "track": "",
+      "showTitle": "Solénoïde",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-28T18:07:05.275Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Onde de CHOQ",
         "source": "schedule",
         "start": "13:00",
         "end": "13:45",
         "url": "https://www.choq.ca/balados/onde-de-choq"
       },
-      "track": "Monk.E x DJ Manifest - Overcome (avec Muti Musa)",
-      "showTitle": "",
+      "next": {
+        "title": "Opération beurre de cinoche",
+        "source": "schedule",
+        "start": "13:30",
+        "end": "14:30",
+        "url": "https://www.choq.ca/balados/box-sophisme"
+      },
+      "track": "Le Belladone - Sang du christ",
+      "showTitle": "Onde de CHOQ",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -152,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-28T17:07:55.008Z"
+      "checkedAt": "2026-12-28T18:07:14.150Z"
     }
   }
 }
