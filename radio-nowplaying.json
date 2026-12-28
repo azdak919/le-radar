@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:07:21.703Z",
+  "updatedAt": "2026-12-28T21:07:54.069Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T20:06:51.205Z"
+      "checkedAt": "2026-12-28T21:07:23.056Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Les garçons pleurent aussi",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
-      },
-      "next": {
         "title": "Les criquets crinqués",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/les-criquets-crinques"
       },
+      "next": {
+        "title": "Les vinyles versatiles",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/les-vinyles-versatiles"
+      },
       "track": "",
-      "showTitle": "Les garçons pleurent aussi",
+      "showTitle": "Les criquets crinqués",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T20:06:52.622Z"
+      "checkedAt": "2026-12-28T21:07:24.595Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T20:06:58.007Z"
+      "checkedAt": "2026-12-28T21:07:27.955Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Whip Appeal",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/whip-appeal"
-      },
-      "next": {
         "title": "Dreamscapes",
         "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/dreamscapes"
       },
+      "next": {
+        "title": "The Pressure Drop",
+        "source": "schedule-live",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-pressure-drop"
+      },
       "track": "",
-      "showTitle": "Whip Appeal",
+      "showTitle": "Dreamscapes",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T20:07:11.603Z"
+      "checkedAt": "2026-12-28T21:07:42.659Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,18 +122,12 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T20:07:12.674Z"
+      "checkedAt": "2026-12-28T21:07:44.026Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://www.choq.ca/balados/palmareschoq"
-      },
+      "current": null,
       "next": {
         "title": "Faire avec",
         "source": "schedule",
@@ -141,8 +135,8 @@
         "end": "18:30",
         "url": "https://www.choq.ca/balados/faire-avec"
       },
-      "track": "PRINCESSES - Tape des mains",
-      "showTitle": "Palmarès CHOQ.ca",
+      "track": "Dawn Richard - baby, can we?",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-28T20:07:21.352Z"
+      "checkedAt": "2026-12-28T21:07:53.718Z"
     }
   }
 }
