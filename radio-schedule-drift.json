@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-27T02:30:04.372Z",
+  "checkedAt": "2026-12-28T02:48:24.180Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
     "stable": 4,
-    "drift": [],
+    "drift": [
+      "cism"
+    ],
     "overhaul": [
       "choq"
     ],
-    "unreachable": [
-      "cjlo"
-    ]
+    "unreachable": []
   },
   "stations": [
     {
@@ -27,12 +27,17 @@
     {
       "id": "cism",
       "published": 109,
-      "fresh": 109,
-      "added": [],
-      "removed": [],
-      "changed": 0,
-      "ratio": 0,
-      "status": "stable"
+      "fresh": 110,
+      "added": [
+        "dim 09:00–10:00 Ya Raï",
+        "dim 10:00–11:00 Effets sonores"
+      ],
+      "removed": [
+        "dim 09:00–11:00 Ya Raï"
+      ],
+      "changed": 3,
+      "ratio": 0.028,
+      "status": "drift"
     },
     {
       "id": "ckut",
@@ -47,12 +52,12 @@
     {
       "id": "cjlo",
       "published": 121,
-      "fresh": 0,
+      "fresh": 121,
       "added": [],
       "removed": [],
       "changed": 0,
       "ratio": 0,
-      "status": "unreachable"
+      "status": "stable"
     },
     {
       "id": "cfak",
