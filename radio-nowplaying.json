@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:07:37.941Z",
+  "updatedAt": "2026-12-28T07:07:27.347Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T06:07:00.174Z"
+      "checkedAt": "2026-12-28T07:06:47.780Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix franco",
-        "source": "schedule",
-        "start": "01:00",
-        "end": "02:00",
-        "url": "https://cism893.ca/emissions/mix-franco"
-      },
-      "next": {
         "title": "Le char de marge (reprise)",
         "source": "schedule",
         "start": "02:00",
         "end": "04:00",
         "url": "https://cism893.ca/emissions/le-char-de-marge"
       },
+      "next": {
+        "title": "Le Séismix",
+        "source": "schedule",
+        "start": "04:00",
+        "end": "05:30",
+        "url": "https://cism893.ca/emissions/le-seismix"
+      },
       "track": "",
-      "showTitle": "Mix franco",
+      "showTitle": "Le char de marge (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T06:07:13.349Z"
+      "checkedAt": "2026-12-28T07:07:00.883Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T06:07:15.920Z"
+      "checkedAt": "2026-12-28T07:07:03.424Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T06:07:29.603Z"
+      "checkedAt": "2026-12-28T07:07:17.267Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-28T06:07:30.408Z"
+      "checkedAt": "2026-12-28T07:07:18.453Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Spell - Lilac",
+      "track": "deafheaven - Hunter",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-28T06:07:37.590Z"
+      "checkedAt": "2026-12-28T07:07:26.997Z"
     }
   }
 }
