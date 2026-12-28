@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-28T19:39:00.488Z",
+  "updated": "2026-12-28T20:14:37.278Z",
   "total": 1464,
-  "withPhoto": 1316,
+  "withPhoto": 1317,
   "withStock": 141,
   "withCampusBank": 126,
   "fullyCovered": 1429,
-  "leadReadyPhotos": 1403,
-  "pageScraped": 16,
-  "photosRecovered": 16,
-  "imagesCleared": 0,
-  "stockSearches": 6,
-  "stockFound": 17,
-  "campusBankFound": 16,
+  "leadReadyPhotos": 1402,
+  "pageScraped": 18,
+  "photosRecovered": 18,
+  "imagesCleared": 2,
+  "stockSearches": 10,
+  "stockFound": 16,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "“Decolonization”",
-      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "title": "Editorial: Welcome to Concordia University",
+      "link": "https://thelinknewspaper.ca/article/16365",
       "reason": "no-stock-match",
       "image": null
     },
@@ -45,10 +45,34 @@
       "image": null
     },
     {
+      "title": "Belonging is not something we have to earn",
+      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
+    },
+    {
+      "title": "CSU byelections fee levy campaign: Honey’s Soupe Populaire",
+      "link": "https://theconcordian.com/2026/11/csu-by-elections-honeys-soupe-populaire",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8197/28541561483_fa2e96b0b7_b.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
+      "reason": "stock-too-small",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     }
   ]
 }
