@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:55:00.508Z",
+  "updatedAt": "2026-12-29T10:53:17.064Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T09:54:19.711Z"
+      "checkedAt": "2026-12-29T10:52:38.703Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T09:54:33.081Z"
+      "checkedAt": "2026-12-29T10:52:51.949Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Attik / Show For Children",
-        "source": "api-live",
-        "start": "03:00",
-        "end": "05:00"
-      },
-      "next": {
         "title": "The Beat Power Hour",
         "source": "api-live",
         "start": "05:00",
         "end": "07:00"
       },
+      "next": {
+        "title": "Tuesday Morning After Pt1",
+        "source": "api-live",
+        "start": "07:00",
+        "end": "08:00"
+      },
       "track": "",
-      "showTitle": "Attik / Show For Children",
+      "showTitle": "The Beat Power Hour",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T09:54:36.361Z"
+      "checkedAt": "2026-12-29T10:52:54.159Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T09:54:50.354Z"
+      "checkedAt": "2026-12-29T10:53:07.833Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,31 +128,38 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T09:54:51.333Z"
+      "checkedAt": "2026-12-29T10:53:08.884Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les rois de l'arène",
         "source": "api-live",
         "start": "05:00",
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Armand Hammer - if we must die",
-      "showTitle": "",
+      "next": {
+        "title": "L'UQAM en info",
+        "source": "schedule",
+        "start": "12:45",
+        "end": "13:30",
+        "url": "https://www.choq.ca/balados/uqam-en-info"
+      },
+      "track": "Mykalle - Kyrie Eleison (Patriarch Ilia II of Georgia)",
+      "showTitle": "Les rois de l'arène",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T09:55:00.158Z"
+      "checkedAt": "2026-12-29T10:53:16.714Z"
     }
   }
 }
