@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-29T22:07:31.878Z",
+  "updatedAt": "2026-12-29T23:04:09.252Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, l'année est finie!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Nocturne",
+        "source": "schedule-live",
+        "start": "22:30",
+        "end": "00:00",
+        "url": "https://chyz.ca/emission/nocturne/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, l'année est finie!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T22:07:04.022Z"
+      "checkedAt": "2026-12-29T23:03:39.734Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "les pénibles",
-        "source": "schedule",
-        "start": "16:30",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/les-penibles"
-      },
-      "next": {
         "title": "Catharmix",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/catharmix"
       },
+      "next": {
+        "title": "Les garçons pleurent aussi (reprise)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
+      },
       "track": "",
-      "showTitle": "les pénibles",
+      "showTitle": "Catharmix",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T22:07:05.453Z"
+      "checkedAt": "2026-12-29T23:03:41.231Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Off The Hour: Local Journalism Stories",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
-      },
-      "next": {
         "title": "Prison Radio",
         "source": "api-live",
         "start": "18:00",
         "end": "19:00"
       },
+      "next": {
+        "title": "Soul Perspectives",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:30"
+      },
       "track": "",
-      "showTitle": "Off The Hour: Local Journalism Stories",
+      "showTitle": "Prison Radio",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T22:07:08.918Z"
+      "checkedAt": "2026-12-29T23:03:44.317Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Alley",
-        "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/the-alley"
-      },
-      "next": {
         "title": "feminemix",
         "source": "schedule-live",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/feminemix"
       },
+      "next": {
+        "title": "Ashes to Ashes",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/ashes-to-ashes"
+      },
       "track": "",
-      "showTitle": "The Alley",
+      "showTitle": "feminemix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T22:07:22.994Z"
+      "checkedAt": "2026-12-29T23:03:58.649Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,27 +129,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T22:07:24.012Z"
+      "checkedAt": "2026-12-29T23:03:59.790Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
       "current": {
-        "title": "Passion Psy",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://www.choq.ca/balados/passion-psy"
-      },
-      "next": {
         "title": "Le Studio",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://www.choq.ca/balados/live"
       },
-      "track": "THÉA - Celles qui die",
-      "showTitle": "Passion Psy",
+      "next": {
+        "title": "Miroirs d’Orient",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "https://www.choq.ca/balados/miroirs-dorient"
+      },
+      "track": "Jules Encore - Long dodo",
+      "showTitle": "Le Studio",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -159,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T22:07:31.528Z"
+      "checkedAt": "2026-12-29T23:04:08.902Z"
     }
   }
 }
