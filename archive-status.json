@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:18:45.366Z",
+  "updated": "2026-12-29T11:37:50.345Z",
   "archived": {
     "https://le-radar.ca/": {
       "at": "2026-07-26T00:17:35.330Z",
@@ -8200,7 +8200,7 @@
     "lastRun": {
       "saved": 0,
       "skipped": 0,
-      "failed": 3,
+      "failed": 4,
       "stoppedEarly": true
     }
   },
@@ -8248,7 +8248,7 @@
     "Montréal Campus": {
       "host": "montrealcampus.ca",
       "pages": 38,
-      "checkedAt": "2026-12-22T10:44:55.854Z"
+      "checkedAt": "2026-12-29T11:36:48.720Z"
     },
     "Zone Campus": {
       "host": "zonecampus.ca",
@@ -8263,7 +8263,8 @@
     "The Campus": {
       "host": "thebucampus.ca",
       "pages": 4,
-      "checkedAt": "2026-12-22T10:45:05.253Z"
+      "checkedAt": "2026-12-22T10:45:05.253Z",
+      "stale": true
     },
     "Le Délit": {
       "host": "www.delitfrancais.com",
