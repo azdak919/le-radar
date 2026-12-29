@@ -1,0 +1,123 @@
+{
+  "_doc": "Données entièrement fictives, figées pour le test des signatures de la une ; ne jamais publier. Fenêtres semaine et mois relatives à updated, sans dépendre du fil vivant.",
+  "updated": "2026-11-29T21:00:00Z",
+  "items": [
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-29T15:00:00Z",
+      "title": "Une nouvelle salle de lecture sur le campus",
+      "author": "Camille Roy, Noémie Tremblay et Alex Nguyen",
+      "link": "https://example.test/affiche-fixture-1",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-28T15:00:00Z",
+      "title": "Les étudiants préparent leur exposition",
+      "author": "Sacha Gagnon et Emma Lee",
+      "link": "https://example.test/affiche-fixture-2",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-27T15:00:00Z",
+      "title": "Un atelier pour découvrir le journalisme",
+      "author": "Nora Haddad et Émile Bouchard",
+      "link": "https://example.test/affiche-fixture-3",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-26T15:00:00Z",
+      "title": "Des bénévoles partagent leur expérience",
+      "author": "Gabriel Côté et Maya Singh",
+      "link": "https://example.test/affiche-fixture-4",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-25T15:00:00Z",
+      "title": "La vie associative au fil des saisons",
+      "author": "Léa Morin, Jules Alain et Anouk Petit",
+      "link": "https://example.test/affiche-fixture-5",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-24T15:00:00Z",
+      "title": "Un rendez-vous culturel à la bibliothèque",
+      "author": "Charlie Fortin et Ariane Michel",
+      "link": "https://example.test/affiche-fixture-6",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-23T15:00:00Z",
+      "title": "Le campus accueille un projet collectif",
+      "author": "Romy Landry et Félix Girard",
+      "link": "https://example.test/affiche-fixture-7",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Quartier Libre",
+      "sourceSlug": "quartier-libre",
+      "institution": "Université de Montréal",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-12T15:00:00Z",
+      "title": "Un projet collectif plus ancien",
+      "author": "Marie Berger et Louis Gagnon",
+      "link": "https://example.test/affiche-fixture-8",
+      "excerpt": "Un texte fictif pour vérifier la composition de la une et la signature complète."
+    },
+    {
+      "source": "Impact Campus",
+      "sourceSlug": "impact-campus",
+      "institution": "Université Laval",
+      "region": "Montréal",
+      "type": "universite",
+      "lang": "fr",
+      "date": "2026-11-29T15:00:00Z",
+      "title": "Hors campus : à ne pas sélectionner",
+      "author": "Lou Martin et Alex Fortin",
+      "link": "https://example.test/affiche-hors-campus",
+      "excerpt": "Ce témoin doit rester hors du filtre UdeM."
+    }
+  ]
+}
