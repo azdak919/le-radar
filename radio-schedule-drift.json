@@ -1,13 +1,11 @@
 {
-  "checkedAt": "2026-12-28T02:48:24.180Z",
+  "checkedAt": "2026-12-29T04:38:17.112Z",
   "timezone": "America/Toronto",
   "overhaulRatio": 0.4,
   "summary": {
     "checked": 6,
-    "stable": 4,
-    "drift": [
-      "cism"
-    ],
+    "stable": 5,
+    "drift": [],
     "overhaul": [
       "choq"
     ],
@@ -26,23 +24,18 @@
     },
     {
       "id": "cism",
-      "published": 109,
+      "published": 110,
       "fresh": 110,
-      "added": [
-        "dim 09:00–10:00 Ya Raï",
-        "dim 10:00–11:00 Effets sonores"
-      ],
-      "removed": [
-        "dim 09:00–11:00 Ya Raï"
-      ],
-      "changed": 3,
-      "ratio": 0.028,
-      "status": "drift"
+      "added": [],
+      "removed": [],
+      "changed": 0,
+      "ratio": 0,
+      "status": "stable"
     },
     {
       "id": "ckut",
-      "published": 101,
-      "fresh": 101,
+      "published": 99,
+      "fresh": 99,
       "added": [],
       "removed": [],
       "changed": 0,
@@ -72,10 +65,9 @@
     {
       "id": "choq",
       "published": 27,
-      "fresh": 6,
+      "fresh": 2,
       "added": [
-        "ven 11:30–12:30 Opération beurre de cinoche",
-        "ven 12:36–13:36 (Re)Chercher"
+        "ven 12:30–13:30 Opération beurre de cinoche"
       ],
       "removed": [
         "dim 12:00–13:00 OPUS",
@@ -87,6 +79,8 @@
         "lun 17:30–18:30 Faire avec",
         "lun 19:00–20:00 Bitume",
         "mar 12:45–13:30 L'UQAM en info",
+        "mar 14:00–14:45 Onde de CHOQ",
+        "mar 15:00–16:00 Palmarès CHOQ.ca",
         "mar 16:00–17:30 Passion Psy",
         "mar 18:00–19:00 Le Studio",
         "mer 11:00–12:00 Miroirs d’Orient",
@@ -94,6 +88,7 @@
         "mer 19:00–20:00 Les Amazones",
         "jeu 13:00–13:45 Onde de CHOQ",
         "jeu 15:30–16:30 Palmarès CHOQ.ca",
+        "jeu 21:00–22:30 Le grand maître des jeux",
         "ven 11:30–12:45 Opération beurre de cinoche",
         "ven 12:45–12:55 Montréal au courant",
         "ven 13:00–13:45 Onde de CHOQ",
@@ -102,8 +97,8 @@
         "sam 10:00–11:00 Podcast Nomade: L'art de se rencontrer",
         "sam 15:00–16:00 Palmarès CHOQ.ca"
       ],
-      "changed": 25,
-      "ratio": 0.926,
+      "changed": 27,
+      "ratio": 1,
       "status": "overhaul"
     }
   ]
