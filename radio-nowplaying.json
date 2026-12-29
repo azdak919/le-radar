@@ -1,72 +1,79 @@
 {
-  "updatedAt": "2026-12-29T12:07:34.751Z",
+  "updatedAt": "2026-12-29T13:07:28.213Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Mardi Groovy",
-        "source": "schedule",
+        "source": "api-live",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/mardi-champ-gauche-playlist-du-matin/"
       },
+      "next": {
+        "title": "Chéri.e, l'année est finie!",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:30",
+        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Mardi Groovy",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T12:06:55.381Z"
+      "checkedAt": "2026-12-29T13:06:46.775Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "450DB",
-        "source": "schedule",
-        "start": "07:00",
-        "end": "08:00",
-        "url": "https://cism893.ca/emissions/450db"
-      },
-      "next": {
         "title": "La collation",
         "source": "schedule",
         "start": "08:00",
         "end": "09:00",
         "url": "https://cism893.ca/emissions/mix-collation"
       },
+      "next": {
+        "title": "Lentement mais sûrement",
+        "source": "schedule",
+        "start": "09:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/lentement-mais-surement"
+      },
       "track": "",
-      "showTitle": "450DB",
+      "showTitle": "La collation",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T12:07:08.391Z"
+      "checkedAt": "2026-12-29T13:07:00.114Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Tuesday Morning After Pt1",
-        "source": "api-live",
-        "start": "07:00",
-        "end": "08:00"
-      },
-      "next": {
         "title": "Tuesday Morning After Pt2",
         "source": "api-live",
         "start": "08:00",
         "end": "09:00"
       },
+      "next": {
+        "title": "Basa Basa",
+        "source": "api-live",
+        "start": "09:00",
+        "end": "11:00"
+      },
       "track": "",
-      "showTitle": "Tuesday Morning After Pt1",
+      "showTitle": "Tuesday Morning After Pt2",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +81,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T12:07:10.830Z"
+      "checkedAt": "2026-12-29T13:07:02.549Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,34 +108,34 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T12:07:25.210Z"
+      "checkedAt": "2026-12-29T13:07:16.580Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Folkswagen",
-        "source": "schedule-live",
-        "start": "07:00",
-        "end": "07:59",
-        "url": "https://www.cfak.ca/balados/Folkswagen"
-      },
-      "next": {
         "title": "Palmarès CFAK",
         "source": "schedule-live",
         "start": "08:00",
         "end": "08:59",
         "url": "https://www.cfak.ca/balados/palmares-cfak"
       },
+      "next": {
+        "title": "Le DOUZE",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/le-douze"
+      },
       "track": "",
-      "showTitle": "Folkswagen",
+      "showTitle": "Palmarès CFAK",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T12:07:26.315Z"
+      "checkedAt": "2026-12-29T13:07:17.564Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +148,7 @@
         "end": "13:30",
         "url": "https://www.choq.ca/balados/uqam-en-info"
       },
-      "track": "Charlotte Adigéry & Bolis Pupul - Googoo Gaga",
+      "track": "Anaïs Constantin - L",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T12:07:34.401Z"
+      "checkedAt": "2026-12-29T13:07:27.862Z"
     }
   }
 }
