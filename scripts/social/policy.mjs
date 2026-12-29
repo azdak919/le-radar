@@ -4,6 +4,10 @@ import fs from 'node:fs';
 import { weightAt, TZ } from './schedule.mjs';
 
 export const POLICY = JSON.parse(fs.readFileSync(new URL('../../data/social/policy.json', import.meta.url), 'utf8'));
+/** Pause volontaire par réseau : ne touche ni aux canaux voisins du même compte ni à leur état. */
+export const isPublicationPaused = (network, policy = POLICY) => (policy.pausedPublications || []).includes(network);
+export const activePublicationNetworks = (networks, policy = POLICY) => networks.filter(n => !isPublicationPaused(n, policy));
+
 const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' });
 /** Jour civil America/Toronto (AAAA-MM-JJ) d'un instant. */
 export const torontoDay = t => fmt.format(t);

@@ -8,7 +8,9 @@
 # - Conflit sur un fichier GÉNÉRÉ (HTML, sitemaps, llms.txt, feed.xml, pages
 #   d'entités) : on prend la version de main, on finit le rebase, puis on
 #   relance --regen pour reproduire l'artefact à partir des données fusionnées.
-# - Conflit sur un fichier de données : abandon du rebase, nouvel essai
+# - Conflit sur news-sources.json : fusion étroite de la télémétrie de
+#   collecte, sans modifier le registre éditorial de main.
+# - Autre conflit sur un fichier de données : abandon du rebase, nouvel essai
 #   (les écrivains sont sérialisés par le groupe `data-writers`, donc c'est
 #   en pratique un push humain concurrent).
 #   Avec --redo, on repart de main (reset) et on relance la commande, qui
@@ -52,6 +54,9 @@ for i in $(seq 1 "$TRIES"); do
           # Pendant un rebase, « ours » = main : on part de main et on régénère.
           git checkout -q --ours -- "$f" 2>/dev/null || git rm -q -- "$f"
           git add -- "$f" 2>/dev/null || true
+          NEED_REGEN=true
+        elif [[ "$f" == "news-sources.json" ]] && node scripts/merge-news-registry-conflict.js; then
+          git add -- "$f" || { ok=false; break; }
           NEED_REGEN=true
         else
           echo "::warning::conflit sur une donnée ($f) : nouvel essai sans écraser"

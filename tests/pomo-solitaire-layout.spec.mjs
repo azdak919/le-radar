@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { gotoCompanionReady, waitCompanionReady } from './companion-readiness.mjs';
 
 // Pomo et Solitaire sur téléphone (360/390/412) et bureau : pas de
 // débordement horizontal, l'essentiel tient sur un écran sans défiler,
@@ -28,7 +29,7 @@ for (const app of ['pomo', 'solitaire']) {
         const errors = [];
         page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errors.push(m.text()); });
         page.on('pageerror', (e) => errors.push(String(e)));
-        await page.goto(`/${app}/`, { waitUntil: 'load' });
+        await gotoCompanionReady(page, app);
         await page.waitForTimeout(1500);
 
         const r = await page.evaluate(({ ess, bar }) => {
@@ -84,7 +85,7 @@ for (const app of ['pomo', 'solitaire']) {
 test('pomo bureau : minuterie et citation côte à côte @ci-critical', async ({ browser }) => {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, serviceWorkers: 'block' });
   const page = await ctx.newPage();
-  await page.goto('/pomo/', { waitUntil: 'load' });
+  await gotoCompanionReady(page, 'pomo');
   await page.waitForTimeout(1200);
   const r = await page.evaluate(() => {
     const a = document.querySelector('#pomo-widget').getBoundingClientRect();
@@ -105,7 +106,7 @@ for (const locale of ['fr-CA', 'en-US']) {
     test(`solitaire ${locale} ${width}px : contrôles sur une seule rangée @ci-critical`, async ({ browser }) => {
       const ctx = await browser.newContext({ viewport: { width, height: 844 }, isMobile: true, hasTouch: true, locale, serviceWorkers: 'block' });
       const page = await ctx.newPage();
-      await page.goto('/solitaire/', { waitUntil: 'load' });
+      await gotoCompanionReady(page, 'solitaire');
       await page.waitForTimeout(1200);
       const r = await page.evaluate(() => {
         const els = [...document.querySelectorAll('.game-toolbar-game-actions .toolbar-btn'), document.querySelector('#toolbar-stats')];
@@ -138,7 +139,7 @@ for (const [width, height, minRing] of [[360, 640, 132], [360, 780, 200], [390, 
   test(`pomo ${width}×${height} : minuterie agrandie, rien ne se chevauche @ci-critical`, async ({ browser }) => {
     const ctx = await browser.newContext({ viewport: { width, height }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
     const page = await ctx.newPage();
-    await page.goto('/pomo/', { waitUntil: 'load' });
+    await gotoCompanionReady(page, 'pomo');
     await page.waitForTimeout(1500);
     const r = await page.evaluate(() => {
       const R = (s) => document.querySelector(s).getBoundingClientRect();
@@ -166,7 +167,7 @@ for (const [width, height] of [[360, 640], [390, 844], [412, 915], [1280, 800]])
     const touch = width < 1000;
     const ctx = await browser.newContext({ viewport: { width, height }, isMobile: touch, hasTouch: touch, serviceWorkers: 'block' });
     const page = await ctx.newPage();
-    await page.goto('/pomo/', { waitUntil: 'load' });
+    await gotoCompanionReady(page, 'pomo');
     await page.waitForTimeout(1500);
     const act = async (sel) => { await (touch ? page.tap(sel) : page.click(sel)); await page.waitForTimeout(600); };
     const st = () => page.evaluate(() => {
@@ -211,7 +212,8 @@ for (const [width, height] of [[360, 640], [390, 844], [412, 915], [1280, 800]])
     expect([s3.pomoOpen, s3.qChip]).toEqual([true, true]);
     expect(s3.ring).toBeGreaterThan(s0.ring);
 
-    await page.reload({ waitUntil: 'load' });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await waitCompanionReady(page, 'pomo');
     await page.waitForTimeout(1500);
     const s4 = await st(); sane(s4);
     expect([s4.pomoOpen, s4.qChip]).toEqual([true, true]);

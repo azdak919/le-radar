@@ -4,6 +4,7 @@
 // ni instagram-state.json (pas d’arrêt « halted », pas de compte dans le plafond du 22).
 // Légendes : texts.instagram figés dans une-state.json. Clé : BUFFER_INSTAGRAM_API_KEY (jamais affichée).
 import fs from 'node:fs';
+import { isPublicationPaused } from './policy.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SLOTS, byline, checkUneText } from './une-lib.mjs';
@@ -13,6 +14,7 @@ import { createInstagramBuffer, INSTAGRAM_METADATA, scrub } from './instagram.mj
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DRY = process.env.DRY_RUN !== 'false';
+if (!DRY && isPublicationPaused('instagram')) { console.log('Instagram : publication suspendue.'); process.exit(0); }
 const GAP_MS = Number(process.env.CATCHUP_GAP_MS || 180000);
 const SLOTS_SPEC = [
   { key: '2026-11-20:soir', day: '2026-11-20', id: 'soir' },

@@ -41,7 +41,37 @@ try {
   sh(`bash ${script} --redo "echo redo >> data.json && git commit -qam redo"`, a);
   assert.equal(sh('git show origin/main:data.json', a), 'b2\nredo\n');
 
-  // 3) Tous les workflows qui poussent passent par bot-push.sh et le groupe partagé.
+  // 3) Collecte et découverte se chevauchent : préserver le registre main.
+  sh('git pull -q', b);
+  sh('git pull -q', a);
+  const source = { name: 'A', url: 'https://a.example/feed', _lastChecked: '2026-12-28T17:06:00Z', _lastFetchOk: '2026-12-28T17:06:00Z', _status: 'ok' };
+  const writeRegistry = (dir, value) => writeFileSync(join(dir, 'news-sources.json'), JSON.stringify(value, null, 2) + '\n');
+  const base = { active: [source], candidates: [], _lastFetchRun: '2026-12-28T17:06:00Z' };
+  writeRegistry(a, base);
+  // Le helper est lu depuis le checkout qui appelle bot-push.sh.
+  sh('mkdir -p scripts', a);
+  writeFileSync(join(a, 'scripts/merge-news-registry-conflict.js'), readFileSync(resolve('scripts/merge-news-registry-conflict.js')));
+  sh('git add . && git commit -qm registry && git push -q', a);
+  sh('git pull -q', b);
+  writeRegistry(b, { ...base, active: [{ ...source, _lastChecked: '2026-12-28T17:22:00Z', _status: 'dead' }], candidates: [{ name: 'C' }], _lastRun: '2026-12-28T17:27:00Z' });
+  sh('git commit -qam discovery && git push -q', b);
+  writeRegistry(a, { ...base, active: [{ ...source, _lastChecked: '2026-12-28T17:15:00Z', _lastFetchOk: '2026-12-28T17:15:00Z', _status: 'stale' }], _lastFetchRun: '2026-12-28T17:16:00Z' });
+  sh('git commit -qam harvest', a);
+  sh(`bash ${script} --regen "echo REGISTRY > index.html"`, a);
+  const merged = JSON.parse(sh('git show origin/main:news-sources.json', a));
+  assert.equal(merged.active[0]._lastChecked, '2026-12-28T17:22:00Z');
+  assert.equal(merged.active[0]._status, 'dead');
+  assert.equal(merged.active[0]._lastFetchOk, '2026-12-28T17:15:00Z');
+  assert.equal(merged._lastFetchRun, '2026-12-28T17:16:00Z');
+  assert.equal(merged._lastRun, '2026-12-28T17:27:00Z');
+  assert.deepEqual(merged.candidates, [{ name: 'C' }]);
+  assert.equal(sh('git show origin/main:index.html', a), 'REGISTRY\n');
+  const { mergeRegistry } = await import('../scripts/merge-news-registry-conflict.js');
+  assert.throws(() => mergeRegistry(base, base, { ...base, active: [{ ...source, url: 'https://wrong.example' }] }), /éditorial/);
+  assert.deepEqual(mergeRegistry(base, { ...base, active: [] }, { ...base, active: [{ ...source, _lastChecked: '2026-12-28T17:30:00Z' }] }).active, [], 'jamais ressusciter une source retirée');
+  assert.equal(mergeRegistry(base, { ...base, active: [{ ...source, url: 'https://new.example' }] }, { ...base, active: [{ ...source, _lastChecked: '2026-12-28T17:30:00Z' }] }).active[0]._lastChecked, source._lastChecked, 'pas de mesure sur URL ancienne');
+
+  // 4) Tous les workflows qui poussent passent par bot-push.sh et le groupe partagé.
   for (const f of readdirSync('.github/workflows')) {
     const y = readFileSync(join('.github/workflows', f), 'utf8');
     if (!/git push|bot-push\.sh/.test(y)) continue;

@@ -2,6 +2,7 @@
 // Le contrôle Buffer est en lecture seule, masque les clés, et sépare les deux comptes.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { POLICY } from '../scripts/social/policy.mjs';
 import { scrub, assessInstagram, assessMain, bufferQuery, EXPECTED_MAIN } from '../scripts/social/buffer-instagram-check.mjs';
 import { alreadyPosted, INSTAGRAM_METADATA, INSTAGRAM_CHANNEL_ID, createInstagramBuffer, instagramMetadataOrThrow } from '../scripts/social/instagram.mjs';
 
@@ -14,6 +15,8 @@ assert.match(SRC, /redirect:\s*'manual'/);
 assert.doesNotMatch(SRC, /console\.(log|error|debug|info)\([^)]*headers/);
 assert.doesNotMatch(WF, /echo[^\n]*secrets\.|secrets\.[A-Z_]+ *}}[^\n]*echo/);
 assert.match(WF, /BUFFER_INSTAGRAM_API_KEY: \$\{\{ secrets\.BUFFER_INSTAGRAM_API_KEY \}\}/);
+assert.match(WF, /^  workflow_dispatch:/m, 'contrôle manuel conservé');
+if (POLICY.pausedPublications.length) assert.doesNotMatch(WF, /^  (schedule|pull_request):/m, 'pas de contrôle automatique pendant la pause');
 assert.match(WF, /BUFFER_API_KEY: \$\{\{ secrets\.BUFFER_API_KEY \}\}/);
 
 const SECRET = 'ig-secret-valeur-qui-ne-doit-pas-sortir';

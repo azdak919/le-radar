@@ -30,6 +30,12 @@ const t = Date.parse('2026-11-13T12:50:00Z');
 assert.equal(gate({ now: t, state: {} }).due, true);
 const done = Object.fromEntries(U.NETS.map(n => [n, { at: 'x', url: 'u' }]));
 assert.equal(gate({ now: t, state: { '2026-11-13:matin': { nets: done } } }).due, false);
+{
+  const { activePublicationNetworks } = await import('../scripts/social/policy.mjs');
+  const activeDone = Object.fromEntries(activePublicationNetworks(Object.keys(done)).map(n => [n, done[n]]));
+  assert.equal(gate({ now: t, state: { '2026-11-13:matin': { nets: activeDone } } }).due, false,
+    'ne pas réessayer les réseaux suspendus lorsque les autres ont terminé');
+}
 assert.equal(gate({ now: t, state: { '2026-11-13:matin': { nets: { ...done, x: { failed: true, attempts: 1 } } } } }).due, true, 'réseau en échec : réessai');
 assert.equal(gate({ now: t, state: { '2026-11-13:matin': { nets: { ...done, x: { failed: true, attempts: 3 } } } } }).due, false, '3 échecs : abandon');
 assert.equal(gate({ now: Date.parse('2026-11-13T17:00:00Z'), state: {} }).due, false, 'midi : hors créneau');

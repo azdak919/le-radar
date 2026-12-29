@@ -339,6 +339,11 @@ test('chaque bloc article de chaque format Une montre tous les auteurs @ci-criti
   test.setTimeout(180000);
   const errors = [];
   await offline(page, errors);
+  // Le studio filtre les sept jours civils par rapport à news.updated.
+  // Une semaine sans publication (p. ex. congés) est légitime : tester
+  // les signatures avec des données figées, non avec les nouvelles du jour.
+  const fixture = readFileSync(new URL('./fixtures/affiches-signatures-news.json', import.meta.url), 'utf8');
+  await page.route('**/news.json', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: fixture }));
   const formats = ['letter', 'legal', 'tabloid', 'ecran-paysage', 'ecran-portrait'];
   const cases = [
     ...formats.map((format) => ({ name: `udem mois ${format}`, url: `/affiches/?modele=une&layout=classique&uni=udem&lang=standard&qr=oui&format=${format}&periode=mois` })),
@@ -351,6 +356,11 @@ test('chaque bloc article de chaque format Une montre tous les auteurs @ci-criti
     await ready(page);
     const sigs = await page.evaluate(() => (window.__uneSignatures || []).map((s) => ({ ...s })));
     expect(sigs.length, `aucun bloc article (${c.name})`).toBeGreaterThan(0);
+    expect(sigs.some((s) => (s.authors || []).length >= 2), `la fixture doit exercer les signatures multiples (${c.name})`).toBe(true);
+    expect(sigs.every((s) => s.source === 'Quartier Libre'), `filtrage campus/média (${c.name})`).toBe(true);
+    if (c.url.includes('periode=semaine')) {
+      expect(sigs.some((s) => s.title === 'Un projet collectif plus ancien'), 'article hors semaine exclu').toBe(false);
+    }
     for (const s of sigs) {
       const text = norm(s.text);
       for (const name of s.authors || []) {
@@ -358,7 +368,7 @@ test('chaque bloc article de chaque format Une montre tous les auteurs @ci-criti
       }
       if (s.source) expect(text, `${c.name} · ${s.role} « ${s.title} » : média manquant`).toContain(s.source);
       if (s.dateLabel) expect(text, `${c.name} · ${s.role} « ${s.title} » : date manquante`).toContain(norm(s.dateLabel));
-      expect(text, `${c.name} · ${s.role} : pas de et al.`).not.toMatch(/et al\.?/i);
+      expect(text, `${c.name} · ${s.role} : pas de et al.`).not.toMatch(/\bet al\b\.?/i);
     }
   }
   expect(errors).toEqual([]);
