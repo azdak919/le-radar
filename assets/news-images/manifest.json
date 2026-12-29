@@ -3133,16 +3133,6 @@
       "via": "resize-proxy",
       "nameKey": "0e8a0600.jpg"
     },
-    "a4bc8d66bd20ca9a": {
-      "local": "assets/news-images/a4bc8d66bd20ca9a.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/10/Beaulac_Michel-@BrentCalis2_0.jpg",
-      "host": "montrealcampus.ca",
-      "bytes": 36431,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-29T03:07:26.607Z",
-      "via": "origin",
-      "nameKey": "beaulac_michel-@brentcalis2_0.jpg"
-    },
     "2be32b1257607d07": {
       "local": "assets/news-images/2be32b1257607d07.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/12/AlterEgo-Laveille-TamPhotography-8907-e1798058481159.jpg",
@@ -3276,10 +3266,50 @@
       "updatedAt": "2026-12-29T08:09:02.358Z",
       "via": "resize-proxy",
       "nameKey": "societe_ventedunbiendefectueuxentreparticuliers_source-pexels.jpg"
+    },
+    "db774519881e1612": {
+      "local": "assets/news-images/db774519881e1612.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_2863.jpeg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 277897,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-29T14:08:54.656Z",
+      "via": "origin",
+      "nameKey": "img_2863.jpeg"
+    },
+    "ac48b15e7ece33a5": {
+      "local": "assets/news-images/ac48b15e7ece33a5.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif",
+      "host": "quartierlibre.ca",
+      "bytes": 167641,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-29T14:08:55.801Z",
+      "via": "resize-proxy",
+      "nameKey": "14_faire-plaisir.avif"
+    },
+    "5edb0c12acd4c285": {
+      "local": "assets/news-images/5edb0c12acd4c285.webp",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/12/17_emotions-et-militantisme.jpg",
+      "host": "quartierlibre.ca",
+      "bytes": 289578,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-29T14:08:56.712Z",
+      "via": "photon-resize",
+      "nameKey": "17_emotions-et-militantisme.jpg"
+    },
+    "94786b14769f55f6": {
+      "local": "assets/news-images/94786b14769f55f6.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/12/ENVIRONNEMENT_BatimentAEnergieNetteZero_Credit-China-Yu-Pexels.jpg",
+      "host": "lecollectif.ca",
+      "bytes": 256581,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-29T14:08:56.767Z",
+      "via": "resize-proxy",
+      "nameKey": "environnement_batimentaenergienettezero_credit-china-yu-pexels.jpg"
     }
   },
-  "updatedAt": "2026-12-29T12:38:30.422Z",
-  "count": 338,
+  "updatedAt": "2026-12-29T14:09:01.909Z",
+  "count": 341,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7025,6 +7055,94 @@
     "24a6185287e92457": {
       "reason": "budget",
       "at": "2026-12-29T04:10:12.085Z"
+    },
+    "c5a6e66372abe994": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.857Z"
+    },
+    "8d8b4c4e29c37b41": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.860Z"
+    },
+    "84b8154f3ee5eaee": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.862Z"
+    },
+    "c8953c4c797c3ddd": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.866Z"
+    },
+    "0d2f1b7568ff4231": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.868Z"
+    },
+    "b3f8c351ffdd42d1": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.871Z"
+    },
+    "a7939f04c3f48a54": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.873Z"
+    },
+    "8d548868a7633a00": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.875Z"
+    },
+    "5bfea3088f9958a5": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.878Z"
+    },
+    "c5749ce911e45ee3": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.880Z"
+    },
+    "84fb0d96f9d6dc91": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.882Z"
+    },
+    "47b8e4b91b51ee1b": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.884Z"
+    },
+    "3d122616cade271c": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.886Z"
+    },
+    "60d2432f4718a9ee": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.889Z"
+    },
+    "0ba85ed1a3a22da8": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.891Z"
+    },
+    "c5fbbedacda6fa50": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.893Z"
+    },
+    "c605aa1ba939b9b5": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.895Z"
+    },
+    "1c83f88a53f7aafa": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.898Z"
+    },
+    "524771d06deaa821": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.900Z"
+    },
+    "9ed6dcc28fdc1283": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.903Z"
+    },
+    "a4bc8d66bd20ca9a": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.905Z"
+    },
+    "b68f228ae6b1ce1d": {
+      "reason": "budget",
+      "at": "2026-12-29T14:09:01.908Z"
     }
   }
 }

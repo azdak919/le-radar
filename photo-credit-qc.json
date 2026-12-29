@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-29T12:39:04.132Z",
+  "updated": "2026-12-29T14:10:02.894Z",
   "total": 1464,
-  "withImage": 1272,
-  "withCredit": 1272,
-  "cited": 894,
-  "pending": 247,
+  "withImage": 1297,
+  "withCredit": 1297,
+  "cited": 911,
+  "pending": 255,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Émotions politiques : une militante inuk se raconte",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
