@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:49:31.360Z",
+  "updatedAt": "2026-12-29T20:07:36.266Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T18:48:41.684Z"
+      "checkedAt": "2026-12-29T20:06:54.912Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le palmarès",
+        "title": "London café",
         "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
+        "start": "15:00",
+        "end": "16:30",
+        "url": "https://cism893.ca/emissions/london-cafe"
       },
       "next": {
-        "title": "À la bonne heure",
+        "title": "les pénibles",
         "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "https://cism893.ca/emissions/a-la-bonne-heure"
+        "start": "16:30",
+        "end": "18:00",
+        "url": "https://cism893.ca/emissions/les-penibles"
       },
       "track": "",
-      "showTitle": "Le palmarès",
+      "showTitle": "London café",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T18:48:54.859Z"
+      "checkedAt": "2026-12-29T20:07:08.448Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Universal Break",
+        "title": "Montreal Sessions",
         "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
+        "start": "15:00",
+        "end": "17:00"
       },
       "next": {
-        "title": "Voice of Korea",
+        "title": "Off The Hour: Local Journalism Stories",
         "source": "api-live",
-        "start": "14:00",
-        "end": "15:00"
+        "start": "17:00",
+        "end": "18:00"
       },
       "track": "",
-      "showTitle": "Universal Break",
+      "showTitle": "Montreal Sessions",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,75 +74,75 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T18:48:57.270Z"
+      "checkedAt": "2026-12-29T20:07:11.482Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Shaking the Habitual",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/shaking-the-habitual"
+        "title": "Sonic Lit: A SpokenWeb Radio Show",
+        "source": "schedule-live",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/sonic-lit-a-spokenweb-radio-show"
       },
       "next": {
-        "title": "Something for the Mood",
-        "source": "schedule",
-        "start": "14:00",
-        "end": "15:00",
-        "url": "http://www.cjlo.com/shows/something-for-the-mood"
+        "title": "Bikini Brrroadcast",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:00",
+        "url": "http://www.cjlo.com/shows/bikini-brrroadcast"
       },
       "track": "",
-      "showTitle": "Shaking the Habitual",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-29T18:49:21.102Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": {
-        "title": "Ciné-Histoire (En rediffusion)",
-        "source": "schedule-live",
-        "start": "13:00",
-        "end": "14:59",
-        "url": "https://www.cfak.ca/balados/cine-histoire-en-rediffusion"
-      },
-      "next": {
-        "title": "L'Aut'Rock",
-        "source": "schedule-live",
-        "start": "18:30",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/lautrock"
-      },
-      "track": "",
-      "showTitle": "Ciné-Histoire (En rediffusion)",
+      "showTitle": "Sonic Lit: A SpokenWeb Radio Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T18:49:22.233Z"
+      "checkedAt": "2026-12-29T20:07:25.993Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": null,
+      "next": {
+        "title": "L'Aut'Rock",
+        "source": "schedule",
+        "start": "18:30",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/lautrock"
+      },
+      "track": "",
+      "showTitle": "",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-29T20:07:27.565Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
-        "title": "Onde de CHOQ",
+      "current": {
+        "title": "Palmarès CHOQ.ca",
         "source": "schedule",
-        "start": "14:00",
-        "end": "14:45",
-        "url": "https://www.choq.ca/balados/onde-de-choq"
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "LUMIÈRE - Simone (Radio Edit)",
-      "showTitle": "",
+      "next": {
+        "title": "Passion Psy",
+        "source": "schedule",
+        "start": "16:00",
+        "end": "17:30",
+        "url": "https://www.choq.ca/balados/passion-psy"
+      },
+      "track": "Shreez - PIKET",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T18:49:31.011Z"
+      "checkedAt": "2026-12-29T20:07:35.916Z"
     }
   }
 }
