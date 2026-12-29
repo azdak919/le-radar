@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { POLICY, torontoDay, torontoHour, torontoWeekday, mentionLedger } from './policy.mjs';
+import { POLICY, torontoDay, torontoHour, torontoWeekday, mentionLedger, activePublicationNetworks, isPublicationPaused } from './policy.mjs';
 import { weekendModel, pendingSunday, weekendWindow, publishedModel, buildResultsText, resultsTags, resultsTumblrTags, listenModel, buildListenText, listenTags, checkText, NET_SPEC } from './formats.mjs';
 import { truncateCarousel } from './formats-carousel.mjs';
 import { renderCarousel, hostCarouselImages } from './formats-carousel-render.mjs';
@@ -184,7 +184,8 @@ async function main() {
   for (const format of formats) {
     const cfg = POLICY.formats[format]; if (!cfg) throw new Error(`format inconnu : ${format}`);
     const built = buildAll(format, { sports, radio, teamAcc, now, buffer });
-    const nets = (cfg.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()));
+    const plannedNets = (cfg.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()));
+    const nets = dry ? plannedNets : activePublicationNetworks(plannedNets);
     const key = format === 'weekend_results' ? built.window.key : torontoDay(now);
     const rm = format === 'weekend_results' ? resultsMode(cfg, now) : { mode: 'now' };
     const waiting = rm.mode === 'prepare' ? pendingSunday(sports.teams, built.window, now) : [];
@@ -223,7 +224,7 @@ async function main() {
     const images3x4 = hosted?.['3x4'] || [];
     const igCfg = POLICY.formats?.une?.prepared?.instagram || {};
     const igRamp = instagramSlotAllowed({ now, format: 'weekend_results', cfg: igCfg, state: {} });
-    if (format === 'weekend_results' && images3x4.length) {
+    if (format === 'weekend_results' && !isPublicationPaused('instagram') && images3x4.length) {
       const pubModel = publishedModel(weekendModel(sports, now, cfg), cfg.sections);
       const igText = instagramResultsCaption(pubModel, { teamAcc });
       if (igRamp.ok && igText && env.BUFFER_INSTAGRAM_API_KEY) nets.push('instagram'), built.networks.instagram = { text: igText, tags: [], len: [...igText].length, limit: 2200, problems: [] };

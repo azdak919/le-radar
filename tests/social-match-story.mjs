@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import * as L from '../scripts/social/match-story-lib.mjs';
-import { CFG, pendingNets } from '../scripts/social/match-story-run.mjs';
+import { CFG, pendingNets, needsStoryMedia } from '../scripts/social/match-story-run.mjs';
 import { pageModel } from '../scripts/social/une-render.mjs';
 import { IMAGE_SIZES } from '../scripts/social/une-lib.mjs';
 
@@ -56,6 +56,9 @@ assert.equal(L.storyWindow(Date.parse('2026-11-26T15:30:00Z')).due, true);   // 
 assert.equal(L.storyWindow(Date.parse('2026-11-26T12:00:00Z')).due, false);  // 7 h HNE
 assert.deepEqual(pendingNets({ nets: { facebook: { at: 'x' }, instagram: { failed: true, attempts: 3 } } }), []);
 assert.deepEqual(pendingNets({ nets: { facebook: { failed: true, attempts: 1 } } }), ['facebook', 'instagram']);
+assert.equal(needsStoryMedia(undefined, [], true), true, 'préparer les médias TikTok même si les deux réseaux de stories sont suspendus');
+assert.equal(needsStoryMedia({ image: 'déjà hébergée' }, [], true), false);
+assert.equal(needsStoryMedia(undefined, [], false), false, 'aucun travail si tous les formats sont suspendus');
 const st = { '2026-11-01:g': {}, '2026-11-25:g': {} };
 L.pruneMatchState(st, Date.parse('2026-11-26T15:00:00Z'));
 assert.deepEqual(Object.keys(st), ['2026-11-25:g']);

@@ -9,7 +9,7 @@
 // Usage : node scripts/social/match-story-run.mjs [--now ISO] [--out dossier] [--force] [--sports fichier]
 import fs from 'node:fs';
 import path from 'node:path';
-import { POLICY } from './policy.mjs';
+import { POLICY, activePublicationNetworks } from './policy.mjs';
 import { createRequire } from 'node:module';
 import { todaysStories, quietDayLists, planWave, fitWave, waveOf, WAVES, sailingTeams, rseqVenue, matchStoryModel, matchStoryAlt, matchKey, montrealDay, pruneMatchState } from './match-story-lib.mjs';
 import { torontoMinutes, bufferWhen, montrealInstant, pubMinutes, MIN_LEAD_MIN } from './une-lib.mjs';
@@ -28,6 +28,11 @@ export const NETS = ['facebook', 'instagram'];
 export const label = (m) => m.kind === 'more' ? `${m.title || 'Aussi aujourd’hui'} : ${m.items.map((x) => (x.kind === 'resultat' ? `${x.teams[0].name} ${x.teams[0].score}-${x.teams[1].score} ${x.teams[1].name}` : x.kind === 'classement' ? `${x.teams[0].name} (${x.event})` : label(x))).join(', ')}` : m.kind === 'regatta-results' ? `Résultats : ${m.event} (${m.rows.map((r) => `${r.place}e ${r.name}`).join(', ')})` : m.kind === 'regatta' ? `Régate : ${m.event} (${m.clubs.map((c) => c.name).join(', ')})` : `${m.teams[0].name} ${m.verb} ${m.teams[1].name}`;
 
 /** Réseaux restant à faire pour un match (déjà publié ou 3 échecs = fait). */
+// Même si les deux réseaux de stories sont suspendus, les affiches doivent
+// être préparées pour le carrousel TikTok (sans consulter les files IG/FB).
+export const needsStoryMedia = (entry, nets, tiktokEnabled = TIKTOK.enabled) =>
+  !entry?.skipped && (pendingNets(entry, nets).length > 0 || (tiktokEnabled && !entry?.image));
+
 export function pendingNets(entry, nets = NETS) {
   if (entry?.skipped) return []; // page écartée (trop tard pour son match) : plus rien à faire
   return nets.filter((n) => { const d = entry?.nets?.[n]; return !(d?.at && !d.failed) && (d?.attempts || 0) < 3; });
@@ -278,7 +283,8 @@ async function main() {
   const win = { from: '07:00', to: '19:30', ...(CFG.window || {}) };
   const tm = torontoMinutes(now);
   if ((tm < hmMin(win.from) || tm > hmMin(win.to)) && !force && !dry) { if (gateOnly) return gateOut(false, 'hors de la fenêtre de travail'); console.log('Story match du jour : hors de la fenêtre de travail (heure de Montréal), rien à faire.'); return; }
-  const nets = (CFG.networks || []).filter((n) => NETS.includes(n));
+  const plannedNets = (CFG.networks || []).filter((n) => NETS.includes(n));
+  const nets = dry ? plannedNets : activePublicationNetworks(plannedNets);
   let state = {}; try { state = rd(STATE); } catch {}
   // Un match déjà commencé (régates : toute la journée) n'a plus d'intérêt en story « Jour de match » (essai : tous les matchs du jour).
   // Voile : seules sources des régates (à venir et résultats) = équipes CICSA de sports.json (format compact, dépaqueté ici).
@@ -290,7 +296,7 @@ async function main() {
   const t = torontoMinutes(now);
   // Règle « rien de passé » : un match qui commence moins d'une heure après maintenant n'est plus candidat.
   const all = todaysStories(rd(arg('sports', 'sports-masthead.json')), day, { max: 200, notBefore: dry ? -1 : t + MIN_LEAD_MIN, sailing });
-  const capacity = dry || gateOnly ? Infinity : await storyCapacity((CFG.networks || []).filter((n) => NETS.includes(n)), { ...process.env, pages: rd('data/social/buffer-pages.json') });
+  const capacity = dry || gateOnly ? Infinity : await storyCapacity(nets, { ...process.env, pages: rd('data/social/buffer-pages.json') });
   if (Number.isFinite(capacity)) console.log(`Files Buffer : ${capacity} place(s) pour les stories (réserve de ${QUEUE_RESERVE} pour La une et La revue).`);
   const WV = CFG.waves || WAVES;
   // Minutes déjà prises par des pages du jour (espacement entre vagues).
@@ -334,7 +340,7 @@ async function main() {
   // Heure de la page : enregistrée (vague figée), sinon celle du plan ; ancienne page sans heure : heure de la vague + rang.
   const postOf = (x) => state[x.key]?.post || x.post || staggerAt((WV.find((w) => w.id === x.wave) || {}).post || '', x.i);
   const latestOf = (x) => state[x.key]?.latest ?? x.latest ?? '';
-  const todo = plan.map((x) => ({ ...x, key: x.key || matchKey(x.m) })).filter((x) => dry || pendingNets(state[x.key], nets).length)
+  const todo = plan.map((x) => ({ ...x, key: x.key || matchKey(x.m) })).filter((x) => dry || needsStoryMedia(state[x.key], nets))
     // Vague figée : une story jamais hébergée dont le match a disparu du calendrier ne peut plus être refaite.
     .filter((x) => x.m || state[x.key]?.image);
   // À faire maintenant : une page à rendre (vague qui se prépare) ou une page hébergée dont l'heure approche.
@@ -348,6 +354,7 @@ async function main() {
   const env = { ...process.env, pages: rd('data/social/buffer-pages.json') };
   // Programmer une page hébergée : seulement quand son heure approche ; trop tard pour son match : écartée pour de bon.
   const schedule = async (entry, x) => {
+    if (!nets.length) return; // médias TikTok seulement : aucun état d'envoi IG/FB
     const post = entry.post || postOf(x), latest = entry.latest ?? latestOf(x);
     if (pageTooLate(latest, day, post, Date.now())) {
       entry.skipped = `trop tard : publication après ${latest} (moins d'une heure avant le match)`;

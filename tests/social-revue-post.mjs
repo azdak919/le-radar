@@ -117,6 +117,13 @@ assert.ok(short.len <= 700 && short.problems.length === 0 && /revues\/2026-11-25
 assert.equal(R.slotDone({ nets: { facebook: { at: 'x' }, instagram: { attempts: 3, failed: true } } }, ['facebook', 'instagram']), true);
 assert.equal(R.slotDone({ nets: { facebook: { at: 'x' } } }, ['facebook', 'instagram']), false);
 assert.equal(R.gate({ now: at('2026-11-26T12:40:00Z'), state: {} }).due, true, '7 h 40 : matin dû (programmation)');
+{
+  const { activePublicationNetworks } = await import('../scripts/social/policy.mjs');
+  const slot = matin('2026-11-26');
+  const nets = Object.fromEntries(activePublicationNetworks(R.netsFor(slot)).map(n => [n, { at: '2026-11-26T12:40:00Z' }]));
+  assert.equal(R.gate({ now: at('2026-11-26T12:40:00Z'), state: { [slot.revueId]: { nets } } }).due, false,
+    'la revue ne réessaie pas Facebook/Instagram suspendus');
+}
 assert.equal(R.gate({ now: at('2026-11-26T19:00:00Z'), state: {} }).due, false, '14 h : hors fenêtre');
 // Buffer : programmée (customScheduled + dueAt) pour Instagram en carrousel ; sinon tout de suite (shareNow).
 {

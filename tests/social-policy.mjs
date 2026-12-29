@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { POLICY, volumeActive, volumeFor, allowedByNow, torontoDay, torontoHour, mentionLedger, accountsForPost, mentionedIn, noteMention, postedToday, articleSeulRefuse } from '../scripts/social/policy.mjs';
+import { POLICY, activePublicationNetworks, isPublicationPaused, volumeActive, volumeFor, allowedByNow, torontoDay, torontoHour, mentionLedger, accountsForPost, mentionedIn, noteMention, postedToday, articleSeulRefuse } from '../scripts/social/policy.mjs';
 import { plan, NETWORKS } from '../scripts/social/rate-limit.mjs';
 import { buildXText, selectDaily, xlen } from '../scripts/social/lib.mjs';
 const T = iso => Date.parse(iso);
@@ -68,7 +68,14 @@ const xt = buildXText(art, acc, { credit: 'Marie Tremblay' });
 assert.ok(xlen(xt) <= 280 && /\n#RSEQ #Concordia$/.test(xt), xt);
 assert.ok(!/#PresseÉtudiante/.test(JSON.stringify(POLICY)));
 assert.deepEqual(POLICY.hashtags.maxByNetwork, { bluesky: 2, mastodon: 4, tumblr: 15, instagram: 5 });
-assert.equal(POLICY.formats.une.prepared.instagram.enabled, true);
+assert.equal(POLICY.formats.une.prepared.instagram.enabled, true); // configuration de reprise conservée
+assert.ok(Array.isArray(POLICY.pausedPublications), 'interrupteur de pause présent');
+const allNetworks = ['facebook', 'instagram', 'threads', 'tiktok', 'x', 'linkedin', 'bluesky', 'mastodon', 'tumblr'];
+const pausedPolicy = { pausedPublications: ['facebook', 'instagram'] };
+assert.deepEqual(activePublicationNetworks(allNetworks, pausedPolicy), allNetworks.slice(2), 'seuls Instagram et Facebook sont suspendus');
+assert.deepEqual(activePublicationNetworks(allNetworks, { pausedPublications: [] }), allNetworks, 'reprise sans modifier les formats');
+assert.equal(isPublicationPaused('facebook', pausedPolicy), true);
+assert.equal(isPublicationPaused('threads', pausedPolicy), false);
 assert.equal(POLICY.automation.instagram_follow, false);
 assert.equal(POLICY.automation.mastodon_post, true);
 assert.equal(POLICY.automation.tumblr_post, true);

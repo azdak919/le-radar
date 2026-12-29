@@ -18,7 +18,7 @@ import { planDues, selectForPage, buildPageText, buildThreadsText, threadsLen, i
 import { titleKey } from './rate-limit.mjs';
 import { withHook } from './ai-hook.mjs';
 import { gateArticleImage } from './ai-image.mjs';
-import { articleSeulRefuse } from './policy.mjs';
+import { articleSeulRefuse, isPublicationPaused } from './policy.mjs';
 const { jpegNeedsFacebookSanitize, facebookRelayUrl, wikimediaThumbUrl } = createRequire(import.meta.url)('../jpeg-facebook-safe.js');
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
@@ -67,6 +67,7 @@ const shareUrl = (process.env.SHARE_NOW === 'true' && process.env.SHARE_URL || '
 const pickUrl = () => { const it = items.find(i => (i.link || '').replace(/\/+$/, '') === stripUtm(shareUrl).replace(/\/+$/, '') || i.id === shareUrl); if (!it) throw new Error(`SHARE_URL absent du flux : ${shareUrl}`); return it; };
 
 for (const net of networks) {
+  if (isPublicationPaused(net)) { console.log(net + ' : publication suspendue.'); continue; }
   const cfg = pageConfig(net, CFG); const sent = (state[net] ||= {}); // règles du module + opérationnel du JSON
   const key = keyFor(cfg);
   dry = dryAll || !key || cfg.enabled === false;

@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import os from 'node:os';
-import { POLICY } from './policy.mjs';
+import { POLICY, activePublicationNetworks, isPublicationPaused } from './policy.mjs';
 import { uneNets, uneNetTime, bufferWhen, pubMinutes, MIN_LEAD_MIN } from './une-lib.mjs';
 import { NETS, SLOTS, IMAGE_FOR, IMAGE_SIZES, formatsFor, storyEnabled, pickSports, pickRadio, moreRadio, quietLead, storyNets, slotAt, slotFor, slotDone, selectUne, seatBySource, buildUneAll, altText, frenchOnly } from './une-lib.mjs';
 import { facets } from './bluesky.mjs';
@@ -84,7 +84,7 @@ export function gate({ now = Date.now(), state = {}, forced = '', cfg = CFG, dry
   if (forced && forced !== 'auto') return { due: true, slot: forced, why: 'créneau forcé (déclenchement manuel)' };
   const s = slotAt(now, cfg.slots || SLOTS);
   if (!s) return { due: false, slot: '', why: `hors des fenêtres d'envoi : ${tz(now)}` };
-  const nets = uneNets(s, (cfg.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()) && (n !== 'threads' || threadsEnabled())), cfg);
+  const nets = activePublicationNetworks(uneNets(s, (cfg.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()) && (n !== 'threads' || threadsEnabled())), cfg));
   if (slotDone(state[s.key], nets)) return { due: false, slot: s.id, why: `${s.key} déjà traité` };
   return { due: true, slot: s.id, why: `${s.key} dû` };
 }
@@ -208,6 +208,7 @@ async function instagramPass({ now, slot, text, problems = [], images, dry, alt 
   // 25 déc. 2026 (Charles) : le soir, la revue remplace La une dans le fil Instagram. Les stories de La une ne changent pas.
   // Le lundi, la revue Instagram du soir est sautée (place réservée aux résultats de la semaine) : La une du soir reste alors dans le fil.
   if (slot.id === 'soir' && !mondayRevueSkipped(slot)) { const msg = 'Instagram : La une du soir est remplacée par la revue du soir dans le fil.'; console.log(msg); return ''; }
+  if (!dry && isPublicationPaused('instagram')) { console.log('Instagram : publication suspendue.'); return ''; }
   const cfg = CFG.prepared?.instagram || {};
   const state0 = readIgState();
   const d = decideInstagram({ now, slotId: slot.id, format: 'une', cfg, state: state0, dry, env: process.env, text, problems, images: images || {}, dedupKey: `une:${slot.key}` });
@@ -259,7 +260,8 @@ async function main() {
     slot = { ...b, label: 'Jour de match', emoji: '🏟️', key: `${b.day}:jourdematch`, target: hhmm, from: '00:00', to: '23:59' };
   }
   if (!slot) { console.log(`Hors des fenêtres d'envoi (${tz(now)}) : rien à faire.`); return; }
-  const nets = uneNets(slot, (CFG.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()) && (n !== 'threads' || threadsEnabled())), CFG);
+  const plannedNets = uneNets(slot, (CFG.networks || []).filter(n => NETS.includes(n) && (n !== 'tumblr' || tumblrEnabled()) && (n !== 'threads' || threadsEnabled())), CFG);
+  const nets = dry ? plannedNets : activePublicationNetworks(plannedNets);
   if (!tumblrEnabled() && (CFG.networks || []).includes('tumblr')) console.log(PAUSED_MSG);
   let entry = state[slot.key];
   if (!dry && slotDone(entry, nets)) { console.log(`${slot.key} : déjà traité.`); return; }
@@ -400,10 +402,10 @@ async function main() {
     }
     fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
   }
-  if (entry.texts?.instagram) await instagramPass({ now, slot, text: entry.texts.instagram, problems: [], images: entry.images || {}, dry: false, alt: entry.alt || '' });
+  if (!isPublicationPaused('instagram') && entry.texts?.instagram) await instagramPass({ now, slot, text: entry.texts.instagram, problems: [], images: entry.images || {}, dry: false, alt: entry.alt || '' });
   // Stories 9:16 (formats.une.story.publish) : Facebook (page) et Instagram (canal dédié), une fois par créneau, 3 essais au plus.
   if (storyEnabled(CFG) && entry.images?.story) {
-    for (const n of storyNets(CFG)) {
+    for (const n of activePublicationNetworks(storyNets(CFG))) {
       const k = `${n}-story`, d = entry.nets[k];
       if (d?.at && !d.failed) { console.log(`${k} : déjà publiée pour ${slot.key}.`); continue; }
       if ((d?.attempts || 0) >= 3) { console.log(`::warning::${k} : 3 échecs pour ${slot.key}, abandon.`); continue; }

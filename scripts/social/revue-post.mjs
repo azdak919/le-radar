@@ -20,7 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { POLICY, torontoDay } from './policy.mjs';
+import { POLICY, torontoDay, activePublicationNetworks } from './policy.mjs';
 import { torontoMinutes, instagramHashtags, igCreditLine, fmLabel, montrealInstant, pubMinutes, announceable } from './une-lib.mjs';
 import { institutionTag } from './hashtags.mjs';
 import { linkedinCarousel, revueCarousel, tiktokCarousel, revueVideo, carouselFor } from './revue-carousel.mjs';
@@ -349,7 +349,7 @@ export function gate({ now = Date.now(), state = rd(STATE, {}), forced = '', dry
   if (CFG.publish !== true) return { due: false, why: 'publication désactivée (formats.revue.publish)' };
   const s = slotAt(now);
   if (!s) return { due: false, why: 'hors des fenêtres de La revue' };
-  if (slotDone(state[s.revueId], netsFor(s))) return { due: false, why: `${s.revueId} déjà traitée` };
+  if (slotDone(state[s.revueId], activePublicationNetworks(netsFor(s)))) return { due: false, why: `${s.revueId} déjà traitée` };
   return { due: true, why: `${s.revueId} due` };
 }
 
@@ -367,7 +367,8 @@ async function main() {
   }
   const slot = forced && forced !== 'auto' ? slotFor(forced, now) : slotAt(now);
   if (!slot) { console.log('Hors des fenêtres de La revue.'); return; }
-  const nets = netsFor(slot);
+  const plannedNets = netsFor(slot);
+  const nets = dry ? plannedNets : activePublicationNetworks(plannedNets);
   const entry = state[slot.revueId] ||= { at: new Date(now).toISOString(), nets: {} };
   if (!dry && slotDone(entry, nets)) { console.log(`${slot.revueId} : déjà traitée.`); return; }
   const rv = revueFor(slot);

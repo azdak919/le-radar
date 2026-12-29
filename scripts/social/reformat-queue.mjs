@@ -5,6 +5,7 @@
 // (même id, même image, même heure). L'article est retrouvé dans le flux par l'état buffer-sent.json.
 // Ignore toute publication due dans moins de 10 min ou absente du flux. DRY_RUN=true : lecture seule.
 import fs from 'node:fs';
+import { isPublicationPaused } from './policy.mjs';
 import { buildXText, formatOk, parseFeed, stripUtm, xlen, LIMITS, hasCdata } from './lib.mjs';
 import { bankCredit } from './image-resolve.mjs';
 import { buildPageText, postMetadata } from './buffer-pages.mjs';
@@ -31,6 +32,7 @@ async function main() {
   const dry = process.env.DRY_RUN === 'true';
   const CFG = rd('data/social/buffer-pages.json'), pagesState = rd('data/buffer-pages-sent.json');
   for (const net of (process.env.CHANNELS || 'x').split(',').map(s => s.trim()).filter(Boolean)) {
+    if (isPublicationPaused(net)) { console.log(net + ' : publication suspendue.'); continue; }
     const isX = net === 'x';
     if (!isX && !CFG[net]) { console.log(`Canal inconnu : ${net}`); continue; }
     console.log(`\n===== ${net} =====`);
