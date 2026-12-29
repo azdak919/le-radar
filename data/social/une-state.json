@@ -3676,10 +3676,9 @@
     "uri": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n5sod6gwl223"
    },
    "mastodon": {
-    "failed": true,
-    "attempts": 1,
-    "error": "fetch failed",
-    "lastTry": "2026-12-29T12:38:47.639Z"
+    "at": "2026-12-29T13:39:06.127Z",
+    "url": "https://piaille.fr/@leradar/117869874118330826",
+    "id": "117869874118330826"
    },
    "x": {
     "at": "2026-12-29T12:38:50.775Z",
@@ -3688,9 +3687,9 @@
    },
    "facebook": {
     "failed": true,
-    "attempts": 1,
+    "attempts": 2,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
-    "lastTry": "2026-12-29T12:38:51.550Z"
+    "lastTry": "2026-12-29T13:39:06.612Z"
    },
    "linkedin": {
     "at": "2026-12-29T12:38:52.622Z",
@@ -3700,15 +3699,15 @@
    },
    "threads": {
     "failed": true,
-    "attempts": 1,
+    "attempts": 2,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
-    "lastTry": "2026-12-29T12:38:53.209Z"
+    "lastTry": "2026-12-29T13:39:06.906Z"
    },
    "facebook-story": {
     "failed": true,
-    "attempts": 1,
+    "attempts": 2,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.",
-    "lastTry": "2026-12-29T12:38:53.678Z"
+    "lastTry": "2026-12-29T13:39:07.215Z"
    }
   }
  }
