@@ -907,11 +907,28 @@
  "2026-12-28-soir": {
   "at": "2026-12-29T00:39:41.174Z",
   "nets": {
-   "facebook": {},
-   "tiktok": {},
+   "facebook": {
+    "attempts": 1,
+    "failed": true,
+    "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+   },
+   "tiktok": {
+    "at": "2026-12-29T00:48:29.099Z",
+    "id": "6b33035d87798c4a5e69383d",
+    "failed": false,
+    "dueAt": "2026-12-29T01:30:00.000Z"
+   },
    "bluesky": {},
-   "instagram": {},
-   "threads": {}
+   "instagram": {
+    "attempts": 3,
+    "failed": true,
+    "error": "Instagram arrêté après un avertissement ou une erreur Buffer. Aucun réessai."
+   },
+   "threads": {
+    "attempts": 1,
+    "failed": true,
+    "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+   }
   }
  }
 }
