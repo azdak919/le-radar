@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29T17:32:56.306Z",
-  "total": 1464,
-  "withPhoto": 1312,
+  "updated": "2026-12-29T18:08:27.087Z",
+  "total": 1465,
+  "withPhoto": 1314,
   "withStock": 141,
   "withCampusBank": 124,
-  "fullyCovered": 1422,
+  "fullyCovered": 1424,
   "leadReadyPhotos": 1397,
-  "pageScraped": 13,
-  "photosRecovered": 13,
-  "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 14,
-  "campusBankFound": 13,
+  "pageScraped": 16,
+  "photosRecovered": 16,
+  "imagesCleared": 1,
+  "stockSearches": 7,
+  "stockFound": 17,
+  "campusBankFound": 14,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -33,6 +33,12 @@
       "image": null
     },
     {
+      "title": "Blackface at McGill",
+      "link": "https://thetribune.ca/features/blackface-at-mcgill/",
+      "reason": "stock-too-small",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Newspaper_Stack_%288582618448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
@@ -43,6 +49,12 @@
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Queer Language is Queer Resistance",
+      "link": "https://www.mcgilldaily.com/2026/10/queer-language-is-queer-resistance",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Roddick_Gates_%28McGill_University%29_2005-09-02.jpg"
     }
   ]
 }

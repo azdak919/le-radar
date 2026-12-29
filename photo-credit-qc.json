@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T17:34:19.171Z",
-  "total": 1464,
+  "updated": "2026-12-29T18:09:34.347Z",
+  "total": 1465,
   "withImage": 1299,
   "withCredit": 1299,
   "cited": 913,
@@ -8,8 +8,16 @@
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Chronique : SOS, le diplôme approche",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
+    }
+  ]
 }
