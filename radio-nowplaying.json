@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:07:45.319Z",
+  "updatedAt": "2026-12-29T08:07:19.555Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T07:07:01.489Z"
+      "checkedAt": "2026-12-29T08:06:39.933Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T07:07:15.063Z"
+      "checkedAt": "2026-12-29T08:06:52.997Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Pirate et Libres",
-        "source": "api-live",
-        "start": "02:00",
-        "end": "03:00"
-      },
-      "next": {
         "title": "Attik / Show For Children",
         "source": "api-live",
         "start": "03:00",
         "end": "05:00"
       },
+      "next": {
+        "title": "The Beat Power Hour",
+        "source": "api-live",
+        "start": "05:00",
+        "end": "07:00"
+      },
       "track": "",
-      "showTitle": "Pirate et Libres",
+      "showTitle": "Attik / Show For Children",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T07:07:19.144Z"
+      "checkedAt": "2026-12-29T08:06:55.642Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T07:07:34.595Z"
+      "checkedAt": "2026-12-29T08:07:09.439Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T07:07:35.462Z"
+      "checkedAt": "2026-12-29T08:07:10.339Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "07:00",
         "slug": "les-rois-de-larene"
       },
-      "track": "Saidan - Stained Glass Sin // Fang Driller",
+      "track": "Saints Martyrs - Discipline",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T07:07:44.970Z"
+      "checkedAt": "2026-12-29T08:07:19.204Z"
     }
   }
 }
