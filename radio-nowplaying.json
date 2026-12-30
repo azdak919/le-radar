@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:54:00.193Z",
+  "updatedAt": "2026-12-30T09:07:41.287Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T07:53:31.757Z"
+      "checkedAt": "2026-12-30T09:07:11.473Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Fréquence 440",
+        "title": "Le Séismix",
         "source": "schedule",
-        "start": "02:00",
-        "end": "03:00",
-        "url": "https://cism893.ca/emissions/frequence-440"
+        "start": "04:00",
+        "end": "06:00",
+        "url": "https://cism893.ca/emissions/le-seismix"
       },
       "next": {
-        "title": "Ailleurs: escales en musique",
+        "title": "Club classique",
         "source": "schedule",
-        "start": "03:00",
-        "end": "04:00",
-        "url": "https://cism893.ca/emissions/ailleurs-en-musique"
+        "start": "06:00",
+        "end": "08:00",
+        "url": "https://cism893.ca/emissions/club-classique"
       },
       "track": "",
-      "showTitle": "Fréquence 440",
+      "showTitle": "Le Séismix",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T07:53:33.373Z"
+      "checkedAt": "2026-12-30T09:07:13.094Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Space Plane",
-        "source": "api-live",
-        "start": "02:00",
-        "end": "04:00"
-      },
-      "next": {
         "title": "Full Circle",
         "source": "api-live",
         "start": "04:00",
         "end": "07:00"
       },
+      "next": {
+        "title": "The Wednesday Morning After",
+        "source": "api-live",
+        "start": "07:00",
+        "end": "09:00"
+      },
       "track": "",
-      "showTitle": "Space Plane",
+      "showTitle": "Full Circle",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T07:53:36.894Z"
+      "checkedAt": "2026-12-30T09:07:16.578Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,7 +101,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T07:53:50.947Z"
+      "checkedAt": "2026-12-30T09:07:30.935Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T07:53:52.302Z"
+      "checkedAt": "2026-12-30T09:07:32.022Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "12:00",
         "url": "https://www.choq.ca/balados/miroirs-dorient"
       },
-      "track": "Pure Wrath - Spectral Insomnia",
+      "track": "Hector Gaspard - Peau",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T07:53:59.842Z"
+      "checkedAt": "2026-12-30T09:07:40.936Z"
     }
   }
 }
