@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:37:46.719Z",
+  "updatedAt": "2026-12-30T03:40:19.970Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -27,7 +27,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T03:37:05.756Z"
+      "checkedAt": "2026-12-30T03:39:56.892Z"
     },
     "cism": {
       "id": "cism",
@@ -54,7 +54,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T03:37:09.070Z"
+      "checkedAt": "2026-12-30T03:39:58.275Z"
     },
     "ckut": {
       "id": "ckut",
@@ -80,21 +80,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T03:37:12.090Z"
+      "checkedAt": "2026-12-30T03:40:00.996Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "22:00",
         "end": "23:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
       "next": {
         "title": "Turn Off The Lights",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "23:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/turn-off-the-lights"
@@ -102,12 +102,12 @@
       "track": "",
       "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T03:37:36.396Z"
+      "checkedAt": "2026-12-30T03:40:14.915Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T03:37:37.822Z"
+      "checkedAt": "2026-12-30T03:40:16.287Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "12:00",
         "url": "https://www.choq.ca/balados/miroirs-dorient"
       },
-      "track": "Jashim - Loup-Garou",
+      "track": "Adieu Narcisse - Jamais",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T03:37:46.369Z"
+      "checkedAt": "2026-12-30T03:40:19.620Z"
     }
   }
 }
