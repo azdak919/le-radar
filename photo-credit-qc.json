@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-30T23:20:09.037Z",
+  "updated": "2026-12-30T23:49:31.880Z",
   "total": 1466,
-  "withImage": 1239,
-  "withCredit": 1239,
-  "cited": 858,
-  "pending": 251,
+  "withImage": 1253,
+  "withCredit": 1253,
+  "cited": 867,
+  "pending": 255,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "The Riffo Gómez brothers immerse audiences in a poignant exploration of belonging",
+      "source": "The Tribune",
+      "credit": "Photo : Julie Raout",
+      "cited": true,
+      "method": "figcaption-attribution"
+    }
+  ]
 }
