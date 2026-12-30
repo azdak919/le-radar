@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-30T21:40:51.657Z",
+  "updated": "2026-12-30T23:09:48.673Z",
   "total": 1466,
-  "withPhoto": 1272,
+  "withPhoto": 1274,
   "withStock": 147,
   "withCampusBank": 125,
-  "fullyCovered": 1385,
-  "leadReadyPhotos": 1325,
-  "pageScraped": 14,
-  "photosRecovered": 14,
-  "imagesCleared": 0,
-  "stockSearches": 5,
-  "stockFound": 17,
-  "campusBankFound": 16,
+  "fullyCovered": 1386,
+  "leadReadyPhotos": 1317,
+  "pageScraped": 31,
+  "photosRecovered": 31,
+  "imagesCleared": 1,
+  "stockSearches": 18,
+  "stockFound": 15,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "“Decolonization”",
+      "link": "https://www.mcgilldaily.com/2026/10/decolonization",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Editorial: Welcome to Concordia University",
+      "link": "https://thelinknewspaper.ca/article/16365",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -39,10 +51,40 @@
       "image": null
     },
     {
-      "title": "Battling Adversity",
-      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
-      "reason": "stock-too-small",
-      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+      "title": "Matvei Michkov : un talent indéniable, mais une attitude qui dérange",
+      "link": "https://leclubecole.com/matvei-michkov-un-talent-indeniable-mais-une-attitude-qui-derange/?utm_source=rss&utm_medium=rss&utm_campaign=matvei-michkov-un-talent-indeniable-mais-une-attitude-qui-derange",
+      "reason": "no-stock-match",
+      "image": "https://leclubecole.com/wp-content/uploads/2026/11/image-42.png"
+    },
+    {
+      "title": "Carrick congédié : Manchester United tourne en rond",
+      "link": "https://leclubecole.com/carrick-congedie-manchester-united-tourne-en-rond",
+      "reason": "no-stock-match",
+      "image": "https://leclubecole.com/wp-content/uploads/2026/11/456D9025-8BF8-4B7A-9504-1A54425EBA79.jpg"
+    },
+    {
+      "title": "Canadiens de Montréal : une victoire convaincante chez les rivaux de Boston",
+      "link": "https://leclubecole.com/canadiens-de-montreal-une-victoire-convaincante-chez-les-rivaux-de-boston",
+      "reason": "no-stock-match",
+      "image": "https://leclubecole.com/wp-content/uploads/2026/11/HW-AjvVXYAABPJT-scaled.jpeg"
+    },
+    {
+      "title": "Como: de la faillite à la plus grande scène européenne",
+      "link": "https://leclubecole.com/como-de-la-faillite-a-la-plus-grande-scene-europeenne",
+      "reason": "no-stock-match",
+      "image": "https://leclubecole.com/wp-content/uploads/2026/11/image-6.jpeg"
+    },
+    {
+      "title": "Belonging is not something we have to earn",
+      "link": "https://thetribune.ca/opinion/op-off-the-board/belonging-is-not-something-we-have-to-earn-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/CAMILA_SIERRA_ORDONEZ_2_EK-scaled.jpg"
+    },
+    {
+      "title": "What we liked this summer break",
+      "link": "https://thetribune.ca/a-e/what-we-liked-this-summer-break-08092026/",
+      "reason": "no-stock-match",
+      "image": "https://thetribune.ca/wp-content/uploads/2026/09/AE4-Sophie-Schuyler-scaled.jpg"
     }
   ]
 }
