@@ -1,40 +1,22 @@
 {
-  "updated": "2026-12-30T01:08:51.096Z",
+  "updated": "2026-12-30T02:38:36.172Z",
   "total": 1465,
-  "withPhoto": 1275,
-  "withStock": 149,
-  "withCampusBank": 128,
-  "fullyCovered": 1393,
-  "leadReadyPhotos": 1348,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 22,
-  "stockSearches": 36,
-  "stockFound": 18,
-  "campusBankFound": 15,
+  "withPhoto": 1292,
+  "withStock": 143,
+  "withCampusBank": 124,
+  "fullyCovered": 1403,
+  "leadReadyPhotos": 1357,
+  "pageScraped": 17,
+  "photosRecovered": 17,
+  "imagesCleared": 0,
+  "stockSearches": 6,
+  "stockFound": 15,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
     {
-      "title": "Bulletins La Pige radio 16 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/16/bulletins-la-pige-radio-16-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-16-novembre",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "L’IA au cœur d’une entreprise de création montréalaise",
-      "link": "https://lecollectif.ca/edition-papier/lia-au-coeur-dune-entreprise-de-creation-montrealaise",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Apprendre à vivre en colocation",
-      "link": "https://lecollectif.ca/campus/apprendre-a-vivre-en-colocation",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Une moustache pour parler de deux cancers masculins",
-      "link": "https://lapige.atmjonquiere.com/2026/11/06/une-moustache-pour-parler-de-deux-cancers-masculins",
+      "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
+      "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
       "reason": "no-stock-match",
       "image": null
     },
@@ -51,40 +33,22 @@
       "image": null
     },
     {
-      "title": "Quand notre quotidien change de couleur",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/quand-notre-quotidien-change-de-couleur",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Luc Boivin fait l’unanimité chez les organismes, pour l’instant.",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/luc-boivin-fait-lunanimite-chez-les-organismes-pour-linstant",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Les journalistes, ennemis des pays totalitaires",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/les-journalistes-ennemis-des-pays-totalitaires",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Le tourisme régional accueille le changement comme une opportunité",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/le-tourisme-regional-accueille-le-changement-comme-une-opportunite",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Est-ce encore possible de s’ennuyer ?",
-      "link": "https://lapige.atmjonquiere.com/2026/11/02/est-ce-encore-possible-de-sennuyer",
-      "reason": "no-stock-match",
-      "image": null
+      "title": "Battling Adversity",
+      "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
+      "reason": "stock-too-small",
+      "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/02/bulletins-la-pige-radio-2-novembre",
+      "reason": "stock-too-small",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     }
   ]
 }
