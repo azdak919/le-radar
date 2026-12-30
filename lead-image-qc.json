@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-30T15:38:52.975Z",
+  "updated": "2026-12-30T17:08:41.805Z",
   "total": 1465,
-  "withPhoto": 1290,
+  "withPhoto": 1292,
   "withStock": 146,
   "withCampusBank": 125,
-  "fullyCovered": 1403,
-  "leadReadyPhotos": 1335,
-  "pageScraped": 15,
-  "photosRecovered": 15,
+  "fullyCovered": 1404,
+  "leadReadyPhotos": 1336,
+  "pageScraped": 19,
+  "photosRecovered": 19,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 14,
+  "stockSearches": 10,
+  "stockFound": 15,
   "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "CSU votes to conduct formal review of enuf Canada contract",
+      "link": "https://thelinknewspaper.ca/article/16391",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -33,28 +39,34 @@
       "image": null
     },
     {
+      "title": "Il faut le voir pour le croire",
+      "link": "https://www.delitfrancais.com/2026/09/16/il-faut-le-voir-pour-le-croire",
+      "reason": "no-stock-match",
+      "image": "https://www.delitfrancais.com/wp-content/uploads/2026/09/BanalisationViolence2-scaled.jpg"
+    },
+    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Bulletin 21 septembre 11h30",
-      "link": "https://lapige.atmjonquiere.com/2026/09/21/bulletin-21-septembre-11h30",
+      "title": "Bulletin La Pige radio 14h30 et 15h30",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-la-pige-radio-14h30",
       "reason": "no-stock-match",
       "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "Bulletin 12h La Pige radio",
+      "link": "https://lapige.atmjonquiere.com/2026/09/14/bulletin-10h30-la-pige-10h30",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0115-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bishop’s Pre-Law Society looks ahead to an exciting year of opportunities",
-      "link": "https://thebucampus.ca/2026/12/07/bishops-pre-law-society-looks-ahead-to-an-exciting-year-of-opportunities/",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }
