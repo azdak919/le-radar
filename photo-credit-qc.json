@@ -1,15 +1,72 @@
 {
-  "updated": "2026-12-30T09:10:00.725Z",
+  "updated": "2026-12-30T10:09:15.831Z",
   "total": 1465,
-  "withImage": 1245,
-  "withCredit": 1245,
-  "cited": 870,
-  "pending": 240,
+  "withImage": 1261,
+  "withCredit": 1261,
+  "cited": 882,
+  "pending": 248,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 8,
+  "citedNew": 6,
+  "fallbackNew": 54,
+  "samples": [
+    {
+      "title": "Critique d’ALTER*EG*O : «Aimer quelqu’un, c’est apprendre à le laisser partir»",
+      "source": "Montréal Campus",
+      "credit": "Photo : Tam Photography",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Vivre de sa passion : le bonheur à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Emily Gan",
+      "cited": true,
+      "method": "wp-media-iptc"
+    },
+    {
+      "title": "Critique de Villeneuve : l’ascension d’une légende",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Le prix d’un permis peut-il encourager les activités illégales ?",
+      "source": "La Pige",
+      "credit": "Photo : La Pige",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Comprendre OD : tentative d’un sémiologue",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Un frein aux boissons énergisantes",
+      "source": "Le Collectif",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "L’évaluation de l’enseignement reste-t-elle lettre morte?",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fanny Lécaudé",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "La Victoire de Montréal surprise à Boston",
+      "source": "Le Collectif",
+      "credit": "Photo : LPHF",
+      "cited": true,
+      "method": "body-tail"
+    }
+  ]
 }
