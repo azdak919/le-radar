@@ -1,54 +1,61 @@
 {
-  "updatedAt": "2026-12-30T20:07:18.456Z",
+  "updatedAt": "2026-12-30T21:07:41.956Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Chéri.e, l'année est finie!",
-        "source": "schedule",
+        "source": "api-live",
         "start": "16:00",
         "end": "17:30",
         "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
       },
+      "next": {
+        "title": "Les Arshitechs du Son",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Chéri.e, l'année est finie!",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T20:06:40.453Z"
+      "checkedAt": "2026-12-30T21:07:13.982Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le cours de math",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/le-cours-de-math"
-      },
-      "next": {
         "title": "Feu | Metal | Chaos",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/feu-metal-chaos"
       },
+      "next": {
+        "title": "Effets sonores (reprise)",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/effets-sonores"
+      },
       "track": "",
-      "showTitle": "Le cours de math",
+      "showTitle": "Feu | Metal | Chaos",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T20:06:53.826Z"
+      "checkedAt": "2026-12-30T21:07:27.207Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,55 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T20:06:56.232Z"
+      "checkedAt": "2026-12-30T21:07:29.652Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Patch Notes",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/patch-notes"
-      },
-      "next": {
         "title": "Borderline",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/borderline"
       },
+      "next": {
+        "title": "Advice By The Fireplace",
+        "source": "schedule-live",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/advice-by-the-fireplace"
+      },
       "track": "",
-      "showTitle": "Patch Notes",
+      "showTitle": "Borderline",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T20:07:08.060Z"
+      "checkedAt": "2026-12-30T21:07:31.460Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Le SEIZE",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:00",
         "end": "17:59",
         "url": "https://www.cfak.ca/balados/le-seize"
       },
+      "next": {
+        "title": "Mangue, Goyave et Reggae (En rediffusion)",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Le SEIZE",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T20:07:09.322Z"
+      "checkedAt": "2026-12-30T21:07:32.893Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +148,7 @@
         "end": "18:00",
         "url": "https://www.choq.ca/balados/effet-philo"
       },
-      "track": "Banlieue Rouge - Sous un ciel ecarlate",
+      "track": "PRINCESSES - Le plan",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -147,7 +160,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T20:07:18.105Z"
+      "checkedAt": "2026-12-30T21:07:41.605Z"
     }
   }
 }
