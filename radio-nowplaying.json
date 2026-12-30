@@ -1,125 +1,17 @@
 {
-  "updatedAt": "2026-12-29T23:04:09.252Z",
+  "updatedAt": "2026-12-30T00:07:45.968Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
-      },
+      "current": null,
       "next": {
         "title": "Nocturne",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "22:30",
         "end": "00:00",
         "url": "https://chyz.ca/emission/nocturne/"
-      },
-      "track": "",
-      "showTitle": "Les Arshitechs du Son",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-29T23:03:39.734Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Catharmix",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/catharmix"
-      },
-      "next": {
-        "title": "Les garçons pleurent aussi (reprise)",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
-      },
-      "track": "",
-      "showTitle": "Catharmix",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-29T23:03:41.231Z"
-    },
-    "ckut": {
-      "id": "ckut",
-      "name": "CKUT 90,3",
-      "current": {
-        "title": "Prison Radio",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
-        "title": "Soul Perspectives",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "20:30"
-      },
-      "track": "",
-      "showTitle": "Prison Radio",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "stream"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-29T23:03:44.317Z"
-    },
-    "cjlo": {
-      "id": "cjlo",
-      "name": "CJLO 1690AM",
-      "current": {
-        "title": "feminemix",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/feminemix"
-      },
-      "next": {
-        "title": "Ashes to Ashes",
-        "source": "schedule-live",
-        "start": "19:00",
-        "end": "20:00",
-        "url": "http://www.cjlo.com/shows/ashes-to-ashes"
-      },
-      "track": "",
-      "showTitle": "feminemix",
-      "host": "",
-      "source": "schedule-live",
-      "sources": [
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-29T23:03:58.649Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": null,
-      "next": {
-        "title": "L'Aut'Rock",
-        "source": "schedule",
-        "start": "18:30",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/lautrock"
       },
       "track": "",
       "showTitle": "",
@@ -129,18 +21,119 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-29T23:03:59.790Z"
+      "checkedAt": "2026-12-30T00:07:15.983Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Les garçons pleurent aussi (reprise)",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/les-garcons-pleurent-aussi"
+      },
+      "next": {
+        "title": "Mix Anglo",
+        "source": "schedule",
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
+      },
+      "track": "",
+      "showTitle": "Les garçons pleurent aussi (reprise)",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-30T00:07:17.507Z"
+    },
+    "ckut": {
+      "id": "ckut",
+      "name": "CKUT 90,3",
+      "current": {
+        "title": "Soul Perspectives",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:30"
+      },
+      "next": {
+        "title": "Marca-RO",
+        "source": "api-live",
+        "start": "20:30",
+        "end": "21:00"
+      },
+      "track": "",
+      "showTitle": "Soul Perspectives",
+      "host": "",
+      "source": "api-live",
+      "sources": [
+        "api-live",
+        "stream"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-30T00:07:20.280Z"
+    },
+    "cjlo": {
+      "id": "cjlo",
+      "name": "CJLO 1690AM",
+      "current": {
+        "title": "Ashes to Ashes",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/ashes-to-ashes"
+      },
+      "next": {
+        "title": "Hittin' All The Bases",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/hittin-all-the-bases"
+      },
+      "track": "",
+      "showTitle": "Ashes to Ashes",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-30T00:07:34.422Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "L'Aut'Rock",
+        "source": "schedule-live",
+        "start": "18:30",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/lautrock"
+      },
+      "next": {
+        "title": "Dichotomie 88.3",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/dichotomie-883"
+      },
+      "track": "",
+      "showTitle": "L'Aut'Rock",
+      "host": "",
+      "source": "schedule-live",
+      "sources": [
+        "schedule-live"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-30T00:07:35.544Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Le Studio",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://www.choq.ca/balados/live"
-      },
+      "current": null,
       "next": {
         "title": "Miroirs d’Orient",
         "source": "schedule",
@@ -148,8 +141,8 @@
         "end": "12:00",
         "url": "https://www.choq.ca/balados/miroirs-dorient"
       },
-      "track": "Jules Encore - Long dodo",
-      "showTitle": "Le Studio",
+      "track": "ear - Threads",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -159,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-29T23:04:08.902Z"
+      "checkedAt": "2026-12-30T00:07:45.618Z"
     }
   }
 }
