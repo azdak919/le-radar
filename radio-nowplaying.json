@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:07:41.956Z",
+  "updatedAt": "2026-12-30T22:05:57.786Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T21:07:13.982Z"
+      "checkedAt": "2026-12-30T22:05:24.917Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T21:07:27.207Z"
+      "checkedAt": "2026-12-30T22:05:38.037Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "All Da Way Live",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
-      },
-      "next": {
         "title": "Off the Hour/Sounds of Resistance",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00"
       },
+      "next": {
+        "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
+        "source": "api-live",
+        "start": "18:00",
+        "end": "19:00"
+      },
       "track": "",
-      "showTitle": "All Da Way Live",
+      "showTitle": "Off the Hour/Sounds of Resistance",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T21:07:29.652Z"
+      "checkedAt": "2026-12-30T22:05:46.438Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Borderline",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/borderline"
-      },
-      "next": {
         "title": "Advice By The Fireplace",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/advice-by-the-fireplace"
       },
+      "next": {
+        "title": "The New Consonance",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "http://www.cjlo.com/shows/the-new-consonance"
+      },
       "track": "",
-      "showTitle": "Borderline",
+      "showTitle": "Advice By The Fireplace",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T21:07:31.460Z"
+      "checkedAt": "2026-12-30T22:05:47.922Z"
     },
     "cfak": {
       "id": "cfak",
@@ -135,21 +135,27 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T21:07:32.893Z"
+      "checkedAt": "2026-12-30T22:05:48.845Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Effet Philo",
         "source": "schedule",
         "start": "17:00",
         "end": "18:00",
         "url": "https://www.choq.ca/balados/effet-philo"
       },
-      "track": "PRINCESSES - Le plan",
-      "showTitle": "",
+      "next": {
+        "title": "Les Amazones",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://www.choq.ca/balados/les-amazones"
+      },
+      "track": "Bientôt Philippe - Rien faire longtemps",
+      "showTitle": "Effet Philo",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -160,7 +166,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T21:07:41.605Z"
+      "checkedAt": "2026-12-30T22:05:57.436Z"
     }
   }
 }
