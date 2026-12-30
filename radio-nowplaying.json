@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-30T22:05:57.786Z",
+  "updatedAt": "2026-12-30T23:07:20.256Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
       "current": {
-        "title": "Chéri.e, l'année est finie!",
-        "source": "api-live",
-        "start": "16:00",
-        "end": "17:30",
-        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
-      },
-      "next": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule-live",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Jeudi Révolte",
+        "source": "schedule-live",
+        "start": "08:00",
+        "end": "10:00",
+        "url": "https://chyz.ca/emission/jeudi-revolte/"
+      },
       "track": "",
-      "showTitle": "Chéri.e, l'année est finie!",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -28,52 +28,52 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T22:05:24.917Z"
+      "checkedAt": "2026-12-30T23:06:47.067Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Feu | Metal | Chaos",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/feu-metal-chaos"
-      },
-      "next": {
         "title": "Effets sonores (reprise)",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://cism893.ca/emissions/effets-sonores"
       },
+      "next": {
+        "title": "Jeunesse cosmique",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
+      },
       "track": "",
-      "showTitle": "Feu | Metal | Chaos",
+      "showTitle": "Effets sonores (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T22:05:38.037Z"
+      "checkedAt": "2026-12-30T23:07:00.610Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Off the Hour/Sounds of Resistance",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
-      },
-      "next": {
         "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
         "source": "api-live",
         "start": "18:00",
         "end": "19:00"
       },
+      "next": {
+        "title": "Harbinger Showcase",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "20:00"
+      },
       "track": "",
-      "showTitle": "Off the Hour/Sounds of Resistance",
+      "showTitle": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,72 +81,60 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T22:05:46.438Z"
+      "checkedAt": "2026-12-30T23:07:03.955Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Advice By The Fireplace",
-        "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/advice-by-the-fireplace"
-      },
-      "next": {
         "title": "The New Consonance",
         "source": "schedule-live",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/the-new-consonance"
       },
+      "next": {
+        "title": "BVST",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/bvst"
+      },
       "track": "",
-      "showTitle": "Advice By The Fireplace",
+      "showTitle": "The New Consonance",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T22:05:47.922Z"
+      "checkedAt": "2026-12-30T23:07:06.894Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Le SEIZE",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/le-seize"
-      },
+      "current": null,
       "next": {
         "title": "Mangue, Goyave et Reggae (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "19:00",
         "end": "19:59",
         "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
       },
       "track": "",
-      "showTitle": "Le SEIZE",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T22:05:48.845Z"
+      "checkedAt": "2026-12-30T23:07:08.374Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Effet Philo",
-        "source": "schedule",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "https://www.choq.ca/balados/effet-philo"
-      },
+      "current": null,
       "next": {
         "title": "Les Amazones",
         "source": "schedule",
@@ -154,8 +142,8 @@
         "end": "20:00",
         "url": "https://www.choq.ca/balados/les-amazones"
       },
-      "track": "Bientôt Philippe - Rien faire longtemps",
-      "showTitle": "Effet Philo",
+      "track": "Quinton Barnes - THE KIDS KILLED FREE JAZZ",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -166,7 +154,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T22:05:57.436Z"
+      "checkedAt": "2026-12-30T23:07:19.905Z"
     }
   }
 }
