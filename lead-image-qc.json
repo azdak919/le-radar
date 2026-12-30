@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-30T14:08:14.355Z",
+  "updated": "2026-12-30T14:20:26.023Z",
   "total": 1465,
-  "withPhoto": 1289,
+  "withPhoto": 1291,
   "withStock": 146,
   "withCampusBank": 125,
-  "fullyCovered": 1402,
-  "leadReadyPhotos": 1335,
-  "pageScraped": 15,
-  "photosRecovered": 15,
+  "fullyCovered": 1403,
+  "leadReadyPhotos": 1332,
+  "pageScraped": 18,
+  "photosRecovered": 18,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 14,
-  "campusBankFound": 13,
+  "stockSearches": 11,
+  "stockFound": 23,
+  "campusBankFound": 21,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Huîtres, drogues et les tournants de la vie",
+      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Remettre un classique au goût du jour",
+      "link": "https://www.delitfrancais.com/2026/09/23/remettre-un-classique-au-gout-du-jour",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -39,22 +51,28 @@
       "image": null
     },
     {
+      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
-      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
       "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "A Tradition on the Edge: The Future of Homecoming",
-      "link": "https://thebucampus.ca/2026/09/30/a-tradition-on-the-edge-the-future-of-homecoming",
-      "reason": "no-stock-match",
-      "image": null
+      "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif"
     }
   ]
 }
