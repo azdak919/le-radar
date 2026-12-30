@@ -21,16 +21,6 @@
       "via": "resize-proxy",
       "nameKey": "image-17.jpeg"
     },
-    "c2dcf2b9d35acb92": {
-      "local": "assets/news-images/c2dcf2b9d35acb92.jpg",
-      "remote": "https://leclubecole.com/wp-content/uploads/2026/11/image-29.png",
-      "host": "leclubecole.com",
-      "bytes": 188727,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-11-22T20:08:02.924Z",
-      "via": "resize-proxy",
-      "nameKey": "image-29.png"
-    },
     "1bb0e8f17234eaff": {
       "local": "assets/news-images/1bb0e8f17234eaff.jpg",
       "remote": "https://thelinknewspaper.ca/images/made/images/articles/_resized/05_OPS_McGill_Law_Isobel_Budding_900_1305.png",
@@ -2611,16 +2601,6 @@
       "via": "origin",
       "nameKey": "image-14.jpg"
     },
-    "ef9d41281ebe1801": {
-      "local": "assets/news-images/ef9d41281ebe1801.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/Photo-1-768x1024-1.jpg",
-      "host": "quartierlibre.ca",
-      "bytes": 157482,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-27T01:20:43.350Z",
-      "via": "origin",
-      "nameKey": "photo-1-768x1024-1.jpg"
-    },
     "3958dbc42e27eae8": {
       "local": "assets/news-images/3958dbc42e27eae8.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/IMG_7725-scaled.jpeg",
@@ -3303,10 +3283,20 @@
       "updatedAt": "2026-12-30T10:08:29.647Z",
       "via": "resize-proxy",
       "nameKey": "img_0942.jpeg"
+    },
+    "9d5cbb075a8406b0": {
+      "local": "assets/news-images/9d5cbb075a8406b0.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/ConcertSansTel2_Melody-1280x1919.jpeg",
+      "host": "montrealcampus.ca",
+      "bytes": 284180,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-30T18:40:38.429Z",
+      "via": "origin",
+      "nameKey": "concertsanstel2_melody.jpeg"
     }
   },
-  "updatedAt": "2026-12-30T17:19:46.323Z",
-  "count": 341,
+  "updatedAt": "2026-12-30T18:40:38.449Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6976,6 +6966,14 @@
     "8fc133050972502e": {
       "reason": "budget",
       "at": "2026-12-30T14:20:55.029Z"
+    },
+    "ef9d41281ebe1801": {
+      "reason": "budget",
+      "at": "2026-12-30T18:40:38.438Z"
+    },
+    "c2dcf2b9d35acb92": {
+      "reason": "budget",
+      "at": "2026-12-30T18:40:38.446Z"
     }
   }
 }

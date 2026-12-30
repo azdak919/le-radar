@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-30T17:20:15.940Z",
-  "total": 1465,
-  "withImage": 1256,
-  "withCredit": 1256,
-  "cited": 870,
-  "pending": 255,
+  "updated": "2026-12-30T18:42:02.096Z",
+  "total": 1466,
+  "withImage": 1257,
+  "withCredit": 1257,
+  "cited": 871,
+  "pending": 253,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "De la musique pour les écrans fermés",
+      "source": "Montréal Campus",
+      "credit": "Photo : Camille Gladu-Drouin",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
+    }
+  ]
 }
