@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:37:26.888Z",
+  "updatedAt": "2026-12-31T21:48:38.272Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T21:36:46.875Z"
+      "checkedAt": "2026-12-31T21:47:53.104Z"
     },
     "cism": {
       "id": "cism",
@@ -55,7 +55,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T21:37:00.367Z"
+      "checkedAt": "2026-12-31T21:48:06.616Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,21 +81,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T21:37:02.622Z"
+      "checkedAt": "2026-12-31T21:48:09.680Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Hooked On Sonics",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/hooked-on-sonics"
       },
       "next": {
         "title": "Unheard Of",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "http://www.cjlo.com/shows/unheard-of"
@@ -103,12 +103,12 @@
       "track": "",
       "showTitle": "Hooked On Sonics",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T21:37:16.475Z"
+      "checkedAt": "2026-12-31T21:48:33.962Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T21:37:17.690Z"
+      "checkedAt": "2026-12-31T21:48:34.949Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +142,7 @@
         "end": "22:30",
         "url": "https://www.choq.ca/balados/le-maitre-des-jeux"
       },
-      "track": "Dan Deacon - Snookered",
+      "track": "Ladytron - Destroy Everything You Touch",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -153,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-31T21:37:26.537Z"
+      "checkedAt": "2026-12-31T21:48:37.921Z"
     }
   }
 }
