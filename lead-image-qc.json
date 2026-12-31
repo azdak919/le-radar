@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T06:53:09.151Z",
-  "total": 1466,
-  "withPhoto": 1271,
-  "withStock": 146,
-  "withCampusBank": 125,
-  "fullyCovered": 1383,
-  "leadReadyPhotos": 1326,
-  "pageScraped": 17,
-  "photosRecovered": 17,
+  "updated": "2026-12-31T07:30:21.316Z",
+  "total": 1480,
+  "withPhoto": 1301,
+  "withStock": 144,
+  "withCampusBank": 124,
+  "fullyCovered": 1411,
+  "leadReadyPhotos": 1360,
+  "pageScraped": 27,
+  "photosRecovered": 27,
   "imagesCleared": 0,
-  "stockSearches": 5,
+  "stockSearches": 7,
   "stockFound": 14,
   "campusBankFound": 13,
   "mainPageLeadReady": true,
@@ -39,10 +39,22 @@
       "image": null
     },
     {
+      "title": "Reportages La Pige radio 2 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/03/reportages-la-pige-radio-2-novembre",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "Reportages radio du 19 octobre 2026",
+      "link": "https://lapige.atmjonquiere.com/2026/10/20/reportages-radio-du-19-octobre-2026",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0117-scaled.jpg"
     }
   ]
 }
