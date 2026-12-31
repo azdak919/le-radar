@@ -3167,16 +3167,6 @@
       "via": "disk",
       "nameKey": "img_1290.jpeg"
     },
-    "88400d7c157f5f83": {
-      "local": "assets/news-images/88400d7c157f5f83.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/10/20261029_142730791_iOS-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 94186,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-31T01:23:16.253Z",
-      "via": "resize-proxy",
-      "nameKey": "20261029_142730791_ios.jpg"
-    },
     "836847102a8c6d27": {
       "local": "assets/news-images/836847102a8c6d27.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/ViolenceSolution2_Fiora.jpg",
@@ -3258,15 +3248,6 @@
       "via": "disk",
       "nameKey": "capture-decran-le-2026-12-01-a-07.55.40-edited.png"
     },
-    "26a0456084d4dd32": {
-      "local": "assets/news-images/26a0456084d4dd32.jpg",
-      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57-1024x680.png",
-      "host": "lecollectif.ca",
-      "bytes": 76758,
-      "updatedAt": "2026-12-31T05:38:15.060Z",
-      "via": "disk",
-      "nameKey": "capture-decran-le-2026-11-30-a-16.54.57.png"
-    },
     "6b8851bfeb82666b": {
       "local": "assets/news-images/6b8851bfeb82666b.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image1-1.jpg",
@@ -3302,10 +3283,19 @@
       "updatedAt": "2026-12-31T05:38:15.067Z",
       "via": "disk",
       "nameKey": "dsc03815-1.jpg"
+    },
+    "26912659f4bd5796": {
+      "local": "assets/news-images/26912659f4bd5796.jpg",
+      "remote": "https://lecollectif.ca/wp-content/uploads/2026/11/Capture-decran-le-2026-11-30-a-16.54.57.png",
+      "host": "lecollectif.ca",
+      "bytes": 116457,
+      "updatedAt": "2026-12-31T06:53:39.696Z",
+      "via": "disk",
+      "nameKey": "capture-decran-le-2026-11-30-a-16.54.57.png"
     }
   },
-  "updatedAt": "2026-12-31T05:38:24.700Z",
-  "count": 341,
+  "updatedAt": "2026-12-31T06:53:46.640Z",
+  "count": 340,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6967,6 +6957,34 @@
     "cee3abe781d4f063": {
       "reason": "budget",
       "at": "2026-12-31T05:38:24.698Z"
+    },
+    "86ad2301426c096f": {
+      "reason": "failed",
+      "at": "2026-12-31T06:53:46.620Z"
+    },
+    "88400d7c157f5f83": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.625Z"
+    },
+    "ad95e3d0eb3cf942": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.629Z"
+    },
+    "a256dfdcd2bf3fb3": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.632Z"
+    },
+    "426e8bffe1cefa87": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.635Z"
+    },
+    "26d20587c79d5dc8": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.637Z"
+    },
+    "e68bdcc007899455": {
+      "reason": "budget",
+      "at": "2026-12-31T06:53:46.639Z"
     }
   }
 }
