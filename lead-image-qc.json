@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-31T12:08:38.318Z",
+  "updated": "2026-12-31T13:38:29.431Z",
   "total": 1480,
   "withPhoto": 1316,
   "withStock": 139,
   "withCampusBank": 123,
   "fullyCovered": 1426,
-  "leadReadyPhotos": 1398,
-  "pageScraped": 17,
-  "photosRecovered": 17,
+  "leadReadyPhotos": 1399,
+  "pageScraped": 14,
+  "photosRecovered": 14,
   "imagesCleared": 0,
   "stockSearches": 8,
-  "stockFound": 17,
-  "campusBankFound": 15,
+  "stockFound": 14,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Health First!",
+      "link": "https://www.mcgilldaily.com/2026/10/health-first",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -33,34 +39,28 @@
       "image": null
     },
     {
-      "title": "Changements dans les médias : quand l’IA s’invite dans les salles de nouvelles",
-      "link": "https://lapige.atmjonquiere.com/2026/12/15/changements-dans-les-medias-quand-lia-sinvite-dans-les-salles-de-nouvelles/?utm_source=rss&utm_medium=rss&utm_campaign=changements-dans-les-medias-quand-lia-sinvite-dans-les-salles-de-nouvelles",
-      "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/DSC0283-scaled.jpg"
-    },
-    {
-      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
-      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
-      "reason": "no-stock-match",
-      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
-    },
-    {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
       "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 23 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/23/bulletins-la-pige-radio-23-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-23-novembre",
+      "title": "Searching For a Third Space",
+      "link": "https://www.mcgilldaily.com/2026/10/searching-for-a-third-space",
       "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+      "image": null
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
+    },
+    {
+      "title": "MUNACA’s Campaign Exposes the McGill Administration’s Greed",
+      "link": "https://www.mcgilldaily.com/2026/10/munacas-campaign-exposes-the-mcgill-administrations-greed",
+      "reason": "no-stock-match",
+      "image": null
     }
   ]
 }
