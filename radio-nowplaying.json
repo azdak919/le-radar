@@ -1,54 +1,61 @@
 {
-  "updatedAt": "2026-12-31T12:07:13.936Z",
+  "updatedAt": "2026-12-31T13:07:20.339Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Jeudi Révolte",
-        "source": "schedule",
+        "source": "api-live",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/jeudi-revolte/"
       },
+      "next": {
+        "title": "Chéri.e, l'année est finie!",
+        "source": "schedule-live",
+        "start": "16:00",
+        "end": "17:30",
+        "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Jeudi Révolte",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T12:06:55.541Z"
+      "checkedAt": "2026-12-31T13:06:53.726Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Jimmy et Neutron",
-        "source": "schedule",
-        "start": "07:00",
-        "end": "08:00",
-        "url": "https://cism893.ca/emissions/jimmy-et-neutron"
-      },
-      "next": {
         "title": "La collation",
         "source": "schedule",
         "start": "08:00",
         "end": "09:00",
         "url": "https://cism893.ca/emissions/mix-collation"
       },
+      "next": {
+        "title": "Une fenêtre sur le monde",
+        "source": "schedule",
+        "start": "09:00",
+        "end": "10:00",
+        "url": "https://cism893.ca/emissions/une-fenetre-sur-le-monde"
+      },
       "track": "",
-      "showTitle": "Jimmy et Neutron",
+      "showTitle": "La collation",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T12:06:57.229Z"
+      "checkedAt": "2026-12-31T13:06:55.005Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,62 +81,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T12:07:00.448Z"
+      "checkedAt": "2026-12-31T13:06:57.630Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Daydream Nation",
-        "source": "schedule-live",
-        "start": "06:00",
+        "title": "Free City Radio",
+        "source": "schedule",
+        "start": "08:00",
         "end": "09:00",
-        "url": "http://www.cjlo.com/shows/daydream-nation"
+        "url": "http://www.cjlo.com/shows/free-city-radio"
       },
       "next": {
         "title": "Everything Everywhere",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "09:00",
         "end": "10:00",
         "url": "http://www.cjlo.com/shows/everything-everywhere"
       },
       "track": "",
-      "showTitle": "Daydream Nation",
+      "showTitle": "Free City Radio",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live",
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T12:07:03.073Z"
+      "checkedAt": "2026-12-31T13:07:09.663Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Folkswagen",
-        "source": "schedule-live",
-        "start": "07:00",
-        "end": "07:59",
-        "url": "https://www.cfak.ca/balados/Folkswagen"
-      },
-      "next": {
         "title": "Palmarès CFAK",
         "source": "schedule-live",
         "start": "08:00",
         "end": "08:59",
         "url": "https://www.cfak.ca/balados/palmares-cfak"
       },
+      "next": {
+        "title": "Le NEUF",
+        "source": "schedule-live",
+        "start": "09:00",
+        "end": "10:59",
+        "url": "https://www.cfak.ca/balados/le-neuf"
+      },
       "track": "",
-      "showTitle": "Folkswagen",
+      "showTitle": "Palmarès CFAK",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T12:07:04.417Z"
+      "checkedAt": "2026-12-31T13:07:10.721Z"
     },
     "choq": {
       "id": "choq",
@@ -142,7 +148,7 @@
         "end": "13:30",
         "slug": "box-sophisme"
       },
-      "track": "ebb - Fleurs de rupture",
+      "track": "Alexandra Moreno - Entre mes mains",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -153,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-31T12:07:13.585Z"
+      "checkedAt": "2026-12-31T13:07:19.988Z"
     }
   }
 }
