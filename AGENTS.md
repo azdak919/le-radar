@@ -6,7 +6,21 @@
 | [`docs/agent-playbook.md`](docs/agent-playbook.md) | Architecture, banques photo, commandes, non-casse |
 | [`docs/maintenance.md`](docs/maintenance.md) | Bots, CI, pipeline éditorial |
 
-**Priorité : le ticket de l’humain.** Ne pas refondre pour le plaisir, ne pas ouvrir de chantier qui n’a pas été demandé.
+## Règles obligatoires pour les agents
+
+- Faire uniquement ce que demande l’issue, sans remaniement non demandé. Travailler sur une branche et ouvrir une pull request vers `main` ; ne jamais pousser directement sur `main`.
+- Chaque commit est signé `Azdak <azdak-qc@proton.me>`, auteur et committer, avec `git commit -s` (ligne `Signed-off-by`, exigée par la vérification DCO). Configurer ces valeurs localement pour le dépôt.
+- Ne jamais mentionner le nom légal du propriétaire, son domaine personnel ni ses autres adresses de courriel dans le code, les commits (y compris leur auteur), la configuration ou la documentation. Ce projet est publié uniquement sous le pseudonyme Azdak.
+- Ne jamais faire de push forcé ni réécrire un historique déjà poussé. Ajouter explicitement les fichiers voulus (`git add chemin/vers/fichier`) ; jamais `git add -A` ni `git add .`.
+- Ne jamais désactiver un workflow ou un test pour faire taire un échec : corriger la cause.
+- Ne toucher à aucun secret. Ne jamais versionner de jeton ni de secret.
+- Quand un chantier change, mettre à jour [CHANTIERS.md](CHANTIERS.md) dans la même pull request, selon ses conventions. Chaque chantier ouvert correspond à une seule issue GitHub portant l’étiquette « chantier ».
+- Rédiger l’interface et les textes en français, avec les termes de l’OQLF. Utiliser des systèmes de design libres et éprouvés plutôt que du CSS entièrement fait à la main.
+
+## Règles propres au Radar
+
+- Écrire le genre d’un sport au complet (« Basketball féminin »), jamais (M), (F) ni (H).
+- Écrire « En cours » et « pointage ». Ne jamais employer « En direct », « non officiel », « score », « Terminé », « Final » ni « non confirmé ».
 
 ---
 
@@ -26,7 +40,7 @@ ou `VisualCode/GIT-AND-TEST-SAFETY.md`.
    tout seul (« Automatically delete head branches »). **Pas** de merge local ni de
    `git push origin main` par un agent (les sessions cloud n’ont d’ailleurs pas le
    droit de supprimer une branche distante : HTTP 403).
-   Identité : commits **Azdak** / `azdak-qc@proton.me` ; le commit de fusion
+   Le commit de fusion
    GitHub porte `Azdak <242694614+azdak919@users.noreply.github.com>` — accepté
    (adresse noreply déjà publique dans l’historique).
 
