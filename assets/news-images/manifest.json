@@ -2921,16 +2921,6 @@
       "via": "resize-proxy",
       "nameKey": "img_0152.jpeg"
     },
-    "8de59194914a535e": {
-      "local": "assets/news-images/8de59194914a535e.jpg",
-      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/0E8A0600-scaled.jpg",
-      "host": "lapige.atmjonquiere.com",
-      "bytes": 275167,
-      "contentType": "image/jpeg",
-      "updatedAt": "2026-12-28T17:10:40.571Z",
-      "via": "resize-proxy",
-      "nameKey": "0e8a0600.jpg"
-    },
     "a41d5e924a0163c5": {
       "local": "assets/news-images/a41d5e924a0163c5.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/DSC0283-scaled.jpg",
@@ -3300,10 +3290,30 @@
       "updatedAt": "2026-12-31T07:30:51.582Z",
       "via": "disk",
       "nameKey": "edito_guignolee_sourcelaguignoleedesmedias-edited.jpg"
+    },
+    "529234d6b085ba92": {
+      "local": "assets/news-images/529234d6b085ba92.jpg",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/HannahNobile_131126_AusterityProtest_Vol44-3-1024x682.jpg",
+      "host": "theconcordian.com",
+      "bytes": 231487,
+      "contentType": "image/jpeg",
+      "updatedAt": "2026-12-31T21:39:03.958Z",
+      "via": "origin",
+      "nameKey": "hannahnobile_131126_austerityprotest_vol44-3.jpg"
+    },
+    "62f8a55cf517b9f6": {
+      "local": "assets/news-images/62f8a55cf517b9f6.webp",
+      "remote": "https://theconcordian.com/wp-content/uploads/2026/12/SamanthaRainone_1126_JuliaJacklin_VOL44_1.jpg",
+      "host": "theconcordian.com",
+      "bytes": 36718,
+      "contentType": "image/webp",
+      "updatedAt": "2026-12-31T21:39:06.018Z",
+      "via": "photon-resize",
+      "nameKey": "samantharainone_1126_juliajacklin_vol44_1.jpg"
     }
   },
-  "updatedAt": "2026-12-31T20:11:07.979Z",
-  "count": 341,
+  "updatedAt": "2026-12-31T21:39:06.022Z",
+  "count": 342,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -6638,30 +6648,6 @@
       "reason": "budget",
       "at": "2026-12-28T17:10:40.587Z"
     },
-    "06a5f6c992fb6e7f": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.610Z"
-    },
-    "e0bf8d838931286d": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.613Z"
-    },
-    "28632a09558f37fe": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.621Z"
-    },
-    "f41385c02d945e11": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.624Z"
-    },
-    "eb2663d0b7403af3": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.626Z"
-    },
-    "85ee9ba605b0e526": {
-      "reason": "budget",
-      "at": "2026-12-28T17:36:46.629Z"
-    },
     "c5a6e66372abe994": {
       "reason": "budget",
       "at": "2026-12-29T14:09:01.857Z"
@@ -6757,10 +6743,6 @@
     "d6a2490d4d7abc7d": {
       "reason": "budget",
       "at": "2026-12-29T15:39:06.668Z"
-    },
-    "a271417bc3972e27": {
-      "reason": "budget",
-      "at": "2026-12-29T18:08:47.232Z"
     },
     "61e714cc105bfbb2": {
       "reason": "budget",
@@ -6861,10 +6843,6 @@
     "c2dcf2b9d35acb92": {
       "reason": "budget",
       "at": "2026-12-30T18:40:38.446Z"
-    },
-    "064dba47b70cb096": {
-      "reason": "budget",
-      "at": "2026-12-30T20:08:21.386Z"
     },
     "ccd99384ee9d1b1f": {
       "reason": "budget",
