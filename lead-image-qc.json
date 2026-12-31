@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-31T15:09:16.423Z",
+  "updated": "2026-12-31T15:21:39.151Z",
   "total": 1480,
   "withPhoto": 1317,
   "withStock": 139,
   "withCampusBank": 123,
   "fullyCovered": 1427,
-  "leadReadyPhotos": 1398,
-  "pageScraped": 16,
-  "photosRecovered": 16,
+  "leadReadyPhotos": 1395,
+  "pageScraped": 17,
+  "photosRecovered": 17,
   "imagesCleared": 0,
-  "stockSearches": 8,
-  "stockFound": 16,
-  "campusBankFound": 15,
+  "stockSearches": 10,
+  "stockFound": 22,
+  "campusBankFound": 21,
   "mainPageLeadReady": true,
   "gaps": [
+    {
+      "title": "Huîtres, drogues et les tournants de la vie",
+      "link": "https://www.delitfrancais.com/2026/09/30/huitres-drogues-et-les-tournants-de-la-vie",
+      "reason": "no-stock-match",
+      "image": null
+    },
     {
       "title": "Montreal’s gutted motion pacifies Israel’s apartheid regime and shirks precedented municipal responsibility",
       "link": "https://thetribune.ca/opinion/editorial-opinion/montreals-gutted-motion-pacifies-israels-apartheid-regime-and-shirks-precedented-municipal-responsibility-08092026/",
@@ -27,16 +33,16 @@
       "image": null
     },
     {
-      "title": "One more year in purple for Gabrielle Santerre",
-      "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
+      "title": "Gaiters Hockey Season Preview: A Team Full of Potential",
+      "link": "https://thebucampus.ca/2026/09/30/gaiters-hockey-season-preview-a-team-full-of-potential",
       "reason": "no-stock-match",
       "image": null
     },
     {
-      "title": "Concordia’s flooding: What happened?",
-      "link": "https://theconcordian.com/2026/11/water-main-break-concordias-flooding/",
+      "title": "One more year in purple for Gabrielle Santerre",
+      "link": "https://thebucampus.ca/2026/12/07/one-more-year-in-purple-for-gabrielle-santerre/",
       "reason": "no-stock-match",
-      "image": "https://theconcordian.com/wp-content/uploads/2026/11/Tamara-Flooding-01011.jpg"
+      "image": null
     },
     {
       "title": "Bishop’s at the John Molson Sports Marketing Conference",
@@ -45,10 +51,16 @@
       "image": null
     },
     {
-      "title": "A Tradition on the Edge: The Future of Homecoming",
-      "link": "https://thebucampus.ca/2026/09/30/a-tradition-on-the-edge-the-future-of-homecoming",
+      "title": "CF Montréal et COP 31 : reportages radio du 9 novembre",
+      "link": "https://lapige.atmjonquiere.com/2026/11/10/cf-montreal-et-cop-31-reportages-radio-du-9-novembre",
       "reason": "no-stock-match",
-      "image": null
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+    },
+    {
+      "title": "Bulletins La Pige radio 28 septembre 12h, 14h, 16h et 18h",
+      "link": "https://lapige.atmjonquiere.com/2026/09/28/bulletin-la-pige-radio-28-septembre-12h",
+      "reason": "no-stock-match",
+      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
     },
     {
       "title": "Battling Adversity",
@@ -57,10 +69,10 @@
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
     },
     {
-      "title": "Bulletins La Pige radio 26 octobre",
-      "link": "https://lapige.atmjonquiere.com/2026/10/26/bulletin-la-pige-radio-26-octobre",
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "link": "https://quartierlibre.ca/cadeaux-de-noel-faire-plaisir-a-quel-prix/",
       "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
+      "image": "https://quartierlibre.ca/wp-content/uploads/2026/12/14_faire-plaisir-1024x683.avif"
     }
   ]
 }
