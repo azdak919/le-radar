@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-31T04:08:55.135Z",
+  "updated": "2026-12-31T05:39:27.291Z",
   "total": 1466,
-  "withImage": 1238,
-  "withCredit": 1238,
-  "cited": 857,
-  "pending": 252,
+  "withImage": 1254,
+  "withCredit": 1254,
+  "cited": 868,
+  "pending": 256,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 1,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "Opinion : La démocratie brûle comme les poubelles",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fiora Garenzi",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
