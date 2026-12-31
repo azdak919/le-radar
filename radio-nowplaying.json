@@ -1,61 +1,54 @@
 {
-  "updatedAt": "2026-12-31T14:07:22.250Z",
+  "updatedAt": "2026-12-31T15:07:20.554Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Jeudi Révolte",
-        "source": "api-live",
-        "start": "08:00",
-        "end": "10:00",
-        "url": "https://chyz.ca/emission/jeudi-revolte/"
-      },
+      "current": null,
       "next": {
         "title": "Chéri.e, l'année est finie!",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:00",
         "end": "17:30",
         "url": "https://chyz.ca/emission/cheri-e-lannee-est-finie/"
       },
       "track": "",
-      "showTitle": "Jeudi Révolte",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-31T14:06:56.024Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Une fenêtre sur le monde",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/une-fenetre-sur-le-monde"
-      },
-      "next": {
-        "title": "Présentement à l'écoute",
-        "source": "schedule",
-        "start": "10:00",
-        "end": "11:00",
-        "url": "https://cism893.ca/emissions/presentement-a-lecoute-2"
-      },
-      "track": "",
-      "showTitle": "Une fenêtre sur le monde",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T14:06:57.359Z"
+      "checkedAt": "2026-12-31T15:06:51.906Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Présentement à l'écoute",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://cism893.ca/emissions/presentement-a-lecoute-2"
+      },
+      "next": {
+        "title": "La grande ludothèque",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/la-grande-ludotheque"
+      },
+      "track": "",
+      "showTitle": "Présentement à l'écoute",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-31T15:06:53.480Z"
     },
     "ckut": {
       "id": "ckut",
@@ -81,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T14:06:59.576Z"
+      "checkedAt": "2026-12-31T15:06:56.574Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Everything Everywhere",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/everything-everywhere"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Chi and Ri",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/chi-and-ri"
+      },
       "track": "",
-      "showTitle": "Everything Everywhere",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T14:07:11.386Z"
+      "checkedAt": "2026-12-31T15:07:08.880Z"
     },
     "cfak": {
       "id": "cfak",
@@ -135,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T14:07:12.690Z"
+      "checkedAt": "2026-12-31T15:07:10.757Z"
     },
     "choq": {
       "id": "choq",
@@ -148,7 +141,7 @@
         "end": "13:30",
         "slug": "box-sophisme"
       },
-      "track": "Tanya Tagaq - Exit Wound",
+      "track": "Les Moontunes - Synapse numerique",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -159,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-31T14:07:21.899Z"
+      "checkedAt": "2026-12-31T15:07:20.203Z"
     }
   }
 }
