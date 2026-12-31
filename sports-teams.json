@@ -1,7 +1,7 @@
 {
   "description": "Registre des formations sportives RSEQ (collégial + universitaire QC) pour LE-RADAR. shortName = libellé puce/tableau ; fullName = établissement ; nickname = surnom d'équipe si connu. aliases + rseqTeamIds servent à rattacher le flux S1.",
   "source": "Institutions and official RSEQ / CICSA sources; data/sports-identities.sources.json",
-  "updated": "2026-12-10T07:06:37.602Z",
+  "updated": "2026-12-31T08:06:33.244Z",
   "teamCount": 94,
   "teams": [
     {
@@ -2576,6 +2576,7 @@
         "hockey",
         "natation",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -2594,7 +2595,9 @@
         "2db31fa4-c7bc-4095-9f8e-6b444d159d62",
         "38d1a1c4-2f3c-4070-b329-aded42fab6f4",
         "f271c0e3-3475-4e1f-8477-cd77ba832479",
-        "8cc9d8a2-ba3f-49f6-a5b2-ae655d7d3302"
+        "8cc9d8a2-ba3f-49f6-a5b2-ae655d7d3302",
+        "44ff5827-4d49-44a9-9fa4-eb15602ff330",
+        "c4e4d5ce-530f-496d-8982-54ddc25d8133"
       ],
       "institutionName": "Cégep de Thetford",
       "institutionId": "thetford",
@@ -3017,6 +3020,7 @@
         "golf",
         "hockey",
         "natation",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -3029,7 +3033,9 @@
         "d28da799-a7b3-4cac-8d79-f0bcaed4f8bf",
         "ffc9e367-b7e0-402b-b797-458e09550192",
         "1f15de3f-76ad-698a-91ba-024cdcc06dcd",
-        "d6f03342-dda6-498c-b237-29f31682e3d6"
+        "d6f03342-dda6-498c-b237-29f31682e3d6",
+        "48505741-61ce-4816-a503-a31d89e5aebe",
+        "96395ee1-e5bb-40f4-9539-e783339afe28"
       ],
       "institutionName": "Cégep de Sorel-Tracy",
       "institutionId": "sorel-tracy",
@@ -3296,6 +3302,7 @@
         "natation",
         "rugby",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -3312,7 +3319,9 @@
         "f9c504bf-b8c9-4b35-930a-ac7cb08e84fe",
         "175bdf5a-e02d-45fe-80fb-00b64c2ce6e4",
         "b575bd03-5678-4112-8bfa-ea21516e4092",
-        "1c5b3580-ffcf-48e5-8e22-813514e767ea"
+        "1c5b3580-ffcf-48e5-8e22-813514e767ea",
+        "92187710-8f11-4db0-b6e6-113d1c8ce8e2",
+        "c60728e1-8525-4884-82c8-0c3ddbacdd31"
       ],
       "institutionName": "Cégep Beauce-Appalaches",
       "institutionId": "beauce-appalaches",
@@ -3428,6 +3437,7 @@
         "cross-country",
         "natation",
         "rugby",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -3437,7 +3447,8 @@
         "3c8467fd-93a3-4fa1-8028-f6d36b6e97bc",
         "3bfc3c88-442b-490c-ad4d-2f210d0e3418",
         "40b4ae81-74a9-4330-b792-f86dcce4541c",
-        "4c8defb1-b745-4cce-b597-a1a60456b4f7"
+        "4c8defb1-b745-4cce-b597-a1a60456b4f7",
+        "91241835-861f-44d4-b741-85d766c47dca"
       ],
       "institutionName": "Cégep de Baie-Comeau",
       "institutionId": "baie-comeau",
@@ -3603,6 +3614,7 @@
         "hockey",
         "natation",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -3617,7 +3629,9 @@
         "eb63ff68-5f89-4dc9-89dd-34d95c53d8ab",
         "628105a9-01b9-4be7-bab4-9b34f8bc3f35",
         "88f56d22-5da1-47ab-829e-709a225eff6c",
-        "f23ea4f2-7bbe-4321-86e5-a800c1029da2"
+        "f23ea4f2-7bbe-4321-86e5-a800c1029da2",
+        "35b8b106-e482-4c58-8734-a52fd1d2682f",
+        "481298a6-d8d3-4056-a22a-c2044e9708d2"
       ],
       "institutionName": "Cégep de Drummondville",
       "institutionId": "drummondville",
@@ -3669,6 +3683,7 @@
         "flag-football",
         "golf",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -3681,7 +3696,9 @@
         "6ba50c57-09cc-4375-aef9-c36df6db1022",
         "35aacf87-b30c-4c41-9c8e-0241191c7dbf",
         "9f8d1a9d-ad3f-4121-bb64-fb8a85cffcce",
-        "2554209a-f7fc-4540-b5f9-3ea108df893e"
+        "2554209a-f7fc-4540-b5f9-3ea108df893e",
+        "183bda3d-0222-4387-8bc3-43646a983aa0",
+        "442b02e2-b63e-485b-ad2c-ab03da92f7c9"
       ],
       "institutionName": "Cégep de Granby",
       "institutionId": "granby",
@@ -3703,6 +3720,52 @@
           "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=cf8a85ed-70a7-4760-8066-52d8a8daea87",
           "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=e259fb75-dbc2-4f8c-987a-d13ea29babaa",
           "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=fb11f53d-0bbe-4f21-9184-86ac2e449321"
+        ],
+        "institutionIds": [
+          "8d6e27cf-ede1-46e3-b094-16a3c179b44c"
+        ]
+      }
+    },
+    {
+      "id": "granby-2",
+      "code": "GBY2",
+      "sector": "collegial",
+      "shortName": "Cégep de Granby — équipe 2",
+      "fullName": "Cégep de Granby — équipe 2",
+      "nickname": "L'Indigo",
+      "aliases": [
+        "Granby 2",
+        "GBY2",
+        "Cégep de Granby",
+        "L'Indigo",
+        "Cégep de Granby 2"
+      ],
+      "priority": 80,
+      "sports": [
+        "soccer-interieur"
+      ],
+      "rseqTeamIds": [
+        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a"
+      ],
+      "institutionName": "Cégep de Granby",
+      "institutionId": "granby",
+      "nicknameBySex": {},
+      "squad": "Équipe 2",
+      "nicknameSexScope": {},
+      "sourceTeamVariants": {
+        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a": {
+          "sourceName": "Granby 2",
+          "sourceCode": "GBY2",
+          "qualifier": "équipe 2",
+          "source": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d",
+          "verifiedOn": "2026-12-21"
+        }
+      },
+      "identityVerification": {
+        "verifiedOn": "2026-12-21",
+        "status": "primary-source-identity-and-competition-name",
+        "sources": [
+          "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d"
         ],
         "institutionIds": [
           "8d6e27cf-ede1-46e3-b094-16a3c179b44c"
@@ -4538,6 +4601,7 @@
         "basketball",
         "natation",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -4545,7 +4609,8 @@
         "07a40f81-0d8a-46dd-9a28-bcc64fb32660",
         "db46fc1c-32c3-4860-a610-2367c1e34051",
         "2001cd84-dae9-4d5f-829a-cc290bfa97ba",
-        "21fdf732-865e-419d-b640-664e1f9e22a4"
+        "21fdf732-865e-419d-b640-664e1f9e22a4",
+        "765f4f9f-8fad-402b-9060-b43168344eb1"
       ],
       "institutionName": "Cégep de Saint-Félicien",
       "institutionId": "saint-felicien",
@@ -4641,6 +4706,7 @@
         "flag-football",
         "football",
         "natation",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -4652,7 +4718,9 @@
         "1bb48aad-d7b9-484d-8f49-1dbe927f8f57",
         "894e4990-41fa-4467-8f13-f919192de926",
         "44c4bb05-e7f8-4821-b410-055634d1ba59",
-        "375c54c7-5e21-419e-9513-c9cd57eb1c26"
+        "375c54c7-5e21-419e-9513-c9cd57eb1c26",
+        "4351aa08-9aec-4611-9d9c-86d97b167700",
+        "2b2dd972-2c8e-4014-a4fa-b15f592c40ae"
       ],
       "institutionName": "Cégep de Shawinigan",
       "institutionId": "shawinigan",
@@ -4831,6 +4899,7 @@
         "natation",
         "rugby",
         "soccer",
+        "soccer-interieur",
         "volleyball"
       ],
       "rseqTeamIds": [
@@ -4848,7 +4917,9 @@
         "41d897b8-3126-4088-92b9-93d8a571e836",
         "f755c8d5-6dd8-4b19-93c0-de50ed9e876c",
         "4b467cce-2989-4ffb-9ae4-f310598fdb2b",
-        "dcfc051a-014c-4f07-ad40-d551d4910313"
+        "dcfc051a-014c-4f07-ad40-d551d4910313",
+        "10d90c98-b2b6-47b2-97e9-932ccaa3aee5",
+        "312bc5f5-92f4-4991-830d-6a173d577a64"
       ],
       "institutionName": "Cégep de Victoriaville",
       "institutionId": "victoriaville",
@@ -5941,52 +6012,6 @@
         ],
         "institutionIds": [
           "cb477817-eef4-4fdf-83e0-d71316b5bf44"
-        ]
-      }
-    },
-    {
-      "id": "granby-2",
-      "code": "GBY2",
-      "sector": "collegial",
-      "shortName": "Cégep de Granby — équipe 2",
-      "fullName": "Cégep de Granby — équipe 2",
-      "nickname": "L'Indigo",
-      "aliases": [
-        "Granby 2",
-        "GBY2",
-        "Cégep de Granby",
-        "L'Indigo",
-        "Cégep de Granby 2"
-      ],
-      "priority": 80,
-      "sports": [
-        "soccer-interieur"
-      ],
-      "rseqTeamIds": [
-        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a"
-      ],
-      "institutionName": "Cégep de Granby",
-      "institutionId": "granby",
-      "nicknameBySex": {},
-      "squad": "Équipe 2",
-      "nicknameSexScope": {},
-      "sourceTeamVariants": {
-        "0ebb05d5-e5f4-4ee6-8d3a-4da1a63fb38a": {
-          "sourceName": "Granby 2",
-          "sourceCode": "GBY2",
-          "qualifier": "équipe 2",
-          "source": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d",
-          "verifiedOn": "2026-12-21"
-        }
-      },
-      "identityVerification": {
-        "verifiedOn": "2026-12-21",
-        "status": "primary-source-identity-and-competition-name",
-        "sources": [
-          "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=ff7a7991-9a28-4f20-a677-140bbaed0f7d"
-        ],
-        "institutionIds": [
-          "8d6e27cf-ede1-46e3-b094-16a3c179b44c"
         ]
       }
     }
