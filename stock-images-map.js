@@ -2,6 +2,7 @@
  * Régénéré par : node scripts/mirror-stock-images.js --update
  * Clé : URL de l'original Commons (sans requête) → vignette 500 px servie par le site. */
 var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/3/39/Pavillon_Judith-Jasmin_UQAM_18.JPG":"assets/stock-images/7098e1c95dddcc78.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/3/3e/UQAM_Pavillon_Du_Faubourg.jpg":"assets/stock-images/fb005ffdfdfd5fab.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/80/Pavillon_Judith-Jasmin_UQAM_24.JPG":"assets/stock-images/c9b42ca827fb1363.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/82/Pavillon_Judith-Jasmin_UQAM_08.JPG":"assets/stock-images/017b41d9ba0da66d.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pavillon_Alphonse-Marie-Parent_05.jpg":"assets/stock-images/0cd4a52262537f4a.jpg",
@@ -18,7 +19,7 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/3/39/Pa
 "https://upload.wikimedia.org/wikipedia/commons/2/20/01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg":"assets/stock-images/57e462cbe5308286.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/8/8c/Evolution_des_intentions_de_vote_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_2017.png":"assets/stock-images/79c23544ea7ff331.png",
 "https://upload.wikimedia.org/wikipedia/commons/6/62/Roddick_Gates_closed%2C_McGill_University%2C_July_17%2C_2024.jpg":"assets/stock-images/3b4417fae26393d1.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/e/e8/Castor_in_Universit%C3%A9_Laval.jpg":"assets/stock-images/0d92e366e1dfaf83.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/a/a8/McGill_University_downtown_campus_13.JPG":"assets/stock-images/bdfe9b689240959e.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/5/54/McGill_University_downtown_campus_37.JPG":"assets/stock-images/4cea2e251d8ecdca.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/1/1d/4_McGill_University%2C_Montreal%2CQuebec_2009.jpg":"assets/stock-images/aefcb1ff0c0aec6b.jpg",
@@ -181,7 +182,6 @@ var RADAR_STOCK_LOCAL = {"https://upload.wikimedia.org/wikipedia/commons/3/39/Pa
 "https://upload.wikimedia.org/wikipedia/commons/1/14/%C3%89cole_Polytechnique_de_Montr%C3%A9al.jpg":"assets/stock-images/304086aaf953c24a.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/c/cb/UQTR_-_Pavillon_Ringuet.JPG":"assets/stock-images/d68ab398358cb544.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/d/d2/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Montr%C3%A9al_%28UQAM%29_-_Montreal%2C_Canada_-_DSC08309.jpg":"assets/stock-images/782107a7f0ebf607.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/e/e8/Castor_in_Universit%C3%A9_Laval.jpg":"assets/stock-images/0d92e366e1dfaf83.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/Tree-lined_path_on_the_Universite_Laval_campus.jpg":"assets/stock-images/1b4347f4a98f0ab7.jpg",
 "https://upload.wikimedia.org/wikipedia/commons/7/73/Snowy_park_at_Universite_Laval_at_night.jpg":"assets/stock-images/7ac333d0f43fcd4c.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/7/7a/Buste_-_Louis_Pasteur_%28UQAM%29.jpg":"assets/stock-images/2b8ac61087f4dcde.jpg",
-"https://upload.wikimedia.org/wikipedia/commons/3/3e/UQAM_Pavillon_Du_Faubourg.jpg":"assets/stock-images/fb005ffdfdfd5fab.jpg"};
+"https://upload.wikimedia.org/wikipedia/commons/7/7a/Buste_-_Louis_Pasteur_%28UQAM%29.jpg":"assets/stock-images/2b8ac61087f4dcde.jpg"};
