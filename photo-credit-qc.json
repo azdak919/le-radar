@@ -1,15 +1,30 @@
 {
-  "updated": "2026-12-31T18:38:48.134Z",
-  "total": 1480,
+  "updated": "2026-12-31T20:12:41.734Z",
+  "total": 1481,
   "withImage": 1293,
   "withCredit": 1293,
   "cited": 891,
-  "pending": 269,
+  "pending": 267,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 2,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Chronique : Deux échecs, cinq ans dehors",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "“Men’s Clothing I’ll Wear On”: Gender Roles and Expression in the British Ballad",
+      "source": "The Plant",
+      "credit": "Image via Pinterest",
+      "cited": true,
+      "method": "via-attribution"
+    }
+  ]
 }
