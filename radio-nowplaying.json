@@ -1,79 +1,72 @@
 {
-  "updatedAt": "2026-12-30T23:07:20.256Z",
+  "updatedAt": "2026-12-31T00:07:47.529Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
-      },
+      "current": null,
       "next": {
         "title": "Jeudi Révolte",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "08:00",
         "end": "10:00",
         "url": "https://chyz.ca/emission/jeudi-revolte/"
       },
       "track": "",
-      "showTitle": "Les Arshitechs du Son",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-30T23:06:47.067Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "Effets sonores (reprise)",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/effets-sonores"
-      },
-      "next": {
-        "title": "Jeunesse cosmique",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "21:00",
-        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
-      },
-      "track": "",
-      "showTitle": "Effets sonores (reprise)",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T23:07:00.610Z"
+      "checkedAt": "2026-12-31T00:07:17.045Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Jeunesse cosmique",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/jeunesse-cosmique"
+      },
+      "next": {
+        "title": "Mix Anglo",
+        "source": "schedule",
+        "start": "21:00",
+        "end": "23:00",
+        "url": "https://cism893.ca/emissions/mix-anglo"
+      },
+      "track": "",
+      "showTitle": "Jeunesse cosmique",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-31T00:07:30.347Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "Harbinger Showcase",
         "source": "api-live",
         "start": "19:00",
         "end": "20:00"
       },
+      "next": {
+        "title": "Jazz Euphorium",
+        "source": "api-live",
+        "start": "20:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Hersay: Audio Smut/OWL/The Teachings/Metro Boulot Dodo",
+      "showTitle": "Harbinger Showcase",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,69 +74,82 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T23:07:03.955Z"
+      "checkedAt": "2026-12-31T00:07:33.327Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The New Consonance",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "http://www.cjlo.com/shows/the-new-consonance"
-      },
-      "next": {
         "title": "BVST",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "19:00",
         "end": "21:00",
         "url": "http://www.cjlo.com/shows/bvst"
       },
+      "next": {
+        "title": "There's a Synth in the House",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "22:00",
+        "url": "http://www.cjlo.com/shows/theres-a-synth-in-the-house"
+      },
       "track": "",
-      "showTitle": "The New Consonance",
+      "showTitle": "BVST",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule-live",
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2026-12-31T00:07:36.335Z"
+    },
+    "cfak": {
+      "id": "cfak",
+      "name": "CFAK 88,3",
+      "current": {
+        "title": "Mangue, Goyave et Reggae (En rediffusion)",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "19:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
+      },
+      "next": {
+        "title": "La Récréation (En rediffusion)",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/recreation-rediffusion"
+      },
+      "track": "",
+      "showTitle": "Mangue, Goyave et Reggae (En rediffusion)",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-30T23:07:06.894Z"
-    },
-    "cfak": {
-      "id": "cfak",
-      "name": "CFAK 88,3",
-      "current": null,
-      "next": {
-        "title": "Mangue, Goyave et Reggae (En rediffusion)",
-        "source": "schedule",
-        "start": "19:00",
-        "end": "19:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-reggae-rediffusion"
-      },
-      "track": "",
-      "showTitle": "",
-      "host": "",
-      "source": "schedule",
-      "sources": [
-        "schedule"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2026-12-30T23:07:08.374Z"
+      "checkedAt": "2026-12-31T00:07:38.037Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les Amazones",
         "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "https://www.choq.ca/balados/les-amazones"
       },
-      "track": "Quinton Barnes - THE KIDS KILLED FREE JAZZ",
-      "showTitle": "",
+      "next": {
+        "title": "Opération beurre de cinoche",
+        "source": "api-live",
+        "start": "12:30",
+        "end": "13:30",
+        "slug": "box-sophisme"
+      },
+      "track": "Jump Source - All You Do Is...",
+      "showTitle": "Les Amazones",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -154,7 +160,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-30T23:07:19.905Z"
+      "checkedAt": "2026-12-31T00:07:47.178Z"
     }
   }
 }
