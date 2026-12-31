@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:07:20.554Z",
+  "updatedAt": "2026-12-31T15:36:38.035Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T15:06:51.906Z"
+      "checkedAt": "2026-12-31T15:36:22.268Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T15:06:53.480Z"
+      "checkedAt": "2026-12-31T15:36:23.931Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,21 +74,21 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T15:06:56.574Z"
+      "checkedAt": "2026-12-31T15:36:26.619Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
         "title": "Democracy Now",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
       "next": {
         "title": "Chi and Ri",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "11:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/chi-and-ri"
@@ -96,12 +96,12 @@
       "track": "",
       "showTitle": "Democracy Now",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T15:07:08.880Z"
+      "checkedAt": "2026-12-31T15:36:29.036Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T15:07:10.757Z"
+      "checkedAt": "2026-12-31T15:36:30.089Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "13:30",
         "slug": "box-sophisme"
       },
-      "track": "Les Moontunes - Synapse numerique",
+      "track": "Duu - Banksiana",
       "showTitle": "",
       "host": "",
       "source": "api-live",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-31T15:07:20.203Z"
+      "checkedAt": "2026-12-31T15:36:37.685Z"
     }
   }
 }
