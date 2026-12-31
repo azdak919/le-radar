@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:07:45.640Z",
+  "updatedAt": "2026-12-31T19:37:38.262Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T18:06:53.724Z"
+      "checkedAt": "2026-12-31T19:36:49.039Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le palmarès",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
-      },
-      "next": {
         "title": "La session live",
         "source": "schedule",
         "start": "14:00",
         "end": "15:00",
         "url": "https://cism893.ca/emissions/session-live-a-cism"
       },
+      "next": {
+        "title": "Rythmologie",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "17:00",
+        "url": "https://cism893.ca/emissions/rythmologie"
+      },
       "track": "",
-      "showTitle": "Le palmarès",
+      "showTitle": "La session live",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T18:07:07.160Z"
+      "checkedAt": "2026-12-31T19:37:02.353Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Venus Radio",
-        "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
-      },
-      "next": {
         "title": "Voices of Montreal: New Voices/Tranzister Radio/Radio Moon/Panacea",
         "source": "api-live",
         "start": "14:00",
         "end": "15:00"
       },
+      "next": {
+        "title": "Positive Vibes",
+        "source": "api-live",
+        "start": "15:00",
+        "end": "17:00"
+      },
       "track": "",
-      "showTitle": "Venus Radio",
+      "showTitle": "Voices of Montreal: New Voices/Tranzister Radio/Radio Moon/Panacea",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +74,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T18:07:10.332Z"
+      "checkedAt": "2026-12-31T19:37:05.197Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "What's Happening in NDG",
+        "title": "Secondhand Sounds",
         "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/whats-happening-in-ndg"
+        "start": "14:00",
+        "end": "15:00",
+        "url": "http://www.cjlo.com/shows/secondhand-sounds"
       },
       "next": {
-        "title": "Give Me Shelter",
+        "title": "Weirdo Rippers",
         "source": "schedule",
-        "start": "13:30",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/give-me-shelter"
+        "start": "15:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/weirdo-rippers"
       },
       "track": "",
-      "showTitle": "What's Happening in NDG",
+      "showTitle": "Secondhand Sounds",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T18:07:34.650Z"
+      "checkedAt": "2026-12-31T19:37:29.183Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,18 +122,12 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2026-12-31T18:07:35.762Z"
+      "checkedAt": "2026-12-31T19:37:30.328Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Onde de CHOQ",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "13:45",
-        "url": "https://www.choq.ca/balados/onde-de-choq"
-      },
+      "current": null,
       "next": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
@@ -141,8 +135,8 @@
         "end": "16:30",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "DO, The Outcast & Lightitupav - Mezzanine (ft. Magi Merlin)",
-      "showTitle": "Onde de CHOQ",
+      "track": "Factory Floor - Between You",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2026-12-31T18:07:45.289Z"
+      "checkedAt": "2026-12-31T19:37:37.911Z"
     }
   }
 }
