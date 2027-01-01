@@ -1,23 +1,14 @@
 {
-  "updated": "2027-01-01T03:38:49.493Z",
-  "total": 1483,
-  "pool": 67,
-  "incomplete": 23,
-  "withLeadExcerpt": 567,
-  "candidates": 23,
+  "updated": "2027-01-01T05:07:26.433Z",
+  "total": 436,
+  "pool": 56,
+  "incomplete": 18,
+  "withLeadExcerpt": 412,
+  "candidates": 18,
   "enriched": 0,
   "failed": 0,
   "ok": true,
   "samples": [
-    {
-      "title": "Les professeurs en grève",
-      "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
-      "ok": true,
-      "score": 96,
-      "chars": 291,
-      "sample": "Cette décision était attendue depuis le mois dernier, lorsque les membres de la Faculté des arts, de",
-      "changed": false
-    },
     {
       "title": "Étudier, sans savoir de quoi demain sera fait",
       "link": "https://www.delitfrancais.com/2026/11/25/etudier-sans-savoir-de-quoi-demain-sera-fait/",
@@ -46,39 +37,48 @@
       "changed": false
     },
     {
-      "title": "Il était une fois elles n’ont pas obéi",
-      "link": "https://www.delitfrancais.com/2026/11/11/il-etait-une-fois-elles-nont-pas-obei/",
+      "title": "Les professeurs en grève",
+      "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
       "ok": true,
       "score": 96,
-      "chars": 353,
-      "sample": "Femme tentée, femme punie. Deux noms viennent aussitôt à l’esprit, bien avant celui de la moindre hé",
+      "chars": 291,
+      "sample": "Cette décision était attendue depuis le mois dernier, lorsque les membres de la Faculté des arts, de",
       "changed": false
     },
     {
-      "title": "Et si on parlait de la mort ?",
-      "link": "https://www.delitfrancais.com/2026/11/11/et-si-on-parlait-de-la-mort/",
-      "ok": true,
-      "score": 96,
-      "chars": 1102,
-      "sample": "On porte des chandails à l’effigie de chanteurs décédés, on continue d’enseigner les théories de gra",
-      "changed": false
-    },
-    {
-      "title": "Souriez, vous êtes filmés !",
-      "link": "https://www.delitfrancais.com/2026/11/04/souriez-vous-etes-filmes-2/",
-      "ok": true,
-      "score": 96,
-      "chars": 439,
-      "sample": "On entre, on achète, on sort. Pour les étudiants de McGill qui fréquentent le dépanneur Couche-Tard ",
-      "changed": false
-    },
-    {
-      "title": "Sauve qui peut : l’IA à nos trousses",
-      "link": "https://www.delitfrancais.com/2026/11/04/sauve-qui-peut-lia-a-nos-trousses/",
+      "title": "A new wave of student activism: music in the Gen Z protests",
+      "link": "https://theconcordian.com/2026/12/new-wave-activism-music-in-gen-z-protest/",
       "ok": true,
       "score": 100,
-      "chars": 431,
-      "sample": "L’intelligence artificielle a fait couler beaucoup d’encre (et d’eau) depuis l’avènement de ChatGPT ",
+      "chars": 186,
+      "sample": "While some students and other groups were expressing their opinions through their voices during the ",
+      "changed": false
+    },
+    {
+      "title": "Julia Jacklin gives inconsistent energy at Théatre Beanfield",
+      "link": "https://theconcordian.com/2026/12/julia-jacklin-in-montreal-concert-review/",
+      "ok": true,
+      "score": 96,
+      "chars": 163,
+      "sample": "hit Théatre Beanfield on Nov. 18 with an electrifying opening act in Jordan Patterson, a backing ban",
+      "changed": false
+    },
+    {
+      "title": "FC Supra to play home games at Concordia next season",
+      "link": "https://theconcordian.com/2026/12/fc-supra-to-play-home-games-at-concordia-next-season/",
+      "ok": true,
+      "score": 96,
+      "chars": 168,
+      "sample": "Rocco Placentino, President of FC Supra, confirmed the move at a press conference on Dec. 21, origin",
+      "changed": false
+    },
+    {
+      "title": "La santé mentale des policiers sous pression au Québec",
+      "link": "https://lapige.atmjonquiere.com/2026/12/22/la-sante-mentale-des-policiers-sous-pression-au-quebec/?utm_source=rss&utm_medium=rss&utm_campaign=la-sante-mentale-des-policiers-sous-pression-au-quebec",
+      "ok": true,
+      "score": 100,
+      "chars": 923,
+      "sample": "Au Canada, un policier sur trois a reçu un diagnostic de trouble de santé mentale. C’est trois fois ",
       "changed": false
     }
   ]
