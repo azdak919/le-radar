@@ -1,90 +1,17 @@
 {
-  "updated": "2027-01-01T12:38:25.721Z",
+  "updated": "2027-01-01T14:07:53.910Z",
   "total": 430,
-  "withPhoto": 370,
-  "withStock": 60,
-  "withCampusBank": 51,
-  "fullyCovered": 418,
-  "leadReadyPhotos": 401,
-  "pageScraped": 1,
-  "photosRecovered": 1,
-  "imagesCleared": 29,
-  "stockSearches": 35,
-  "stockFound": 22,
-  "campusBankFound": 17,
+  "withPhoto": 399,
+  "withStock": 40,
+  "withCampusBank": 35,
+  "fullyCovered": 427,
+  "leadReadyPhotos": 410,
+  "pageScraped": 29,
+  "photosRecovered": 29,
+  "imagesCleared": 0,
+  "stockSearches": 0,
+  "stockFound": 6,
+  "campusBankFound": 6,
   "mainPageLeadReady": true,
-  "gaps": [
-    {
-      "title": "Un exercice militaire du GCIA-E dans la région des Passes-Dangereuses",
-      "link": "https://lapige.atmjonquiere.com/2026/12/07/un-exercice-militaire-du-gcia-e-dans-la-region-des-passes-dangereuses/?utm_source=rss&utm_medium=rss&utm_campaign=un-exercice-militaire-du-gcia-e-dans-la-region-des-passes-dangereuses",
-      "reason": "campus-bank",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Pavillon_Joseph_Angers_du_C%C3%A9gep_de_Jonqui%C3%A8re.JPG"
-    },
-    {
-      "title": "Détournement cognitif médical en santé mentale envers les femmes : deux étudiantes témoignent de leur vécu",
-      "link": "https://quartierlibre.ca/detournement-cognitif-sante-mentale-femmes/",
-      "reason": "campus-bank",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Campus_UdeM_sous_la_neige%2C_Montr%C3%A9al_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-    },
-    {
-      "title": "Devrait-on rendre obligatoire la sieste ?",
-      "link": "https://lapige.atmjonquiere.com/2026/12/02/devrait-on-rendre-obligatoire-la-sieste/?utm_source=rss&utm_medium=rss&utm_campaign=devrait-on-rendre-obligatoire-la-sieste",
-      "reason": "campus-bank",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/B%C3%A2timent_du_C%C3%A9gep_de_Jonqui%C3%A8re.JPG"
-    },
-    {
-      "title": "Changer la culture de l’alcool en restauration",
-      "link": "https://lapige.atmjonquiere.com/2026/12/01/changer-la-culture-de-lalcool-en-restauration/?utm_source=rss&utm_medium=rss&utm_campaign=changer-la-culture-de-lalcool-en-restauration",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Trium Médias diversifie ses activités",
-      "link": "https://lapige.atmjonquiere.com/2026/11/27/le-proprietaire-du-reveil-trium-medias-diversifie-ses-activites/?utm_source=rss&utm_medium=rss&utm_campaign=le-proprietaire-du-reveil-trium-medias-diversifie-ses-activites",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "L’ERD franchit une première étape vers sa reconstruction",
-      "link": "https://lapige.atmjonquiere.com/2026/11/27/lerd-franchit-une-premiere-etape-vers-sa-reconstruction/?utm_source=rss&utm_medium=rss&utm_campaign=lerd-franchit-une-premiere-etape-vers-sa-reconstruction",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Porter la voix de Gaza : la chance d’un journalisme éveillé à l’Université de Montréal",
-      "link": "https://quartierlibre.ca/gaza-journalisme-eveille-udem/",
-      "reason": "campus-bank",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Universit%C3%A9_de_Montr%C3%A9al%2C_Pavillon_Roger-Gaudry.JPG"
-    },
-    {
-      "title": "Crise en France : quand l’actualité pèse sur le moral des jeunes",
-      "link": "https://quartierlibre.ca/crise-en-france-lactualite-moral-jeunesse/",
-      "reason": "campus-bank",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Universit%C3%A9_de_Montr%C3%A9al_%28_%C3%89cole_polytechnique_de_Montr%C3%A9al_et_Pavillon_Roger-Gaudry%29.JPG"
-    },
-    {
-      "title": "Les artisans réclament davantage de vérifications sur les marchés de Noël",
-      "link": "https://lapige.atmjonquiere.com/2026/11/20/au-marche-de-noel-de-chicoutimi-les-artisans-reclament-davantage-de-verifications/?utm_source=rss&utm_medium=rss&utm_campaign=au-marche-de-noel-de-chicoutimi-les-artisans-reclament-davantage-de-verifications",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Les enfants influenceurs : un fléau sur le net",
-      "link": "https://lapige.atmjonquiere.com/2026/12/09/les-enfants-influenceurs-un-fleau-sur-le-net/?utm_source=rss&utm_medium=rss&utm_campaign=les-enfants-influenceurs-un-fleau-sur-le-net",
-      "reason": "stock-too-small",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Take_Back_the_Night_march%2C_Montpelier_May_2024.jpg"
-    },
-    {
-      "title": "Bulletins La Pige radio 23 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/23/bulletins-la-pige-radio-23-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-23-novembre",
-      "reason": "no-stock-match",
-      "image": null
-    },
-    {
-      "title": "Faire grève : cinq jours au cœur de la solidarité étudiante",
-      "link": "https://quartierlibre.ca/greve-cinq-jours-solidarite-etudiante/",
-      "reason": "no-stock-match",
-      "image": null
-    }
-  ]
+  "gaps": []
 }

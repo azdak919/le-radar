@@ -1,15 +1,37 @@
 {
-  "updated": "2027-01-01T12:39:09.915Z",
+  "updated": "2027-01-01T14:09:00.039Z",
   "total": 430,
-  "withImage": 370,
-  "withCredit": 370,
-  "cited": 238,
-  "pending": 93,
+  "withImage": 390,
+  "withCredit": 390,
+  "cited": 249,
+  "pending": 101,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 2,
+  "fallbackNew": 58,
+  "samples": [
+    {
+      "title": "L’évaluation de l’enseignement reste-t-elle lettre morte?",
+      "source": "Montréal Campus",
+      "credit": "Photo : Fanny Lécaudé",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    },
+    {
+      "title": "Discussion avec Martine Delvaux : « On ne peut pas se complaire dans le silence »",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Le boycottage comme acte militant",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    }
+  ]
 }
