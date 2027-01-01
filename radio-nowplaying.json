@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:06:40.837Z",
+  "updatedAt": "2027-01-01T19:37:13.021Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T18:06:11.303Z"
+      "checkedAt": "2027-01-01T19:36:44.366Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Le palmarès",
-        "source": "schedule",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "https://cism893.ca/emissions/palmares-de-cism"
-      },
-      "next": {
         "title": "Salsa et Bembê",
         "source": "schedule",
         "start": "14:00",
         "end": "15:00",
         "url": "https://cism893.ca/emissions/salsa-et-bembe"
       },
+      "next": {
+        "title": "Turbo Tannant",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://cism893.ca/emissions/turbo-tannant"
+      },
       "track": "",
-      "showTitle": "Le palmarès",
+      "showTitle": "Salsa et Bembê",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T18:06:12.879Z"
+      "checkedAt": "2027-01-01T19:36:45.721Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Butcher T's Noontime Cuts",
-        "source": "api-live",
-        "start": "12:00",
-        "end": "14:00"
-      },
-      "next": {
         "title": "NNB/SQUAT FM/QPIRG/knots",
         "source": "api-live",
         "start": "14:00",
         "end": "15:00"
       },
-      "track": "Butcher T",
-      "showTitle": "Butcher T's Noontime Cuts",
+      "next": {
+        "title": "New Shit",
+        "source": "api-live",
+        "start": "15:00",
+        "end": "17:00"
+      },
+      "track": "",
+      "showTitle": "NNB/SQUAT FM/QPIRG/knots",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,72 +74,60 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T18:06:16.083Z"
+      "checkedAt": "2027-01-01T19:36:48.306Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "the castle",
-        "source": "schedule-live",
-        "start": "13:00",
-        "end": "14:00",
-        "url": "http://www.cjlo.com/shows/the-castle"
-      },
-      "next": {
         "title": "Spiral Bound",
         "source": "schedule-live",
         "start": "14:00",
         "end": "15:00",
         "url": "http://www.cjlo.com/shows/spiral-bound"
       },
+      "next": {
+        "title": "Dead Beats",
+        "source": "schedule-live",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "http://www.cjlo.com/shows/dead-beats"
+      },
       "track": "",
-      "showTitle": "the castle",
+      "showTitle": "Spiral Bound",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T18:06:30.522Z"
+      "checkedAt": "2027-01-01T19:37:02.488Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Ciné-Histoire",
-        "source": "schedule-live",
-        "start": "12:00",
-        "end": "13:59",
-        "url": "https://www.cfak.ca/balados/cine-histoire"
-      },
+      "current": null,
       "next": {
         "title": "Remix ta console",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "16:30",
         "end": "17:59",
         "url": "https://www.cfak.ca/balados/remix-ta-console"
       },
       "track": "",
-      "showTitle": "Ciné-Histoire",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T18:06:31.483Z"
+      "checkedAt": "2027-01-01T19:37:04.151Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Opération beurre de cinoche",
-        "source": "api-live",
-        "start": "12:30",
-        "end": "13:30",
-        "slug": "box-sophisme"
-      },
+      "current": null,
       "next": {
         "title": "Histoire de passer le temps",
         "source": "schedule",
@@ -147,19 +135,18 @@
         "end": "17:00",
         "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
       },
-      "track": "Camille Yembe - RepeatRepeatRepeat",
-      "showTitle": "Opération beurre de cinoche",
+      "track": "Blanc Dehors - Le pendule",
+      "showTitle": "",
       "host": "",
-      "source": "api-live",
+      "source": "schedule",
       "sources": [
-        "api-live",
         "schedule"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T18:06:40.486Z"
+      "checkedAt": "2027-01-01T19:37:12.671Z"
     }
   }
 }
