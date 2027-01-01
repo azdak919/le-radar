@@ -1,17 +1,24 @@
 {
-  "updated": "2027-01-01T07:19:25.809Z",
+  "updated": "2027-01-01T07:44:41.431Z",
   "total": 436,
   "withPhoto": 416,
   "withStock": 28,
   "withCampusBank": 27,
   "fullyCovered": 436,
-  "leadReadyPhotos": 427,
-  "pageScraped": 11,
-  "photosRecovered": 11,
+  "leadReadyPhotos": 426,
+  "pageScraped": 12,
+  "photosRecovered": 12,
   "imagesCleared": 0,
-  "stockSearches": 0,
+  "stockSearches": 1,
   "stockFound": 1,
   "campusBankFound": 1,
   "mainPageLeadReady": true,
-  "gaps": []
+  "gaps": [
+    {
+      "title": "Three arrested at anti-austerity student protest",
+      "link": "https://theconcordian.com/2026/11/3-arrests-at-anti-austerity-protest/",
+      "reason": "no-stock-match",
+      "image": "https://theconcordian.com/wp-content/uploads/2026/11/MSP26-1113-laCRUESprotest-2479.jpg"
+    }
+  ]
 }
