@@ -1,155 +1,153 @@
 {
-  "updatedAt": "2027-01-01T22:37:17.550Z",
+  "updatedAt": "2027-01-01T23:33:54.570Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": {
-        "title": "Les Arshitechs du Son",
-        "source": "api-live",
-        "start": "17:30",
-        "end": "18:30",
-        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
-      },
+      "current": null,
       "next": {
         "title": "Palmarès CHYZ",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "09:30",
         "end": "11:00",
         "url": "https://chyz.ca/emission/palmares-chyz/"
       },
       "track": "",
-      "showTitle": "Les Arshitechs du Son",
-      "host": "",
-      "source": "api-live",
-      "sources": [
-        "api-live",
-        "schedule-live"
-      ],
-      "clientPoll": null,
-      "checkedAt": "2027-01-01T22:36:48.036Z"
-    },
-    "cism": {
-      "id": "cism",
-      "name": "CISM 89,3",
-      "current": {
-        "title": "OK Doomer",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "18:00",
-        "url": "https://cism893.ca/emissions/ok-doomer"
-      },
-      "next": {
-        "title": "Mix électro",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/mix-electro"
-      },
-      "track": "",
-      "showTitle": "OK Doomer",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T22:36:49.602Z"
+      "checkedAt": "2027-01-01T23:33:15.911Z"
+    },
+    "cism": {
+      "id": "cism",
+      "name": "CISM 89,3",
+      "current": {
+        "title": "Mix électro",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/mix-electro"
+      },
+      "next": {
+        "title": "Rave de nuit",
+        "source": "schedule",
+        "start": "19:00",
+        "end": "20:00",
+        "url": "https://cism893.ca/emissions/rave-de-nuit"
+      },
+      "track": "",
+      "showTitle": "Mix électro",
+      "host": "",
+      "source": "schedule",
+      "sources": [
+        "schedule"
+      ],
+      "clientPoll": null,
+      "checkedAt": "2027-01-01T23:33:29.085Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
-        "source": "api-live",
-        "start": "17:00",
-        "end": "18:00"
-      },
-      "next": {
         "title": "Café",
         "source": "api-live",
         "start": "18:00",
         "end": "19:00"
       },
+      "next": {
+        "title": "LLA/Macondo",
+        "source": "api-live",
+        "start": "19:00",
+        "end": "22:00"
+      },
       "track": "",
-      "showTitle": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
+      "showTitle": "Café",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T22:36:52.754Z"
+      "checkedAt": "2027-01-01T23:33:31.510Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Groove Master's Hour",
-        "source": "schedule-live",
-        "start": "17:00",
-        "end": "18:00",
-        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
-      },
-      "next": {
         "title": "The Go-Go Radio Magic Show",
         "source": "schedule-live",
         "start": "18:00",
         "end": "20:00",
         "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
       },
+      "next": {
+        "title": "El Encuentro Latino",
+        "source": "schedule-live",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "http://www.cjlo.com/shows/el-encuentro-latino"
+      },
       "track": "",
-      "showTitle": "The Groove Master's Hour",
+      "showTitle": "The Go-Go Radio Magic Show",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T22:37:07.312Z"
+      "checkedAt": "2027-01-01T23:33:45.369Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Remix ta console",
-        "source": "schedule-live",
-        "start": "16:30",
-        "end": "17:59",
-        "url": "https://www.cfak.ca/balados/remix-ta-console"
-      },
-      "next": {
         "title": "La Récréation",
         "source": "schedule-live",
         "start": "18:00",
         "end": "18:59",
         "url": "https://www.cfak.ca/balados/la-recreation"
       },
+      "next": {
+        "title": "Enfin vendredi",
+        "source": "schedule-live",
+        "start": "19:00",
+        "end": "20:59",
+        "url": "https://www.cfak.ca/balados/enfin-vendredi"
+      },
       "track": "",
-      "showTitle": "Remix ta console",
+      "showTitle": "La Récréation",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T22:37:08.400Z"
+      "checkedAt": "2027-01-01T23:33:46.430Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
         "start": "18:00",
         "end": "19:00",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "MARIE NEIGES - Aurais-tu du pleurer?",
-      "showTitle": "",
+      "next": {
+        "title": "Podcast Nomade: L'art de se rencontrer",
+        "source": "schedule",
+        "start": "10:00",
+        "end": "11:00",
+        "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
+      },
+      "track": "6ODEM3 - SEXES",
+      "showTitle": "Palmarès CHOQ.ca",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -159,7 +157,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T22:37:17.199Z"
+      "checkedAt": "2027-01-01T23:33:54.219Z"
     }
   }
 }
