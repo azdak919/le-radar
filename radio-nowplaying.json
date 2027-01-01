@@ -1,54 +1,61 @@
 {
-  "updatedAt": "2027-01-01T14:07:30.702Z",
+  "updatedAt": "2027-01-01T15:07:20.625Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Palmarès CHYZ",
-        "source": "schedule",
+        "source": "api-live",
         "start": "09:30",
         "end": "11:00",
         "url": "https://chyz.ca/emission/palmares-chyz/"
       },
+      "next": {
+        "title": "Les Arshitechs du Son",
+        "source": "schedule-live",
+        "start": "17:30",
+        "end": "18:30",
+        "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Palmarès CHYZ",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T14:07:01.173Z"
+      "checkedAt": "2027-01-01T15:06:50.608Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "En-quêtes artistiques",
-        "source": "schedule",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "https://cism893.ca/emissions/en-quetes-artistiques"
-      },
-      "next": {
         "title": "Accents ouverts",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "https://cism893.ca/emissions/accents-ouverts"
       },
+      "next": {
+        "title": "Rebelles soniques",
+        "source": "schedule",
+        "start": "11:00",
+        "end": "13:00",
+        "url": "https://cism893.ca/emissions/rebelles-soniques"
+      },
       "track": "",
-      "showTitle": "En-quêtes artistiques",
+      "showTitle": "Accents ouverts",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T14:07:02.779Z"
+      "checkedAt": "2027-01-01T15:06:52.251Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T14:07:07.607Z"
+      "checkedAt": "2027-01-01T15:06:55.081Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO News Hour",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/cjlo-news-hour"
-      },
-      "next": {
         "title": "Democracy Now",
         "source": "schedule-live",
         "start": "10:00",
         "end": "11:00",
         "url": "http://www.cjlo.com/shows/democracy-now"
       },
+      "next": {
+        "title": "Booked",
+        "source": "schedule-live",
+        "start": "11:00",
+        "end": "12:00",
+        "url": "http://www.cjlo.com/shows/booked"
+      },
       "track": "",
-      "showTitle": "CJLO News Hour",
+      "showTitle": "Democracy Now",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T14:07:21.701Z"
+      "checkedAt": "2027-01-01T15:07:09.485Z"
     },
     "cfak": {
       "id": "cfak",
@@ -122,7 +129,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T14:07:22.580Z"
+      "checkedAt": "2027-01-01T15:07:10.469Z"
     },
     "choq": {
       "id": "choq",
@@ -135,7 +142,7 @@
         "end": "12:45",
         "url": "https://www.choq.ca/balados/box-sophisme"
       },
-      "track": "Les Deuxluxes - Vacances Everest",
+      "track": "Coves - Cast a Shadow",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -146,7 +153,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T14:07:30.351Z"
+      "checkedAt": "2027-01-01T15:07:20.274Z"
     }
   }
 }
