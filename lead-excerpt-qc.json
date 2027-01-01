@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T09:07:24.592Z",
-  "total": 436,
+  "updated": "2027-01-01T11:07:54.364Z",
+  "total": 430,
   "pool": 56,
   "incomplete": 18,
-  "withLeadExcerpt": 412,
+  "withLeadExcerpt": 406,
   "candidates": 18,
   "enriched": 0,
-  "failed": 0,
+  "failed": 10,
   "ok": true,
   "samples": [
     {
@@ -73,12 +73,12 @@
       "changed": false
     },
     {
-      "title": "La santé mentale des policiers sous pression au Québec",
-      "link": "https://lapige.atmjonquiere.com/2026/12/22/la-sante-mentale-des-policiers-sous-pression-au-quebec/?utm_source=rss&utm_medium=rss&utm_campaign=la-sante-mentale-des-policiers-sous-pression-au-quebec",
+      "title": "Supreme Court of Canada upholds Bill 21",
+      "link": "https://theconcordian.com/2026/12/supreme-court-of-canada-upholds-bill-21/",
       "ok": true,
       "score": 100,
-      "chars": 923,
-      "sample": "Au Canada, un policier sur trois a reçu un diagnostic de trouble de santé mentale. C’est trois fois ",
+      "chars": 328,
+      "sample": "Canada’s highest court issued its verdict on Bill 21 in one of the country’s most important constitu",
       "changed": false
     }
   ]
