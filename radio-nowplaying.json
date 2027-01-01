@@ -1,27 +1,34 @@
 {
-  "updatedAt": "2027-01-01T21:37:17.306Z",
+  "updatedAt": "2027-01-01T22:37:17.550Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
       "id": "chyz",
       "name": "CHYZ 94,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les Arshitechs du Son",
-        "source": "schedule",
+        "source": "api-live",
         "start": "17:30",
         "end": "18:30",
         "url": "https://chyz.ca/emission/les-arshitechs-du-son/"
       },
+      "next": {
+        "title": "Palmarès CHYZ",
+        "source": "schedule-live",
+        "start": "09:30",
+        "end": "11:00",
+        "url": "https://chyz.ca/emission/palmares-chyz/"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Les Arshitechs du Son",
       "host": "",
-      "source": "schedule",
+      "source": "api-live",
       "sources": [
-        "schedule"
+        "api-live",
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T21:36:48.779Z"
+      "checkedAt": "2027-01-01T22:36:48.036Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T21:36:50.061Z"
+      "checkedAt": "2027-01-01T22:36:49.602Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "New Shit",
-        "source": "api-live",
-        "start": "15:00",
-        "end": "17:00"
-      },
-      "next": {
         "title": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
         "source": "api-live",
         "start": "17:00",
         "end": "18:00"
       },
+      "next": {
+        "title": "Café",
+        "source": "api-live",
+        "start": "18:00",
+        "end": "19:00"
+      },
       "track": "",
-      "showTitle": "New Shit",
+      "showTitle": "Girls Meet World/STEMinism/Radio TET/Migrant Nation",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T21:36:52.791Z"
+      "checkedAt": "2027-01-01T22:36:52.754Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Tapeworms",
-        "source": "schedule-live",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "http://www.cjlo.com/shows/tapeworms"
-      },
-      "next": {
         "title": "The Groove Master's Hour",
         "source": "schedule-live",
         "start": "17:00",
         "end": "18:00",
         "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
       },
+      "next": {
+        "title": "The Go-Go Radio Magic Show",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "20:00",
+        "url": "http://www.cjlo.com/shows/the-go-go-radio-magic-show"
+      },
       "track": "",
-      "showTitle": "Tapeworms",
+      "showTitle": "The Groove Master's Hour",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T21:37:06.690Z"
+      "checkedAt": "2027-01-01T22:37:07.312Z"
     },
     "cfak": {
       "id": "cfak",
@@ -128,18 +135,12 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T21:37:07.986Z"
+      "checkedAt": "2027-01-01T22:37:08.400Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Histoire de passer le temps",
-        "source": "schedule",
-        "start": "16:00",
-        "end": "17:00",
-        "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
-      },
+      "current": null,
       "next": {
         "title": "Palmarès CHOQ.ca",
         "source": "schedule",
@@ -147,8 +148,8 @@
         "end": "19:00",
         "url": "https://www.choq.ca/balados/palmareschoq"
       },
-      "track": "Félix Dyotte, Vanille - Mon hirondelle",
-      "showTitle": "Histoire de passer le temps",
+      "track": "MARIE NEIGES - Aurais-tu du pleurer?",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -158,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T21:37:16.956Z"
+      "checkedAt": "2027-01-01T22:37:17.199Z"
     }
   }
 }
