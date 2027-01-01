@@ -1,17 +1,17 @@
 {
-  "updated": "2027-01-01T02:31:34.683Z",
+  "updated": "2027-01-01T03:39:09.238Z",
   "total": 1483,
-  "withPhoto": 1302,
+  "withPhoto": 1308,
   "withStock": 142,
   "withCampusBank": 126,
-  "fullyCovered": 1414,
-  "leadReadyPhotos": 1380,
-  "pageScraped": 23,
-  "photosRecovered": 23,
+  "fullyCovered": 1420,
+  "leadReadyPhotos": 1389,
+  "pageScraped": 20,
+  "photosRecovered": 20,
   "imagesCleared": 0,
-  "stockSearches": 7,
-  "stockFound": 17,
-  "campusBankFound": 16,
+  "stockSearches": 5,
+  "stockFound": 15,
+  "campusBankFound": 13,
   "mainPageLeadReady": true,
   "gaps": [
     {
@@ -33,28 +33,16 @@
       "image": null
     },
     {
-      "title": "Bulletins La Pige radio 16 novembre",
-      "link": "https://lapige.atmjonquiere.com/2026/11/16/bulletins-la-pige-radio-16-novembre/?utm_source=rss&utm_medium=rss&utm_campaign=bulletins-la-pige-radio-16-novembre",
+      "title": "Bishop’s at the John Molson Sports Marketing Conference",
+      "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
       "reason": "no-stock-match",
-      "image": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/08/DSC0108-scaled.jpg"
-    },
-    {
-      "title": "Brésil : Lula réélu, Flavio Bolsonaro battu",
-      "link": "https://www.delitfrancais.com/2026/11/04/bresil-lula-reelu-flavio-bolsonaro-battu",
-      "reason": "no-stock-match",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/McGill_University%2C_Winter.jpg"
+      "image": null
     },
     {
       "title": "Battling Adversity",
       "link": "https://thebucampus.ca/2026/09/30/battling-adversity",
       "reason": "stock-too-small",
       "image": "https://live.staticflickr.com/8195/8136627591_28573bdaa6_b.jpg"
-    },
-    {
-      "title": "Bishop’s at the John Molson Sports Marketing Conference",
-      "link": "https://thebucampus.ca/2026/12/07/bishops-at-the-john-molson-sports-marketing-conference/",
-      "reason": "no-stock-match",
-      "image": null
     }
   ]
 }

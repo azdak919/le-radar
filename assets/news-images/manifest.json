@@ -3315,18 +3315,18 @@
       "via": "disk",
       "nameKey": "image-1-1.jpg"
     },
-    "2719afd9c3e402ca": {
-      "local": "assets/news-images/2719afd9c3e402ca.jpg",
-      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/IMG_3930-1024x683.jpeg",
+    "d62e6e687179b0e5": {
+      "local": "assets/news-images/d62e6e687179b0e5.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/IMG_3930.jpeg",
       "host": "quartierlibre.ca",
-      "bytes": 95980,
+      "bytes": 131903,
       "contentType": "image/jpeg",
-      "updatedAt": "2027-01-01T02:32:00.072Z",
-      "via": "origin",
+      "updatedAt": "2027-01-01T03:39:36.149Z",
+      "via": "resize-proxy",
       "nameKey": "img_3930.jpeg"
     }
   },
-  "updatedAt": "2027-01-01T02:32:04.750Z",
+  "updatedAt": "2027-01-01T03:39:37.970Z",
   "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
@@ -7117,6 +7117,30 @@
     "467697863f7bc97d": {
       "reason": "budget",
       "at": "2027-01-01T02:32:04.747Z"
+    },
+    "bbd64d56aacc1b31": {
+      "reason": "failed",
+      "at": "2027-01-01T03:39:37.861Z"
+    },
+    "630c7d68ad99e069": {
+      "reason": "budget",
+      "at": "2027-01-01T03:39:37.958Z"
+    },
+    "c2fa9a0c93825f7f": {
+      "reason": "budget",
+      "at": "2027-01-01T03:39:37.961Z"
+    },
+    "2ead14e8873d5755": {
+      "reason": "budget",
+      "at": "2027-01-01T03:39:37.964Z"
+    },
+    "cdd4b8072ab2ed3b": {
+      "reason": "budget",
+      "at": "2027-01-01T03:39:37.967Z"
+    },
+    "5c126c1edbaf7272": {
+      "reason": "budget",
+      "at": "2027-01-01T03:39:37.969Z"
     }
   }
 }
