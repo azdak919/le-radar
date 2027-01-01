@@ -802,9 +802,13 @@
     "failed": false,
     "dueAt": "2027-01-01T01:30:00.000Z"
    },
-   "bluesky": {},
+   "bluesky": {
+    "at": "2027-01-01T02:36:41.063Z",
+    "id": "at://did:plc:uxuxieev7fbkiji3xyyhzgae/app.bsky.feed.post/3n5z63c7eyw2d",
+    "failed": false
+   },
    "threads": {
-    "attempts": 2,
+    "attempts": 3,
     "failed": true,
     "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
    }
