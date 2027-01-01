@@ -3222,15 +3222,6 @@
       "via": "disk",
       "nameKey": "image1.jpg"
     },
-    "0b881bae2ec8915b": {
-      "local": "assets/news-images/0b881bae2ec8915b.jpg",
-      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6-1280x962.jpg",
-      "host": "montrealcampus.ca",
-      "bytes": 127178,
-      "updatedAt": "2027-01-01T01:08:52.816Z",
-      "via": "disk",
-      "nameKey": "cineia6.jpg"
-    },
     "f151650a5b017283": {
       "local": "assets/news-images/f151650a5b017283.jpg",
       "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/PhiLANTROPIE-MaudAmoretti.jpg",
@@ -3296,44 +3287,6 @@
       "via": "resize-proxy",
       "nameKey": "image4.jpg"
     },
-    "570cf7df0e8b25bc": {
-      "local": "assets/news-images/570cf7df0e8b25bc.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/SCITECH-3-Gwen-Heffernan.png",
-      "host": "thetribune.ca",
-      "bytes": 114255,
-      "updatedAt": "2027-01-01T01:08:53.930Z",
-      "via": "disk",
-      "nameKey": "scitech-3-gwen-heffernan.png"
-    },
-    "40426aa1b86cbe1d": {
-      "local": "assets/news-images/40426aa1b86cbe1d.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/Sports-2-Eliot-Loose-1000x600.png",
-      "host": "thetribune.ca",
-      "bytes": 100669,
-      "updatedAt": "2027-01-01T01:08:53.930Z",
-      "via": "disk",
-      "nameKey": "sports-2-eliot-loose.png"
-    },
-    "ca60426f131fdc94": {
-      "local": "assets/news-images/ca60426f131fdc94.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/SPORTS-1-Gwen-Heffernan.png",
-      "host": "thetribune.ca",
-      "bytes": 77021,
-      "contentType": "image/jpeg",
-      "updatedAt": "2027-01-01T01:08:54.481Z",
-      "via": "resize-proxy",
-      "nameKey": "sports-1-gwen-heffernan.png"
-    },
-    "922e216952ef2219": {
-      "local": "assets/news-images/922e216952ef2219.jpg",
-      "remote": "https://thetribune.ca/wp-content/uploads/2026/09/Scitech-3-Zoe-Lee--scaled.png",
-      "host": "thetribune.ca",
-      "bytes": 59186,
-      "contentType": "image/jpeg",
-      "updatedAt": "2027-01-01T01:08:55.308Z",
-      "via": "resize-proxy",
-      "nameKey": "scitech-3-zoe-lee-.png"
-    },
     "33f2c901663d011c": {
       "local": "assets/news-images/33f2c901663d011c.jpg",
       "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/12/0E9A5408-2.jpg",
@@ -3343,10 +3296,38 @@
       "updatedAt": "2027-01-01T01:09:01.154Z",
       "via": "resize-proxy",
       "nameKey": "0e9a5408-2.jpg"
+    },
+    "7995c68b81a4bfd1": {
+      "local": "assets/news-images/7995c68b81a4bfd1.jpg",
+      "remote": "https://montrealcampus.ca/wp-content/uploads/2026/11/CineIA6.jpg",
+      "host": "montrealcampus.ca",
+      "bytes": 278176,
+      "updatedAt": "2027-01-01T02:31:59.659Z",
+      "via": "disk",
+      "nameKey": "cineia6.jpg"
+    },
+    "939d8bd90e007bb7": {
+      "local": "assets/news-images/939d8bd90e007bb7.jpg",
+      "remote": "https://lapige.atmjonquiere.com/wp-content/uploads/sites/3/2026/11/Image-1-1-scaled.jpg",
+      "host": "lapige.atmjonquiere.com",
+      "bytes": 123763,
+      "updatedAt": "2027-01-01T02:31:59.713Z",
+      "via": "disk",
+      "nameKey": "image-1-1.jpg"
+    },
+    "2719afd9c3e402ca": {
+      "local": "assets/news-images/2719afd9c3e402ca.jpg",
+      "remote": "https://quartierlibre.ca/wp-content/uploads/2026/11/IMG_3930-1024x683.jpeg",
+      "host": "quartierlibre.ca",
+      "bytes": 95980,
+      "contentType": "image/jpeg",
+      "updatedAt": "2027-01-01T02:32:00.072Z",
+      "via": "origin",
+      "nameKey": "img_3930.jpeg"
     }
   },
-  "updatedAt": "2027-01-01T01:09:01.171Z",
-  "count": 345,
+  "updatedAt": "2027-01-01T02:32:04.750Z",
+  "count": 343,
   "fragileHosts": [
     "exemplaire.com.ulaval.ca",
     "www.exemplaire.com.ulaval.ca"
@@ -7096,6 +7077,46 @@
     "235709de0c0b9900": {
       "reason": "budget",
       "at": "2027-01-01T01:09:01.169Z"
+    },
+    "a32c9befae8ae981": {
+      "reason": "failed",
+      "at": "2027-01-01T02:32:02.100Z"
+    },
+    "570cf7df0e8b25bc": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.724Z"
+    },
+    "40426aa1b86cbe1d": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.728Z"
+    },
+    "922e216952ef2219": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.730Z"
+    },
+    "ca60426f131fdc94": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.733Z"
+    },
+    "39882f3a889a680e": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.736Z"
+    },
+    "d0fd580b70c3a618": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.739Z"
+    },
+    "f66d2fb02f175b5f": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.741Z"
+    },
+    "bcb477df109aacf4": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.744Z"
+    },
+    "467697863f7bc97d": {
+      "reason": "budget",
+      "at": "2027-01-01T02:32:04.747Z"
     }
   }
 }
