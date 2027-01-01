@@ -1,23 +1,14 @@
 {
-  "updated": "2027-01-01T14:07:40.781Z",
+  "updated": "2027-01-01T14:19:12.920Z",
   "total": 430,
   "pool": 56,
   "incomplete": 18,
   "withLeadExcerpt": 406,
   "candidates": 18,
   "enriched": 0,
-  "failed": 0,
+  "failed": 8,
   "ok": true,
   "samples": [
-    {
-      "title": "« Ceci n’est pas un jeu »",
-      "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
-      "ok": true,
-      "score": 100,
-      "chars": 424,
-      "sample": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années o",
-      "changed": false
-    },
     {
       "title": "Les professeurs en grève",
       "link": "https://www.delitfrancais.com/2026/11/25/les-professeurs-en-greve/",
@@ -43,6 +34,15 @@
       "score": 100,
       "chars": 324,
       "sample": "Cela fait maintenant plus d’un mois que le Parti québécois est à la tête d’un gouvernement minoritai",
+      "changed": false
+    },
+    {
+      "title": "« Ceci n’est pas un jeu »",
+      "link": "https://www.delitfrancais.com/2026/11/25/ceci-nest-pas-un-jeu/",
+      "ok": true,
+      "score": 100,
+      "chars": 424,
+      "sample": "Que ce soient les salles d’évasion qui ont pris une ampleur considérable lors des dernières années o",
       "changed": false
     },
     {
@@ -73,12 +73,12 @@
       "changed": false
     },
     {
-      "title": "La santé mentale des policiers sous pression au Québec",
-      "link": "https://lapige.atmjonquiere.com/2026/12/22/la-sante-mentale-des-policiers-sous-pression-au-quebec/?utm_source=rss&utm_medium=rss&utm_campaign=la-sante-mentale-des-policiers-sous-pression-au-quebec",
+      "title": "Danse heels Prendre sa place depuis ses talons hauts",
+      "link": "https://montrealcampus.ca/2026/12/17/prendre-sa-place-depuis-ses-talons-hauts/",
       "ok": true,
       "score": 100,
-      "chars": 923,
-      "sample": "Au Canada, un policier sur trois a reçu un diagnostic de trouble de santé mentale. C’est trois fois ",
+      "chars": 338,
+      "sample": "Des talons hauts, de la musique et de la persévérance : c’est la recette parfaite pour se lancer dan",
       "changed": false
     }
   ]
