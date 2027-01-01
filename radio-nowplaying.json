@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:37:52.864Z",
+  "updatedAt": "2027-01-01T05:07:29.087Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,52 +21,52 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T03:37:12.238Z"
+      "checkedAt": "2027-01-01T05:06:49.339Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "La grande ludothèque (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/la-grande-ludotheque"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "02:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "La grande ludothèque (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T03:37:25.631Z"
+      "checkedAt": "2027-01-01T05:07:02.517Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Chaud Pour/Francis",
-        "source": "api-live",
-        "start": "21:00",
-        "end": "23:00"
-      },
-      "next": {
         "title": "west indian rhythms NYE",
         "source": "api-live",
         "start": "23:00",
         "end": "01:00"
       },
+      "next": {
+        "title": "Listen! You Smell Something?",
+        "source": "api-live",
+        "start": "01:00",
+        "end": "04:00"
+      },
       "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
-      "showTitle": "Chaud Pour/Francis",
+      "showTitle": "west indian rhythms NYE",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,55 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T03:37:28.426Z"
+      "checkedAt": "2027-01-01T05:07:04.886Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "How Did We Get Here?",
+        "title": "Finally Midnight",
         "source": "schedule-live",
-        "start": "22:00",
-        "end": "23:00",
-        "url": "http://www.cjlo.com/shows/how-did-we-get-here"
+        "start": "00:00",
+        "end": "02:00",
+        "url": "http://www.cjlo.com/shows/finally-midnight"
       },
       "next": {
-        "title": "Death of the Midrange",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
-        "start": "23:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/death-of-the-midrange"
+        "start": "02:00",
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "track": "",
-      "showTitle": "How Did We Get Here?",
+      "showTitle": "Finally Midnight",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T03:37:42.774Z"
+      "checkedAt": "2027-01-01T05:07:18.467Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Les nuits CFAK",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "00:00",
         "end": "06:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
+      "next": {
+        "title": "Folkswagen",
+        "source": "schedule-live",
+        "start": "07:00",
+        "end": "07:59",
+        "url": "https://www.cfak.ca/balados/Folkswagen"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Les nuits CFAK",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T03:37:44.040Z"
+      "checkedAt": "2027-01-01T05:07:19.798Z"
     },
     "choq": {
       "id": "choq",
@@ -135,18 +141,18 @@
         "end": "12:45",
         "url": "https://www.choq.ca/balados/box-sophisme"
       },
-      "track": "Lex Walton - USA = FAG NATION",
+      "track": "Zegema Beach Records - SENZA - Spare Not the Flock",
       "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
-        "schedule"
+        "api-live"
       ],
       "clientPoll": {
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T03:37:52.513Z"
+      "checkedAt": "2027-01-01T05:07:28.736Z"
     }
   }
 }
