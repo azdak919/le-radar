@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:37:52.136Z",
+  "updatedAt": "2027-01-01T21:37:17.306Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T20:37:23.465Z"
+      "checkedAt": "2027-01-01T21:36:48.779Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Turbo Tannant",
-        "source": "schedule",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "https://cism893.ca/emissions/turbo-tannant"
-      },
-      "next": {
         "title": "OK Doomer",
         "source": "schedule",
         "start": "16:00",
         "end": "18:00",
         "url": "https://cism893.ca/emissions/ok-doomer"
       },
+      "next": {
+        "title": "Mix électro",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://cism893.ca/emissions/mix-electro"
+      },
       "track": "",
-      "showTitle": "Turbo Tannant",
+      "showTitle": "OK Doomer",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T20:37:24.937Z"
+      "checkedAt": "2027-01-01T21:36:50.061Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,69 +74,81 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T20:37:28.410Z"
+      "checkedAt": "2027-01-01T21:36:52.791Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Dead Beats",
-        "source": "schedule-live",
-        "start": "15:00",
-        "end": "16:00",
-        "url": "http://www.cjlo.com/shows/dead-beats"
-      },
-      "next": {
         "title": "Tapeworms",
         "source": "schedule-live",
         "start": "16:00",
         "end": "17:00",
         "url": "http://www.cjlo.com/shows/tapeworms"
       },
+      "next": {
+        "title": "The Groove Master's Hour",
+        "source": "schedule-live",
+        "start": "17:00",
+        "end": "18:00",
+        "url": "http://www.cjlo.com/shows/the-groove-masters-hour"
+      },
       "track": "",
-      "showTitle": "Dead Beats",
+      "showTitle": "Tapeworms",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T20:37:42.537Z"
+      "checkedAt": "2027-01-01T21:37:06.690Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Remix ta console",
-        "source": "schedule",
+        "source": "schedule-live",
         "start": "16:30",
         "end": "17:59",
         "url": "https://www.cfak.ca/balados/remix-ta-console"
       },
+      "next": {
+        "title": "La Récréation",
+        "source": "schedule-live",
+        "start": "18:00",
+        "end": "18:59",
+        "url": "https://www.cfak.ca/balados/la-recreation"
+      },
       "track": "",
-      "showTitle": "",
+      "showTitle": "Remix ta console",
       "host": "",
-      "source": "schedule",
+      "source": "schedule-live",
       "sources": [
-        "schedule"
+        "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T20:37:43.932Z"
+      "checkedAt": "2027-01-01T21:37:07.986Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Histoire de passer le temps",
         "source": "schedule",
         "start": "16:00",
         "end": "17:00",
         "url": "https://www.choq.ca/balados/histoire-de-passer-le-temps"
       },
-      "track": "Lysandre - L",
-      "showTitle": "",
+      "next": {
+        "title": "Palmarès CHOQ.ca",
+        "source": "schedule",
+        "start": "18:00",
+        "end": "19:00",
+        "url": "https://www.choq.ca/balados/palmareschoq"
+      },
+      "track": "Félix Dyotte, Vanille - Mon hirondelle",
+      "showTitle": "Histoire de passer le temps",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -146,7 +158,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T20:37:51.786Z"
+      "checkedAt": "2027-01-01T21:37:16.956Z"
     }
   }
 }
