@@ -1,15 +1,44 @@
 {
-  "updated": "2027-01-01T21:38:34.505Z",
+  "updated": "2027-01-01T23:09:58.388Z",
   "total": 426,
-  "withImage": 376,
-  "withCredit": 376,
-  "cited": 235,
-  "pending": 102,
+  "withImage": 395,
+  "withCredit": 395,
+  "cited": 252,
+  "pending": 104,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 4,
+  "citedNew": 5,
+  "fallbackNew": 55,
+  "samples": [
+    {
+      "title": "Chronique : Deux échecs, cinq ans dehors",
+      "source": "Montréal Campus",
+      "credit": "Illustration : Fanny Lécaudé et Éloi Duquette",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "De la musique pour les écrans fermés",
+      "source": "Montréal Campus",
+      "credit": "Photo : Camille Gladu-Drouin",
+      "cited": true,
+      "method": "figcaption-mention"
+    },
+    {
+      "title": "Course à pied : le corps à l’épreuve des terrains",
+      "source": "La Pige",
+      "credit": "Photo : Elsa Pierre",
+      "cited": true,
+      "method": "body-line"
+    },
+    {
+      "title": "Un Noël sans débat politique, ça existe ?",
+      "source": "Quartier Libre",
+      "credit": "Illustration : Frédéric Deligne",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
