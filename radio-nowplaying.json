@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:37:13.440Z",
+  "updatedAt": "2027-01-02T15:37:28.139Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -28,7 +28,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T14:36:44.634Z"
+      "checkedAt": "2027-01-02T15:36:57.526Z"
     },
     "cism": {
       "id": "cism",
@@ -55,25 +55,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T14:36:45.916Z"
+      "checkedAt": "2027-01-02T15:36:58.906Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Quebec Acadie",
+        "title": "Samedi Midi",
         "source": "api-live",
-        "start": "06:00",
-        "end": "10:00"
+        "start": "10:30",
+        "end": "14:00"
       },
       "next": {
-        "title": "Making Contact/Anything Goes",
+        "title": "Funky Revolutions",
         "source": "api-live",
-        "start": "10:00",
-        "end": "10:30"
+        "start": "14:00",
+        "end": "16:00"
       },
-      "track": "",
-      "showTitle": "Quebec Acadie",
+      "track": "Better Be feat. Flo Milli - Official Video - Big Freedia - Big Freedia",
+      "showTitle": "Samedi Midi",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -81,34 +81,34 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T14:36:48.875Z"
+      "checkedAt": "2027-01-02T15:37:01.909Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Live Wire Show",
-        "source": "schedule-live",
-        "start": "09:00",
-        "end": "10:00",
-        "url": "http://www.cjlo.com/shows/the-live-wire-show"
-      },
-      "next": {
         "title": "Gospel Unlimited",
         "source": "schedule-live",
         "start": "10:00",
         "end": "12:00",
         "url": "http://www.cjlo.com/shows/gospel-unlimited"
       },
+      "next": {
+        "title": "Anatomy of Caribbean Music",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "14:00",
+        "url": "http://www.cjlo.com/shows/anatomy-of-caribbean-music"
+      },
       "track": "",
-      "showTitle": "The Live Wire Show",
+      "showTitle": "Gospel Unlimited",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T14:37:03.066Z"
+      "checkedAt": "2027-01-02T15:37:16.467Z"
     },
     "cfak": {
       "id": "cfak",
@@ -129,21 +129,27 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T14:37:04.546Z"
+      "checkedAt": "2027-01-02T15:37:17.947Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": null,
-      "next": {
+      "current": {
         "title": "Podcast Nomade: L'art de se rencontrer",
         "source": "schedule",
         "start": "10:00",
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Laura Niquay - Nosim (Ma petite-fille)",
-      "showTitle": "",
+      "next": {
+        "title": "Palmarès CHOQ.ca",
+        "source": "schedule",
+        "start": "15:00",
+        "end": "16:00",
+        "url": "https://www.choq.ca/balados/palmareschoq"
+      },
+      "track": "0000 - L",
+      "showTitle": "Podcast Nomade: L'art de se rencontrer",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -153,7 +159,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T14:37:13.090Z"
+      "checkedAt": "2027-01-02T15:37:27.788Z"
     }
   }
 }
