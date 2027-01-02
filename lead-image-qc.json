@@ -1,17 +1,24 @@
 {
-  "updated": "2027-01-02T12:38:14.197Z",
-  "total": 420,
-  "withPhoto": 400,
-  "withStock": 32,
+  "updated": "2027-01-02T14:08:10.614Z",
+  "total": 419,
+  "withPhoto": 399,
+  "withStock": 29,
   "withCampusBank": 27,
-  "fullyCovered": 420,
-  "leadReadyPhotos": 401,
-  "pageScraped": 11,
-  "photosRecovered": 11,
+  "fullyCovered": 419,
+  "leadReadyPhotos": 402,
+  "pageScraped": 12,
+  "photosRecovered": 12,
   "imagesCleared": 0,
-  "stockSearches": 0,
-  "stockFound": 1,
-  "campusBankFound": 1,
+  "stockSearches": 1,
+  "stockFound": 2,
+  "campusBankFound": 2,
   "mainPageLeadReady": true,
-  "gaps": []
+  "gaps": [
+    {
+      "title": "AUS Legislative Council Discusses Quebec Independence Group Recognition",
+      "link": "https://www.mcgilldaily.com/2026/11/aus-legislative-council-discusses-quebec-independence-group-recognition/",
+      "reason": "no-stock-match",
+      "image": "https://www.mcgilldaily.com/wp-content/uploads/2026/11/DSC0212-scaled.jpg"
+    }
+  ]
 }
