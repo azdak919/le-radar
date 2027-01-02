@@ -1,17 +1,90 @@
 {
-  "updated": "2027-01-02T01:07:58.609Z",
+  "updated": "2027-01-02T02:38:18.215Z",
   "total": 423,
-  "withPhoto": 403,
-  "withStock": 33,
-  "withCampusBank": 27,
-  "fullyCovered": 423,
-  "leadReadyPhotos": 400,
-  "pageScraped": 11,
-  "photosRecovered": 11,
-  "imagesCleared": 0,
-  "stockSearches": 0,
-  "stockFound": 1,
-  "campusBankFound": 1,
+  "withPhoto": 374,
+  "withStock": 54,
+  "withCampusBank": 47,
+  "fullyCovered": 415,
+  "leadReadyPhotos": 387,
+  "pageScraped": 0,
+  "photosRecovered": 0,
+  "imagesCleared": 18,
+  "stockSearches": 22,
+  "stockFound": 11,
+  "campusBankFound": 11,
   "mainPageLeadReady": true,
-  "gaps": []
+  "gaps": [
+    {
+      "title": "Quand surpartager sème des embuches",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/quand-surpartager-seme-des-embuches/?utm_source=rss&utm_medium=rss&utm_campaign=quand-surpartager-seme-des-embuches",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Cross-country : des athlètes qui courent après la reconnaissance",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/cross-country-des-athletes-qui-courent-apres-la-reconnaissance/?utm_source=rss&utm_medium=rss&utm_campaign=cross-country-des-athletes-qui-courent-apres-la-reconnaissance",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Quelle est vraiment l’ampleur du mouvement étudiant québécois actuel ?",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/quelle-est-vraiment-lampleur-du-mouvement-etudiant-quebecois-actuel/?utm_source=rss&utm_medium=rss&utm_campaign=quelle-est-vraiment-lampleur-du-mouvement-etudiant-quebecois-actuel",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Transplant Québec donne une voix aux proches des donneurs",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/transplant-quebec-donne-une-voix-aux-proches-des-donneurs/?utm_source=rss&utm_medium=rss&utm_campaign=transplant-quebec-donne-une-voix-aux-proches-des-donneurs",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Quel est l’état du système d’enseignement québécois ?",
+      "link": "https://lapige.atmjonquiere.com/2026/12/17/quel-est-letat-du-systeme-denseignement-quebecois/?utm_source=rss&utm_medium=rss&utm_campaign=quel-est-letat-du-systeme-denseignement-quebecois",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Les illustrateurs en danger en raison de l’IA",
+      "link": "https://lapige.atmjonquiere.com/2026/12/15/les-illustrateurs-en-danger-en-raison-de-lia/?utm_source=rss&utm_medium=rss&utm_campaign=les-illustrateurs-en-danger-en-raison-de-lia",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Un futur dans la photographie avec l’IA",
+      "link": "https://lapige.atmjonquiere.com/2026/12/15/un-futur-dans-la-photographie-avec-lia/?utm_source=rss&utm_medium=rss&utm_campaign=un-futur-dans-la-photographie-avec-lia",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "La « vanlife » disponible au Saguenay",
+      "link": "https://lapige.atmjonquiere.com/2026/12/04/la-vanlife-disponible-au-saguenay/?utm_source=rss&utm_medium=rss&utm_campaign=la-vanlife-disponible-au-saguenay",
+      "reason": "no-stock-match",
+      "image": null
+    },
+    {
+      "title": "Un scrutin qui divise la Nouvelle-Zélande",
+      "link": "https://lecollectif.ca/societe/un-scrutin-qui-divise-la-nouvelle-zelande/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_UnScrutinQuiDiviseLaNouvelleZelande_SourceWikimediaCommons.jpg"
+    },
+    {
+      "title": "Le Myanmar accusé de génocide",
+      "link": "https://lecollectif.ca/edition-papier/le-myanmar-accuse-de-genocide/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_MyanmarAccuseDeGenocide_Drapeau-des-Rohingyas_SourceWikimediaCommon.png"
+    },
+    {
+      "title": "Interdiction d’animaux dans les logements locatifs : est-ce abusif?",
+      "link": "https://lecollectif.ca/societe/interdiction-danimaux-dans-les-logements-locatifs-est-ce-abusif/",
+      "reason": "no-stock-match",
+      "image": "https://lecollectif.ca/wp-content/uploads/2026/12/SOCIETE_InterdictionDanimauxDansLesLogements_SourceUnsplash-edited.png"
+    },
+    {
+      "title": "Art de la drag La royauté pour tous et toutes!",
+      "link": "https://montrealcampus.ca/2026/12/08/la-royaute-pour-toutes/",
+      "reason": "campus-bank",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Pavillon_Judith-Jasmin_UQAM_1.jpg"
+    }
+  ]
 }
