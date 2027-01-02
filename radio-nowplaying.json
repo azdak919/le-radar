@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:37:39.173Z",
+  "updatedAt": "2027-01-02T03:38:00.880Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T02:37:00.719Z"
+      "checkedAt": "2027-01-02T03:37:20.679Z"
     },
     "cism": {
       "id": "cism",
@@ -48,25 +48,25 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T02:37:13.817Z"
+      "checkedAt": "2027-01-02T03:37:33.969Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "LLA/Macondo",
-        "source": "api-live",
-        "start": "19:00",
-        "end": "22:00"
-      },
-      "next": {
         "title": "Weekend Groove",
         "source": "api-live",
         "start": "22:00",
         "end": "00:00"
       },
+      "next": {
+        "title": "WEFUNK",
+        "source": "api-live",
+        "start": "00:00",
+        "end": "02:00"
+      },
       "track": "",
-      "showTitle": "LLA/Macondo",
+      "showTitle": "Weekend Groove",
       "host": "",
       "source": "api-live",
       "sources": [
@@ -74,61 +74,61 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T02:37:16.143Z"
+      "checkedAt": "2027-01-02T03:37:37.177Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "The Come Up",
-        "source": "schedule-live",
-        "start": "21:00",
-        "end": "22:00",
-        "url": "http://www.cjlo.com/shows/the-come-up"
-      },
-      "next": {
         "title": "CJLO's Alternative Mega Mix",
         "source": "schedule-live",
         "start": "22:00",
         "end": "00:00",
         "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
       },
+      "next": {
+        "title": "Jazz Boulevard",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "02:00",
+        "url": "http://www.cjlo.com/shows/jazz-boulevard"
+      },
       "track": "",
-      "showTitle": "The Come Up",
+      "showTitle": "CJLO's Alternative Mega Mix",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T02:37:29.669Z"
+      "checkedAt": "2027-01-02T03:37:51.273Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Mangue, Goyave et Reggae",
-        "source": "schedule-live",
-        "start": "21:00",
-        "end": "21:59",
-        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
-      },
-      "next": {
         "title": "Entre ciel et terre",
         "source": "schedule-live",
         "start": "22:00",
         "end": "23:59",
         "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
       },
+      "next": {
+        "title": "Les nuits CFAK",
+        "source": "schedule-live",
+        "start": "00:00",
+        "end": "04:59",
+        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
+      },
       "track": "",
-      "showTitle": "Mangue, Goyave et Reggae",
+      "showTitle": "Entre ciel et terre",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T02:37:30.544Z"
+      "checkedAt": "2027-01-02T03:37:52.234Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +141,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Duu - L",
+      "track": "Boy Harsher - Hard Beat",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T02:37:38.823Z"
+      "checkedAt": "2027-01-02T03:38:00.530Z"
     }
   }
 }
