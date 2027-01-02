@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:09:42.074Z",
+  "updatedAt": "2027-01-02T06:02:01.322Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,34 +21,34 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T05:09:06.797Z"
+      "checkedAt": "2027-01-02T06:01:17.420Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Rebelles soniques (reprise)",
-        "source": "schedule",
-        "start": "23:00",
-        "end": "01:00",
-        "url": "https://cism893.ca/emissions/rebelles-soniques"
-      },
-      "next": {
         "title": "Mix franco",
         "source": "schedule",
         "start": "01:00",
         "end": "04:00",
         "url": "https://cism893.ca/emissions/mix-franco"
       },
+      "next": {
+        "title": "Voix tropicale",
+        "source": "schedule",
+        "start": "04:00",
+        "end": "08:00",
+        "url": "https://cism893.ca/emissions/voix-tropicale"
+      },
       "track": "",
-      "showTitle": "Rebelles soniques (reprise)",
+      "showTitle": "Mix franco",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T05:09:20.101Z"
+      "checkedAt": "2027-01-02T06:01:30.608Z"
     },
     "ckut": {
       "id": "ckut",
@@ -73,7 +73,7 @@
         "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T05:09:23.556Z"
+      "checkedAt": "2027-01-02T06:01:37.758Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -100,7 +100,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T05:09:37.545Z"
+      "checkedAt": "2027-01-02T06:01:51.756Z"
     },
     "cfak": {
       "id": "cfak",
@@ -127,7 +127,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T05:09:38.471Z"
+      "checkedAt": "2027-01-02T06:01:52.725Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +140,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Wine Lips - Projector",
+      "track": "Cancer Bats - Give Me Dirt",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -151,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T05:09:41.724Z"
+      "checkedAt": "2027-01-02T06:02:00.972Z"
     }
   }
 }
