@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:02:01.322Z",
+  "updatedAt": "2027-01-02T07:07:34.583Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T06:01:17.420Z"
+      "checkedAt": "2027-01-02T07:06:52.343Z"
     },
     "cism": {
       "id": "cism",
@@ -48,42 +48,43 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T06:01:30.608Z"
+      "checkedAt": "2027-01-02T07:07:05.562Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "WEFUNK",
-        "source": "api-live",
-        "start": "00:00",
-        "end": "02:00"
-      },
-      "next": {
         "title": "Soca Sessions",
         "source": "api-live",
         "start": "02:00",
         "end": "04:00"
       },
+      "next": {
+        "title": "The Mash Time Show",
+        "source": "api-live",
+        "start": "04:00",
+        "end": "06:00"
+      },
       "track": "",
-      "showTitle": "WEFUNK",
+      "showTitle": "Soca Sessions",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T06:01:37.758Z"
+      "checkedAt": "2027-01-02T07:07:09.519Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "Jazz Boulevard",
+        "title": "CJLO Late Night",
         "source": "schedule-live",
         "start": "00:00",
-        "end": "02:00",
-        "url": "http://www.cjlo.com/shows/jazz-boulevard"
+        "end": "06:00",
+        "url": "http://www.cjlo.com/shows/cjlo-late-night"
       },
       "next": {
         "title": "World-Up'",
@@ -93,14 +94,14 @@
         "url": "http://www.cjlo.com/shows/world-up"
       },
       "track": "",
-      "showTitle": "Jazz Boulevard",
+      "showTitle": "CJLO Late Night",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T06:01:51.756Z"
+      "checkedAt": "2027-01-02T07:07:23.436Z"
     },
     "cfak": {
       "id": "cfak",
@@ -127,7 +128,7 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T06:01:52.725Z"
+      "checkedAt": "2027-01-02T07:07:25.115Z"
     },
     "choq": {
       "id": "choq",
@@ -140,7 +141,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Cancer Bats - Give Me Dirt",
+      "track": "Bruvvy - Little Shiva",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -151,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T06:02:00.972Z"
+      "checkedAt": "2027-01-02T07:07:34.232Z"
     }
   }
 }
