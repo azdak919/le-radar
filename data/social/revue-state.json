@@ -756,9 +756,18 @@
  "2027-01-01-soir": {
   "at": "2027-01-02T00:10:16.774Z",
   "nets": {
-   "tiktok": {},
+   "tiktok": {
+    "at": "2027-01-02T01:06:53.925Z",
+    "id": "6b384dad6f411e80c7c90fd4",
+    "failed": false,
+    "dueAt": "2027-01-02T01:30:00.000Z"
+   },
    "bluesky": {},
-   "threads": {}
+   "threads": {
+    "attempts": 1,
+    "failed": true,
+    "error": "Buffer createPost refusé : Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+   }
   }
  }
 }
