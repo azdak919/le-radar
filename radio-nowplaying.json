@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:33:54.570Z",
+  "updatedAt": "2027-01-02T00:03:31.131Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,59 +21,60 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T23:33:15.911Z"
+      "checkedAt": "2027-01-02T00:02:50.161Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix électro",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://cism893.ca/emissions/mix-electro"
-      },
-      "next": {
         "title": "Rave de nuit",
         "source": "schedule",
         "start": "19:00",
         "end": "20:00",
         "url": "https://cism893.ca/emissions/rave-de-nuit"
       },
+      "next": {
+        "title": "Le 120e parallèle (reprise)",
+        "source": "schedule",
+        "start": "20:00",
+        "end": "21:00",
+        "url": "https://cism893.ca/emissions/le-120e-parallele"
+      },
       "track": "",
-      "showTitle": "Mix électro",
+      "showTitle": "Rave de nuit",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T23:33:29.085Z"
+      "checkedAt": "2027-01-02T00:03:03.461Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Café",
-        "source": "api-live",
-        "start": "18:00",
-        "end": "19:00"
-      },
-      "next": {
         "title": "LLA/Macondo",
         "source": "api-live",
         "start": "19:00",
         "end": "22:00"
       },
+      "next": {
+        "title": "Weekend Groove",
+        "source": "api-live",
+        "start": "22:00",
+        "end": "00:00"
+      },
       "track": "",
-      "showTitle": "Café",
+      "showTitle": "LLA/Macondo",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live"
+        "api-live",
+        "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T23:33:31.510Z"
+      "checkedAt": "2027-01-02T00:03:06.186Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -100,45 +101,39 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T23:33:45.369Z"
+      "checkedAt": "2027-01-02T00:03:20.146Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "La Récréation",
-        "source": "schedule-live",
-        "start": "18:00",
-        "end": "18:59",
-        "url": "https://www.cfak.ca/balados/la-recreation"
-      },
-      "next": {
         "title": "Enfin vendredi",
         "source": "schedule-live",
         "start": "19:00",
         "end": "20:59",
         "url": "https://www.cfak.ca/balados/enfin-vendredi"
       },
+      "next": {
+        "title": "Mangue, Goyave et Reggae",
+        "source": "schedule-live",
+        "start": "21:00",
+        "end": "21:59",
+        "url": "https://www.cfak.ca/balados/mangue-goyave-et-reggae"
+      },
       "track": "",
-      "showTitle": "La Récréation",
+      "showTitle": "Enfin vendredi",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-01T23:33:46.430Z"
+      "checkedAt": "2027-01-02T00:03:21.719Z"
     },
     "choq": {
       "id": "choq",
       "name": "CHOQ.ca",
-      "current": {
-        "title": "Palmarès CHOQ.ca",
-        "source": "schedule",
-        "start": "18:00",
-        "end": "19:00",
-        "url": "https://www.choq.ca/balados/palmareschoq"
-      },
+      "current": null,
       "next": {
         "title": "Podcast Nomade: L'art de se rencontrer",
         "source": "schedule",
@@ -146,8 +141,8 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "6ODEM3 - SEXES",
-      "showTitle": "Palmarès CHOQ.ca",
+      "track": "PRINCESSES - Noemie",
+      "showTitle": "",
       "host": "",
       "source": "schedule",
       "sources": [
@@ -157,7 +152,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-01T23:33:54.219Z"
+      "checkedAt": "2027-01-02T00:03:30.781Z"
     }
   }
 }
