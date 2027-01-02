@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:38:00.880Z",
+  "updatedAt": "2027-01-02T05:07:41.495Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,114 +21,113 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T03:37:20.679Z"
+      "checkedAt": "2027-01-02T05:06:59.587Z"
     },
     "cism": {
       "id": "cism",
       "name": "CISM 89,3",
       "current": {
-        "title": "Mix Anglo",
-        "source": "schedule",
-        "start": "21:00",
-        "end": "23:00",
-        "url": "https://cism893.ca/emissions/mix-anglo"
-      },
-      "next": {
         "title": "Rebelles soniques (reprise)",
         "source": "schedule",
         "start": "23:00",
         "end": "01:00",
         "url": "https://cism893.ca/emissions/rebelles-soniques"
       },
+      "next": {
+        "title": "Mix franco",
+        "source": "schedule",
+        "start": "01:00",
+        "end": "04:00",
+        "url": "https://cism893.ca/emissions/mix-franco"
+      },
       "track": "",
-      "showTitle": "Mix Anglo",
+      "showTitle": "Rebelles soniques (reprise)",
       "host": "",
       "source": "schedule",
       "sources": [
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T03:37:33.969Z"
+      "checkedAt": "2027-01-02T05:07:13.051Z"
     },
     "ckut": {
       "id": "ckut",
       "name": "CKUT 90,3",
       "current": {
-        "title": "Weekend Groove",
-        "source": "api-live",
-        "start": "22:00",
-        "end": "00:00"
-      },
-      "next": {
         "title": "WEFUNK",
         "source": "api-live",
         "start": "00:00",
         "end": "02:00"
       },
+      "next": {
+        "title": "Soca Sessions",
+        "source": "api-live",
+        "start": "02:00",
+        "end": "04:00"
+      },
       "track": "",
-      "showTitle": "Weekend Groove",
+      "showTitle": "WEFUNK",
       "host": "",
       "source": "api-live",
       "sources": [
-        "api-live",
-        "stream"
+        "api-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T03:37:37.177Z"
+      "checkedAt": "2027-01-02T05:07:16.354Z"
     },
     "cjlo": {
       "id": "cjlo",
       "name": "CJLO 1690AM",
       "current": {
-        "title": "CJLO's Alternative Mega Mix",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "00:00",
-        "url": "http://www.cjlo.com/shows/cjlos-alternative-mega-mix"
-      },
-      "next": {
         "title": "Jazz Boulevard",
         "source": "schedule-live",
         "start": "00:00",
         "end": "02:00",
         "url": "http://www.cjlo.com/shows/jazz-boulevard"
       },
+      "next": {
+        "title": "World-Up'",
+        "source": "schedule-live",
+        "start": "06:00",
+        "end": "09:00",
+        "url": "http://www.cjlo.com/shows/world-up"
+      },
       "track": "",
-      "showTitle": "CJLO's Alternative Mega Mix",
+      "showTitle": "Jazz Boulevard",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T03:37:51.273Z"
+      "checkedAt": "2027-01-02T05:07:30.472Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
       "current": {
-        "title": "Entre ciel et terre",
-        "source": "schedule-live",
-        "start": "22:00",
-        "end": "23:59",
-        "url": "https://www.cfak.ca/balados/entre-ciel-et-terre"
-      },
-      "next": {
         "title": "Les nuits CFAK",
         "source": "schedule-live",
         "start": "00:00",
         "end": "04:59",
         "url": "https://www.cfak.ca/balados/les-nuits-cfak"
       },
+      "next": {
+        "title": "À nous le futur (En rediffusion)",
+        "source": "schedule-live",
+        "start": "12:00",
+        "end": "12:59",
+        "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
+      },
       "track": "",
-      "showTitle": "Entre ciel et terre",
+      "showTitle": "Les nuits CFAK",
       "host": "",
       "source": "schedule-live",
       "sources": [
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T03:37:52.234Z"
+      "checkedAt": "2027-01-02T05:07:31.446Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +140,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "Boy Harsher - Hard Beat",
+      "track": "Vitrified Entity - D",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +151,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T03:38:00.530Z"
+      "checkedAt": "2027-01-02T05:07:41.144Z"
     }
   }
 }
