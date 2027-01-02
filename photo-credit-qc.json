@@ -1,15 +1,37 @@
 {
-  "updated": "2027-01-02T15:48:50.006Z",
+  "updated": "2027-01-02T16:28:06.488Z",
   "total": 413,
-  "withImage": 378,
-  "withCredit": 378,
-  "cited": 238,
-  "pending": 102,
+  "withImage": 382,
+  "withCredit": 382,
+  "cited": 241,
+  "pending": 103,
   "missingHero": 0,
   "ok": false,
   "checked": 60,
-  "updatedCount": 0,
-  "citedNew": 1,
-  "fallbackNew": 59,
-  "samples": []
+  "updatedCount": 3,
+  "citedNew": 3,
+  "fallbackNew": 57,
+  "samples": [
+    {
+      "title": "Un frein aux boissons énergisantes",
+      "source": "Le Collectif",
+      "credit": "Photo : Pixabay",
+      "cited": true,
+      "method": "body-tail"
+    },
+    {
+      "title": "Émotions politiques : une militante inuk se raconte",
+      "source": "Quartier Libre",
+      "credit": "Photo : Quartier Libre",
+      "cited": false,
+      "method": null
+    },
+    {
+      "title": "Cadeaux de Noël : faire plaisir à quel prix ?",
+      "source": "Quartier Libre",
+      "credit": "Photo : Unsplash / Mike Cox",
+      "cited": true,
+      "method": "figcaption-trailing-fr"
+    }
+  ]
 }
