@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:07:32.050Z",
+  "updatedAt": "2027-01-02T10:07:21.482Z",
   "timezone": "America/Toronto",
   "stations": {
     "chyz": {
@@ -21,7 +21,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T09:06:50.817Z"
+      "checkedAt": "2027-01-02T10:06:39.971Z"
     },
     "cism": {
       "id": "cism",
@@ -48,7 +48,7 @@
         "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T09:07:04.237Z"
+      "checkedAt": "2027-01-02T10:06:53.525Z"
     },
     "ckut": {
       "id": "ckut",
@@ -74,7 +74,7 @@
         "stream"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T09:07:07.179Z"
+      "checkedAt": "2027-01-02T10:06:56.481Z"
     },
     "cjlo": {
       "id": "cjlo",
@@ -101,34 +101,28 @@
         "schedule-live"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T09:07:21.604Z"
+      "checkedAt": "2027-01-02T10:07:10.741Z"
     },
     "cfak": {
       "id": "cfak",
       "name": "CFAK 88,3",
-      "current": {
-        "title": "Les nuits CFAK",
-        "source": "schedule-live",
-        "start": "00:00",
-        "end": "04:59",
-        "url": "https://www.cfak.ca/balados/les-nuits-cfak"
-      },
+      "current": null,
       "next": {
         "title": "À nous le futur (En rediffusion)",
-        "source": "schedule-live",
+        "source": "schedule",
         "start": "12:00",
         "end": "12:59",
         "url": "https://www.cfak.ca/balados/a-nous-le-futur-en-rediffusion"
       },
       "track": "",
-      "showTitle": "Les nuits CFAK",
+      "showTitle": "",
       "host": "",
-      "source": "schedule-live",
+      "source": "schedule",
       "sources": [
-        "schedule-live"
+        "schedule"
       ],
       "clientPoll": null,
-      "checkedAt": "2027-01-02T09:07:22.688Z"
+      "checkedAt": "2027-01-02T10:07:11.809Z"
     },
     "choq": {
       "id": "choq",
@@ -141,7 +135,7 @@
         "end": "11:00",
         "url": "https://www.choq.ca/balados/podcast-nomade-lart-de-se-rencontrer"
       },
-      "track": "P'tit Belliveau - Cheap cruise",
+      "track": "Mokina - Sigh",
       "showTitle": "",
       "host": "",
       "source": "schedule",
@@ -152,7 +146,7 @@
         "type": "triton-np",
         "url": "https://np.tritondigital.com/public/nowplaying?mountName=SP_R4799664&numberToFetch=1&eventType=track"
       },
-      "checkedAt": "2027-01-02T09:07:31.699Z"
+      "checkedAt": "2027-01-02T10:07:21.131Z"
     }
   }
 }
